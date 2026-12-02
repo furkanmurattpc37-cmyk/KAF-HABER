@@ -20,4 +20,18 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(p.read_text(encoding='utf-8').count('__KAF_NEWS__'),1)
     def test_js_escape(self):
         self.assertNotIn('</script>',u.js({'title':'</script>'}))
+    def test_press_feed(self):
+        from unittest.mock import patch
+        import json
+        src={'host':'press.org.tr','name':'PHA','category':'Gündem','url':'https://www.press.org.tr/ajans/feed.json'}
+        paragraph=' '.join(['örnek']*90)
+        item={'title':'Test bülteni','url':'https://www.press.org.tr/test','date_published':u.NOW.isoformat(),'content_html':'<p>'+paragraph+'</p><script>test</script><h2>Başlık</h2><p>Son paragraf</p>','summary':'Spot','tags':['Finans'],'image':'https://www.press.org.tr/gorsel/test/buyuk','_press':{'organization':'Test kurumu'}}
+        with patch.object(u,'fetch',return_value=json.dumps({'items':[item]}).encode()):
+            rows=u.press_feed(src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['kind'],'release')
+        self.assertEqual(rows[0]['category'],'Ekonomi')
+        self.assertIn('## Başlık',rows[0]['body'])
+        self.assertTrue(rows[0]['image_rights_confirmed'])
+        self.assertNotIn('test',rows[0]['body'])
 if __name__=='__main__':unittest.main()
