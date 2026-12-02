@@ -153,4 +153,23 @@ class SourceTests(unittest.TestCase):
             self.assertTrue(row['image_rights_confirmed'])
             self.assertIsNone(u.league_report(portal,{row['id']:row}))
             self.assertIsNone(u.league_report({'sport':{'checked':u.NOW.isoformat(),'standings':table[:3]}},{}))
+    def test_retain_published_archive(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        import json
+        row={'id':'archive-one','title':'Arşiv','category':'Spor','date':'2026-01-01','url':'https://example.org/archive','source':'Test','image_rights_confirmed':True}
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/'assets').mkdir()
+            (root/'assets'/'news.js').write_text('const KAF_ROWS='+json.dumps([row,dict(row,id='invalid',url='https://example.org/invalid',image_rights_confirmed=False)])+';',encoding='utf-8')
+            with patch.object(u,'PUBLIC',root):
+                self.assertEqual(u.retain_published_archive([]),[row])
+                self.assertEqual(u.retain_published_archive([row]),[row])
+    def test_edition_progress_counts_actual_full_text(self):
+        rows=[{'category':'Spor','kind':'link','body':[]},{'category':'Spor','kind':'editorial','body':['örnek '*80]}]
+        result=u.edition_progress(rows,rows)
+        self.assertEqual(result['target'],300)
+        self.assertEqual(result['categories']['Spor']['photo_articles'],2)
+        self.assertEqual(result['categories']['Spor']['full_text_articles'],1)
+        self.assertEqual(result['categories']['Spor']['missing_full_text'],29)
 if __name__=='__main__':unittest.main()
