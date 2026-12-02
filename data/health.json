@@ -63,15 +63,7 @@
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-  },
   "Press Haber Ajansı – RSS": {
-    "ok": true,
-    "count": 0
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
   },
@@ -79,12 +71,20 @@
     "ok": true,
     "count": 0
   },
-  "MEB": {
+  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
+  },
+  "MEB": {
+    "ok": true,
+    "count": 5
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   }
 }

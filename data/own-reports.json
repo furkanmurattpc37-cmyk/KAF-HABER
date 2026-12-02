@@ -1,0 +1,25 @@
+[
+  {
+    "id": "tcmb-kur-2026-12-02",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 02.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-02",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/02122026.xml",
+    "spot": "TCMB tarafından 02.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 50,8592 TL, euro 55,2432 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 50,8592 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.085,92 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 55,2432 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.524,32 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 66,3277 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.632,77 TL.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 169
+  }
+]
