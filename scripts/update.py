@@ -343,6 +343,24 @@ def piha_category(value):
     value=''.join(c for c in unicodedata.normalize('NFKD',str(value).lower().replace('ı','i')) if not unicodedata.combining(c)).strip()
     return PIHA_CATEGORIES.get(value) or PIHA_CATEGORIES.get(value.replace(' ','-'))
 
+def piha_editorial_category(row):
+    """Refine general agency coverage using conservative headline-based desk rules."""
+    if row.get('source')!='PİHA' or row.get('category')!='Gündem':return row
+    title=str(row.get('title','')).replace('İ','i').replace('I','ı').lower()
+    rules=[
+        ('Sağlık',r'\b(?:hpv|aşısı|aşısında|diş sağlığı|erkek sağlığı|kadın sağlığı|sağlıklı yaşam|diyabet|kanser|organ bağışı|ruh sağlığı|sağlık eğitimi|dijital bağımlılık)\b'),
+        ('Kültür Sanat',r'\b(?:sergi|sanatsever\w*|tiyatro\w*|sinema|edebiyat|müze\w*|kütüphane\w*|festival\w*)\b'),
+        ('Spor',r'\b(?:sportif gelişim|madalya\w*|basketbol\w*|voleybol\w*|futbol\w*|maraton\w*|sporcu\w*)\b'),
+        ('Yaşam',r'\b(?:kent yaşamı\w*|yaşam alanı\w*|engelli birey\w*|engelli öğrenci\w*|çocukların gelişimi\w*|okuma yazma|meslek kapıları\w*|eğitim desteği|öğrenci ulaşım kartı\w*|sıfır atık yarışması|iklim bilinci|yeni ağaç|yerel ürünler|yeni yıl coşkusu|tyt deneme sınavı|lgs adayları\w*|sosyal destek|sosyal yaşam|gönüllü\w*|hayvan dostları\w*|sokak hayvanları\w*)\b'),
+    ]
+    for category,pattern in rules:
+        if re.search(pattern,title):
+            row['agency_category']='Gündem'
+            row['category']=category
+            row['piha_category_basis']='editorial'
+            break
+    return row
+
 def piha_date(value):
     """Interpret timezone-less dates from the Turkish agency as Türkiye local time."""
     value=str(value or '').strip()
@@ -550,7 +568,8 @@ def piha_feed(src):
     state=load('piha-state.json',{}) or {}
     retry=when(state.get('retry_after'))
     if retry and NOW<retry:return []
-    categories=['gundem','ekonomi','dunya','siyaset','spor','saglik','teknoloji','kultur-sanat','magazin','yasam','egitim','kamu']
+    # The live diagnostics show yasam returns the generic feed; avoid spending a slot on it.
+    categories=['gundem','ekonomi','dunya','siyaset','spor','saglik','teknoloji','kultur-sanat','magazin','egitim','kamu']
     cursor=int(state.get('cursor',0))%len(categories)
     progress=load('edition-progress.json',{}) or {}
     full_counts={k:v.get('full_text_articles',0) for k,v in progress.get('categories',{}).items()}
@@ -630,6 +649,7 @@ def collect():
                     prev=known.get(x['id'])
                     if not prev or prev.get('kind')!='release' or (x.get('kind')=='release' and x.get('word_count',0)>=prev.get('word_count',0)):known[x['id']]=x
             except Exception as e:health[src['name']]={'ok':False,'error':str(e)[:180]}
+    for row in known.values():piha_editorial_category(row)
     unique=[]; urls={dedup_key(x) for x in seed}; recent={}
     seed_ids={x['id'] for x in seed}
     for x in seed:
@@ -1367,6 +1387,7 @@ def main():
     portal_data()
     rows.extend(own_reports(current,previous))
     rows=retain_published_archive(rows)
+    for row in rows:piha_editorial_category(row)
     rows.sort(key=lambda x:x['date'],reverse=True)
     enrich_photos(rows)
     photos(rows)
