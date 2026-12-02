@@ -378,11 +378,28 @@ PHOTO_TOPICS=[
     (r'\b(?:himalayalar|himalaya zirveleri)\b','Himalayas mountain photograph',('himalaya',),'Himalayalar'),
     (r'\b(?:millet kütüphanesi)\b','Presidential National Library Ankara',('library','ankara'),'Millet Kütüphanesi'),
     (r'\b(?:atatürk kültür merkezi)\b','Ataturk Cultural Center Istanbul',('cultural','istanbul'),'Atatürk Kültür Merkezi'),
+    (r'\b(?:galatasaray)\b','Galatasaray stadium Rams Park',('stadium','galatasaray'),'Galatasaray stadyumu'),
+    (r'\b(?:fenerbahçe)\b','Fenerbahce stadium Sukru Saracoglu',('saracoglu',),'Fenerbahçe stadyumu'),
+    (r'\b(?:trabzonspor)\b','Trabzonspor Senol Gunes stadium',('stadium','trabzon'),'Trabzonspor stadyumu'),
+    (r'\b(?:beşiktaş)\b','Besiktas Vodafone Park stadium',('vodafone','park'),'Beşiktaş stadyumu'),
+    (r'\b(?:ayasofya)\b','Hagia Sophia exterior photograph',('hagia','sophia'),'Ayasofya dış görünümü'),
+    (r'\b(?:mevlana|şeb-i arus|şebi arus)\b','Mevlana Museum Konya',('mevlana','konya'),'Konya Mevlana Müzesi'),
+    (r'\b(?:perge|pergede)\b','Perge ancient city Antalya',('perge',),'Perge Antik Kenti'),
+    (r'\b(?:togg t10x)\b','Togg T10X automobile',('togg','t10x'),'Togg T10X otomobil'),
+    (r'\b(?:beyaz eşya|elektrikli ev aletleri)\b','Household washing machines exhibition',('washing','machine'),'Çamaşır makineleri'),
+    (r'\b(?:rüzgâr türbinleri|rüzgar türbinleri|rüzgâr enerjisi|rüzgar enerjisi)\b','Wind turbines Turkey',('wind','turkey'),'Türkiye’de rüzgâr türbinleri'),
+    (r'\b(?:van gölü)\b','Lake Van Turkey',('lake','van'),'Van Gölü'),
+    (r'\b(?:istanbul simidi)\b','Simit Istanbul',('simit',),'Simit'),
+    (r'\b(?:kızılelma)\b','Bayraktar Kizilelma aircraft',('kizilelma',),'Bayraktar Kızılelma hava aracı'),
+    (r'\b(?:112 acil sağlık|ambulans filosu)\b','Turkey Ministry of Health emergency ambulance',('ambulance','turkey'),'Türkiye’de acil sağlık ambulansı'),
+    (r'\b(?:candan erçetin)\b','Candan Ercetin concert',('candan','ercetin'),'Candan Erçetin'),
+    (r'\b(?:boğaziçi üniversitesi)\b','Bogazici University campus',('bogazici',),'Boğaziçi Üniversitesi kampüsü'),
+    (r'\b(?:süper kupa|süper lig puan durumu)\b','TFF Riva facility',('tff','riva'),'TFF Riva tesisleri'),
 ]
 def archive_topic(row):
     title=row['title'].lower().replace('i\u0307','i')
     # Do not decorate sensitive incidents, criminal allegations or casualties with unrelated archives.
-    if re.search(r'öl[üu]m|öldü|yaral|katliam|cinayet|saldırı|tutuk|gözaltı|suç|dolandır|kaza|yangın|deprem|yolsuzluk|istismar',title):return None
+    if re.search(r'öl[üu]m|öldü|yaral|katliam|cinayet|saldırı|tutuk|gözaltı|suç|dolandır|kaza|yangın|deprem|yolsuzluk|istismar|sakatlık|sakatlandı|hastalık|kalp krizi|nakil|boşanma|iddia|soruşturma|itham|istifa|tepki|yasak|ceza|tehdit',title):return None
     for pattern,query,need,label in PHOTO_TOPICS:
         if re.search(pattern,title,re.I):return query,need,label
     return None
