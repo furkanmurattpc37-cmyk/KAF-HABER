@@ -5,23 +5,28 @@
     "phash": "a9aa5eda5699d08c"
   },
   "nasa-himalaya-fotografi": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "cached",
+    "bytes": 380134,
+    "phash": "9e21671f7dcc0741"
   },
   "nasa-shivelyuch-2026": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "cached",
+    "bytes": 164590,
+    "phash": "8f82be0c333bcacc"
   },
   "nasa-resolution-2026": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "cached",
+    "bytes": 434880,
+    "phash": "a3bcd398aa8a34b5"
   },
   "nasa-georgia-pecan-2026": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "cached",
+    "bytes": 523490,
+    "phash": "9731ff1180ac7363"
   },
   "nasa-iwojima-2026": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "cached",
+    "bytes": 300108,
+    "phash": "b0d835eab2d0d9aa"
   }
 }

@@ -1,29 +1,25 @@
 {
-  "Dışişleri Bakanlığı": {
-    "ok": false,
-    "error": "object has no attribute 'version'"
-  },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": false,
-    "error": "HTTP Error 404: "
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
   },
-  "TFF": {
-    "ok": true,
-    "count": 0
-  },
-  "TBMM": {
-    "ok": true,
-    "count": 0
+  "Dışişleri Bakanlığı": {
+    "ok": false,
+    "error": "Not a recognized feed"
   },
   "TCMB": {
+    "ok": true,
+    "count": 0
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
+  },
+  "TFF": {
+    "ok": true,
+    "count": 6
+  },
+  "TBMM": {
     "ok": true,
     "count": 0
   },
@@ -31,12 +27,48 @@
     "ok": true,
     "count": 3
   },
-  "MEB": {
+  "TRT Haber – Gündem": {
+    "ok": true,
+    "count": 30
+  },
+  "TRT Haber – Dünya": {
+    "ok": true,
+    "count": 30
+  },
+  "TRT Haber – Ekonomi": {
+    "ok": true,
+    "count": 30
+  },
+  "TRT Haber – Spor": {
+    "ok": true,
+    "count": 9
+  },
+  "TRT Haber – Yaşam": {
+    "ok": true,
+    "count": 7
+  },
+  "TRT Haber – Sağlık": {
+    "ok": true,
+    "count": 12
+  },
+  "TRT Haber – Kültür Sanat": {
+    "ok": true,
+    "count": 13
+  },
+  "TRT Haber – Teknoloji": {
+    "ok": true,
+    "count": 10
+  },
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 0
+    "count": 6
   }
 }
