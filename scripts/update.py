@@ -87,7 +87,14 @@ def rss(src):
             if m.get('url') or m.get('href'):
                 candidate=urljoin(u,m.get('url') or m.get('href'));break
         r=record(src,en.get('title'),u,date,candidate)
-        if r:out.append(r)
+        if r:
+            # Brief, attributed RSS excerpt, not full republication.
+            summary=clean(en.get('summary') or en.get('description'))
+            sentences=re.split(r'(?<=[.!?])\s+',summary)
+            first=sentences[0] if sentences else ''
+            if first and first!=r['title'] and 5<=len(first.split())<=24:
+                r['excerpt']=first
+            out.append(r)
     return out
 def page(src,u):
     raw=fetch(u,src['host'])
@@ -278,21 +285,26 @@ def render(rows):
     script=ui.rsplit('</script>',1)[0]
     assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
     (assets/'ui.js').write_text(script,encoding='utf-8')
-    (assets/'news.js').write_text('const KAF_ROWS='+js(rows)+';',encoding='utf-8')
+    news_script='const KAF_ROWS='+js(rows)+';'
+    (assets/'news.js').write_text(news_script,encoding='utf-8')
+    ui_version=hashlib.sha256(script.encode()).hexdigest()[:12]
+    news_version=hashlib.sha256(news_script.encode()).hexdigest()[:12]
     # First script tag already belongs to the original shell.
     prefix=prefix.rsplit('<script>',1)[0]
     def emit(path,route,title,article=None):
         head=re.sub(r'<title>.*?</title>','<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
         if article:
-            desc=clean(article.get('body',[''])[0])[:160] if article.get('body') else article['title']
+            desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [article['title']])[0])[:160]
+            if article.get('kind')=='link':
+                head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
             head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
         data='const NEWS={rows:KAF_ROWS,market:{},online:true,route:'+js(route)+'};'
         p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
-        p.write_text(head+'<script src="/assets/news.js"></script><script>'+data+'</script><script src="/assets/ui.js"></script></body></html>',encoding='utf-8')
+        p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
     emit('index.html','','KAF Haber')
     for label,k in CATS.items():emit('kategori/'+k+'/index.html','kategori-'+k,label+' | KAF Haber')
     for x in rows:
-        if x.get('kind')!='link' and re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
+        if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
     emit('404.html','','KAF Haber')
     (PUBLIC/'robots.txt').write_text('User-agent: *\nAllow: /\n',encoding='utf-8')
     if sum(1 for p in PUBLIC.rglob('*') if p.is_file())>19000:raise RuntimeError('Static file cap reached; publishing aborted')
