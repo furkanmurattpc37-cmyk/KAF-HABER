@@ -167,5 +167,26 @@
     "host": "press.org.tr",
     "type": "pha_api",
     "reuse_policy": "https://www.press.org.tr/ajans/entegrasyon"
+  },
+  {
+    "name": "Habertürk – Magazin",
+    "category": "Magazin",
+    "url": "https://www.haberturk.com/rss/magazin.xml",
+    "host": "haberturk.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "url": "https://www.trthaber.com/turkiye_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Dosya Haber",
+    "category": "Gündem",
+    "url": "https://www.trthaber.com/dosya_haber_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
   }
 ]
