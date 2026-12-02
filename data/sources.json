@@ -158,5 +158,14 @@
     "type": "release_rss",
     "publisher": "Basın Bültenleri",
     "reuse_policy": "https://basinbultenleri.com/ozellikler/yayincilar"
+  },
+  {
+    "name": "Press Haber Ajansı – Ücretsiz API",
+    "publisher": "Press Haber Ajansı (PHA)",
+    "category": "Gündem",
+    "url": "https://www.press.org.tr/api/v1/haberler",
+    "host": "press.org.tr",
+    "type": "pha_api",
+    "reuse_policy": "https://www.press.org.tr/ajans/entegrasyon"
   }
 ]
