@@ -1,0 +1,229 @@
+"""KAF Haber: bounded public-source collection and static publishing.
+No model API, no Cloudflare runtime code. RSS headlines are links, not copied articles.
+Only explicitly approved photographs may be downloaded and republished.
+"""
+import concurrent.futures as cf
+import datetime as dt
+import hashlib
+import html
+import io
+import json
+import re
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+from xml.sax.saxutils import escape
+import feedparser
+from rapidfuzz import fuzz
+from PIL import Image, ImageOps
+import imagehash
+from lxml import html as lx
+from trafilatura import extract_metadata
+
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/'data'
+PUBLIC=ROOT/'public'
+UTC=dt.timezone.utc
+NOW=dt.datetime.now(UTC)
+CATS={'Gündem':'gundem','Ekonomi':'ekonomi','Dünya':'dunya','Politika':'politika','Spor':'spor','Teknoloji':'teknoloji','Sağlık':'saglik','Yaşam':'yasam','Kültür Sanat':'kultur-sanat','Video':'video'}
+def load(name, default=None):
+    p=DATA/name
+    return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
+def save(name, value):
+    p=DATA/name; p.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+def clean(s):
+    return ' '.join(html.unescape(re.sub(r'<[^>]*>',' ',str(s or ''))).split())
+def allowed(url, host):
+    try:
+        p=urlsplit(url); h=p.hostname or ''
+        return p.scheme=='https' and not p.username and not p.password and p.port in (None,443) and (h==host or h.endswith('.'+host))
+    except ValueError:return False
+def fetch(url,host,limit=2_000_000):
+    if not allowed(url,host):raise ValueError('Unapproved domain')
+    class Redirect(HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,headers,newurl):
+            if not allowed(newurl,host):raise ValueError('Redirect outside source domain')
+            return super().redirect_request(req,fp,code,msg,headers,newurl)
+    with build_opener(Redirect()).open(Request(url,headers={'User-Agent':'KAFHaberSourceReader/1.0','Accept':'*/*'}),timeout=12) as r:
+        if not allowed(r.geturl(),host):raise ValueError('Invalid response URL')
+        raw=r.read(limit+1)
+    if len(raw)>limit:raise ValueError('Response too large')
+    return raw
+def when(s):
+    try:
+        d=dt.datetime.fromisoformat(str(s).replace('Z','+00:00'))
+        if d.tzinfo is None:
+            if re.fullmatch(r'\d{4}-\d{2}-\d{2}',str(s)):return d.replace(tzinfo=UTC)
+            return None
+        return d.astimezone(UTC)
+    except (ValueError,TypeError):
+        try:
+            d=parsedate_to_datetime(s)
+            return d.astimezone(UTC) if d and d.tzinfo else None
+        except (ValueError,TypeError,OverflowError):return None
+def record(src,title,url,date,candidate=''):
+    title=clean(title); d=when(date)
+    if not d or not NOW-dt.timedelta(days=14)<=d<=NOW+dt.timedelta(minutes=5):return None
+    if not title or len(title)>350 or not allowed(url,src['host']):return None
+    p=urlsplit(url);url=urlunsplit((p.scheme,p.netloc,p.path,p.query,''))
+    row={'id':hashlib.sha256(url.encode()).hexdigest()[:20],'kind':'link','title':title,'date':str(date) if re.fullmatch(r'\d{4}-\d{2}-\d{2}',str(date)) else d.isoformat(timespec='seconds'),'url':url,'source':src['name'],'category':src['category']}
+    if src.get('city'):row['city']=src['city']
+    if candidate and allowed(candidate,src['host']):row['image_candidate']=candidate
+    return row
+def rss(src):
+    raw=fetch(src['url'],src['host'])
+    if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('DTD rejected')
+    parsed=feedparser.parse(raw)
+    if not parsed.version:raise ValueError('Not a recognized feed')
+    out=[]
+    for en in parsed.entries[:30]:
+        date=en.get('published') or en.get('updated')
+        if not date:continue
+        u=urljoin(src['url'],en.get('link',''))
+        candidate=''
+        for m in en.get('media_thumbnail',[])+en.get('media_content',[])+en.get('enclosures',[]):
+            if m.get('url') or m.get('href'):
+                candidate=urljoin(u,m.get('url') or m.get('href'));break
+        r=record(src,en.get('title'),u,date,candidate)
+        if r:out.append(r)
+    return out
+def page(src,u):
+    raw=fetch(u,src['host'])
+    tree=lx.fromstring(raw)
+    def meta(key):
+        for v in tree.xpath('//meta[@property=$k or @name=$k]/@content',k=key):
+            if v:return v
+        return ''
+    date=meta('article:published_time') or meta('datePublished') or meta('date')
+    title=meta('og:title')
+    candidate=meta('og:image')
+    if not date:
+        for value in tree.xpath('//script[@type="application/ld+json"]/text()'):
+            try: obj=json.loads(value)
+            except ValueError:continue
+            stack=[obj]
+            while stack:
+                item=stack.pop()
+                if isinstance(item,list):stack.extend(item)
+                elif isinstance(item,dict):
+                    typ=item.get('@type',[])
+                    if isinstance(typ,str):typ=[typ]
+                    if any(t in ('NewsArticle','Article','BlogPosting','ReportageNewsArticle') for t in typ) and item.get('datePublished'):
+                        date=item['datePublished'];title=title or item.get('headline','');break
+                    stack.extend(v for v in item.values() if isinstance(v,(dict,list)))
+                if date:break
+            if date:break
+    if not date:return None
+    # Trafilatura is used only for metadata fallback, not copying the article.
+    if not title or not candidate:
+        try:
+            md=extract_metadata(raw.decode('utf-8','replace'))
+            if md:title=title or md.title;candidate=candidate or md.image
+        except Exception:pass
+    if not title:title=' '.join(tree.xpath('//h1[1]//text()'))
+    return record(src,title,u,date,urljoin(u,candidate) if candidate else '')
+def discover(src):
+    tree=lx.fromstring(fetch(src['url'],src['host']))
+    urls=[]
+    for href in tree.xpath('//a[@href]/@href'):
+        u=urljoin(src['url'],href)
+        if allowed(u,src['host']) and re.search(src['pattern'],u) and u not in urls:urls.append(u)
+        if len(urls)>=6:break
+    out=[]
+    for u in urls:
+        try:
+            item=page(src,u)
+            if item:out.append(item)
+        except Exception as e:print(src['name'],str(e)[:100])
+    return out
+def collect():
+    old=load('feed.json',[]) or []
+    seed=load('seed.json',[]) or []
+    known={x['id']:x for x in old}
+    health={}
+    with cf.ThreadPoolExecutor(max_workers=4) as pool:
+        tasks={pool.submit(rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
+        for job in cf.as_completed(tasks):
+            src=tasks[job]
+            try:
+                items=job.result();health[src['name']]={'ok':True,'count':len(items)}
+                for x in items:known[x['id']]=x
+            except Exception as e:health[src['name']]={'ok':False,'error':str(e)[:180]}
+    unique=[]; urls={x['url'] for x in seed}; recent={}
+    for x in seed:
+        recent.setdefault(x['category'],[]).append(x['title'].casefold())
+    for x in sorted(known.values(),key=lambda x:x['date'],reverse=True):
+        if x['url'] in urls:continue
+        t=x['title'].casefold(); group=recent.setdefault(x['category'],[])
+        if any(fuzz.ratio(t,y)>=94 for y in group[:180]):continue
+        group.append(t);urls.add(x['url']);unique.append(x)
+        if len(unique)>=2500:break
+    save('feed.json',unique)
+    save('health.json',health)
+    print('SOURCE HEALTH',json.dumps(health,ensure_ascii=False))
+    return seed+unique
+def photos(rows):
+    directory=PUBLIC/'assets'/'photos';directory.mkdir(parents=True,exist_ok=True)
+    Image.MAX_IMAGE_PIXELS=32_000_000
+    health={}
+    for x in rows:
+        x.pop('image',None)
+        if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
+        url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
+        if host!='assets.science.nasa.gov' or not allowed(url,host):continue
+        name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
+        try:
+            if not p.exists():
+                raw=fetch(url,host,10_000_000)
+                with Image.open(io.BytesIO(raw)) as im:
+                    if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<320:raise ValueError('Invalid or tiny source image')
+                    im=ImageOps.exif_transpose(im).convert('RGB');im.thumbnail((1600,1600))
+                    ph=str(imagehash.phash(im))
+                    b=io.BytesIO();im.save(b,'WEBP',quality=80,method=4)
+                    if len(b.getvalue())>1_800_000:raise ValueError('Image size limit')
+                    p.write_bytes(b.getvalue())
+            with Image.open(p) as im:im.verify()
+            x['image']='/assets/photos/'+name
+            with Image.open(p) as im:health[x['id']]={'status':'cached','bytes':p.stat().st_size,'phash':str(imagehash.phash(im))}
+        except Exception as e:
+            health[x['id']]={'status':'download_failed','error':str(e)[:160]}
+            # A validated original URL remains usable until a local download succeeds.
+            x['image']=url
+    save('media-health.json',health)
+    print('MEDIA HEALTH',json.dumps(health,ensure_ascii=False))
+def js(value):
+    return json.dumps(value,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+def render(rows):
+    shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
+    if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
+    prefix,ui=shell.split('__KAF_NEWS__')
+    # Same original CSS, logo and UI; only data and route change.
+    script=ui.rsplit('</script>',1)[0]
+    assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
+    (assets/'ui.js').write_text(script,encoding='utf-8')
+    (assets/'news.js').write_text('const KAF_ROWS='+js(rows)+';',encoding='utf-8')
+    # First script tag already belongs to the original shell.
+    prefix=prefix.rsplit('<script>',1)[0]
+    def emit(path,route,title,article=None):
+        head=re.sub(r'<title>.*?</title>','<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
+        if article:
+            desc=clean(article.get('body',[''])[0])[:160] if article.get('body') else article['title']
+            head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
+        data='const NEWS={rows:KAF_ROWS,market:{},online:true,route:'+js(route)+'};'
+        p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
+        p.write_text(head+'<script src="/assets/news.js"></script><script>'+data+'</script><script src="/assets/ui.js"></script></body></html>',encoding='utf-8')
+    emit('index.html','','KAF Haber')
+    for label,k in CATS.items():emit('kategori/'+k+'/index.html','kategori-'+k,label+' | KAF Haber')
+    for x in rows:
+        if x.get('kind')!='link' and re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
+    emit('404.html','','KAF Haber')
+    (PUBLIC/'robots.txt').write_text('User-agent: *\nAllow: /\n',encoding='utf-8')
+    if sum(1 for p in PUBLIC.rglob('*') if p.is_file())>19000:raise RuntimeError('Static file cap reached; publishing aborted')
+def main():
+    rows=collect()
+    rows.sort(key=lambda x:x['date'],reverse=True)
+    photos(rows)
+    render(rows)
+    print('PUBLISHED DATA',len(rows),'items; original shell preserved')
+if __name__=='__main__':main()
