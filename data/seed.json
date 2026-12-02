@@ -130,7 +130,15 @@
     ],
     "reviewed": true,
     "author": "KAF Haber",
-    "kind": "editorial"
+    "kind": "editorial",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Genel_Sekreterli%C4%9Fi,_2021_05.jpg",
+    "image_host": "upload.wikimedia.org",
+    "image_source": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Genel_Sekreterli%C4%9Fi,_2021_05.jpg",
+    "image_credit": "Gargarapalvin (Görkem Yavuz) / Wikimedia Commons (WebP boyutlandırma)",
+    "image_alt": "TBMM Genel Sekreterliği binası, 2021 — arşiv",
+    "image_policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image_archive": true,
+    "image_rights_confirmed": true
   },
   {
     "id": "pisa-sempozyum-ankara",
@@ -179,7 +187,15 @@
     "reviewed": true,
     "author": "KAF Haber",
     "featured": true,
-    "kind": "editorial"
+    "kind": "editorial",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sosyal_G%C3%BCvenlik_Kurumu.jpg",
+    "image_host": "upload.wikimedia.org",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Sosyal_G%C3%BCvenlik_Kurumu.jpg",
+    "image_credit": "Ardemirel1 / Wikimedia Commons (WebP boyutlandırma)",
+    "image_alt": "SGK Başkanlık binası, 2019 — arşiv",
+    "image_policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image_archive": true,
+    "image_rights_confirmed": true
   },
   {
     "id": "guvenli-odeme-rehberi",
@@ -362,7 +378,15 @@
     ],
     "reviewed": true,
     "author": "KAF Haber",
-    "kind": "editorial"
+    "kind": "editorial",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sosyal_G%C3%BCvenlik_Kurumu.jpg",
+    "image_host": "upload.wikimedia.org",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Sosyal_G%C3%BCvenlik_Kurumu.jpg",
+    "image_credit": "Ardemirel1 / Wikimedia Commons (WebP boyutlandırma)",
+    "image_alt": "SGK Başkanlık binası, 2019 — arşiv",
+    "image_policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image_archive": true,
+    "image_rights_confirmed": true
   },
   {
     "id": "nasa-georgia-pecan-2026",
