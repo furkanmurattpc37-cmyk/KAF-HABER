@@ -2,6 +2,7 @@
 No model API, no Cloudflare runtime code. RSS headlines are links, not copied articles.
 Only explicitly approved photographs may be downloaded and republished.
 """
+import base64
 import concurrent.futures as cf
 import datetime as dt
 import hashlib
@@ -1319,6 +1320,23 @@ def static_news_links(rows,limit=30):
         out.append('<li><a href="/haber/'+x['id']+'/">'+html.escape(x['title'])+'</a></li>')
     return '<ul>'+''.join(out)+'</ul>'
 
+def shared_shell_assets(prefix,assets):
+    """Deduplicate the embedded logo and stylesheet across every static page."""
+    def logo(match):
+        raw=base64.b64decode(match.group(1),validate=True)
+        if not raw.startswith(b'\x89PNG\r\n\x1a\n'):raise ValueError('Invalid embedded PNG')
+        name='kaf-logo.png'
+        (assets/name).write_bytes(raw)
+        version=hashlib.sha256(raw).hexdigest()[:12]
+        return '/assets/'+name+'?v='+version
+    prefix=re.sub(r'data:image/png;base64,([A-Za-z0-9+/=]+)',logo,prefix)
+    def stylesheet(match):
+        css=match.group(1)
+        (assets/'site.css').write_text(css,encoding='utf-8')
+        version=hashlib.sha256(css.encode()).hexdigest()[:12]
+        return '<link rel="stylesheet" href="/assets/site.css?v='+version+'">'
+    return re.sub(r'<style>(.*?)</style>',stylesheet,prefix,count=1,flags=re.S)
+
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
     if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
@@ -1335,15 +1353,15 @@ def render(rows):
     ui_version=hashlib.sha256(script.encode()).hexdigest()[:12]
     news_version=hashlib.sha256(news_script.encode()).hexdigest()[:12]
     # First script tag already belongs to the original shell.
-    prefix=prefix.rsplit('<script>',1)[0]
+    prefix=shared_shell_assets(prefix.rsplit('<script>',1)[0],assets)
     def emit(path,route,title,article=None):
-        head=re.sub(r'<title>.*?</title>','<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
+        head=re.sub(r'<title>.*?</title>',lambda _: '<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
         if article:
             desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [article['title']])[0])[:160]
             head=head.replace('</head>',article_metadata(article,base,path)+'</head>',1)
             if article.get('kind')=='link':
                 head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
-            head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
+            head=re.sub(r'<meta name="description"[^>]*>',lambda _: '<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
         nav='<a href="/">Ana Sayfa</a>'+''.join('<a href="/kategori/'+slug+'/">'+html.escape(label)+'</a>' for label,slug in CATS.items())+'<a href="/burclar/">Burçlar</a>'
         head=head.replace('<div class="w" id="nv"></div>','<div class="w" id="nv">'+nav+'</div>',1)
         if article or route.startswith('kategori-'):
