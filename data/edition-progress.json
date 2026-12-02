@@ -1,12 +1,14 @@
 {
-  "checked": "2026-12-02T19:42:27.493874+00:00",
+  "checked": "2026-12-02T19:46:51.695510+00:00",
   "target": 300,
-  "photo_articles": 95,
-  "full_text_articles": 80,
+  "photo_articles": 118,
+  "full_text_articles": 103,
+  "balanced_full_text_articles": 64,
+  "remaining_full_text": 236,
   "categories": {
     "Gündem": {
-      "photo_articles": 48,
-      "full_text_articles": 46,
+      "photo_articles": 71,
+      "full_text_articles": 69,
       "target": 30,
       "missing_full_text": 0
     },

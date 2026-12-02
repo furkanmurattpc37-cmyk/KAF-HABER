@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T19:42:27.493874+00:00",
+  "checked": "2026-12-02T19:46:51.695510+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -53,35 +53,35 @@
       },
       "max_body_words": 891
     },
-    "egitim": {
+    "teknoloji": {
       "received": 50,
-      "accepted": 19,
-      "short": 1,
+      "accepted": 1,
+      "short": 0,
       "no_photo": 0,
-      "invalid": 30,
+      "invalid": 49,
       "image_hosts": {
-        "panel.piha.com.tr": 49
+        "panel.piha.com.tr": 50
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 30
+        "date_outside_window": 49
       },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 12,
+        "title": 11,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 58,
-        "detail": 427,
+        "description": 54,
+        "detail": 879,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 427
+      "max_body_words": 876
     },
-    "kamu": {
+    "gundem": {
       "received": 50,
       "accepted": 47,
       "short": 3,
@@ -108,7 +108,7 @@
       "max_body_words": 891
     }
   },
-  "unique_accepted": 75,
+  "unique_accepted": 61,
   "private_media": {
     "cached": 0,
     "downloaded": 0,

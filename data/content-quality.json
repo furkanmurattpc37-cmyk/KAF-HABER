@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-02T19:42:27+00:00",
-  "total": 358,
+  "generated_at": "2026-12-02T19:46:51+00:00",
+  "total": 359,
   "categories": {
+    "Gündem": {
+      "total": 152,
+      "fresh_48h": 119,
+      "complete": 70,
+      "original": 0,
+      "with_photo": 71,
+      "long_400_words": 6,
+      "short_source_record": 80
+    },
     "Dünya": {
       "total": 47,
       "fresh_48h": 44,
@@ -10,15 +19,6 @@
       "with_photo": 5,
       "long_400_words": 0,
       "short_source_record": 41
-    },
-    "Gündem": {
-      "total": 151,
-      "fresh_48h": 118,
-      "complete": 70,
-      "original": 0,
-      "with_photo": 48,
-      "long_400_words": 6,
-      "short_source_record": 79
     },
     "Spor": {
       "total": 22,
@@ -93,17 +93,17 @@
       "short_source_record": 10
     }
   },
-  "fresh_48h": 265,
+  "fresh_48h": 266,
   "complete": 105,
   "original": 2,
-  "with_photo": 95,
+  "with_photo": 118,
   "long_400_words": 6,
-  "short_source_record": 237,
-  "published": 95,
-  "pending_photo": 263,
+  "short_source_record": 238,
+  "published": 118,
+  "pending_photo": 241,
   "public_photo_coverage": 100,
   "published_categories": {
-    "Gündem": 48,
+    "Gündem": 71,
     "Ekonomi": 7,
     "Dünya": 5,
     "Politika": 5,
@@ -115,5 +115,5 @@
     "Magazin": 7,
     "Video": 0
   },
-  "published_full_text": 80
+  "published_full_text": 103
 }
