@@ -1,16 +1,17 @@
 {
-  "checked": "2026-12-02T19:36:39.751535+00:00",
+  "checked": "2026-12-02T19:40:28.337944+00:00",
   "feeds": {
     "latest": {
       "received": 50,
-      "accepted": 0,
+      "accepted": 46,
       "short": 4,
       "no_photo": 0,
-      "invalid": 46,
+      "invalid": 0,
       "image_hosts": {
         "panel.piha.com.tr": 46
       },
       "image_rejections": {},
+      "invalid_reasons": {},
       "https_upgrades": 0,
       "xml_fields": {
         "title": 11,
@@ -26,41 +27,19 @@
       },
       "max_body_words": 891
     },
-    "siyaset": {
+    "teknoloji": {
       "received": 50,
-      "accepted": 0,
-      "short": 1,
+      "accepted": 1,
+      "short": 0,
       "no_photo": 0,
       "invalid": 49,
       "image_hosts": {
-        "panel.piha.com.tr": 49
+        "panel.piha.com.tr": 50
       },
       "image_rejections": {},
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 12,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 64,
-        "detail": 1400,
-        "pubdate": 2,
-        "enclosure": 0
+      "invalid_reasons": {
+        "date_outside_window": 49
       },
-      "max_body_words": 1397
-    },
-    "spor": {
-      "received": 50,
-      "accepted": 0,
-      "short": 5,
-      "no_photo": 0,
-      "invalid": 45,
-      "image_hosts": {
-        "panel.piha.com.tr": 45
-      },
-      "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
         "title": 11,
@@ -69,40 +48,71 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 58,
-        "detail": 630,
+        "description": 54,
+        "detail": 879,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 619
+      "max_body_words": 876
     },
-    "saglik": {
+    "kultur-sanat": {
       "received": 50,
-      "accepted": 0,
-      "short": 3,
+      "accepted": 3,
+      "short": 1,
       "no_photo": 0,
-      "invalid": 47,
+      "invalid": 46,
       "image_hosts": {
-        "panel.piha.com.tr": 47
+        "panel.piha.com.tr": 49
       },
       "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 46
+      },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 10,
+        "title": 11,
+        "category": 3,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 52,
+        "detail": 650,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 650
+    },
+    "magazin": {
+      "received": 50,
+      "accepted": 4,
+      "short": 10,
+      "no_photo": 0,
+      "invalid": 36,
+      "image_hosts": {
+        "panel.piha.com.tr": 40
+      },
+      "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 36
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 11,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 65,
-        "detail": 468,
+        "description": 49,
+        "detail": 809,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 464
+      "max_body_words": 784
     }
   },
-  "unique_accepted": 0,
+  "unique_accepted": 54,
   "private_media": {
     "cached": 0,
     "downloaded": 0,

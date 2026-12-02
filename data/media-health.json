@@ -174,17 +174,230 @@
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
   },
+  "piha-e3dd4c1189aee477d55ead14": {
+    "status": "cached",
+    "bytes": 31454,
+    "phash": "c42e277c9cc3d9b0"
+  },
+  "piha-2d0185deece009f0a807e536": {
+    "status": "cached",
+    "bytes": 25264,
+    "phash": "9393dbc16cb2644b"
+  },
+  "piha-1ff7ba0747fd2f7c7c30c52c": {
+    "status": "cached",
+    "bytes": 104230,
+    "phash": "fdc3a03d1a4e8473"
+  },
+  "piha-5b652d44ee5aec69833a680b": {
+    "status": "cached",
+    "bytes": 24158,
+    "phash": "fdd66215906c3749"
+  },
+  "piha-543c6808af6e83da98de044d": {
+    "status": "cached",
+    "bytes": 51196,
+    "phash": "9b9370661d31726b"
+  },
   "0f17abd4c9c0f0ba69c3": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
     "checked": "2026-12-02T19:07:58.173165+00:00"
   },
+  "piha-efe483f6e8a0b93c05be158a": {
+    "status": "cached",
+    "bytes": 74602,
+    "phash": "a4c296ce6f616f84"
+  },
+  "piha-8cada80547b1d6d7508e8fa7": {
+    "status": "cached",
+    "bytes": 307036,
+    "phash": "a44b3acc71b8ec33"
+  },
+  "piha-e37e1831086d8c24fbb050b2": {
+    "status": "cached",
+    "bytes": 70086,
+    "phash": "95901b9c9f9794b4"
+  },
+  "piha-a319d678594f7372fbb49213": {
+    "status": "cached",
+    "bytes": 75132,
+    "phash": "c9e9161fa5a672c2"
+  },
+  "piha-8375e382a69f64fda1665373": {
+    "status": "cached",
+    "bytes": 241798,
+    "phash": "e41b29a6ded989a4"
+  },
+  "piha-d4baa5a5f0b0ff852b6a1f81": {
+    "status": "cached",
+    "bytes": 115204,
+    "phash": "de4c977e38068791"
+  },
+  "piha-98f387cc178e63ebe73c2caa": {
+    "status": "cached",
+    "bytes": 278458,
+    "phash": "c3dce9a5100a7b6d"
+  },
+  "piha-900499826009573bda2d57ca": {
+    "status": "cached",
+    "bytes": 37686,
+    "phash": "d2f8e0573ba1d44a"
+  },
+  "piha-91ff3f07aac749407c40c113": {
+    "status": "cached",
+    "bytes": 61112,
+    "phash": "a912b7a9d21caa37"
+  },
+  "piha-73fde260eadfb1a2c74e1be3": {
+    "status": "cached",
+    "bytes": 316646,
+    "phash": "d2cc96f3851a39c6"
+  },
+  "piha-08a412afc1746cf7ee69f913": {
+    "status": "cached",
+    "bytes": 100334,
+    "phash": "f6f8d8e0308f631a"
+  },
+  "piha-6cb33c2765a720e2f4805d15": {
+    "status": "cached",
+    "bytes": 29880,
+    "phash": "aa6b14da29dc6719"
+  },
+  "piha-79b02be25c3fe63c3b9f09c1": {
+    "status": "cached",
+    "bytes": 50308,
+    "phash": "c5c2781f061f35d9"
+  },
+  "piha-d26a3bb14f59c1351608ab49": {
+    "status": "cached",
+    "bytes": 104850,
+    "phash": "812d9a9054d6feea"
+  },
+  "piha-0983f9437527e08ada9d4a9c": {
+    "status": "cached",
+    "bytes": 87924,
+    "phash": "b9b4729c0f2dc664"
+  },
+  "piha-467d142c4d3a965aed7eac75": {
+    "status": "cached",
+    "bytes": 249890,
+    "phash": "a625ac2c1afa29db"
+  },
+  "piha-a9a632b9301755b15994293f": {
+    "status": "cached",
+    "bytes": 78710,
+    "phash": "fae0c51f9898d155"
+  },
+  "piha-e20d698e5565e882925b9ea9": {
+    "status": "cached",
+    "bytes": 94994,
+    "phash": "d495a8ab5a5c15dc"
+  },
+  "piha-8c0eaf620eecaf1c7fbf53fa": {
+    "status": "cached",
+    "bytes": 101094,
+    "phash": "b8bbf348ccc43398"
+  },
+  "piha-890c5f74042d843343b7b67e": {
+    "status": "cached",
+    "bytes": 27724,
+    "phash": "8bafb0d8267135d8"
+  },
+  "piha-5fc9296cae20164b6d7e522d": {
+    "status": "cached",
+    "bytes": 160550,
+    "phash": "dc44bf4e6c817263"
+  },
+  "piha-06fe6e483c9690b1dfcec45e": {
+    "status": "cached",
+    "bytes": 278290,
+    "phash": "c0c9ed322f2539cb"
+  },
+  "piha-c648d457c4773edfaba34039": {
+    "status": "cached",
+    "bytes": 133562,
+    "phash": "ee1d62231eda41e6"
+  },
+  "piha-18c6ba972b687d7127a09cc3": {
+    "status": "cached",
+    "bytes": 108030,
+    "phash": "e26e2cc94c4a59f3"
+  },
+  "piha-bd821aff9040d7692726e338": {
+    "status": "cached",
+    "bytes": 56198,
+    "phash": "c2c195fdf06438ce"
+  },
+  "piha-e41b0960a6a16d26729ee0cb": {
+    "status": "queued_for_next_run"
+  },
+  "piha-df5b008e169b88eea2295d25": {
+    "status": "queued_for_next_run"
+  },
+  "piha-b1498af0cec56068ec228d8d": {
+    "status": "queued_for_next_run"
+  },
+  "piha-3594359a746d1400b4cc1030": {
+    "status": "queued_for_next_run"
+  },
+  "piha-8f564c719e0287e2bf9e41a5": {
+    "status": "queued_for_next_run"
+  },
+  "piha-7854b72533004695e50d0b7e": {
+    "status": "queued_for_next_run"
+  },
+  "piha-84f5aabbee7e58bb22486c82": {
+    "status": "queued_for_next_run"
+  },
+  "piha-ea6dc6e02048cf482541a719": {
+    "status": "queued_for_next_run"
+  },
+  "piha-727137f4aa3007fe5ce397c2": {
+    "status": "queued_for_next_run"
+  },
+  "piha-3fe26e9da1080b520c714f3b": {
+    "status": "queued_for_next_run"
+  },
+  "piha-ce857004f587d6d8519fc4a5": {
+    "status": "queued_for_next_run"
+  },
+  "piha-25a3320585c4455d18a26c08": {
+    "status": "queued_for_next_run"
+  },
+  "piha-acc74940bf17a8275fef49a9": {
+    "status": "queued_for_next_run"
+  },
+  "piha-42be721704739d0c515c5f9d": {
+    "status": "queued_for_next_run"
+  },
+  "piha-93d4ad0999814c469e4b6932": {
+    "status": "queued_for_next_run"
+  },
+  "piha-a2ba6087a0e9336de16a562e": {
+    "status": "queued_for_next_run"
+  },
+  "piha-24047bc227be77260799bade": {
+    "status": "queued_for_next_run"
+  },
+  "piha-bfd176691eb3222ce3b04ae4": {
+    "status": "queued_for_next_run"
+  },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
     "checked": "2026-12-02T19:07:58.173165+00:00"
+  },
+  "piha-5e2f06eeba88cde592c16bb8": {
+    "status": "queued_for_next_run"
+  },
+  "piha-3b3ba498b59aa26dd24c613c": {
+    "status": "queued_for_next_run"
+  },
+  "piha-b1259da74ad20b6171c1b5c5": {
+    "status": "queued_for_next_run"
   },
   "908e7bc472d5b89bb765": {
     "status": "download_failed",
@@ -197,5 +410,14 @@
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-02T19:11:20.096555+00:00"
+  },
+  "piha-7ed27c5f04612312b6c1d07d": {
+    "status": "queued_for_next_run"
+  },
+  "piha-10c2fc7c02c1d2a8d75172ac": {
+    "status": "queued_for_next_run"
+  },
+  "piha-6a55d8a253d6548d6a67cdd4": {
+    "status": "queued_for_next_run"
   }
 }
