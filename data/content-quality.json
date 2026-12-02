@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:01:54+00:00",
+  "generated_at": "2026-12-02T18:19:26+00:00",
   "total": 197,
   "categories": {
     "Gündem": {
@@ -25,7 +25,7 @@
       "fresh_48h": 35,
       "complete": 1,
       "original": 1,
-      "with_photo": 1,
+      "with_photo": 2,
       "long_400_words": 0,
       "short_source_record": 34
     },
@@ -87,7 +87,10 @@
   "fresh_48h": 141,
   "complete": 8,
   "original": 1,
-  "with_photo": 12,
+  "with_photo": 13,
   "long_400_words": 1,
-  "short_source_record": 173
+  "short_source_record": 173,
+  "published": 7,
+  "pending_photo": 190,
+  "public_photo_coverage": 100
 }

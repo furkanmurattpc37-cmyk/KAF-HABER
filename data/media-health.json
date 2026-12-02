@@ -1,8 +1,21 @@
 {
+  "ec3925222f1299e7b6c2": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "5e313324fee720ae9b9e": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
   "nasa-japonya-kar-20261202": {
     "status": "cached",
     "bytes": 262114,
     "phash": "d7cf9e3c64610992"
+  },
+  "tcmb-kur-2026-12-02": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
   },
   "nasa-atlantik-firtina": {
     "status": "cached",
