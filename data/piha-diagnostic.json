@@ -1,20 +1,16 @@
 {
-  "checked": "2026-12-02T19:31:32.787495+00:00",
+  "checked": "2026-12-02T19:35:27.359540+00:00",
   "feeds": {
     "latest": {
       "received": 50,
       "accepted": 0,
       "short": 4,
-      "no_photo": 46,
-      "invalid": 0,
+      "no_photo": 0,
+      "invalid": 46,
       "image_hosts": {
-        "panel.piha.com.tr": 138,
-        "www.igfhaber.com": 19
+        "panel.piha.com.tr": 46
       },
-      "image_rejections": {
-        "non_article_path": 138,
-        "unapproved_host_or_scheme": 19
-      },
+      "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
         "title": 11,
@@ -30,20 +26,16 @@
       },
       "max_body_words": 891
     },
-    "yasam": {
+    "gundem": {
       "received": 50,
       "accepted": 0,
       "short": 3,
-      "no_photo": 47,
-      "invalid": 0,
+      "no_photo": 0,
+      "invalid": 47,
       "image_hosts": {
-        "panel.piha.com.tr": 141,
-        "www.igfhaber.com": 21
+        "panel.piha.com.tr": 47
       },
-      "image_rejections": {
-        "non_article_path": 141,
-        "unapproved_host_or_scheme": 21
-      },
+      "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
         "title": 11,
@@ -59,63 +51,55 @@
       },
       "max_body_words": 891
     },
-    "egitim": {
+    "ekonomi": {
       "received": 50,
       "accepted": 0,
-      "short": 1,
-      "no_photo": 49,
-      "invalid": 0,
+      "short": 2,
+      "no_photo": 0,
+      "invalid": 48,
       "image_hosts": {
-        "panel.piha.com.tr": 147,
-        "www.igfhaber.com": 19
+        "panel.piha.com.tr": 48
       },
-      "image_rejections": {
-        "non_article_path": 147,
-        "unapproved_host_or_scheme": 19
-      },
+      "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 12,
+        "title": 13,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 58,
-        "detail": 427,
+        "description": 64,
+        "detail": 751,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 427
+      "max_body_words": 751
     },
-    "kamu": {
+    "dunya": {
       "received": 50,
       "accepted": 0,
-      "short": 3,
-      "no_photo": 47,
-      "invalid": 0,
+      "short": 5,
+      "no_photo": 0,
+      "invalid": 45,
       "image_hosts": {
-        "panel.piha.com.tr": 141,
-        "www.igfhaber.com": 21
+        "panel.piha.com.tr": 45
       },
-      "image_rejections": {
-        "non_article_path": 141,
-        "unapproved_host_or_scheme": 21
-      },
+      "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 11,
+        "title": 13,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 54,
-        "detail": 897,
+        "description": 60,
+        "detail": 799,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 891
+      "max_body_words": 793
     }
   },
   "unique_accepted": 0,

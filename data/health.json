@@ -3,11 +3,11 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+  "TCMB": {
     "ok": true,
     "count": 0
   },
-  "TCMB": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
   },
@@ -43,6 +43,10 @@
     "ok": true,
     "count": 9
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 8
@@ -60,10 +64,6 @@
     "count": 10
   },
   "Press Haber Ajansı (PHA)": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
@@ -87,10 +87,6 @@
     "ok": true,
     "count": 8
   },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
-  },
   "MEB": {
     "ok": true,
     "count": 6
@@ -102,5 +98,9 @@
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   }
 }
