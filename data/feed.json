@@ -36,6 +36,15 @@
     "category": "Dünya"
   },
   {
+    "id": "4897c06df84a3e5524a4",
+    "kind": "link",
+    "title": "'Konuşamaz' denilen otizmli Tarhan, atletizmde iki kez Türkiye şampiyonu oldu",
+    "date": "2026-12-02T12:44:00+00:00",
+    "url": "https://www.trthaber.com/haber/yasam/konusamaz-denilen-otizmli-tarhan-atletizmde-iki-kez-turkiye-sampiyonu-oldu-965218.html",
+    "source": "TRT Haber – Yaşam",
+    "category": "Yaşam"
+  },
+  {
     "id": "b597c625d304ce524f41",
     "kind": "link",
     "title": "Cumhurbaşkanı Erdoğan, DEM heyetini kabul etti",
@@ -686,6 +695,15 @@
     "source": "Ticaret Bakanlığı",
     "category": "Ekonomi",
     "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
+    "id": "9b32ea22ad6dcbf5d507",
+    "kind": "link",
+    "title": "U19 Kad�n Mill� Tak�m�m�z, Portekiz Kar��s�nda",
+    "date": "2026-12-02",
+    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52090",
+    "source": "TFF",
+    "category": "Spor"
   },
   {
     "id": "6156e6b49dc2c2343120",

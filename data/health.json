@@ -1,11 +1,11 @@
 {
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
-  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
   },
   "TCMB": {
     "ok": true,
@@ -31,6 +31,10 @@
     "ok": true,
     "count": 30
   },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
   "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
@@ -45,7 +49,7 @@
   },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 7
+    "count": 8
   },
   "TRT Haber – Sağlık": {
     "ok": true,
@@ -59,16 +63,12 @@
     "ok": true,
     "count": 10
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "MEB": {
     "ok": true,
     "count": 6
   },
-  "Ticaret Bakanlığı": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 6
+    "count": 0
   }
 }
