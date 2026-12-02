@@ -1163,7 +1163,7 @@ def article_metadata(article,base,path):
 def write_sitemaps(rows,base):
     if not base:return
     valid=[x for x in rows if x.get('kind')!='link' and re.fullmatch(r'[a-z0-9-]{1,100}',x['id'])]
-    routes=['/','/burclar/']+['/kategori/'+k+'/' for label,k in CATS.items() if any(x['category']==label for x in rows)]+['/haber/'+x['id']+'/' for x in valid]
+    routes=['/','/burclar/','/yazarlar/']+['/kategori/'+k+'/' for label,k in CATS.items() if any(x['category']==label for x in rows)]+['/haber/'+x['id']+'/' for x in valid]
     head='<?xml version="1.0" encoding="UTF-8"?>'
     (PUBLIC/'sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(base+p)+'</loc></url>' for p in routes)+'</urlset>',encoding='utf-8')
     fresh=[x for x in valid if when(x['date']) and NOW-dt.timedelta(days=2)<=when(x['date'])<=NOW]
@@ -1337,6 +1337,27 @@ def shared_shell_assets(prefix,assets):
         return '<link rel="stylesheet" href="/assets/site.css?v='+version+'">'
     return re.sub(r'<style>(.*?)</style>',stylesheet,prefix,count=1,flags=re.S)
 
+COLUMN_LICENSE='https://creativecommons.org/licenses/by/3.0/'
+COLUMN_POLICY='https://globalvoices.org/about/global-voices-attribution-policy/'
+# Reviewed bibliographic entries, not staff members or fabricated recent columns.
+COLUMN_SEED=[
+    ('Alieu Sowe','Doğa Çelik','2021-04-18','Gambiya’da dijital haklar reformu ve kaçırılan fırsatlar','https://tr.globalvoices.org/2021/04/gambiyada-dijital-haklar-reformunda-kacirilan-firsatlar/'),
+    ('Filip Noubel','Doğa Çelik','2021-02-24','Uygur’u güncelleştirmek: Çevrimiçi tartışmaların dilleri korumadaki gücü','https://tr.globalvoices.org/2021/02/uyguru-guncellestirmek-cevrimici-tartismalarin-dilleri-korumadaki-gucu/'),
+    ('Erick Huerta Velazquez','Teodora C. Hasegan, Doğa Çelik','2021-02-04','Yeni düzenin, iletişim teknolojilerinin monopol yapılarıyla tanımlanması gerekmiyor','https://tr.globalvoices.org/2021/02/yeni-duzenin-iletisim-teknolojilerinin-monopol-yapilariyla-tanimlanmasi-gerekmiyor/'),
+    ('Aremu Adeola, Jr.','Doğa Çelik','2021-01-31','Çeviride anlamın yitirilişi: Google Translate’in Yorùbá -ve diğer dilleri- yanlış çevirme sebebi','https://tr.globalvoices.org/2021/01/ceviride-anlamin-yitirilisi-google-translatein-yoruba-ve-diger-dilleri-yanlis-cevirme-sebebi/'),
+]
+def column_catalog():
+    # Links only until article-specific redistribution review. No unlicensed images,
+    # scraped bylines, or article bodies. Additional reviewed entries can be added.
+    return [{'id':hashlib.sha256(url.encode()).hexdigest()[:16],'author':author,'translator':translator,'date':date,'title':title,'url':url,'source':'Global Voices Türkçe','license':COLUMN_LICENSE,'policy':COLUMN_POLICY,'mode':'link'} for author,translator,date,title,url in COLUMN_SEED]
+
+def static_columns(columns):
+    def esc(v):return html.escape(str(v),quote=True)
+    cards=[]
+    for x in columns:
+        cards.append('<article class="writer-card"><span class="k">Dış kaynak · Arşiv</span><b>'+esc(x['author'])+'</b><h2><a href="'+esc(x['url'])+'" rel="noopener noreferrer">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['date'])+' · '+esc(x['source'])+'</p><p class="m">Çeviri: '+esc(x['translator'])+'</p><a href="'+esc(x['license'])+'">CC BY 3.0</a></article>')
+    return '<h1 class="ch">Yazarlar ve analiz</h1><p class="m">Dış kaynak yazı seçkisi. Yazarlar KAF Haber kadrosunda değildir; yazılar özgün yayın tarihlerine göre gösterilir.</p><div class="writer-grid">'+''.join(cards)+'</div>'
+
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
     if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
@@ -1344,6 +1365,7 @@ def render(rows):
     base=site_base()
     market=load('market.json',{}) or {}
     portal=load('portal.json',{}) or {}
+    columns=column_catalog()
     # Same original CSS, logo and UI; only data and route change.
     script=ui.rsplit('</script>',1)[0]
     assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
@@ -1362,10 +1384,12 @@ def render(rows):
             if article.get('kind')=='link':
                 head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
             head=re.sub(r'<meta name="description"[^>]*>',lambda _: '<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
-        nav='<a href="/">Ana Sayfa</a>'+''.join('<a href="/kategori/'+slug+'/">'+html.escape(label)+'</a>' for label,slug in CATS.items())+'<a href="/burclar/">Burçlar</a>'
+        nav='<a href="/">Ana Sayfa</a>'+''.join('<a href="/kategori/'+slug+'/">'+html.escape(label)+'</a>' for label,slug in CATS.items() if slug!='video')+'<a href="/yazarlar/">Yazarlar</a><a href="/burclar/">Burçlar</a>'
         head=head.replace('<div class="w" id="nv"></div>','<div class="w" id="nv">'+nav+'</div>',1)
-        if article or route.startswith('kategori-'):
-            if article:
+        if article or route.startswith('kategori-') or route=='yazarlar':
+            if route=='yazarlar':
+                initial=static_columns(columns)
+            elif article:
                 initial=static_article(article)
             else:
                 label=next((k for k,v in CATS.items() if v==route.removeprefix('kategori-')),'Haberler')
@@ -1379,13 +1403,14 @@ def render(rows):
             description='KAF Haber – '+title+'. Güncel haberler ve fotoğraflı haber arşivi.'
             head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(description,quote=True)+'">',head,count=1)
             head=head.replace('</head>','<link rel="canonical" href="'+html.escape(url,quote=True)+'"></head>',1)
-        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',portal:'+js(portal)+',online:true,route:'+js(route)+'};'
+        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',portal:'+js(portal)+',columns:'+js(columns)+',online:true,route:'+js(route)+'};'
         p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
     emit('index.html','','KAF Haber')
     for label,k in CATS.items():emit('kategori/'+k+'/index.html','kategori-'+k,label+' | KAF Haber')
     for x in rows:
         if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
+    emit('yazarlar/index.html','yazarlar','Yazarlar ve analiz | KAF Haber')
     emit('burclar/index.html','burclar','Günlük burç yorumları | KAF Haber')
     emit('404.html','','KAF Haber')
     write_sitemaps(rows,base)
