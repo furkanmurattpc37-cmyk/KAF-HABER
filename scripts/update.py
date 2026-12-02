@@ -406,6 +406,43 @@ def commons_photo(payload,need,label):
         return {'image_url':url,'image_host':'upload.wikimedia.org','image_source':source,'image_credit':author+' / Wikimedia Commons (WebP boyutlandırma)','image_alt':label+' – arşiv fotoğrafı','image_policy':license_url,'image_archive':True,'image_rights_confirmed':True,'image_match':'named_subject'}
     return None
 
+# Individually reviewed photos; exact subject only, never an event-specific claim.
+REVIEWED_ARCHIVES={
+    'Turkish lira banknotes':('TC_Merkez_Bankas%C4%B1_arka_cephe.JPG','f/f5','Vikiçizer','TCMB Ankara binası, 2014','https://creativecommons.org/licenses/by-sa/3.0/'),
+    'LNG tanker':('Armada_LNG_Mediterrana_-_front_view.jpg','6/6e','Rios','Armada LNG Mediterrana, Malta, Şubat 2026','https://creativecommons.org/licenses/by-sa/4.0/'),
+    'gold bullion bars':('Gold_bullion_1.jpg','5/52','Szaaman','Altın külçesi, 2009','https://commons.wikimedia.org/wiki/Template:PD-self'),
+}
+def reviewed_archive(query):
+    item=REVIEWED_ARCHIVES.get(query)
+    if not item:return None
+    file,folder,author,alt,license_url=item
+    return {'image_url':'https://upload.wikimedia.org/wikipedia/commons/'+folder+'/'+file,'image_host':'upload.wikimedia.org','image_source':'https://commons.wikimedia.org/wiki/File:'+file,'image_credit':author+' / Wikimedia Commons (WebP boyutlandırma)','image_alt':alt+' – arşiv fotoğrafı','image_policy':license_url,'image_archive':True,'image_rights_confirmed':True,'image_match':'reviewed_subject'}
+
+def publishable_photos(rows):
+    """Only verified, local, actually decodable photos enter the public edition."""
+    ready=[]
+    for row in rows:
+        path=row.get('image','')
+        if not row.get('image_rights_confirmed') or not all(row.get(k) for k in ('image_credit','image_policy','image_alt','image_source')):continue
+        if not re.fullmatch(r'/assets/photos/[a-f0-9]{20}\.webp',path):continue
+        try:
+            with Image.open(PUBLIC/path.lstrip('/')) as im:
+                if im.format!='WEBP' or min(im.size)<320:continue
+                im.verify()
+        except Exception:continue
+        ready.append(row)
+    return ready
+
+def prune_unpublished_pages(ready):
+    # The generated article pages are rebuilt from the filtered public edition.
+    keep={r['id'] for r in ready}
+    directory=PUBLIC/'haber'
+    if not directory.exists():return
+    for p in directory.glob('*/index.html'):
+        if re.fullmatch(r'[a-z0-9-]{1,100}',p.parent.name) and p.parent.name not in keep:
+            p.unlink()
+            if not any(p.parent.iterdir()):p.parent.rmdir()
+
 def enrich_photos(rows):
     cache=load('photo-topics.json',{}) or {}
     cooldown=when(cache.get('_cooldown'))
@@ -415,6 +452,9 @@ def enrich_photos(rows):
         match=archive_topic(row)
         if not match:continue
         query,need,label=match
+        curated=reviewed_archive(query)
+        if curated and (query!='Turkish lira banknotes' or re.search(r'tcmb|merkez bankası',row['title'],re.I)):
+            row.update(curated);continue
         hit=cache.get(query,{})
         if hit.get('photo'):
             row.update(hit['photo']);continue
@@ -449,7 +489,7 @@ def photos(rows):
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
         if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr','basinbultenleri.com') or not allowed(url,host):continue
-        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy') in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/')):continue
+        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy') in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/','https://commons.wikimedia.org/wiki/Template:PD-self')):continue
         if host=='press.org.tr' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://www.press.org.tr/ajans/entegrasyon' and urlsplit(url).path.startswith('/gorsel/')):continue
         if host=='basinbultenleri.com' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://basinbultenleri.com/ozellikler/yayincilar'):continue
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
@@ -815,9 +855,15 @@ def main():
     enrich_photos(rows)
     photos(rows)
     save('photo-review.json',[{'id':x['id'],'title':x['title'],'source':x['source'],'url':x['url'],'candidate':x.get('image_candidate','')} for x in rows if not x.get('image')])
+    ready=publishable_photos(rows)
+    if not ready:raise RuntimeError('No verified photos; preserve last published edition')
     quality=content_quality(rows)
+    quality['published']=len(ready)
+    quality['pending_photo']=len(rows)-len(ready)
+    quality['public_photo_coverage']=100
     save('content-quality.json',quality)
     print('CONTENT QUALITY',json.dumps(quality,ensure_ascii=False))
-    render(rows)
-    print('PUBLISHED DATA',len(rows),'items; original shell preserved')
+    prune_unpublished_pages(ready)
+    render(ready)
+    print('PUBLISHED DATA',len(ready),'photo-verified items; pending',len(rows)-len(ready))
 if __name__=='__main__':main()
