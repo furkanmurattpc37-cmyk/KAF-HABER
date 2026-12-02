@@ -8,6 +8,9 @@ import hashlib
 import html
 import io
 import json
+import os
+import math
+import xml.etree.ElementTree as ET
 import re
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -324,10 +327,72 @@ def photos(rows):
     print('MEDIA HEALTH',json.dumps(health,ensure_ascii=False))
 def js(value):
     return json.dumps(value,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+def parse_rates(raw):
+    if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('DTD rejected')
+    root=ET.fromstring(raw)
+    day=dt.datetime.strptime(root.attrib['Tarih'],'%d.%m.%Y').date()
+    if not (NOW.date()-dt.timedelta(days=14)<=day<=NOW.date()+dt.timedelta(days=1)):raise ValueError('Unexpected FX date')
+    rates={}
+    for cur in root.findall('Currency'):
+        key=cur.get('CurrencyCode') or cur.get('Kod')
+        if key not in ('USD','EUR','GBP'):continue
+        val=float(cur.findtext('ForexSelling') or 'nan')
+        unit=int(cur.findtext('Unit') or '1')
+        if math.isfinite(val) and val>0 and unit>0:rates[key]=val/unit
+    if not {'USD','EUR'}<=rates.keys():raise ValueError('Missing FX rates')
+    return {'date':day.isoformat(),'rates':rates,'source':'TCMB gösterge niteliğindeki döviz satış kurları'}
+
+def market_data():
+    previous=load('market.json',{}) or {}
+    try:
+        value=parse_rates(fetch('https://www.tcmb.gov.tr/kurlar/today.xml','tcmb.gov.tr',500_000))
+        if not previous.get('date') or value['date']>=previous['date']:
+            save('market.json',value)
+            return value
+    except Exception as e:print('MARKET',str(e)[:150])
+    return previous
+
+def site_base():
+    base=os.environ.get('KAF_SITE_URL','').strip().rstrip('/')
+    p=urlsplit(base)
+    if p.scheme=='https' and p.hostname and not p.username and not p.password and not p.path and not p.query and not p.fragment:
+        return base
+    return ''
+
+def article_metadata(article,base,path):
+    title=article['title']
+    desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [title])[0])[:160]
+    def m(k,v):
+        return '<meta property="'+k+'" content="'+html.escape(str(v),quote=True)+'">'
+    tags=m('og:title',title)+m('og:description',desc)+m('og:type','article')+m('og:site_name','KAF Haber')
+    if base:
+        url=base+'/'+path.removesuffix('index.html')
+        tags+='<link rel="canonical" href="'+html.escape(url,quote=True)+'">'+m('og:url',url)
+        if article.get('image','').startswith('/assets/'):tags+=m('og:image',base+article['image'])
+        if article.get('kind')!='link':
+            obj={'@context':'https://schema.org','@type':'NewsArticle','headline':title,'description':desc,'datePublished':article['date'],'mainEntityOfPage':url,'author':{'@type':'Organization','name':article.get('author') or article.get('source')},'publisher':{'@type':'Organization','name':'KAF Haber'},'articleSection':article['category'],'isBasedOn':article['url'],'inLanguage':'tr'}
+            if article.get('image','').startswith('/assets/'):obj['image']=[base+article['image']]
+            tags+='<script type="application/ld+json">'+js(obj)+'</script>'
+    return tags
+
+def write_sitemaps(rows,base):
+    if not base:return
+    valid=[x for x in rows if x.get('kind')!='link' and re.fullmatch(r'[a-z0-9-]{1,100}',x['id'])]
+    routes=['/']+['/kategori/'+k+'/' for k in CATS.values()]+['/haber/'+x['id']+'/' for x in valid]
+    head='<?xml version="1.0" encoding="UTF-8"?>'
+    (PUBLIC/'sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(base+p)+'</loc></url>' for p in routes)+'</urlset>',encoding='utf-8')
+    fresh=[x for x in valid if when(x['date']) and NOW-dt.timedelta(days=2)<=when(x['date'])<=NOW]
+    entries=[]
+    for x in fresh[:1000]:
+        entries.append('<url><loc>'+escape(base+'/haber/'+x['id']+'/')+'</loc><news:news><news:publication><news:name>KAF Haber</news:name><news:language>tr</news:language></news:publication><news:publication_date>'+escape(x['date'])+'</news:publication_date><news:title>'+escape(x['title'])+'</news:title></news:news></url>')
+    (PUBLIC/'news-sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'+''.join(entries)+'</urlset>',encoding='utf-8')
+
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
     if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
     prefix,ui=shell.split('__KAF_NEWS__')
+    base=site_base()
+    market=load('market.json',{}) or {}
     # Same original CSS, logo and UI; only data and route change.
     script=ui.rsplit('</script>',1)[0]
     assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
@@ -342,10 +407,11 @@ def render(rows):
         head=re.sub(r'<title>.*?</title>','<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
         if article:
             desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [article['title']])[0])[:160]
+            head=head.replace('</head>',article_metadata(article,base,path)+'</head>',1)
             if article.get('kind')=='link':
                 head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
             head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
-        data='const NEWS={rows:KAF_ROWS,market:{},online:true,route:'+js(route)+'};'
+        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',online:true,route:'+js(route)+'};'
         p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
     emit('index.html','','KAF Haber')
@@ -353,12 +419,16 @@ def render(rows):
     for x in rows:
         if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
     emit('404.html','','KAF Haber')
-    (PUBLIC/'robots.txt').write_text('User-agent: *\nAllow: /\n',encoding='utf-8')
+    write_sitemaps(rows,base)
+    robots='User-agent: *\nAllow: /\n'
+    if base:robots+='Sitemap: '+base+'/sitemap.xml\nSitemap: '+base+'/news-sitemap.xml\n'
+    (PUBLIC/'robots.txt').write_text(robots,encoding='utf-8')
     if sum(1 for p in PUBLIC.rglob('*') if p.is_file())>19000:raise RuntimeError('Static file cap reached; publishing aborted')
 def main():
     rows=collect()
     rows.sort(key=lambda x:x['date'],reverse=True)
     photos(rows)
+    market_data()
     render(rows)
     print('PUBLISHED DATA',len(rows),'items; original shell preserved')
 if __name__=='__main__':main()
