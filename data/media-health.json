@@ -129,15 +129,30 @@
     "bytes": 186806,
     "phash": "b5c3d2ad8c43297c"
   },
+  "tff-disiplin-sevkleri-20261201": {
+    "status": "cached",
+    "bytes": 141072,
+    "phash": "97fba062ce9c6243"
+  },
+  "97c6b8ad1ef6b3c072b8": {
+    "status": "cached",
+    "bytes": 150116,
+    "phash": "cea0b1ce6e221b3d"
+  },
+  "05551a09f16bf41ad9af": {
+    "status": "cached",
+    "bytes": 212824,
+    "phash": "dd94d10bb08967d9"
+  },
   "tcmb-kur-2026-12-02": {
     "status": "cached",
     "bytes": 126676,
     "phash": "d3ccdb40ccd3e4c2"
   },
-  "tff-disiplin-sevkleri-20261201": {
+  "628d41474ba65f1da5a3": {
     "status": "cached",
-    "bytes": 141072,
-    "phash": "97fba062ce9c6243"
+    "bytes": 75556,
+    "phash": "aad565aad4682ad5"
   },
   "nasa-georgia-pecan-2026": {
     "status": "cached",
@@ -158,11 +173,6 @@
     "status": "cached",
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
-  },
-  "97c6b8ad1ef6b3c072b8": {
-    "status": "cached",
-    "bytes": 150116,
-    "phash": "cea0b1ce6e221b3d"
   },
   "0f17abd4c9c0f0ba69c3": {
     "status": "download_failed",
@@ -187,15 +197,5 @@
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-02T19:11:20.096555+00:00"
-  },
-  "05551a09f16bf41ad9af": {
-    "status": "cached",
-    "bytes": 212824,
-    "phash": "dd94d10bb08967d9"
-  },
-  "628d41474ba65f1da5a3": {
-    "status": "cached",
-    "bytes": 75556,
-    "phash": "aad565aad4682ad5"
   }
 }
