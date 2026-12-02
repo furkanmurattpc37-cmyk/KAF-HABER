@@ -3,6 +3,10 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
+  },
   "TCMB": {
     "ok": true,
     "count": 0
@@ -10,10 +14,6 @@
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
-  },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -67,9 +67,9 @@
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "MEB": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -79,7 +79,7 @@
     "ok": true,
     "count": 30
   },
-  "MEB": {
+  "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
   },
@@ -91,9 +91,9 @@
     "ok": true,
     "count": 8
   },
-  "Ticaret Bakanlığı": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "Basın Bültenleri": {
     "ok": true,
