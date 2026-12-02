@@ -140,5 +140,23 @@
     "url": "https://www.press.org.tr/ajans/feed.json",
     "host": "press.org.tr",
     "type": "press_json"
+  },
+  {
+    "name": "Press Haber Ajansı – RSS",
+    "category": "Gündem",
+    "url": "https://www.press.org.tr/ajans/rss.xml",
+    "host": "press.org.tr",
+    "type": "release_rss",
+    "publisher": "Press Haber Ajansı (PHA)",
+    "reuse_policy": "https://www.press.org.tr/ajans/entegrasyon"
+  },
+  {
+    "name": "Basın Bültenleri",
+    "category": "Gündem",
+    "url": "https://basinbultenleri.com/feed",
+    "host": "basinbultenleri.com",
+    "type": "release_rss",
+    "publisher": "Basın Bültenleri",
+    "reuse_policy": "https://basinbultenleri.com/ozellikler/yayincilar"
   }
 ]
