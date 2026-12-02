@@ -1337,26 +1337,25 @@ def shared_shell_assets(prefix,assets):
         return '<link rel="stylesheet" href="/assets/site.css?v='+version+'">'
     return re.sub(r'<style>(.*?)</style>',stylesheet,prefix,count=1,flags=re.S)
 
-COLUMN_LICENSE='https://creativecommons.org/licenses/by/3.0/'
-COLUMN_POLICY='https://globalvoices.org/about/global-voices-attribution-policy/'
-# Reviewed bibliographic entries, not staff members or fabricated recent columns.
+# Editorially reviewed external reading links, not KAF staff or syndicated articles.
 COLUMN_SEED=[
-    ('Alieu Sowe','Doğa Çelik','2021-04-18','Gambiya’da dijital haklar reformu ve kaçırılan fırsatlar','https://tr.globalvoices.org/2021/04/gambiyada-dijital-haklar-reformunda-kacirilan-firsatlar/'),
-    ('Filip Noubel','Doğa Çelik','2021-02-24','Uygur’u güncelleştirmek: Çevrimiçi tartışmaların dilleri korumadaki gücü','https://tr.globalvoices.org/2021/02/uyguru-guncellestirmek-cevrimici-tartismalarin-dilleri-korumadaki-gucu/'),
-    ('Erick Huerta Velazquez','Teodora C. Hasegan, Doğa Çelik','2021-02-04','Yeni düzenin, iletişim teknolojilerinin monopol yapılarıyla tanımlanması gerekmiyor','https://tr.globalvoices.org/2021/02/yeni-duzenin-iletisim-teknolojilerinin-monopol-yapilariyla-tanimlanmasi-gerekmiyor/'),
-    ('Aremu Adeola, Jr.','Doğa Çelik','2021-01-31','Çeviride anlamın yitirilişi: Google Translate’in Yorùbá -ve diğer dilleri- yanlış çevirme sebebi','https://tr.globalvoices.org/2021/01/ceviride-anlamin-yitirilisi-google-translatein-yoruba-ve-diger-dilleri-yanlis-cevirme-sebebi/'),
+    ('Leman Atalay','2026-12-01','Bitmeyen Kavga: Emeğin ve insanın değişmeyen mücadelesi','https://bilimvegelecek.com.tr/index.php/2026/12/01/bitmeyen-kavga-emegin-ve-insanin-degismeyen-mucadelesi','Bilim ve Gelecek','Kültür Sanat'),
+    ('Mehmet Öğütçü','2026-11-28','Bağdat’ın petrol hamlesi, Kürtlerin durumu ve Ankara’nın Irak denklemi','https://yetkinreport.com/2026/11/28/bagdatin-petrol-hamlesi-kurtlerin-durumu-ve-ankaranin-irak-denklemi/','YetkinReport','Dış Politika'),
+    ('Utku Perktaş','2026-11-28','COP31: Mutabakatın Taklidi, Fosil Düzenin Gerçekliği','https://yetkinreport.com/2026/11/28/cop31-mutabakatin-taklidi-fosil-duzenin-gercekligi/','YetkinReport','Çevre'),
+    ('Murat Yetkin','2026-11-27','Bir basın toplantısı: sorulmayan sorular, cevapsız sorular, itirafçılar','https://yetkinreport.com/2026/11/27/bir-basin-toplantisi-sorulmayan-sorular-cevapsiz-sorular-itirafcilar/','YetkinReport','Siyaset'),
+    ('Yalım Eralp','2026-11-05','ABD seçmeni sola kayıyor','https://serbestiyet.com/gunun-yazilari/abd-secmeni-sola-kayiyor-252943/','Serbestiyet','Dış Politika'),
+    ('Vahap Coşkun','2026-11-04','Zaman yönetimi','https://serbestiyet.com/gunun-yazilari/zaman-yonetimi-252844/','Serbestiyet','Yorum'),
+    ('Ali Fikri Işık','2026-11-04','Galatasaray skoru aldı, peki ya oyun?','https://serbestiyet.com/gunun-yazilari/galatasaray-skoru-aldi-peki-ya-oyun-252815/','Serbestiyet','Spor'),
 ]
 def column_catalog():
-    # Links only until article-specific redistribution review. No unlicensed images,
-    # scraped bylines, or article bodies. Additional reviewed entries can be added.
-    return [{'id':hashlib.sha256(url.encode()).hexdigest()[:16],'author':author,'translator':translator,'date':date,'title':title,'url':url,'source':'Global Voices Türkçe','license':COLUMN_LICENSE,'policy':COLUMN_POLICY,'mode':'link'} for author,translator,date,title,url in COLUMN_SEED]
+    return [{'id':hashlib.sha256(url.encode()).hexdigest()[:16],'author':author,'date':date,'title':title,'url':url,'source':source,'topic':topic,'mode':'link'} for author,date,title,url,source,topic in COLUMN_SEED]
 
 def static_columns(columns):
     def esc(v):return html.escape(str(v),quote=True)
     cards=[]
     for x in columns:
-        cards.append('<article class="writer-card"><span class="k">Dış kaynak · Arşiv</span><b>'+esc(x['author'])+'</b><h2><a href="'+esc(x['url'])+'" rel="noopener noreferrer">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['date'])+' · '+esc(x['source'])+'</p><p class="m">Çeviri: '+esc(x['translator'])+'</p><a href="'+esc(x['license'])+'">CC BY 3.0</a></article>')
-    return '<h1 class="ch">Yazarlar ve analiz</h1><p class="m">Dış kaynak yazı seçkisi. Yazarlar KAF Haber kadrosunda değildir; yazılar özgün yayın tarihlerine göre gösterilir.</p><div class="writer-grid">'+''.join(cards)+'</div>'
+        cards.append('<article class="writer-card"><span class="k">Dış kaynak · '+esc(x['topic'])+'</span><b>'+esc(x['author'])+'</b><h2><a href="'+esc(x['url'])+'" rel="noopener noreferrer">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['date'])+' · '+esc(x['source'])+'</p><a class="writer-license" href="'+esc(x['url'])+'" rel="noopener noreferrer">Kaynağında oku</a></article>')
+    return '<h1 class="ch">Yazarlar ve analiz</h1><p class="m">Türkiye basınından seçilen yazılar. KAF Haber kadrosu değildir; tam metinler kaynak sitelerinde okunur.</p><div class="writer-grid">'+''.join(cards)+'</div>'
 
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
