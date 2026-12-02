@@ -3,6 +3,10 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
+  },
   "TCMB": {
     "ok": true,
     "count": 0
@@ -10,10 +14,6 @@
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": false,
-    "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "TFF": {
     "ok": true,
@@ -26,10 +26,6 @@
   "NASA Earth Observatory": {
     "ok": true,
     "count": 3
-  },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error timed out>"
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -71,20 +67,24 @@
     "ok": true,
     "count": 0
   },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": false,
-    "error": "PHA_API_KEY not configured"
-  },
-  "MEB": {
+  "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 6
+    "count": 0
+  },
+  "MEB": {
+    "ok": true,
+    "count": 5
   }
 }
