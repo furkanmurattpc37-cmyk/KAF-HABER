@@ -1162,7 +1162,7 @@ def article_metadata(article,base,path):
 def write_sitemaps(rows,base):
     if not base:return
     valid=[x for x in rows if x.get('kind')!='link' and re.fullmatch(r'[a-z0-9-]{1,100}',x['id'])]
-    routes=['/']+['/kategori/'+k+'/' for k in CATS.values()]+['/haber/'+x['id']+'/' for x in valid]
+    routes=['/','/burclar/']+['/kategori/'+k+'/' for label,k in CATS.items() if any(x['category']==label for x in rows)]+['/haber/'+x['id']+'/' for x in valid]
     head='<?xml version="1.0" encoding="UTF-8"?>'
     (PUBLIC/'sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(base+p)+'</loc></url>' for p in routes)+'</urlset>',encoding='utf-8')
     fresh=[x for x in valid if when(x['date']) and NOW-dt.timedelta(days=2)<=when(x['date'])<=NOW]
@@ -1293,6 +1293,32 @@ def write_rss(rows,base):
         if date:ET.SubElement(item,'pubDate').text=format_datetime(date)
     ET.ElementTree(rss).write(PUBLIC/'rss.xml',encoding='utf-8',xml_declaration=True)
 
+def static_article(article):
+    """Initial HTML contains the same editorial content as the interactive article."""
+    def esc(v):return html.escape(str(v or ''),quote=True)
+    title=esc(article['title'])
+    spot=esc(article.get('spot') or article.get('excerpt') or (article.get('body') or [article['title']])[0])
+    category=article['category']
+    catpath=CATS.get(category,'gundem')
+    image=article.get('image','')
+    picture=('<img src="'+esc(image)+'" alt="'+esc(article.get('image_alt') or article['title'])+'" style="width:100%;height:auto" decoding="async">'+
+             '<p class="m">'+('Arşiv fotoğrafı · ' if article.get('image_archive') else '')+esc(article.get('image_credit'))+'</p>') if image.startswith('/assets/') else ''
+    paragraphs=[]
+    for p in (article.get('body') or [])[0 if article.get('spot') else 1:]:
+        if not isinstance(p,str):continue
+        paragraphs.append('<h2>'+esc(p[3:])+'</h2>' if p.startswith('## ') else '<p>'+esc(p)+'</p>')
+    if article.get('kind')=='link':paragraphs.insert(0,'<p>'+esc(article.get('source'))+' tarafından yayımlanan haber kaydı.</p>')
+    return ('<article class="art" style="padding-top:20px"><div class="bc"><a href="/">Ana Sayfa</a> › <a href="/kategori/'+catpath+'/">'+esc(category)+'</a></div>'+
+            '<h1>'+title+'</h1><p class="spot">'+spot+'</p><div class="meta"><b>'+esc(article.get('author') or article.get('source'))+'</b><time datetime="'+esc(article['date'])+'">'+esc(article['date'])+'</time></div>'+
+            picture+'<div class="txt">'+''.join(paragraphs)+'<p><a href="'+esc(article.get('url'))+'" rel="noopener noreferrer">Kaynak: '+esc(article.get('source'))+'</a></p></div></article>')
+
+def static_news_links(rows,limit=30):
+    out=[]
+    for x in rows[:limit]:
+        if not re.fullmatch(r'[a-z0-9-]{1,100}',x.get('id','')):continue
+        out.append('<li><a href="/haber/'+x['id']+'/">'+html.escape(x['title'])+'</a></li>')
+    return '<ul>'+''.join(out)+'</ul>'
+
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
     if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
@@ -1318,6 +1344,23 @@ def render(rows):
             if article.get('kind')=='link':
                 head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
             head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
+        nav='<a href="/">Ana Sayfa</a>'+''.join('<a href="/kategori/'+slug+'/">'+html.escape(label)+'</a>' for label,slug in CATS.items())+'<a href="/burclar/">Burçlar</a>'
+        head=head.replace('<div class="w" id="nv"></div>','<div class="w" id="nv">'+nav+'</div>',1)
+        if article or route.startswith('kategori-'):
+            if article:
+                initial=static_article(article)
+            else:
+                label=next((k for k,v in CATS.items() if v==route.removeprefix('kategori-')),'Haberler')
+                initial='<h1 class="ch">'+html.escape(label)+'</h1>'+static_news_links([x for x in rows if x['category']==label],300)
+            head=head.replace('<div id="home">','<div id="home" hidden>',1)
+            head=head.replace('<main class="w" id="pg" hidden></main>','<main class="w" id="pg">'+initial+'</main>',1)
+        elif not route:
+            head=head.replace('<div class="g5" id="ed"></div>','<div class="g5" id="ed">'+static_news_links(rows,30)+'</div>',1)
+        if not article and base and path!='404.html':
+            url=base+'/'+path.removesuffix('index.html')
+            description='KAF Haber – '+title+'. Güncel haberler ve fotoğraflı haber arşivi.'
+            head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(description,quote=True)+'">',head,count=1)
+            head=head.replace('</head>','<link rel="canonical" href="'+html.escape(url,quote=True)+'"></head>',1)
         data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',portal:'+js(portal)+',online:true,route:'+js(route)+'};'
         p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
