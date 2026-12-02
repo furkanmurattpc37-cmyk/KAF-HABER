@@ -342,11 +342,30 @@ def piha_category(value):
     value=''.join(c for c in unicodedata.normalize('NFKD',str(value).lower().replace('ı','i')) if not unicodedata.combining(c)).strip()
     return PIHA_CATEGORIES.get(value) or PIHA_CATEGORIES.get(value.replace(' ','-'))
 
+def piha_date(value):
+    """Interpret timezone-less dates from the Turkish agency as Türkiye local time."""
+    value=str(value or '').strip()
+    parsed=when(value)
+    if parsed:return parsed
+    local=dt.timezone(dt.timedelta(hours=3))
+    try:
+        d=dt.datetime.fromisoformat(value)
+        if d.tzinfo is None:return d.replace(tzinfo=local).astimezone(UTC)
+    except ValueError:pass
+    for fmt in ('%d.%m.%Y %H:%M:%S','%d.%m.%Y %H:%M','%d/%m/%Y %H:%M:%S','%d/%m/%Y %H:%M','%Y-%m-%d %H:%M:%S'):
+        try:return dt.datetime.strptime(value,fmt).replace(tzinfo=local).astimezone(UTC)
+        except ValueError:pass
+    try:
+        d=parsedate_to_datetime(value)
+        if d:return (d if d.tzinfo else d.replace(tzinfo=local)).astimezone(UTC)
+    except (TypeError,ValueError,OverflowError):pass
+    return None
+
 def piha_parse(raw,category,secret,private_media=None):
     if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('PIHA XML DTD rejected')
     parsed=feedparser.parse(raw)
     if not parsed.get('version'):raise ValueError('PIHA response not RSS')
-    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'image_rejections':{},'https_upgrades':0,'xml_fields':{},'max_body_words':0}
+    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'image_rejections':{},'invalid_reasons':{},'https_upgrades':0,'xml_fields':{},'max_body_words':0}
     # Read nonstandard XML tags too. Diagnostics contain field names and sizes only.
     root=ET.fromstring(raw)
     def tagname(node):
@@ -363,6 +382,9 @@ def piha_parse(raw,category,secret,private_media=None):
         if not allowed(u,'piha.com.tr') or re.search(r'token|secret|api.?key|auth|signature',p.query,re.I):return ''
         if p.path.rstrip('/') in ('/api','/login'):return ''
         return urlunsplit((p.scheme,p.netloc,p.path,p.query,''))
+    def invalid(reason):
+        counts['invalid']+=1
+        counts['invalid_reasons'][reason]=counts['invalid_reasons'].get(reason,0)+1
     for index,entry in enumerate(parsed.entries[:50]):
         try:
             node=xml_items[index] if index<len(xml_items) else None
@@ -373,9 +395,11 @@ def piha_parse(raw,category,secret,private_media=None):
                     n=len(' '.join(f.itertext()).split())
                     counts['xml_fields'][key]=max(n,counts['xml_fields'].get(key,0))
             title=clean(entry.get('title'))
-            date=entry.get('published') or entry.get('updated') or entry.get('created')
+            raw_date=next((clean(f.text) for f in fields if tagname(f) in ('pubdate','published','date','updated') and f.text),'')
+            date=piha_date(raw_date or entry.get('published') or entry.get('updated') or entry.get('created'))
             link=safe_url(entry.get('link'))
             tags=[v.get('term','') for v in entry.get('tags',[]) if isinstance(v,dict)]
+            tags += [clean(f.text) for f in fields if tagname(f)=='category' and f.text]
             cat=next((v for t in tags if (v:=piha_category(t))),None) or PIHA_CATEGORIES.get(category,'Gündem')
             versions=[v.get('value','') for v in entry.get('content',[]) if isinstance(v,dict)]+[entry.get('summary','')]
             for f in fields:
@@ -443,10 +467,14 @@ def piha_parse(raw,category,secret,private_media=None):
                     reject('unapproved_host_or_scheme' if not allowed(full,'piha.com.tr') else 'unsafe_or_unsupported_provider_url')
             if not image and not private_image:counts['no_photo']+=1;continue
             # Reject any record which would persist its private subscription credential.
-            if secret and secret in json.dumps([title,body,tags,entry.get('author','')],ensure_ascii=False):counts['invalid']+=1;continue
-            r=record({'name':'PİHA','category':cat,'host':'piha.com.tr'},title,link or PIHA_POLICY,date)
-            if not r:counts['invalid']+=1;continue
-            guid=str(entry.get('id') or link or title)
+            if secret and secret in json.dumps([title,body,tags,entry.get('author','')],ensure_ascii=False):invalid('credential_in_content');continue
+            if not date:invalid('unrecognized_date');continue
+            if not NOW-dt.timedelta(days=14)<=date<=NOW+dt.timedelta(minutes=5):invalid('date_outside_window');continue
+            if not title or len(title)>350:invalid('invalid_title');continue
+            r=record({'name':'PİHA','category':cat,'host':'piha.com.tr'},title,link or PIHA_POLICY,date.isoformat())
+            if not r:invalid('record_validation');continue
+            raw_guid=next((clean(f.text) for f in fields if tagname(f) in ('guid','id') and f.text),'')
+            guid=str(raw_guid or entry.get('id') or (title+'|'+date.isoformat()))
             if secret and secret in guid:guid=title
             provider_id='piha:'+hashlib.sha256(guid.encode()).hexdigest()[:24]
             r.update(id=provider_id.replace(':','-'),provider_id=provider_id,kind='release',source='PİHA',author='PİHA',content_type='Ajans haberi',reuse_policy=PIHA_POLICY,body=body,spot=body[0].removeprefix('## '),word_count=words,image_url=image,image_host=urlsplit(image).hostname,image_source=link or PIHA_POLICY,image_rights_confirmed=True,image_policy=PIHA_POLICY,image_alt=title,image_credit='PİHA / Abone haber akışı')
@@ -455,8 +483,9 @@ def piha_parse(raw,category,secret,private_media=None):
                 r['piha_cache']=hashlib.sha256(('piha-photo:'+r['id']).encode()).hexdigest()[:20]+'.webp'
                 private_media[r['id']]=private_image
             rows.append(r);counts['accepted']+=1
-        except Exception:
-            counts['invalid']+=1
+        except Exception as exc:
+            # Log only exception class, never content, credentials, or URLs.
+            invalid('exception_'+type(exc).__name__)
     return rows,counts
 
 def piha_private_photos(rows,media,secret):
