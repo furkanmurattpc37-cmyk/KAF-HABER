@@ -187,4 +187,30 @@ class SourceTests(unittest.TestCase):
         no_photo=raw.replace(b'/uploads/photo.jpg',b'/uploads/logo.jpg')
         self.assertEqual(u.piha_parse(no_photo,'',secret)[0],[])
         self.assertEqual(diag['accepted'],1)
+    def test_piha_authenticated_photo_never_serialized(self):
+        from email.utils import format_datetime
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from PIL import Image
+        secret='private-fixture-token'
+        date=format_datetime(u.NOW)
+        content='<p>'+'Örnek haber metni. '*40+'</p>'
+        raw=f'''<rss version="2.0"><channel><title>Fixture</title><link>https://piha.com.tr/</link><description>Test</description><item><title>Örnek spor haberi</title><guid isPermaLink="false">fixture-private</guid><pubDate>{date}</pubDate><category>Spor</category><description>Kısa özet</description><detail><![CDATA[{content}]]></detail><image>https://panel.piha.com.tr/api?token={secret}&amp;image=42</image></item></channel></rss>'''.encode()
+        media={}
+        rows,diag=u.piha_parse(raw,'spor',secret,media)
+        self.assertEqual(len(rows),1)
+        row=rows[0]
+        self.assertNotIn(secret,str(rows))
+        self.assertIn(secret,media[row['id']])
+        self.assertNotIn('image_url',row)
+        self.assertGreaterEqual(row['word_count'],70)
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            directory=root/'assets'/'photos'
+            directory.mkdir(parents=True)
+            Image.new('RGB',(640,480),'white').save(directory/row['piha_cache'],'WEBP')
+            with patch.object(u,'PUBLIC',root),patch.object(u,'load',return_value={}):
+                self.assertEqual(u.piha_private_photos(rows,media,secret)['cached'],1)
+                row['image']='/assets/photos/'+row['piha_cache']
+                self.assertEqual(u.publishable_photos(rows),rows)
 if __name__=='__main__':unittest.main()
