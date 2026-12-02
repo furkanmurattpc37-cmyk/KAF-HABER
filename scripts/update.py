@@ -75,10 +75,10 @@ def rss(src):
     raw=fetch(src['url'],src['host'])
     if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('DTD rejected')
     parsed=feedparser.parse(raw)
-    if not parsed.version:raise ValueError('Not a recognized feed')
+    if not parsed.get('version'):raise ValueError('Not a recognized feed')
     out=[]
     for en in parsed.entries[:30]:
-        date=en.get('published') or en.get('updated')
+        date=en.get('published') or en.get('updated') or en.get('created')
         if not date:continue
         u=urljoin(src['url'],en.get('link',''))
         candidate=''
@@ -114,6 +114,11 @@ def page(src,u):
                     stack.extend(v for v in item.values() if isinstance(v,(dict,list)))
                 if date:break
             if date:break
+    if not date:
+        try:
+            md=extract_metadata(raw.decode('utf-8','replace'))
+            if md:date=md.date;title=title or md.title;candidate=candidate or md.image
+        except Exception:pass
     if not date:return None
     # Trafilatura is used only for metadata fallback, not copying the article.
     if not title or not candidate:
@@ -188,8 +193,7 @@ def photos(rows):
             with Image.open(p) as im:health[x['id']]={'status':'cached','bytes':p.stat().st_size,'phash':str(imagehash.phash(im))}
         except Exception as e:
             health[x['id']]={'status':'download_failed','error':str(e)[:160]}
-            # A validated original URL remains usable until a local download succeeds.
-            x['image']=url
+            # Only successfully validated local images are published.
     save('media-health.json',health)
     print('MEDIA HEALTH',json.dumps(health,ensure_ascii=False))
 def js(value):
