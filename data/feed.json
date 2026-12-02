@@ -1,5 +1,54 @@
 [
   {
+    "id": "76309f1f67afb9958870",
+    "kind": "link",
+    "title": "Altın fiyatlarında son durum",
+    "date": "2026-12-02T14:17:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965228.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 60 bin liraya geriledi."
+  },
+  {
+    "id": "ec3925222f1299e7b6c2",
+    "kind": "link",
+    "title": "İngiltere Deniz Ticaret Operasyonları: Hürmüz Boğazı'nda bir LNG tankeri vuruldu",
+    "date": "2026-12-02T14:04:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/ingiltere-deniz-ticaret-operasyonlari-hurmuz-bogazinda-bir-lng-tankeri-vuruldu-965227.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Hürmüz Boğazı'nda bir LNG tankerinin kaynağı belirsiz bir mühimmatla vurulduğunu bildirdi."
+  },
+  {
+    "id": "5e313324fee720ae9b9e",
+    "kind": "link",
+    "title": "Bakan Bayraktar: Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir",
+    "date": "2026-12-02T13:34:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-turkiye-lngnin-avrupaya-acilan-kapisi-olabilir-965222.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi"
+  },
+  {
+    "id": "03236b042f66071a0e54",
+    "kind": "link",
+    "title": "Beyaz eşya ve elektrikli ev aletleri sektöründeki iki teşebbüse rekabet soruşturması",
+    "date": "2026-12-02T13:25:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/beyaz-esya-ve-elektrikli-ev-aletleri-sektorundeki-iki-tesebbuse-rekabet-sorusturmasi-965221.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Rekabet Kurulu, beyaz eşya ve elektrikli ev aletleri sektöründe faaliyet gösteren BSH Ev Aletleri Sanayi ve Ticaret AŞ ile Çetinler Dayanıklı Tüketim Malları San."
+  },
+  {
+    "id": "0e05cf4c2eaff10179be",
+    "kind": "link",
+    "title": "İsrail ordusunda asker intiharları artıyor",
+    "date": "2026-12-02T13:21:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/israil-ordusunda-asker-intiharlari-artiyor-965223.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "İsrail'de aktif görevdeki bir askerin Bnei Brak kentinde intihar etmesiyle yıl başından bu yana yaşamına son veren aktif görevdeki asker sayısı 25'e yükseldi."
+  },
+  {
     "id": "f55198f09b927190207d",
     "kind": "link",
     "title": "Küresel ısınma, şiddetli El Nino hava olaylarının yaşanma olasılığını 6 kat artırdı",
@@ -15,7 +64,8 @@
     "date": "2026-12-02T13:02:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/gazzede-yagmur-cadirlardaki-filistinlilerin-cilesini-artirdi-965219.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Katil İsrail'in soykırım saldırılarında büyük yıkıma uğrayan Gazze'de, zorla yerinden edilerek çadırlarda yaşam mücadelesi veren Filistinlilerin çilesi aşırı yağışlarla daha da arttı."
   },
   {
     "id": "3502ad9198523bf91e6d",
@@ -42,7 +92,8 @@
     "date": "2026-12-02T12:44:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/konusamaz-denilen-otizmli-tarhan-atletizmde-iki-kez-turkiye-sampiyonu-oldu-965218.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "Bingöl'de yaşayan 19 yaşındaki otizmli Tarhan Buttanrı, gördüğü eğitim ve annesinin yönlendirmesiyle tanıştığı atletizmde 6 yılda 4'ü altın olmak üzere 17 madalya kazandı."
   },
   {
     "id": "b597c625d304ce524f41",
@@ -69,12 +120,13 @@
     "date": "2026-12-02T12:20:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/gumus-corba-kasesine-159-milyon-dolar-965210.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Londra'da düzenlenen Christie's müzayedesinde, 18."
   },
   {
     "id": "b4264a2721f9993e7090",
     "kind": "link",
-    "title": "AB, İşgalci İsraillilerin Filistinlilere yönelik şiddetini kınadı",
+    "title": "AB, işgalci İsraillilerin Filistinlilere yönelik şiddetini kınadı",
     "date": "2026-12-02T12:10:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/ab-isgalci-israillilerin-filistinlilere-yonelik-siddetini-kinadi-965211.html",
     "source": "TRT Haber – Dünya",
@@ -87,7 +139,8 @@
     "date": "2026-12-02T12:08:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/euro-bolgesinde-issizlik-ekimde-yuzde-66ya-yukseldi-965205.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Euro Bölgesi'nde mevsim etkisinden arındırılmış işsizlik oranı ekim ayında bir önceki aya göre 0,1 puan artarak yüzde 6,6'ya çıktı."
   },
   {
     "id": "148c89b2327b56182038",
@@ -96,7 +149,8 @@
     "date": "2026-12-02T12:07:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/iran-enerji-altyapimiza-saldirilirsa-bolgedeki-tum-enerji-altyapilarini-imha-ederiz-965206.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "İran Genelkurmay Başkanı Ali Abdullahi, ülkenin enerji altyapısına yönelik bir saldırıya karşılık bölgedeki tüm enerji altyapılarının imha edileceği tehdidinde bulundu."
   },
   {
     "id": "38e21f1d974706e14533",
@@ -105,7 +159,8 @@
     "date": "2026-12-02T12:05:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/erdogan-takiyyuddin-rasid-caginin-otesine-isik-tutan-erbabinin-onculerinden-965207.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Cumhurbaşkanı Recep Tayyip Erdoğan, Osmanlı bilginleri arasında yer alan Takiyyüddin Rasıd'ın çağının ötesine ışık tutan ilim erbabının öncülerinden olduğunu söyledi."
   },
   {
     "id": "031f578674afd60b0755",
@@ -141,7 +196,8 @@
     "date": "2026-12-02T11:58:00+00:00",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/kritik-veriler-atlasla-korunacak-965201.html",
     "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
+    "category": "Teknoloji",
+    "excerpt": "TÜRKSAT AŞ tarafından Türkiye'nin dijital dönüşüm süreçlerine katkı sunmak amacıyla geliştirilen ATLAS, kurumların ihtiyaçlarına yönelik kurumsal dijital asistan olarak hizmet verecek."
   },
   {
     "id": "224b2e97ba8a5200c43a",
@@ -159,7 +215,8 @@
     "date": "2026-12-02T11:51:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/macron-8-yeni-nukleer-reaktor-insa-edeceklerini-duyurdu-965199.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Fransa Cumhurbaşkanı Emmanuel Macron, ülkesinde 8 yeni nükleer reaktör inşa etmeyi planladıklarını duyurdu."
   },
   {
     "id": "fb0628b4e4f5bc66730a",
@@ -177,7 +234,8 @@
     "date": "2026-12-02T11:35:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-bati-seriadaki-kilise-saldirilarina-tepki-965196.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "İletişim Başkanı Burhanettin Duran, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da kiliselere gerçekleştirdiği saldırılara tepki gösterdi."
   },
   {
     "id": "d4e7779dee3fd6463e98",
@@ -195,7 +253,8 @@
     "date": "2026-12-02T11:24:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/isgalci-israillilerden-bati-seriada-bir-ayda-2-bin-saldiri-965195.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "İsrail ordusu ile Filistin topraklarını gasbeden İsraillilerin işgal altındaki Batı Şeria'da kasım ayında Filistinlilere ve mülklerine yönelik 2 bin 117 saldırı gerçekleştirdiği bildirildi."
   },
   {
     "id": "3dac17daded30873bc19",
@@ -204,7 +263,8 @@
     "date": "2026-12-02T10:54:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerde-yuksek-katma-degerli-uretim-faaliyetleri-yayginlastirilacak-965193.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Türkiye'deki serbest bölgelerde gelecek yıl AR-GE ve yenilikçilik alanında atılacak adımlarla yüksek katma değerli ihracata yönelik üretim faaliyetlerinin yaygınlaştırılması amaçlanıyor."
   },
   {
     "id": "fb85c12924fdec1d5c40",
@@ -222,7 +282,8 @@
     "date": "2026-12-02T10:46:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/togg-t10x-dort-aydir-zirveyi-birakmiyor-965190.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Togg T10X, kasım ayında 4 bin 265 adetlik satışla Türkiye'de en çok tercih edilen otomobil oldu."
   },
   {
     "id": "d4917f0c677c2f2634c9",
@@ -240,7 +301,8 @@
     "date": "2026-12-02T10:37:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/almanya-ukraynada-yasananlar-tum-avrupanin-guvenligini-dogrudan-etkiliyor-965188.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Almanya Dışişleri Bakanı Johann Wadephul, Ukrayna’da yaşananların tüm Avrupa’nın güvenliğini doğrudan etkilediğini söyledi."
   },
   {
     "id": "81407508dfdd9b7bb0f4",
@@ -258,7 +320,8 @@
     "date": "2026-12-02T10:12:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/tarimda-yuzde-19luk-buyume-gida-arzini-guclendirecek-965187.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Tarım ve tohumculuk sektörü temsilcileri, tarımsal üretimdeki güçlü artışın iç piyasada gıda arzını destekleyerek gıda enflasyonu üzerindeki baskıları azaltacağını belirtti."
   },
   {
     "id": "8de495d762ab1f41e212",
@@ -267,7 +330,8 @@
     "date": "2026-12-02T09:58:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/clay-matematik-enstitusu-167-yillik-matematik-probleminin-yapay-zekayla-cozuldugu-iddiasini-arastiriyor-965186.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Merkezi ABD'de bulunan Clay Matematik Enstitüsü, 167 yıldır çözülemeyen Riemann hipotezinin yapay zeka yardımıyla çözüldüğü iddiasını araştırıyor."
   },
   {
     "id": "8962bd625a8d39de352c",
@@ -276,7 +340,8 @@
     "date": "2026-12-02T09:53:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/rusyadan-irana-yuk-tasiyan-gemi-hazar-denizi-kiyisinda-batti-murettebat-kayip-965185.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Rusya'dan İran'a mısır taşıyan bir yük gemisinin Hazar Denizi kıyısında yer alan Enzeli Limanı açıklarında battığı bildirildi."
   },
   {
     "id": "d81f0ba22dffd0f97311",
@@ -285,7 +350,8 @@
     "date": "2026-12-02T09:49:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/rusya-ukraynanin-veri-isleme-lojistik-ulasim-ve-dogal-gaz-tesislerine-saldirdik-965183.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Rusya Savunma Bakanlığı, Ukrayna’nın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırı düzenlediklerini duyurdu."
   },
   {
     "id": "04a4d33f573da02af8d7",
@@ -303,7 +369,8 @@
     "date": "2026-12-02T09:26:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/yilmaz-emekli-duzenlemesiyle-ilgili-calismayi-yilbasindan-once-tamamlayacagiz-965180.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, emekli düzenlemesiyle ilgili çalışmaların sürdüğünü belirterek, \"Deklerasyonları yaptık, teknik çalışmaları yürüttüğümüzü ifade ettik."
   },
   {
     "id": "058b4f6956d7324dc02a",
@@ -321,7 +388,8 @@
     "date": "2026-12-02T09:16:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/devlet-bahceli-eksenimiz-turkiyedir-965179.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "MHP Genel Başkanı Devlet Bahçeli, \"Türkiye gölgede duran değil bölgesinde güven ve istikrarın gölgesi olan bir ülkedir."
   },
   {
     "id": "8c2d3701601e69aa9647",
@@ -348,7 +416,8 @@
     "date": "2026-12-02T09:03:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-egitim-ogretim-hakkindan-yararlanmak-icin-bir-basvurusu-yok-965175.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlu'na Belçika'dan verilen lisans diplomasına ilişkin, \"İlgili şahsın şu an bir eğitim hakkından faydalanma konusunda başvurusu yok."
   },
   {
     "id": "28b7653fb665d801be2a",
@@ -357,7 +426,8 @@
     "date": "2026-12-02T09:03:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/bakan-tekin-bu-diplomanin-ic-hukuk-acisindan-bir-gecerliligi-yok-965174.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Milli Eğitim Bakanı Yusuf Tekin, \"YÖK değerlendirmeyi yaparken üniversitenin saygınlığı ile ilgili kısma değerlendirme yapmaz."
   },
   {
     "id": "dd753d344ca07f579a46",
@@ -366,7 +436,8 @@
     "date": "2026-12-02T08:57:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-soygunculari-bu-millete-okutamazsiniz-965172.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan, \"Biz kimin kimin velisi olduğunu bilmeyiz, biz kimin kimi okuttuğuyla da ilgilenmeyiz."
   },
   {
     "id": "47eaef1e3c7178018f17",
@@ -375,7 +446,8 @@
     "date": "2026-12-02T08:51:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/istanbul-simidinin-500-yillik-sirri-merkezefendide-965170.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "500 yıllık geçmişe sahip İstanbul simidi “coğrafi işaret” alarak tescillendi."
   },
   {
     "id": "0fd624bcdcfd9bec755c",
@@ -402,7 +474,8 @@
     "date": "2026-12-02T08:47:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/seker-piyasasinda-tatli-gunler-sona-erdi-965168.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi."
   },
   {
     "id": "c72d9285757a34586620",
@@ -429,7 +502,8 @@
     "date": "2026-12-02T08:42:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/istanbulda-fiyati-en-cok-artan-ve-azalan-urunler-belirlendi-965164.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "İstanbul'da kasım ayında fiyatı en çok artan ve azalan ürünler belli oldu."
   },
   {
     "id": "ac3a398ce5dcde9d98f7",
@@ -438,7 +512,8 @@
     "date": "2026-12-02T08:33:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/para-millilerden-11-ayda-249u-altin-693-madalya-965163.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Para milli sporcular, bu yılın 11 aylık döneminde uluslararası şampiyona ve turnuvalarda 693 madalya kazanarak önemli bir başarıya imza attı."
   },
   {
     "id": "ab0224ec172a4074a9df",
@@ -447,7 +522,8 @@
     "date": "2026-12-02T08:32:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/medya-ve-eglence-sektorunde-yapay-zeka-pazari-7-yilda-159-milyar-dolari-asacak-965160.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Medya ve eğlence sektöründe yapay zeka teknolojilerinin kullanımının yaygınlaşmasıyla küresel yapay zeka pazarının bu sektördeki büyüklüğünün 2033'te 159,3 milyar dolara ulaşacağı öngörülüyor."
   },
   {
     "id": "e61152ced517ed630760",
@@ -456,7 +532,8 @@
     "date": "2026-12-02T08:31:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/texasta-iki-camide-cikan-yanginlar-nefret-sucu-sorusturmasi-cagrilarina-yol-acti-965161.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Yetkililer, salı günü Güney Texas'taki iki camide büyük yangınlar çıktığını bildirdi."
   },
   {
     "id": "5a1eb7d6e09530ea1a63",
@@ -465,7 +542,8 @@
     "date": "2026-12-02T08:30:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/turkiyenin-hareket-alani-genisliyor-965149.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Türkiye, son yıllarda Libya’dan Mısır’a Suriye ve Irak’tan Somali, Sudan, Karabağ’a kadar farklı coğrafyalarda yeni bir süreç inşa ediyor."
   },
   {
     "id": "42b500eff7edc6a0561e",
@@ -483,7 +561,8 @@
     "date": "2026-12-02T08:23:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/nvidia-yorungeye-veri-merkezleri-yerlestirmek-icin-spacex-ile-anlasti-965157.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Nvidia, yapay zeka altyapısını yörüngeye taşımak amacıyla SpaceX ile ortaklık kurarak uzaya veri merkezleri yerleştirme planlarını duyurdu."
   },
   {
     "id": "07ff8bc25f7d46c03b7f",
@@ -492,7 +571,8 @@
     "date": "2026-12-02T08:21:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/yeni-yapay-zeka-araci-kalp-krizini-10-yil-onceden-tahmin-edebiliyor-965155.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Kalp krizini 10 yıl öncesinden tahmin edebilen yeni bir yapay zeka aracı, İngiltere Ulusal Sağlık Hizmeti (NHS) bünyesinde kullanılmak üzere onaylandı."
   },
   {
     "id": "a09ee6ddc4914f5d0c78",
@@ -501,7 +581,8 @@
     "date": "2026-12-02T08:17:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/dunyanin-en-yeni-ulkesini-kurma-girisimi-yuzde-98-destege-ragmen-reddedildi-965154.html",
     "source": "TRT Haber – Dünya",
-    "category": "Dünya"
+    "category": "Dünya",
+    "excerpt": "Papua Yeni Gine parlamentosu, özerk bölge sakinlerinin bağlayıcılığı bulunmayan referandumda ayrılmayı ezici bir çoğunlukla desteklemesinin ardından çarşamba günü Bougainville'in bağımsızlık girişimine karşı oy kullandı."
   },
   {
     "id": "de12b8271d002b77692e",
@@ -537,7 +618,8 @@
     "date": "2026-12-02T08:04:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/abde-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-965162.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı."
   },
   {
     "id": "6cefc631a751a51de0be",
@@ -546,7 +628,8 @@
     "date": "2026-12-02T07:43:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-nato-toplantisina-katilacak-965144.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "NATO Dışişleri Bakanları Brüksel'de toplanıyor."
   },
   {
     "id": "cf28b3939b990ba60c8c",
@@ -555,7 +638,8 @@
     "date": "2026-12-02T07:22:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-965141.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, ilk toplantı 9 Aralık Çarşamba günü yapılacak."
   },
   {
     "id": "acadcb442b03801395db",
@@ -582,7 +666,8 @@
     "date": "2026-12-02T07:11:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/otomobil-ve-hafif-ticari-arac-pazari-daraldi-965138.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Türkiye'de otomobil ve hafif ticari araç satışları, ocak-kasım döneminde yıllık bazda yüzde 16,91 daralarak 977 bin 818 oldu."
   },
   {
     "id": "ae668da32ba34988ecbb",
@@ -591,7 +676,8 @@
     "date": "2026-12-02T07:10:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-londrada-mscinin-teknik-heyetiyle-gorustu-965137.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da küresel endeks sağlayıcısı MSCI'nın teknik heyetiyle bir araya geldi."
   },
   {
     "id": "df86acab877ae78495ca",
@@ -600,7 +686,8 @@
     "date": "2026-12-02T07:05:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/izleme-komisyonu-ilk-toplantisini-cuma-gunu-yapacak-965135.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM'de kurulan İzleme Komisyonu, ilk toplantısını TBMM Başkanı Kurtulmuş başkanlığında cuma günü yapacak."
   },
   {
     "id": "8aa9441f0623b90b2f33",
@@ -609,7 +696,8 @@
     "date": "2026-12-02T07:01:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1116613-puandan-basladi-965132.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,23 yükselişle 11.166,13 puandan başladı."
   },
   {
     "id": "a47d66eec0bfe42f219e",
@@ -618,7 +706,8 @@
     "date": "2026-12-02T06:52:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/odtu-ekrem-imamogluna-diploma-veren-belcikadaki-universiteyle-iliskilerini-askiya-aldi-965131.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Orta Doğu Teknik Üniversitesi (ODTÜ), Ekrem İmamoğlu'na diploma veren Belçika'daki Vrije Universiteit Brussel ile ikili işbirliklerinin tek taraflı askıya alındığını bildirdi."
   },
   {
     "id": "74c3075873feb86be22a",
@@ -636,7 +725,8 @@
     "date": "2026-12-02T06:30:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celikten-bati-seriadaki-kilise-saldirilarina-tepki-965129.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da kiliselere gerçekleştirdiği saldırılara tepki gösterdi."
   },
   {
     "id": "9652e4a122b3409b6dbb",
@@ -645,7 +735,8 @@
     "date": "2026-12-02T06:22:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-nasil-basladi-iste-fiyatlar-965125.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Gram altın, güne düşüşle başlamasının ardından 5 bin 884 liradan işlem görüyor."
   },
   {
     "id": "5fcc47558bb49bf7a7bd",
@@ -654,7 +745,8 @@
     "date": "2026-12-02T05:47:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/turkiyeden-bati-seriadaki-kiliselere-yonelik-saldirilara-tepki-965121.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Dışişleri Bakanlığı, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da iki kiliseye yönelik saldırı ve kundaklama eylemlerinin ardından uluslararası toplumu gerekli adımları atmaya çağırdı."
   },
   {
     "id": "19718042d0feb56cf1da",
@@ -706,13 +798,23 @@
     "category": "Spor"
   },
   {
+    "id": "54d27e032c0cb7fca483",
+    "kind": "link",
+    "title": "Turkcell S�per Kupa 2026 Final Merkezleri Belli Oldu",
+    "date": "2026-12-02",
+    "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52091",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
     "id": "6156e6b49dc2c2343120",
     "kind": "link",
     "title": "SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
     "date": "2026-12-01T20:17:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti-965088.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Sermaye Piyasası Kurulu (SPK), A1 Capital, Bulls ve Pardus portföy yönetim şirketlerinin kurucusu olduğu toplam 26 fonun alım ve satım işlemlerine yeniden açıldığını duyurdu."
   },
   {
     "id": "29382d84de21624a472d",
@@ -721,7 +823,8 @@
     "date": "2026-12-01T18:59:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftciden-yunanistana-siyah-maskeliler-uyarisi-965085.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "İçişleri Bakanı Çiftçi, Yunanistan Göç ve İltica Bakanı Plevris ile görüşmesinde, \"Son dönemde siyah maskeli şahıslar tarafından sınırımızda gerçekleştirilen geri itmelerde artış trendi görmekteyiz."
   },
   {
     "id": "d295aad0d8e4b4797f5d",
@@ -730,7 +833,8 @@
     "date": "2026-12-01T17:26:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/aselsandan-silide-insansiz-deniz-sistemlerinde-is-birligi-965081.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "ASELSAN ile Şili'nin devlet gemi inşa şirketi ASMAR, ortak geliştirdikleri KAUX İnsansız Su Üstü Aracı'nın (USV) geliştirilmesi ve üretimine yönelik işbirliği anlaşması imzaladı."
   },
   {
     "id": "82821b652951e8d7a85d",
@@ -739,7 +843,8 @@
     "date": "2026-12-01T16:30:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/turkiye-bulgaristan-ve-yunanistan-terorle-mucadelede-isbirligini-guclendirecek-965079.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Türkiye, Bulgaristan ve Yunanistan arasında terör ve organize suç örgütleriyle, özellikle \"yeni nesil suç örgütleriyle\" mücadelede mevcut işbirliği mekanizmalarının güçlendirilmesi konusunda mutabakata varıldı."
   },
   {
     "id": "ba1283dbb13dadcf4ac1",
@@ -757,7 +862,8 @@
     "date": "2026-12-01T15:37:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu-965073.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Emine Erdoğan, Birleşik Arap Emirlikleri (BAE) Devlet Başkanı Muhammed bin Zayid Al Nahyan'ın annesi Şeyha Fatima bint Mubarak ile bir araya geldi."
   },
   {
     "id": "cb85694818679a467483",
@@ -775,7 +881,8 @@
     "date": "2026-12-01T14:08:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/iletisim-baskanliginca-yapay-zeka-ve-iletisim-forumu-duzenlendi-965067.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Cumhurbaşkanlığı İletişim Başkanlığınca \"Yapay Zeka ve İletişim Forumu\" düzenlendi."
   },
   {
     "id": "33d00bb405dd8ec9c3e7",
@@ -784,7 +891,8 @@
     "date": "2026-12-01T13:55:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965066.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 87 bin liraya çıktı."
   },
   {
     "id": "e4c6208fd94dde970eee",
@@ -793,7 +901,8 @@
     "date": "2026-12-01T13:39:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/fetonun-guncel-finans-yapilanmasina-operasyon-5-gozalti-965063.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "FETÖ'nün güncel finans yapılanmasına yönelik soruşturma kapsamında, örgüt adına terörizmin finansmanı faaliyetlerini yürüttükleri belirlenen 7 şüpheliden 5'i gözaltına alındı."
   },
   {
     "id": "7e02827e826f9e4e6bdd",
@@ -802,7 +911,8 @@
     "date": "2026-12-01T13:23:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-buyukelcilerin-guven-mektuplarini-kabul-etti-965060.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "Cumhurbaşkanı Recep Tayyip Erdoğan, Angola, Pakistan, Kamboçya, Macaristan ve Ekvator Ginesi büyükelçilerini kabul etti."
   },
   {
     "id": "21d4540794cd45a1d792",
@@ -811,7 +921,8 @@
     "date": "2026-12-01T13:03:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-veri-egemenligi-milli-egemenligimizin-ayrilmaz-bir-parcasi-965061.html",
     "source": "TRT Haber – Gündem",
-    "category": "Gündem"
+    "category": "Gündem",
+    "excerpt": "İletişim Başkanı Burhanettin Duran, veri egemenliğinin milli egemenliğin ayrılmaz bir parçası olduğunu vurguladı."
   },
   {
     "id": "f8378e3aa7e49ddd9b83",
@@ -820,7 +931,8 @@
     "date": "2026-12-01T12:46:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/adana-sikmasi-ve-yuksuk-corbasi-tescillendi-965050.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Adana sıkması ve yüksük çorbasına Türk Patent ve Marka Kurumunca coğrafi işaret tescil belgesi verildi."
   },
   {
     "id": "c95c08682987c75ebfed",
@@ -847,7 +959,8 @@
     "date": "2026-12-01T09:27:00+00:00",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/gidanin-tedarik-zincirindeki-izini-yapay-zekayla-surecek-projelere-uluslararasi-destek-965016.html",
     "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
+    "category": "Teknoloji",
+    "excerpt": "Geleceğin Sürdürülebilir Gıda Sistemleri İçin Avrupa Ortaklığı (FutureFoodS) kapsamında desteklenecek projelerle, gıda ürünlerindeki çevresel beyanların doğruluğu denetlenecek ve sağlıklı gıdaya erişim artırılacak."
   },
   {
     "id": "1553d5b1aa7308284a3f",
@@ -856,7 +969,8 @@
     "date": "2026-12-01T08:52:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-ekimde-113-milyar-liralik-destek-965011.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Türkiye Elektrik İletim AŞ (TEİAŞ), 15 elektrik üretim santraline ekim ayı için 1 milyar 130 milyon lira kapasite ödemesi yapacak."
   },
   {
     "id": "fe1f46f2ce856659c4c1",
@@ -865,7 +979,8 @@
     "date": "2026-12-01T08:46:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/merkez-bankalari-yilin-son-faiz-kararina-hazirlaniyor-965010.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Küresel merkez bankaları yılın son ayına yoğun bir takvimle girerken, enflasyonun güçlü seyri bankaları \"şahin\" adım atmaya yönlendiriyor."
   },
   {
     "id": "37bed119b4b43f0c69ba",
@@ -874,7 +989,8 @@
     "date": "2026-12-01T08:40:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-zorlu-kosullara-ragmen-ekonomimiz-buyudu-965009.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, büyüme rakamlarını, \"Zorlu küresel koşullara rağmen ekonomimiz 9 ayda yıllık yüzde 2,6 büyüdü."
   },
   {
     "id": "d2014d31d20632beb489",
@@ -883,7 +999,8 @@
     "date": "2026-12-01T08:35:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yukari-yonde-devre-kesici-yeniden-uygulamada-965007.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Borsa İstanbul Pay Piyasası'nda işlem gören paylarda yüzde 5 tetikleme oranıyla yukarı yönlü devre kesici uygulaması 6 yıl sonra yeniden uygulanmaya başlandı."
   },
   {
     "id": "bd06bf4fcf918abbe92d",
@@ -892,7 +1009,8 @@
     "date": "2026-12-01T08:29:00+00:00",
     "url": "https://www.trthaber.com/haber/ekonomi/spkdan-106-kisi-ve-sirkete-2-yil-islem-yasagi-965005.html",
     "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
+    "category": "Ekonomi",
+    "excerpt": "Sermaye Piyasası Kurulu (SPK), 101 gerçek kişi ve 5 tüzel kişi hakkında borsa ve teşkilatlanmış diğer piyasalarda 2 yıl işlem yasağı kararı verdi."
   },
   {
     "id": "3a7d75d6d83f8130e722",
@@ -901,7 +1019,8 @@
     "date": "2026-12-01T08:18:00+00:00",
     "url": "https://www.trthaber.com/haber/saglik/turkiye-goz-hastaliklarinda-hem-tedavi-hem-egitim-merkezi-oldu-965003.html",
     "source": "TRT Haber – Sağlık",
-    "category": "Sağlık"
+    "category": "Sağlık",
+    "excerpt": "Türk Oftalmoloji Derneği Genel Başkanı Prof."
   },
   {
     "id": "4ea8be6da56d064fb3ed",
@@ -928,7 +1047,8 @@
     "date": "2026-12-01T07:37:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/pergede-1800-yillik-kadin-heykeli-gun-yuzune-cikti-964997.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Perge Antik Kenti’nde yürütülen kazılarda, MS 2."
   },
   {
     "id": "958cfd6451b5703fdae1",
@@ -946,7 +1066,8 @@
     "date": "2026-12-01T07:32:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/turk-dunyasi-edebiyat-odulleri-sahiplerini-bulacak-964994.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Türk Dil Kurumunca (TDK) düzenlenen \"Dilde, Fikirde, İşte Birlik\" Türk Dünyası Edebiyat Ödülleri, 3 Aralık'ta Ankara'da düzenlenecek törenle sahiplerini bulacak."
   },
   {
     "id": "6c346936e7266a49872f",
@@ -1059,7 +1180,8 @@
     "date": "2026-11-30T20:22:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/14-ufka-yolculuk-bilgi-ve-kultur-yarismasinin-kayitlari-basladi-964940.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Ufka Yolculuk Bilgi ve Kültür Yarışması Koordinasyon Merkezince düzenlenen \"14."
   },
   {
     "id": "10b702420f3977e2f7cb",
@@ -1086,7 +1208,8 @@
     "date": "2026-11-30T08:10:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/iklim-degisikligi-boceklerin-yasam-alanlarini-kuzeye-kaydiriyor-964869.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "Küresel ısınma nedeniyle güneydeki ve ovalık alanlardaki böceklerin yayılış alanları kuzeye ve yüksek rakımlara kayıyor."
   },
   {
     "id": "664eb8a81f67d8a7dc6e",
@@ -1104,7 +1227,8 @@
     "date": "2026-11-30T05:40:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/sinemaya-adanmis-bir-omur-ahmet-ulucay-964846.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "İlk uzun metrajlı filmi \"Karpuz Kabuğundan Gemiler Yapmak\" ve kısa filmleriyle yurt içinde ve yurt dışında çok sayıda ödül kazanan Ahmet Uluçay, vefatının 17."
   },
   {
     "id": "4cec5008dbefbc346a24",
@@ -1132,7 +1256,8 @@
     "date": "2026-11-29T12:45:00+00:00",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/yapay-zeka-destekli-yerli-insansiz-market-kuruldu-964809.html",
     "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
+    "category": "Teknoloji",
+    "excerpt": "Erzurum Teknik Üniversitesi'nde (ETÜ) yerli yazılım ve yapay zeka algoritmalarıyla geliştirilen insansız markette, kullanıcılar karekodla giriş yaparak 7 gün 24 saat kasiyersiz alışveriş yapabiliyor."
   },
   {
     "id": "6e21b5a9e5cf3b5d679e",
@@ -1141,7 +1266,8 @@
     "date": "2026-11-29T10:39:00+00:00",
     "url": "https://www.trthaber.com/haber/saglik/bel-ve-boyun-fitiginda-kesisiz-cozum-hastalar-ayni-gun-evine-donebiliyor-964797.html",
     "source": "TRT Haber – Sağlık",
-    "category": "Sağlık"
+    "category": "Sağlık",
+    "excerpt": "Türk Algoloji Ağrı Derneği Başkanı Prof."
   },
   {
     "id": "10a737b6d7eee17740ae",
@@ -1150,7 +1276,8 @@
     "date": "2026-11-29T10:20:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/trt-2den-ahmet-ulucaya-ozel-yayinlar-964795.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Türk sinemasının özgün yönetmenlerinden Ahmet Uluçay, vefatının 17."
   },
   {
     "id": "57e1e100b13efffb1211",
@@ -1186,7 +1313,8 @@
     "date": "2026-11-28T06:24:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/a-milli-erkek-basketbol-takimi-izlanda-karsisinda-964715.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "A Milli Erkek Basketbol Takımı, FIBA 2027 Dünya Kupası Avrupa Elemeleri 2."
   },
   {
     "id": "97c6b8ad1ef6b3c072b8",
@@ -1195,7 +1323,8 @@
     "date": "2026-11-27T11:58:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/besiktas-kafilesi-yurda-dondu-964658.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "UEFA Avrupa Ligi'nin beşinci haftasında dün İsrail ekibi Hapoel Beer-Sheva'yı Gürcistan'da ağırlayan Beşiktaş'ta kafileyi taşıyan uçak, İstanbul'a iniş yaptı."
   },
   {
     "id": "c6ae53bc0219d169c0d6",
@@ -1213,7 +1342,8 @@
     "date": "2026-11-27T10:03:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/restoranlarda-seffaf-menu-donemi-964649.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "Restoran ve kafe menülerinde artık yalnızca yemeklerin adı ve fiyatı değil; içerik, alerjen ve kalori bilgileri de yer alacak."
   },
   {
     "id": "c6f1ed61d2f3ed192887",
@@ -1222,7 +1352,8 @@
     "date": "2026-11-27T08:44:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/super-lig-ve-1-lig-yayin-ihalesi-pazartesi-gunu-yapilacak-964636.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "Türkiye Futbol Federasyonu (TFF), Süper Lig ve 1."
   },
   {
     "id": "ab2c02edd9eeb2c2824a",
@@ -1231,7 +1362,8 @@
     "date": "2026-11-26T14:45:00+00:00",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/bakan-kacir-milli-teknoloji-atolyelerinde-fikirler-somut-projelere-donusecek-964568.html",
     "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
+    "category": "Teknoloji",
+    "excerpt": "Bakan Kacır, \"Önümüzdeki dönemde ülkemizde yüzde 1'lik başarı diliminden öğrenci alan liselerimizde de Milli Teknoloji Atölyeleri kuracağız."
   },
   {
     "id": "e386c44a3662da878429",
@@ -1240,7 +1372,8 @@
     "date": "2026-11-26T10:52:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/ayasofyanin-altindaki-1600-yillik-tarihi-miras-gun-yuzune-cikiyor-964541.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Ayasofya-i Kebir Cami-i Şerifi Bilim Kurulu Üyesi ve Fatih Sultan Mehmet Vakıf Üniversitesi (FSMVÜ) Öğretim Üyesi Prof."
   },
   {
     "id": "4f6787d5596d73e29ca7",
@@ -1258,7 +1391,8 @@
     "date": "2026-11-26T08:38:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/sinemalarda-11-yeni-film-964521.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Sinema salonlarında bu hafta komediden drama, aksiyon ve gerilimden animasyona 11 film vizyona girecek."
   },
   {
     "id": "eeb712c17004eb5fc1b9",
@@ -1267,7 +1401,8 @@
     "date": "2026-11-26T08:13:00+00:00",
     "url": "https://www.trthaber.com/haber/saglik/dogadan-toplanan-mantarlar-olumcul-zehirlenmelere-yol-acabilir-964516.html",
     "source": "TRT Haber – Sağlık",
-    "category": "Sağlık"
+    "category": "Sağlık",
+    "excerpt": "İzmir Katip Çelebi Üniversitesi (İKÇÜ) Tıp Fakültesi Enfeksiyon Hastalıkları Ana Bilim Dalı Öğretim Üyesi Prof."
   },
   {
     "id": "c5a9f5fb47d3e712d79b",
@@ -1276,7 +1411,8 @@
     "date": "2026-11-26T07:02:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/besiktas-uefa-avrupa-liginde-hapoel-beer-sheva-ile-karsilasacak-964502.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "Beşiktaş, UEFA Avrupa Ligi'nin beşinci haftasında bugün İsrail temsilcisi Hapoel Beer-Sheva'yı Gürcistan'da konuk edecek."
   },
   {
     "id": "bcb24d46f40b0816954b",
@@ -1285,7 +1421,8 @@
     "date": "2026-11-25T13:25:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/shakhtar-donetsk-fenerbahce-maci-trt-1de-964450.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "Temsilcimiz Fenerbahçe, UEFA Şampiyonlar Ligi'nin beşinci haftasında bugün Ukrayna'nın Shakhtar Donetsk ekibiyle İngiltere'de karşı karşıya gelecek."
   },
   {
     "id": "77ad3589ce0b925100e8",
@@ -1294,7 +1431,8 @@
     "date": "2026-11-25T08:26:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/turk-muzigi-kucuk-ellerde-hayat-buluyor-964418.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Türkiye'nin ilk Türk müziği ilkokulunda çocuklar, altı yaşından itibaren geleneksel enstrümanlarla tanışıyor."
   },
   {
     "id": "2323bcd0522a00c4a4a3",
@@ -1303,7 +1441,8 @@
     "date": "2026-11-25T08:12:00+00:00",
     "url": "https://www.trthaber.com/haber/saglik/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor-964411.html",
     "source": "TRT Haber – Sağlık",
-    "category": "Sağlık"
+    "category": "Sağlık",
+    "excerpt": "Uzmanlar, ekran bağımlılığının cildin yaşlanmasını hızlandırabildiğini belirterek, özellikle bazı hastaların güneş ışınları kadar ekran ışıklarından da filtreler yardımıyla korunması gerektiği uyarısında bulundu."
   },
   {
     "id": "9ade1e49f9dc9691fa03",
@@ -1312,7 +1451,8 @@
     "date": "2026-11-24T19:41:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/galatasaray-sampiyonlar-liginde-aston-villayi-maglup-etti-964362.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "UEFA Şampiyonlar Ligi'ndeki temsilcimiz Galatasaray, Aston Villa'yı mağlup etti."
   },
   {
     "id": "3fa1f081246a9e6b28e1",
@@ -1321,7 +1461,8 @@
     "date": "2026-11-24T13:22:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/van-semalarinda-mercek-bulutu-olustu-964333.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "Van semalarında mercek bulutu oluştu."
   },
   {
     "id": "b5cdf92f4b3acd1726b0",
@@ -1348,7 +1489,8 @@
     "date": "2026-11-24T07:59:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/yurt-disina-kacirilan-100-tarihi-eser-turkiyeye-iade-edildi-964286.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Anadolu'nun farklı bölgelerinden yıllar önce kaçırılan tarihi eserler, uzun soluklu araştırmalar ve uluslararası iş birlikleriyle yeniden Türkiye'ye kazandırılıyor."
   },
   {
     "id": "622dccb629f9b0e718ee",
@@ -1357,7 +1499,8 @@
     "date": "2026-11-23T13:27:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/erzincanda-tarihi-kesif-2si-mumyali-18-mezar-bulundu-964220.html",
     "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
+    "category": "Kültür Sanat",
+    "excerpt": "Erzincan’ın Kemah ilçesinde yürütülen Tarihi Erzincan Arkeopark Projesi kapsamında gerçekleştirilen kazılarda, 2’si mumyalı 18 mezar gün yüzüne çıkarıldı."
   },
   {
     "id": "095d5de341dfa43e2de8",
@@ -1366,7 +1509,8 @@
     "date": "2026-11-22T09:34:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/kizilelma-konulu-anma-pulu-29-kasimda-tedavule-sunulacak-964123.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "Bakan Uraloğlu, \"Türkiye'nin İlk İnsansız Savaş Uçağı KIZILELMA\" konulu anma pulu ve ilk gün zarfını 29 Kasım'da tedavüle sunacaklarını açıkladı."
   },
   {
     "id": "b41992e4caf4fb244f75",
@@ -1375,7 +1519,8 @@
     "date": "2026-11-21T08:47:00+00:00",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/van-golundeki-toksik-riskler-uc-boyutlu-haritayla-belirlenecek-964047.html",
     "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
+    "category": "Teknoloji",
+    "excerpt": "Van Yüzüncü Yıl Üniversitesinde (YYÜ) yürütülen projeyle Van Gölü'ndeki toksik kirleticiler farklı bölgelerde ve derinliklerde incelenerek gölün üç boyutlu kirlilik haritası çıkarılacak"
   },
   {
     "id": "725889ce14b47b5c65c9",
@@ -1402,7 +1547,8 @@
     "date": "2026-11-20T07:30:00+00:00",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/cocuklar-internette-en-cok-video-izleyerek-vakit-geciriyor-963933.html",
     "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
+    "category": "Teknoloji",
+    "excerpt": "TÜİK'in araştırmasına göre, 6-17 yaş grubundaki çocukların yüzde 92,7'si internet kullanırken, düzenli internet kullananların yüzde 86,2'si video izlemek amacıyla çevrim içi oluyor."
   },
   {
     "id": "0b5bf03985b7b83509a9",
@@ -1421,7 +1567,8 @@
     "date": "2026-11-19T10:39:00+00:00",
     "url": "https://www.trthaber.com/haber/spor/arda-guler-ve-kenan-yildiza-buyuk-onur-963815.html",
     "source": "TRT Haber – Spor",
-    "category": "Spor"
+    "category": "Spor",
+    "excerpt": "Milli futbolcular Arda Güler ve Kenan Yıldız, 2026 Küresel Futbol Ödülleri'nde (Globe Soccer Awards) \"Yükselen Oyuncu\" kategorisinde aday gösterildi."
   },
   {
     "id": "ecf6c69be424da917ad2",
@@ -1430,7 +1577,8 @@
     "date": "2026-11-19T08:16:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/atli-polisler-zorlu-egitimlerden-gecerek-goreve-hazirlaniyor-963785.html",
     "source": "TRT Haber – Yaşam",
-    "category": "Yaşam"
+    "category": "Yaşam",
+    "excerpt": "Emniyet Genel Müdürlüğü bünyesinde çalışan atlı polisler, zorlu eğitim süreçlerinden geçerek görevlerine hazırlanıyor."
   },
   {
     "id": "42702c4dcfbb38d8963b",

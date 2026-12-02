@@ -5,12 +5,14 @@
     "phash": "a9aa5eda5699d08c"
   },
   "tff-disiplin-sevkleri-20261201": {
-    "status": "download_failed",
-    "error": "HTTP Error 429: Too Many Requests (015d12c)"
+    "status": "cached",
+    "bytes": 141072,
+    "phash": "97fba062ce9c6243"
   },
   "izmir-kemeralti-altyapi-20261201": {
-    "status": "download_failed",
-    "error": "HTTP Error 429: Too Many Requests (015d12c)"
+    "status": "cached",
+    "bytes": 159890,
+    "phash": "d48f8383e1f56178"
   },
   "nasa-himalaya-fotografi": {
     "status": "cached",
@@ -19,7 +21,7 @@
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
-    "error": "HTTP Error 429: Too Many Requests (015d12c)"
+    "error": "Invalid or tiny source image"
   },
   "nasa-shivelyuch-2026": {
     "status": "cached",
