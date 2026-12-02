@@ -1,3 +1,9 @@
 {
-  "cursor": 4
+  "cursor": 5,
+  "sequence": 1,
+  "last_polled": {
+    "kultur-sanat": 1,
+    "magazin": 1,
+    "spor": 1
+  }
 }

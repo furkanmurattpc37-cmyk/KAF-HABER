@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T20:27:51.499223+00:00",
+  "checked": "2026-12-02T20:33:00.105967+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -38,104 +38,104 @@
       "max_body_words": 891,
       "latest_overlap_percent": 100
     },
-    "saglik": {
+    "kultur-sanat": {
       "received": 50,
-      "accepted": 10,
-      "short": 3,
-      "no_photo": 0,
-      "invalid": 37,
-      "image_hosts": {
-        "panel.piha.com.tr": 47
-      },
-      "image_rejections": {},
-      "invalid_reasons": {
-        "date_outside_window": 37
-      },
-      "category_labels": {
-        "SAĞLIK": 100
-      },
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 10,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 65,
-        "detail": 468,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 464,
-      "latest_overlap_percent": 10
-    },
-    "dunya": {
-      "received": 50,
-      "accepted": 15,
-      "short": 5,
-      "no_photo": 0,
-      "invalid": 30,
-      "image_hosts": {
-        "panel.piha.com.tr": 45
-      },
-      "image_rejections": {},
-      "invalid_reasons": {
-        "date_outside_window": 30
-      },
-      "category_labels": {
-        "DÜNYA": 100
-      },
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 13,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 60,
-        "detail": 799,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 793,
-      "latest_overlap_percent": 7
-    },
-    "siyaset": {
-      "received": 50,
-      "accepted": 48,
+      "accepted": 14,
       "short": 1,
       "no_photo": 0,
-      "invalid": 1,
+      "invalid": 35,
       "image_hosts": {
         "panel.piha.com.tr": 49
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 1
+        "date_outside_window": 35
       },
       "category_labels": {
-        "SİYASET": 100
+        "KÜLTÜR - SANAT": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 12,
+        "title": 11,
+        "category": 3,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 52,
+        "detail": 650,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 650,
+      "latest_overlap_percent": 0
+    },
+    "magazin": {
+      "received": 50,
+      "accepted": 17,
+      "short": 10,
+      "no_photo": 0,
+      "invalid": 23,
+      "image_hosts": {
+        "panel.piha.com.tr": 40
+      },
+      "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 23
+      },
+      "category_labels": {
+        "MAGAZİN": 100
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 11,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 64,
-        "detail": 1400,
+        "description": 49,
+        "detail": 809,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 1397,
-      "latest_overlap_percent": 6
+      "max_body_words": 784,
+      "latest_overlap_percent": 0
+    },
+    "spor": {
+      "received": 50,
+      "accepted": 45,
+      "short": 5,
+      "no_photo": 0,
+      "invalid": 0,
+      "image_hosts": {
+        "panel.piha.com.tr": 45
+      },
+      "image_rejections": {},
+      "invalid_reasons": {},
+      "category_labels": {
+        "SPOR": 86,
+        "BASKETBOL": 12,
+        "VOLEYBOL": 2
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 11,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 58,
+        "detail": 630,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 619,
+      "latest_overlap_percent": 9
     }
   },
-  "unique_accepted": 114,
+  "unique_accepted": 118,
   "private_media": {
     "cached": 0,
     "downloaded": 0,
