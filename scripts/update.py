@@ -486,23 +486,31 @@ def quake_reports(payload):
         except (KeyError,TypeError,ValueError,OverflowError):continue
     return rows
 
+def gazette_html(raw):
+    # Gazette pages may be UTF-8 or legacy Turkish Windows-1254.
+    # Decode first: lxml otherwise defaults to Latin-1 on pages without charset metadata.
+    if isinstance(raw,bytes):
+        try: raw=raw.decode('utf-8-sig')
+        except UnicodeDecodeError: raw=raw.decode('cp1254',errors='replace')
+    return lx.fromstring(raw)
+
 def gazette_entries(raw,day):
     """Only official regulations and communiques."""
     base=f'https://www.resmigazete.gov.tr/eskiler/{day:%Y/%m}/{day:%Y%m%d}.htm'
-    tree=lx.fromstring(raw)
+    tree=gazette_html(raw)
     entries={}
     for a in tree.xpath('//a[@href]'):
         title=clean(a.text_content())
         url=urljoin(base,a.get('href'))
         if not allowed(url,'resmigazete.gov.tr'):continue
         if not re.fullmatch(r'/eskiler/'+day.strftime('%Y/%m/%Y%m%d')+r'-\d+\.htm',urlsplit(url).path,re.I):continue
-        label=re.sub(r'\s*\([^)]*\)\s*','',title).strip().casefold()
+        label=re.sub(r'\s*\([^)]*\)\s*','',title).strip().casefold().replace('\u0307','')
         if not 25<=len(title)<=300 or not label.endswith(('yönetmelik','yönetmeliği','tebliğ','tebliği')):continue
         entries[url]=title
     return list(entries.items())[:10]
 
 def gazette_report(raw,url,title,day):
-    tree=lx.fromstring(raw)
+    tree=gazette_html(raw)
     for node in tree.xpath('//script|//style|//iframe|//object|//nav|//form'):
         node.drop_tree()
     text=clean(tree.text_content())
