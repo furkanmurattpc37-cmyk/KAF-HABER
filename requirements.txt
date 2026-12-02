@@ -1,0 +1,5 @@
+feedparser==6.0.12
+rapidfuzz==3.14.3
+Pillow==12.0.0
+trafilatura==2.0.0
+ImageHash==4.3.2
