@@ -363,6 +363,82 @@ def collect():
     save('health.json',health)
     print('SOURCE HEALTH',json.dumps(health,ensure_ascii=False))
     return seed+unique
+# Explicit subject mapping: archive photos describe a named subject, never an unrelated event.
+PHOTO_TOPICS=[
+    (r'\b(?:tcmb|merkez bankası|gösterge kurları|döviz kurları)\b','Turkish lira banknotes',('turkish','lira'),'Türk lirası banknotları'),
+    (r'\b(?:altın fiyatları|gram altın|altının gramı)\b','gold bullion bars',('gold','bar'),'Altın külçeleri'),
+    (r'\b(?:lng|sıvılaştırılmış doğal gaz)\b','LNG tanker',('lng','tanker'),'LNG taşıyan gemi'),
+    (r'\b(?:bist 100|borsa istanbul)\b','Borsa Istanbul building',('borsa','istanbul'),'Borsa İstanbul binası'),
+    (r'\b(?:tbmm|türkiye büyük millet meclisi)\b','Grand National Assembly Turkey building',('assembly','turkey'),'TBMM binası'),
+    (r'\b(?:tff|türkiye futbol federasyonu)\b','TFF Riva facility',('tff','riva'),'TFF Riva tesisleri'),
+    (r'\b(?:kemeraltı)\b','Izmir Kemeralti bazaar',('kemeralti',),'İzmir Kemeraltı Çarşısı'),
+    (r'\b(?:sgk|sosyal güvenlik kurumu)\b','Sosyal Guvenlik Kurumu building',('guvenlik','kurumu'),'SGK binası'),
+    (r'\b(?:fuji dağı|fuji dağı’nda)\b','Mount Fuji photograph',('fuji',),'Fuji Dağı'),
+    (r'\b(?:himalayalar|himalaya zirveleri)\b','Himalayas mountain photograph',('himalaya',),'Himalayalar'),
+    (r'\b(?:millet kütüphanesi)\b','Presidential National Library Ankara',('library','ankara'),'Millet Kütüphanesi'),
+    (r'\b(?:atatürk kültür merkezi)\b','Ataturk Cultural Center Istanbul',('cultural','istanbul'),'Atatürk Kültür Merkezi'),
+]
+def archive_topic(row):
+    title=row['title'].lower().replace('i\u0307','i')
+    # Do not decorate sensitive incidents, criminal allegations or casualties with unrelated archives.
+    if re.search(r'öl[üu]m|öldü|yaral|katliam|cinayet|saldırı|tutuk|gözaltı|suç|dolandır|kaza|yangın|deprem|yolsuzluk|istismar',title):return None
+    for pattern,query,need,label in PHOTO_TOPICS:
+        if re.search(pattern,title,re.I):return query,need,label
+    return None
+
+def commons_photo(payload,need,label):
+    import unicodedata
+    def norm(v):
+        return ''.join(c for c in unicodedata.normalize('NFKD',clean(v).lower().replace('ı','i')) if not unicodedata.combining(c))
+    for page in payload.get('query',{}).get('pages',[]):
+        title=page.get('title','')
+        if not all(t in norm(title) for t in need):continue
+        info=(page.get('imageinfo') or [{}])[0]
+        if info.get('mime')!='image/jpeg' or info.get('width',0)<800 or info.get('height',0)<400:continue
+        meta=info.get('extmetadata',{})
+        val=lambda k:clean(meta.get(k,{}).get('value',''))
+        if val('Restrictions'):continue
+        license_url=val('LicenseUrl').replace('http://','https://')
+        if license_url not in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/'):continue
+        author=val('Artist')
+        url=info.get('url','');source=info.get('descriptionurl','')
+        if not author or not allowed(url,'upload.wikimedia.org') or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
+        return {'image_url':url,'image_host':'upload.wikimedia.org','image_source':source,'image_credit':author+' / Wikimedia Commons (WebP boyutlandırma)','image_alt':label+' – arşiv fotoğrafı','image_policy':license_url,'image_archive':True,'image_rights_confirmed':True,'image_match':'named_subject'}
+    return None
+
+def enrich_photos(rows):
+    cache=load('photo-topics.json',{}) or {}
+    cooldown=when(cache.get('_cooldown'))
+    budget=4
+    for row in rows:
+        if row.get('image_rights_confirmed'):continue
+        match=archive_topic(row)
+        if not match:continue
+        query,need,label=match
+        hit=cache.get(query,{})
+        if hit.get('photo'):
+            row.update(hit['photo']);continue
+        last=when(hit.get('checked'))
+        if budget<=0 or (cooldown and NOW<cooldown) or (last and NOW-last<dt.timedelta(days=3)):continue
+        budget-=1
+        params={'action':'query','generator':'search','gsrsearch':query+' filetype:bitmap','gsrnamespace':6,'gsrlimit':8,'prop':'imageinfo','iiprop':'url|size|mime|extmetadata','iiextmetadatafilter':'Artist|LicenseUrl|Restrictions','format':'json','formatversion':2}
+        try:
+            data=json.loads(fetch('https://commons.wikimedia.org/w/api.php?'+urlencode(params),'commons.wikimedia.org',1_500_000))
+            photo=commons_photo(data,need,label)
+            cache[query]={'checked':NOW.isoformat(),'photo':photo}
+            if photo:row.update(photo)
+        except HTTPError as exc:
+            if exc.code in (429,503):
+                retry=exc.headers.get('Retry-After','') if exc.headers else ''
+                until=NOW+dt.timedelta(seconds=max(3600,int(retry))) if retry.isdigit() else (when(retry) or NOW+dt.timedelta(hours=6))
+                cooldown=max(until,NOW+dt.timedelta(hours=1));cache['_cooldown']=cooldown.isoformat()
+                break
+            cache[query]={'checked':NOW.isoformat(),'photo':None}
+        except Exception as exc:
+            print('ARCHIVE PHOTO',query,str(exc)[:100])
+            cache[query]={'checked':NOW.isoformat(),'photo':None}
+    save('photo-topics.json',cache)
+
 def photos(rows):
     directory=PUBLIC/'assets'/'photos';directory.mkdir(parents=True,exist_ok=True)
     Image.MAX_IMAGE_PIXELS=32_000_000
@@ -373,7 +449,7 @@ def photos(rows):
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
         if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr','basinbultenleri.com') or not allowed(url,host):continue
-        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy')=='https://creativecommons.org/licenses/by-sa/4.0/'):continue
+        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy') in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/')):continue
         if host=='press.org.tr' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://www.press.org.tr/ajans/entegrasyon' and urlsplit(url).path.startswith('/gorsel/')):continue
         if host=='basinbultenleri.com' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://basinbultenleri.com/ozellikler/yayincilar'):continue
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
@@ -736,7 +812,9 @@ def main():
     portal_data()
     rows.extend(own_reports(current,previous))
     rows.sort(key=lambda x:x['date'],reverse=True)
+    enrich_photos(rows)
     photos(rows)
+    save('photo-review.json',[{'id':x['id'],'title':x['title'],'source':x['source'],'url':x['url'],'candidate':x.get('image_candidate','')} for x in rows if not x.get('image')])
     quality=content_quality(rows)
     save('content-quality.json',quality)
     print('CONTENT QUALITY',json.dumps(quality,ensure_ascii=False))
