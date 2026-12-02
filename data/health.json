@@ -11,11 +11,11 @@
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
+  "TFF": {
     "ok": true,
     "count": 6
   },
-  "TFF": {
+  "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
   },
@@ -23,9 +23,9 @@
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "NASA Earth Observatory": {
     "ok": true,
-    "count": 0
+    "count": 3
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -38,10 +38,6 @@
   "TRT Haber – Ekonomi": {
     "ok": true,
     "count": 30
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
   },
   "TRT Haber – Spor": {
     "ok": true,
@@ -63,10 +59,6 @@
     "ok": true,
     "count": 10
   },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 2
-  },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 0
@@ -75,7 +67,19 @@
     "ok": true,
     "count": 0
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
+  },
   "Habertürk – Magazin": {
+    "ok": true,
+    "count": 30
+  },
+  "TRT Haber – Türkiye": {
     "ok": true,
     "count": 30
   },
@@ -83,11 +87,7 @@
     "ok": true,
     "count": 6
   },
-  "TRT Haber – Türkiye": {
-    "ok": true,
-    "count": 30
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
+  "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
@@ -95,8 +95,8 @@
     "ok": true,
     "count": 8
   },
-  "Basın Bültenleri": {
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 0
+    "count": 6
   }
 }

@@ -49,11 +49,6 @@
     "bytes": 106238,
     "phash": "b5b530746466e2f8"
   },
-  "izmir-kemeralti-altyapi-20261201": {
-    "status": "cached",
-    "bytes": 159890,
-    "phash": "d48f8383e1f56178"
-  },
   "who-dunya-aids-20261201": {
     "status": "cached",
     "bytes": 170298,
@@ -64,25 +59,20 @@
     "bytes": 33750,
     "phash": "9e69611c7c6f8394"
   },
-  "sgk-denetmen-sozlu-sinav-2026": {
-    "status": "cached",
-    "bytes": 220720,
-    "phash": "e2a49cd303e93957"
-  },
   "sgk-ilac-listesi-2026-46": {
     "status": "cached",
     "bytes": 220720,
     "phash": "e2a49cd303e93957"
   },
-  "a47d66eec0bfe42f219e": {
-    "status": "cached",
-    "bytes": 216674,
-    "phash": "8f8ec259a4c6d339"
-  },
   "3e7773da5ec4458a586b": {
     "status": "cached",
     "bytes": 35180,
     "phash": "c7c31d49ed38143e"
+  },
+  "tff-puan-f7cc41014d49a7e6aeb3": {
+    "status": "cached",
+    "bytes": 141072,
+    "phash": "97fba062ce9c6243"
   },
   "nasa-japonya-kar-20261202": {
     "status": "cached",
@@ -99,6 +89,11 @@
     "bytes": 186806,
     "phash": "b5c3d2ad8c43297c"
   },
+  "cf28b3939b990ba60c8c": {
+    "status": "cached",
+    "bytes": 90818,
+    "phash": "f0cc970dfa708734"
+  },
   "nasa-atlantik-firtina": {
     "status": "cached",
     "bytes": 109972,
@@ -109,6 +104,16 @@
     "bytes": 141072,
     "phash": "97fba062ce9c6243"
   },
+  "izmir-kemeralti-altyapi-20261201": {
+    "status": "cached",
+    "bytes": 159890,
+    "phash": "d48f8383e1f56178"
+  },
+  "sgk-denetmen-sozlu-sinav-2026": {
+    "status": "cached",
+    "bytes": 220720,
+    "phash": "e2a49cd303e93957"
+  },
   "nasa-shivelyuch-2026": {
     "status": "cached",
     "bytes": 164590,
@@ -118,6 +123,11 @@
     "status": "cached",
     "bytes": 300108,
     "phash": "b0d835eab2d0d9aa"
+  },
+  "a47d66eec0bfe42f219e": {
+    "status": "cached",
+    "bytes": 216674,
+    "phash": "8f8ec259a4c6d339"
   },
   "97c6b8ad1ef6b3c072b8": {
     "status": "cached",
@@ -149,25 +159,28 @@
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
   },
-  "cf28b3939b990ba60c8c": {
-    "status": "cached",
-    "bytes": 90818,
-    "phash": "f0cc970dfa708734"
-  },
   "0f17abd4c9c0f0ba69c3": {
     "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "error": "Invalid or tiny source image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
+    "checked": "2026-12-02T19:07:58.173165+00:00"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "error": "Invalid or tiny source image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
+    "checked": "2026-12-02T19:07:58.173165+00:00"
+  },
+  "e386c44a3662da878429": {
+    "status": "cached",
+    "bytes": 181274,
+    "phash": "83385ff0b14db227"
   },
   "908e7bc472d5b89bb765": {
     "status": "download_failed",
-    "error": "Invalid or tiny source image"
-  },
-  "e386c44a3662da878429": {
-    "status": "queued_for_next_run"
+    "error": "Invalid or tiny source image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
+    "checked": "2026-12-02T19:07:58.173165+00:00"
   },
   "ec3925222f1299e7b6c2": {
     "status": "queued_for_next_run"
