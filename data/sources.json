@@ -1,0 +1,81 @@
+[
+  {
+    "name": "TCMB",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Bottom%2BMenu/Diger/RSS/Basin%2BDuyurulari",
+    "host": "tcmb.gov.tr",
+    "type": "rss"
+  },
+  {
+    "name": "Dışişleri Bakanlığı",
+    "category": "Dünya",
+    "url": "https://www.mfa.gov.tr/tr.rss.mfa?3fc6582e-a37b-40d1-847a-6914dc12fb60=",
+    "host": "mfa.gov.tr",
+    "type": "rss"
+  },
+  {
+    "name": "Enerji ve Tabii Kaynaklar Bakanlığı",
+    "category": "Ekonomi",
+    "url": "https://enerji.gov.tr/RSS/17?t=1",
+    "host": "enerji.gov.tr",
+    "type": "rss"
+  },
+  {
+    "name": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "url": "https://www.ankara.bel.tr/haberler",
+    "host": "ankara.bel.tr",
+    "type": "html",
+    "pattern": "/haberler/[^/?]+-\\d+$",
+    "city": "Ankara"
+  },
+  {
+    "name": "İzmir Büyükşehir Belediyesi",
+    "category": "Gündem",
+    "url": "https://www.izmir.bel.tr/tr/Haberler",
+    "host": "izmir.bel.tr",
+    "type": "html",
+    "pattern": "/tr/Haberler/[^/?]+/\\d+/\\d+$",
+    "city": "İzmir"
+  },
+  {
+    "name": "Ticaret Bakanlığı",
+    "category": "Ekonomi",
+    "url": "https://ticaret.gov.tr/haberler",
+    "host": "ticaret.gov.tr",
+    "type": "html",
+    "pattern": "/haberler/[a-zA-Z0-9-]+$"
+  },
+  {
+    "name": "TFF",
+    "category": "Spor",
+    "url": "https://www.tff.org/",
+    "host": "tff.org",
+    "type": "html",
+    "pattern": "(?i)ftxtID=\\d+"
+  },
+  {
+    "name": "MEB",
+    "category": "Gündem",
+    "url": "https://www.meb.gov.tr/",
+    "host": "meb.gov.tr",
+    "type": "html",
+    "pattern": "/haber/\\d+/tr$"
+  },
+  {
+    "name": "TBMM",
+    "category": "Politika",
+    "url": "https://www.tbmm.gov.tr/",
+    "host": "tbmm.gov.tr",
+    "type": "html",
+    "pattern": "(?i)/Haber/Detay\\?Id=[a-f0-9-]+"
+  },
+  {
+    "name": "NASA Earth Observatory",
+    "category": "Teknoloji",
+    "url": "https://science.nasa.gov/earth/earth-observatory/image-of-the-day/",
+    "host": "nasa.gov",
+    "type": "html",
+    "pattern": "/earth/earth-observatory/[^/?]+/$"
+  }
+]
