@@ -108,4 +108,17 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(rows[0]['source'],'USGS')
         item['properties']['status']='automatic'
         self.assertEqual(u.quake_reports({'features':[item]}),[])
+    def test_gazette_official_text(self):
+        day=u.NOW.date()
+        path='/eskiler/'+day.strftime('%Y/%m/%Y%m%d')+'-1.htm'
+        title='Örnek Kurumun Eğitim ve Öğretim Yönetmeliği'
+        raw=('<html><a href="'+path+'">'+title+'</a><a href="'+path.replace('-1','-2')+'">Kişisel Atama Kararı</a></html>').encode()
+        entries=u.gazette_entries(raw,day)
+        self.assertEqual(len(entries),1)
+        body=('<html><p>Örnek başlık</p><p>MADDE 1 – '+' '.join(['örnek']*90)+'</p><p>MADDE 2 – Yürürlük</p></html>').encode()
+        row=u.gazette_report(body,entries[0][0],entries[0][1],day)
+        self.assertEqual(row['kind'],'official')
+        self.assertEqual(row['source'],'Resmî Gazete')
+        self.assertGreater(row['word_count'],90)
+        self.assertIn('## Resmî metin',row['body'])
 if __name__=='__main__':unittest.main()
