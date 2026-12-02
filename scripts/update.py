@@ -513,8 +513,6 @@ def gazette_report(raw,url,title,day):
     tree=gazette_html(raw)
     for node in tree.xpath('//script|//style|//iframe|//object|//nav|//form'):
         node.drop_tree()
-    text=clean(tree.text_content())
-    if not re.search(r'\bMADDE\s+1\b',text,re.I):return None
     paragraphs=[]
     for node in tree.xpath('//p'):
         line=clean(node.text_content())
@@ -524,6 +522,7 @@ def gazette_report(raw,url,title,day):
     if start is None:return None
     # Preserve the official wording rather than mechanically changing legal clauses.
     official=paragraphs[start:]
+    if not any(re.search(r'\bMADDE\s+1\b',p,re.I) for p in official):return None
     if not 70<=sum(len(p.split()) for p in official)<=6000:return None
     if not any(re.search(r'\bMADDE\s+\d+\b',p,re.I) for p in official):return None
     date=day.strftime('%d.%m.%Y')
