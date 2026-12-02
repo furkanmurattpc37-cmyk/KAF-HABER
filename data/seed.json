@@ -1,5 +1,59 @@
 [
   {
+    "id": "magazin-mika-istanbul-20261130",
+    "title": "MIKA’nın İstanbul konseri için satış takvimi açıklandı",
+    "date": "2026-11-30",
+    "category": "Magazin",
+    "city": "İstanbul",
+    "source": "Passo / Only You Live",
+    "url": "https://ssrprod.passo.com.tr/tr/etkinlik/mika-everything-in-cartoon-motion-everywhere-konser-istanbul/14109319",
+    "kind": "editorial",
+    "author": "KAF Haber",
+    "spot": "Pop müziğin tanınan isimlerinden MIKA, 4 Aralık 2027’de Volkswagen Arena’da sahne alacak. Konserin ön satış süreci Kasım 2026 sonunda başladı.",
+    "body": [
+      "## Konser tarihi bir yıl sonrasına",
+      "Etkinlik organizatörünün bilet sayfasında yer alan programa göre İstanbul konseri 4 Aralık 2027 için planlandı. Duyuruda konserin Only You Live tarafından düzenleneceği belirtildi. Konser tarihi 2026 değil, 2027.",
+      "## Satış süreci",
+      "Sanatçının hayran kulübüne yönelik ön satışın 30 Kasım 2026 günü saat 13.00’te başladığı açıklandı. Diğer satış aşamaları ve bilet koşulları için organizatörün güncel etkinlik sayfası esas alınmalı.",
+      "2007’de Grace Kelly şarkısıyla geniş kitlelere ulaşan sanatçının İstanbul programı, konser takvimindeki yeni duyurular arasında yer alıyor. Etkinlik henüz gerçekleşmedi; görsel sanatçının önceki konserinden arşiv fotoğrafıdır."
+    ],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Mikacolmar2010.jpg",
+    "image_host": "upload.wikimedia.org",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mikacolmar2010.jpg",
+    "image_credit": "Cdricstras / Wikimedia Commons · WebP boyutlandırma",
+    "image_alt": "MIKA, Colmar konseri, 15 Ağustos 2010 — arşiv",
+    "image_policy": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "image_archive": true,
+    "image_rights_confirmed": true
+  },
+  {
+    "id": "magazin-lang-lang-akm-20261202",
+    "title": "Lang Lang ve genç müzisyenler AKM’de İpek Yolu konserinde buluşuyor",
+    "date": "2026-12-02",
+    "category": "Magazin",
+    "city": "İstanbul",
+    "source": "AKM / ÇEV Sanat",
+    "url": "https://akmistanbul.gov.tr/tr/etkinlik/lang-lang-and-genc-muzisyenler",
+    "kind": "editorial",
+    "author": "KAF Haber",
+    "spot": "ÇEV Sanat’ın 2 Aralık akşamı için duyurduğu konser, piyanist Lang Lang ile üç genç müzisyeni İstanbul’da aynı sahnede buluşturuyor.",
+    "body": [
+      "## Konserin programı",
+      "Atatürk Kültür Merkezi’nin etkinlik takviminde Türk Telekom Opera Salonu’nda düzenlenecek İpek Yolu konseri yer alıyor. Lang Lang’a Arya Su Gülenç, Bade Daştan ve Damla Ece Karataş eşlik edecek.",
+      "Konser, Türkiye ile Çin arasındaki diplomatik ilişkilerin 55. yılına da atıf yapıyor. Organizasyonun duyurusuna göre elde edilecek gelir, genç sanatçıların eğitimine destek amacıyla kullanılacak.",
+      "## Genç yeteneklere destek",
+      "ÇEV Sanat’ın Genç Yetenekler Projesi kapsamında düzenlenen etkinlik, genç müzisyenlere uluslararası tanınırlığa sahip bir sanatçıyla aynı sahneyi paylaşma fırsatı sunuyor. Bu haber etkinlik duyurusuna dayanıyor; konserin gerçekleşmesine ilişkin sonradan teyit edilmiş bir bilgi içermiyor."
+    ],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lang_Lang_Basel_Fotoman.jpg",
+    "image_host": "upload.wikimedia.org",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Lang_Lang_Basel_Fotoman.jpg",
+    "image_credit": "FotomanBasel / Wikimedia Commons · WebP boyutlandırma",
+    "image_alt": "Lang Lang, Basel konseri, 7 Nisan 2024 — arşiv",
+    "image_policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image_archive": true,
+    "image_rights_confirmed": true
+  },
+  {
     "id": "nasa-japonya-kar-20261202",
     "kind": "editorial",
     "title": "Japon Alpleri’nde sonbahar ve kış aynı uydu karesinde buluştu",
@@ -130,7 +184,15 @@
     "reviewed": true,
     "author": "KAF Haber",
     "city": "İzmir",
-    "kind": "editorial"
+    "kind": "editorial",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/ESHOT_Mercedes_Connecto.jpg",
+    "image_host": "upload.wikimedia.org",
+    "image_source": "https://commons.wikimedia.org/wiki/File:ESHOT_Mercedes_Connecto.jpg",
+    "image_credit": "Btian Paul Dorsam / Wikimedia Commons · WebP boyutlandırma",
+    "image_alt": "ESHOT otobüsü, İzmir, 2012 — arşiv",
+    "image_policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image_archive": true,
+    "image_rights_confirmed": true
   },
   {
     "id": "izmir-engelsiz-bilisim-20261201",
@@ -351,7 +413,8 @@
     "image_policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
     "image_rights_confirmed": true,
     "kind": "editorial",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_lrg.jpg?fit=clip&h=1200&w=1600"
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_lrg.jpg?fit=clip&h=1200&w=1600",
+    "image_source": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/"
   },
   {
     "id": "unesco-egitim-gorusmesi",
@@ -404,7 +467,8 @@
     "image_policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
     "image_rights_confirmed": true,
     "kind": "editorial",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_lrg.jpg?fit=clip&h=1200&w=1600"
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_lrg.jpg?fit=clip&h=1200&w=1600",
+    "image_source": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/"
   },
   {
     "id": "sgk-ilac-listesi-2026-46",
@@ -449,7 +513,8 @@
     "image_policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
     "image_rights_confirmed": true,
     "kind": "editorial",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgiapecans_oli-20261023_lrg.jpg?fit=clip&h=1200&w=1600"
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgiapecans_oli-20261023_lrg.jpg?fit=clip&h=1200&w=1600",
+    "image_source": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/"
   },
   {
     "id": "nasa-iwojima-2026",
@@ -471,6 +536,7 @@
     "image_policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
     "image_rights_confirmed": true,
     "kind": "editorial",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_lrg.jpg?fit=clip&h=1200&w=1600"
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_lrg.jpg?fit=clip&h=1200&w=1600",
+    "image_source": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/"
   }
 ]
