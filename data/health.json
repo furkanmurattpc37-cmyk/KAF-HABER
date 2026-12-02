@@ -11,11 +11,11 @@
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
+  "TFF": {
     "ok": true,
     "count": 6
   },
-  "TFF": {
+  "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
   },
@@ -87,17 +87,17 @@
     "ok": true,
     "count": 8
   },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
-  },
   "MEB": {
     "ok": true,
     "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 54
+    "count": 75
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   },
   "Ticaret Bakanlığı": {
     "ok": true,

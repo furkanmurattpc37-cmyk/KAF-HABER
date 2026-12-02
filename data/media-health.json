@@ -1,113 +1,58 @@
 {
-  "nasa-himalaya-fotografi": {
-    "status": "cached",
-    "bytes": 380134,
-    "phash": "9e21671f7dcc0741"
-  },
   "izmir-eshot-hatlari-20261201": {
     "status": "cached",
     "bytes": 224242,
     "phash": "b5d7d5145064caba"
   },
-  "tbmm-idari-yapi-gorusmesi-20261201": {
+  "nasa-himalaya-fotografi": {
     "status": "cached",
-    "bytes": 235698,
-    "phash": "cc9dbc2c70674873"
+    "bytes": 380134,
+    "phash": "9e21671f7dcc0741"
   },
   "nasa-resolution-2026": {
     "status": "cached",
     "bytes": 434880,
     "phash": "a3bcd398aa8a34b5"
   },
-  "6cefc631a751a51de0be": {
+  "piha-e3dd4c1189aee477d55ead14": {
     "status": "cached",
-    "bytes": 37358,
-    "phash": "ba83a5719964971d"
-  },
-  "0fd624bcdcfd9bec755c": {
-    "status": "cached",
-    "bytes": 135084,
-    "phash": "c0c02f93933f3f31"
-  },
-  "magazin-lang-lang-akm-20261202": {
-    "status": "cached",
-    "bytes": 31226,
-    "phash": "93a664d951f693a4"
-  },
-  "who-dunya-aids-20261201": {
-    "status": "cached",
-    "bytes": 170298,
-    "phash": "ee9a0a3f34c2da15"
-  },
-  "magazin-mika-istanbul-20261130": {
-    "status": "cached",
-    "bytes": 33750,
-    "phash": "9e69611c7c6f8394"
-  },
-  "sgk-ilac-listesi-2026-46": {
-    "status": "cached",
-    "bytes": 220720,
-    "phash": "e2a49cd303e93957"
-  },
-  "3e7773da5ec4458a586b": {
-    "status": "cached",
-    "bytes": 35180,
-    "phash": "c7c31d49ed38143e"
+    "bytes": 31454,
+    "phash": "c42e277c9cc3d9b0"
   },
   "b2d2916f46c5a614fc69": {
     "status": "cached",
     "bytes": 181642,
     "phash": "e18b498f2aaf8a27"
   },
+  "0fd624bcdcfd9bec755c": {
+    "status": "cached",
+    "bytes": 135084,
+    "phash": "c0c02f93933f3f31"
+  },
   "c72d9285757a34586620": {
     "status": "cached",
     "bytes": 219598,
     "phash": "d04d1fcbd38c4a1e"
   },
-  "nasa-japonya-kar-20261202": {
+  "piha-543c6808af6e83da98de044d": {
     "status": "cached",
-    "bytes": 262114,
-    "phash": "d7cf9e3c64610992"
-  },
-  "cf28b3939b990ba60c8c": {
-    "status": "cached",
-    "bytes": 90818,
-    "phash": "f0cc970dfa708734"
+    "bytes": 51196,
+    "phash": "9b9370661d31726b"
   },
   "d0915d56df3b35acef97": {
     "status": "cached",
     "bytes": 106238,
     "phash": "b5b530746466e2f8"
   },
-  "nasa-atlantik-firtina": {
+  "who-dunya-aids-20261201": {
     "status": "cached",
-    "bytes": 109972,
-    "phash": "a9aa5eda5699d08c"
+    "bytes": 170298,
+    "phash": "ee9a0a3f34c2da15"
   },
-  "izmir-kemeralti-altyapi-20261201": {
-    "status": "cached",
-    "bytes": 159890,
-    "phash": "d48f8383e1f56178"
-  },
-  "sgk-denetmen-sozlu-sinav-2026": {
+  "sgk-ilac-listesi-2026-46": {
     "status": "cached",
     "bytes": 220720,
     "phash": "e2a49cd303e93957"
-  },
-  "nasa-shivelyuch-2026": {
-    "status": "cached",
-    "bytes": 164590,
-    "phash": "8f82be0c333bcacc"
-  },
-  "nasa-iwojima-2026": {
-    "status": "cached",
-    "bytes": 300108,
-    "phash": "b0d835eab2d0d9aa"
-  },
-  "a47d66eec0bfe42f219e": {
-    "status": "cached",
-    "bytes": 216674,
-    "phash": "8f8ec259a4c6d339"
   },
   "e386c44a3662da878429": {
     "status": "cached",
@@ -119,6 +64,26 @@
     "bytes": 141072,
     "phash": "97fba062ce9c6243"
   },
+  "piha-2d0185deece009f0a807e536": {
+    "status": "cached",
+    "bytes": 25264,
+    "phash": "9393dbc16cb2644b"
+  },
+  "piha-1ff7ba0747fd2f7c7c30c52c": {
+    "status": "cached",
+    "bytes": 104230,
+    "phash": "fdc3a03d1a4e8473"
+  },
+  "piha-bd821aff9040d7692726e338": {
+    "status": "cached",
+    "bytes": 56198,
+    "phash": "c2c195fdf06438ce"
+  },
+  "nasa-japonya-kar-20261202": {
+    "status": "cached",
+    "bytes": 262114,
+    "phash": "d7cf9e3c64610992"
+  },
   "54d27e032c0cb7fca483": {
     "status": "cached",
     "bytes": 80768,
@@ -129,15 +94,50 @@
     "bytes": 186806,
     "phash": "b5c3d2ad8c43297c"
   },
+  "piha-5b652d44ee5aec69833a680b": {
+    "status": "cached",
+    "bytes": 24158,
+    "phash": "fdd66215906c3749"
+  },
+  "nasa-atlantik-firtina": {
+    "status": "cached",
+    "bytes": 109972,
+    "phash": "a9aa5eda5699d08c"
+  },
   "tff-disiplin-sevkleri-20261201": {
     "status": "cached",
     "bytes": 141072,
     "phash": "97fba062ce9c6243"
   },
+  "tbmm-idari-yapi-gorusmesi-20261201": {
+    "status": "cached",
+    "bytes": 235698,
+    "phash": "cc9dbc2c70674873"
+  },
+  "nasa-shivelyuch-2026": {
+    "status": "cached",
+    "bytes": 164590,
+    "phash": "8f82be0c333bcacc"
+  },
+  "nasa-iwojima-2026": {
+    "status": "cached",
+    "bytes": 300108,
+    "phash": "b0d835eab2d0d9aa"
+  },
+  "6cefc631a751a51de0be": {
+    "status": "cached",
+    "bytes": 37358,
+    "phash": "ba83a5719964971d"
+  },
   "97c6b8ad1ef6b3c072b8": {
     "status": "cached",
     "bytes": 150116,
     "phash": "cea0b1ce6e221b3d"
+  },
+  "magazin-lang-lang-akm-20261202": {
+    "status": "cached",
+    "bytes": 31226,
+    "phash": "93a664d951f693a4"
   },
   "05551a09f16bf41ad9af": {
     "status": "cached",
@@ -154,10 +154,35 @@
     "bytes": 75556,
     "phash": "aad565aad4682ad5"
   },
+  "magazin-mika-istanbul-20261130": {
+    "status": "cached",
+    "bytes": 33750,
+    "phash": "9e69611c7c6f8394"
+  },
+  "piha-efe483f6e8a0b93c05be158a": {
+    "status": "cached",
+    "bytes": 74602,
+    "phash": "a4c296ce6f616f84"
+  },
   "nasa-georgia-pecan-2026": {
     "status": "cached",
     "bytes": 523490,
     "phash": "9731ff1180ac7363"
+  },
+  "piha-8cada80547b1d6d7508e8fa7": {
+    "status": "cached",
+    "bytes": 307036,
+    "phash": "a44b3acc71b8ec33"
+  },
+  "piha-e37e1831086d8c24fbb050b2": {
+    "status": "cached",
+    "bytes": 70086,
+    "phash": "95901b9c9f9794b4"
+  },
+  "piha-a319d678594f7372fbb49213": {
+    "status": "cached",
+    "bytes": 75132,
+    "phash": "c9e9161fa5a672c2"
   },
   "76309f1f67afb9958870": {
     "status": "cached",
@@ -174,56 +199,10 @@
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
   },
-  "piha-e3dd4c1189aee477d55ead14": {
+  "3e7773da5ec4458a586b": {
     "status": "cached",
-    "bytes": 31454,
-    "phash": "c42e277c9cc3d9b0"
-  },
-  "piha-2d0185deece009f0a807e536": {
-    "status": "cached",
-    "bytes": 25264,
-    "phash": "9393dbc16cb2644b"
-  },
-  "piha-1ff7ba0747fd2f7c7c30c52c": {
-    "status": "cached",
-    "bytes": 104230,
-    "phash": "fdc3a03d1a4e8473"
-  },
-  "piha-5b652d44ee5aec69833a680b": {
-    "status": "cached",
-    "bytes": 24158,
-    "phash": "fdd66215906c3749"
-  },
-  "piha-543c6808af6e83da98de044d": {
-    "status": "cached",
-    "bytes": 51196,
-    "phash": "9b9370661d31726b"
-  },
-  "0f17abd4c9c0f0ba69c3": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-02T19:07:58.173165+00:00"
-  },
-  "piha-efe483f6e8a0b93c05be158a": {
-    "status": "cached",
-    "bytes": 74602,
-    "phash": "a4c296ce6f616f84"
-  },
-  "piha-8cada80547b1d6d7508e8fa7": {
-    "status": "cached",
-    "bytes": 307036,
-    "phash": "a44b3acc71b8ec33"
-  },
-  "piha-e37e1831086d8c24fbb050b2": {
-    "status": "cached",
-    "bytes": 70086,
-    "phash": "95901b9c9f9794b4"
-  },
-  "piha-a319d678594f7372fbb49213": {
-    "status": "cached",
-    "bytes": 75132,
-    "phash": "c9e9161fa5a672c2"
+    "bytes": 35180,
+    "phash": "c7c31d49ed38143e"
   },
   "piha-8375e382a69f64fda1665373": {
     "status": "cached",
@@ -325,64 +304,31 @@
     "bytes": 108030,
     "phash": "e26e2cc94c4a59f3"
   },
-  "piha-bd821aff9040d7692726e338": {
+  "cf28b3939b990ba60c8c": {
     "status": "cached",
-    "bytes": 56198,
-    "phash": "c2c195fdf06438ce"
+    "bytes": 90818,
+    "phash": "f0cc970dfa708734"
   },
-  "piha-e41b0960a6a16d26729ee0cb": {
-    "status": "queued_for_next_run"
+  "izmir-kemeralti-altyapi-20261201": {
+    "status": "cached",
+    "bytes": 159890,
+    "phash": "d48f8383e1f56178"
   },
-  "piha-df5b008e169b88eea2295d25": {
-    "status": "queued_for_next_run"
+  "sgk-denetmen-sozlu-sinav-2026": {
+    "status": "cached",
+    "bytes": 220720,
+    "phash": "e2a49cd303e93957"
   },
-  "piha-b1498af0cec56068ec228d8d": {
-    "status": "queued_for_next_run"
+  "a47d66eec0bfe42f219e": {
+    "status": "cached",
+    "bytes": 216674,
+    "phash": "8f8ec259a4c6d339"
   },
-  "piha-3594359a746d1400b4cc1030": {
-    "status": "queued_for_next_run"
-  },
-  "piha-8f564c719e0287e2bf9e41a5": {
-    "status": "queued_for_next_run"
-  },
-  "piha-7854b72533004695e50d0b7e": {
-    "status": "queued_for_next_run"
-  },
-  "piha-84f5aabbee7e58bb22486c82": {
-    "status": "queued_for_next_run"
-  },
-  "piha-ea6dc6e02048cf482541a719": {
-    "status": "queued_for_next_run"
-  },
-  "piha-727137f4aa3007fe5ce397c2": {
-    "status": "queued_for_next_run"
-  },
-  "piha-3fe26e9da1080b520c714f3b": {
-    "status": "queued_for_next_run"
-  },
-  "piha-ce857004f587d6d8519fc4a5": {
-    "status": "queued_for_next_run"
-  },
-  "piha-25a3320585c4455d18a26c08": {
-    "status": "queued_for_next_run"
-  },
-  "piha-acc74940bf17a8275fef49a9": {
-    "status": "queued_for_next_run"
-  },
-  "piha-42be721704739d0c515c5f9d": {
-    "status": "queued_for_next_run"
-  },
-  "piha-93d4ad0999814c469e4b6932": {
-    "status": "queued_for_next_run"
-  },
-  "piha-a2ba6087a0e9336de16a562e": {
-    "status": "queued_for_next_run"
-  },
-  "piha-24047bc227be77260799bade": {
-    "status": "queued_for_next_run"
-  },
-  "piha-bfd176691eb3222ce3b04ae4": {
-    "status": "queued_for_next_run"
+  "0f17abd4c9c0f0ba69c3": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
+    "checked": "2026-12-02T19:07:58.173165+00:00"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
@@ -391,19 +337,34 @@
     "checked": "2026-12-02T19:07:58.173165+00:00"
   },
   "piha-5e2f06eeba88cde592c16bb8": {
-    "status": "queued_for_next_run"
+    "status": "cached",
+    "bytes": 150796,
+    "phash": "d50929f53cd6e119"
   },
   "piha-3b3ba498b59aa26dd24c613c": {
-    "status": "queued_for_next_run"
+    "status": "cached",
+    "bytes": 75822,
+    "phash": "d231329e9dd2328f"
   },
   "piha-b1259da74ad20b6171c1b5c5": {
-    "status": "queued_for_next_run"
+    "status": "cached",
+    "bytes": 51110,
+    "phash": "c22a3fd4c43f91cc"
   },
-  "908e7bc472d5b89bb765": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
-    "checked": "2026-12-02T19:07:58.173165+00:00"
+  "piha-7ed27c5f04612312b6c1d07d": {
+    "status": "cached",
+    "bytes": 92006,
+    "phash": "aa9f9444634bcb93"
+  },
+  "piha-10c2fc7c02c1d2a8d75172ac": {
+    "status": "cached",
+    "bytes": 126242,
+    "phash": "c12e1a918f64b6af"
+  },
+  "piha-6a55d8a253d6548d6a67cdd4": {
+    "status": "cached",
+    "bytes": 104612,
+    "phash": "fca1331e4d541d63"
   },
   "ec3925222f1299e7b6c2": {
     "status": "download_failed",
@@ -411,13 +372,199 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-02T19:11:20.096555+00:00"
   },
-  "piha-7ed27c5f04612312b6c1d07d": {
+  "piha-e41b0960a6a16d26729ee0cb": {
+    "status": "cached",
+    "bytes": 138386,
+    "phash": "ad1e21f8340b772e"
+  },
+  "piha-df5b008e169b88eea2295d25": {
+    "status": "cached",
+    "bytes": 58226,
+    "phash": "af90804ecba4f7d2"
+  },
+  "piha-b1498af0cec56068ec228d8d": {
+    "status": "cached",
+    "bytes": 84758,
+    "phash": "f8fb790f00a09f68"
+  },
+  "piha-3594359a746d1400b4cc1030": {
+    "status": "cached",
+    "bytes": 152564,
+    "phash": "b98ec4403abbb5cc"
+  },
+  "piha-8f564c719e0287e2bf9e41a5": {
+    "status": "cached",
+    "bytes": 215554,
+    "phash": "b4d97305c5c63e29"
+  },
+  "piha-7854b72533004695e50d0b7e": {
+    "status": "cached",
+    "bytes": 56834,
+    "phash": "c19ecc233c88d773"
+  },
+  "piha-84f5aabbee7e58bb22486c82": {
+    "status": "cached",
+    "bytes": 91388,
+    "phash": "f9b2989aa4b1c70b"
+  },
+  "piha-ea6dc6e02048cf482541a719": {
+    "status": "cached",
+    "bytes": 127792,
+    "phash": "99bfe13e809f1e40"
+  },
+  "piha-727137f4aa3007fe5ce397c2": {
+    "status": "cached",
+    "bytes": 197230,
+    "phash": "84d5d1a0fa7aea8a"
+  },
+  "piha-3fe26e9da1080b520c714f3b": {
+    "status": "cached",
+    "bytes": 226820,
+    "phash": "bea0919edcccc8c9"
+  },
+  "piha-ce857004f587d6d8519fc4a5": {
+    "status": "cached",
+    "bytes": 32392,
+    "phash": "d8e2a0e31b4fc636"
+  },
+  "piha-25a3320585c4455d18a26c08": {
+    "status": "cached",
+    "bytes": 66650,
+    "phash": "b5db8f40c4e52f60"
+  },
+  "piha-acc74940bf17a8275fef49a9": {
+    "status": "cached",
+    "bytes": 245090,
+    "phash": "cbc9cac6561435b9"
+  },
+  "piha-42be721704739d0c515c5f9d": {
+    "status": "cached",
+    "bytes": 212676,
+    "phash": "d1ae9ec0e13796c1"
+  },
+  "piha-93d4ad0999814c469e4b6932": {
+    "status": "cached",
+    "bytes": 143674,
+    "phash": "ec9f9f9c111720a6"
+  },
+  "piha-a2ba6087a0e9336de16a562e": {
+    "status": "cached",
+    "bytes": 135094,
+    "phash": "8faa94d16d22627b"
+  },
+  "piha-24047bc227be77260799bade": {
+    "status": "cached",
+    "bytes": 133536,
+    "phash": "c2bcb50da4523fc3"
+  },
+  "piha-bfd176691eb3222ce3b04ae4": {
+    "status": "cached",
+    "bytes": 56952,
+    "phash": "800909dc9f7e97d6"
+  },
+  "piha-c334225ba96feb45d93e47b7": {
+    "status": "cached",
+    "bytes": 215378,
+    "phash": "93417f78283770e5"
+  },
+  "piha-c345491acfdd6b62aa7248ca": {
+    "status": "cached",
+    "bytes": 122486,
+    "phash": "d529f40862b786ed"
+  },
+  "piha-b30c253aecbc2f2bfec6339b": {
+    "status": "cached",
+    "bytes": 119572,
+    "phash": "ca96fa80dd6097c9"
+  },
+  "piha-02e181c37b36e617dfd387ca": {
+    "status": "cached",
+    "bytes": 90756,
+    "phash": "c893ddc4e4dbe0c8"
+  },
+  "piha-590a92183603350cb7ab50c9": {
+    "status": "cached",
+    "bytes": 31716,
+    "phash": "d7dc3cc3325cd805"
+  },
+  "piha-a90fc7b8b6e6e439a5fff69b": {
+    "status": "cached",
+    "bytes": 92642,
+    "phash": "a9dbbe9664169438"
+  },
+  "piha-77806e19176b20b1b213b942": {
     "status": "queued_for_next_run"
   },
-  "piha-10c2fc7c02c1d2a8d75172ac": {
+  "piha-b9de3a028c3fd214c683833a": {
     "status": "queued_for_next_run"
   },
-  "piha-6a55d8a253d6548d6a67cdd4": {
+  "piha-47368dd12f2958fb517ea251": {
     "status": "queued_for_next_run"
+  },
+  "piha-194a4dafcff4c6003bf9cd64": {
+    "status": "queued_for_next_run"
+  },
+  "piha-86b84b53a6d50b65c6c4ae00": {
+    "status": "queued_for_next_run"
+  },
+  "piha-412b13aa52bd2a5143b553dd": {
+    "status": "queued_for_next_run"
+  },
+  "piha-8a7326e97e1c1badd19f457a": {
+    "status": "queued_for_next_run"
+  },
+  "piha-9195d290dd806d1d1e1c9e97": {
+    "status": "queued_for_next_run"
+  },
+  "piha-4059c4193a4e69aa1d3df8e9": {
+    "status": "queued_for_next_run"
+  },
+  "piha-dc26c5a51d65771537c378cf": {
+    "status": "queued_for_next_run"
+  },
+  "piha-cbe775d2e41f3371ffeec507": {
+    "status": "queued_for_next_run"
+  },
+  "piha-959b3356ddd278bfaef7f6d8": {
+    "status": "queued_for_next_run"
+  },
+  "piha-0d24d632941047843b969b3e": {
+    "status": "queued_for_next_run"
+  },
+  "piha-cf8fece491c3e040c64c2554": {
+    "status": "queued_for_next_run"
+  },
+  "piha-3099371e70252dd6877a04ba": {
+    "status": "queued_for_next_run"
+  },
+  "piha-873b2dfe8374cd03a7ded844": {
+    "status": "queued_for_next_run"
+  },
+  "piha-c3dde76e7c57e7bd6ef63691": {
+    "status": "queued_for_next_run"
+  },
+  "piha-bb043d6eba53749862223ae3": {
+    "status": "queued_for_next_run"
+  },
+  "piha-bcb6742eb7b1560fafa71a08": {
+    "status": "queued_for_next_run"
+  },
+  "piha-80c074001de1a499efd2fcb3": {
+    "status": "queued_for_next_run"
+  },
+  "piha-4a6e0ae296dc7128c610967e": {
+    "status": "queued_for_next_run"
+  },
+  "piha-50783b714bb13e69b94e3085": {
+    "status": "queued_for_next_run"
+  },
+  "piha-000205e54ddf8bc751249089": {
+    "status": "queued_for_next_run"
+  },
+  "908e7bc472d5b89bb765": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
+    "checked": "2026-12-02T19:07:58.173165+00:00"
   }
 }
