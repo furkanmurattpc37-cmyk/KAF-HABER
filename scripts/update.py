@@ -486,6 +486,154 @@ def quake_reports(payload):
         except (KeyError,TypeError,ValueError,OverflowError):continue
     return rows
 
+def gazette_entries(raw,day):
+    """Only public regulations and communiques; exclude notices and personal decisions."""
+    base=f'https://www.resmigazete.gov.tr/eskiler/{day:%Y/%m}/{day:%Y%m%d}.htm'
+    tree=lx.fromstring(raw)
+    entries={}
+    for a in tree.xpath('//a[@href]'):
+        title=clean(a.text_content())
+        url=urljoin(base,a.get('href'))
+        if not allowed(url,'resmigazete.gov.tr'):continue
+        if not re.fullmatch(r'/eskiler/'+day.strftime('%Y/%m/%Y%m%d')+r'-\d+\.htm',urlsplit(url).path,re.I):continue
+        if not 25<=len(title)<=300 or not re.search(r'(?:Yönetmelik|Yönetmeliği|Tebliğ|Tebliği)(?:\s*\([^)]*\))?
+    known={r['id']:r for r in (load('own-reports.json',[]) or [])}
+    fx=economy_report(current,previous)
+    if fx and (fx['id'] not in known or previous.get('date')!=current.get('date')):
+        known[fx['id']]=fx
+    try:
+        params={'format':'geojson','eventtype':'earthquake','minmagnitude':4.5,'starttime':(NOW-dt.timedelta(days=3)).strftime('%Y-%m-%dT%H:%M:%S'),'minlatitude':33,'maxlatitude':43,'minlongitude':24,'maxlongitude':46,'orderby':'time','limit':30}
+        raw=fetch('https://earthquake.usgs.gov/fdsnws/event/1/query?'+urlencode(params),'earthquake.usgs.gov',1_500_000)
+        for row in quake_reports(json.loads(raw)):known[row['id']]=row
+    except Exception as e:print('USGS',str(e)[:140])
+    try:
+        for row in gazette_reports(known):known[row['id']]=row
+    except Exception as e:print('GAZETTE',str(e)[:140])
+    rows=sorted(known.values(),key=lambda r:r['date'],reverse=True)[:365]
+    save('own-reports.json',rows)
+    return rows
+
+def site_base():
+    base=os.environ.get('KAF_SITE_URL','').strip().rstrip('/')
+    p=urlsplit(base)
+    if p.scheme=='https' and p.hostname and not p.username and not p.password and not p.path and not p.query and not p.fragment:
+        return base
+    return ''
+
+def article_metadata(article,base,path):
+    title=article['title']
+    desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [title])[0])[:160]
+    def m(k,v):
+        return '<meta property="'+k+'" content="'+html.escape(str(v),quote=True)+'">'
+    tags=m('og:title',title)+m('og:description',desc)+m('og:type','article')+m('og:site_name','KAF Haber')
+    if base:
+        url=base+'/'+path.removesuffix('index.html')
+        tags+='<link rel="canonical" href="'+html.escape(url,quote=True)+'">'+m('og:url',url)
+        if article.get('image','').startswith('/assets/'):tags+=m('og:image',base+article['image'])
+        if article.get('kind')!='link':
+            obj={'@context':'https://schema.org','@type':'NewsArticle','headline':title,'description':desc,'datePublished':article['date'],'mainEntityOfPage':url,'author':{'@type':'Organization','name':article.get('author') or article.get('source')},'publisher':{'@type':'Organization','name':'KAF Haber'},'articleSection':article['category'],'isBasedOn':article['url'],'inLanguage':'tr'}
+            if article.get('image','').startswith('/assets/'):obj['image']=[base+article['image']]
+            tags+='<script type="application/ld+json">'+js(obj)+'</script>'
+    return tags
+
+def write_sitemaps(rows,base):
+    if not base:return
+    valid=[x for x in rows if x.get('kind')!='link' and re.fullmatch(r'[a-z0-9-]{1,100}',x['id'])]
+    routes=['/']+['/kategori/'+k+'/' for k in CATS.values()]+['/haber/'+x['id']+'/' for x in valid]
+    head='<?xml version="1.0" encoding="UTF-8"?>'
+    (PUBLIC/'sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(base+p)+'</loc></url>' for p in routes)+'</urlset>',encoding='utf-8')
+    fresh=[x for x in valid if when(x['date']) and NOW-dt.timedelta(days=2)<=when(x['date'])<=NOW]
+    entries=[]
+    for x in fresh[:1000]:
+        entries.append('<url><loc>'+escape(base+'/haber/'+x['id']+'/')+'</loc><news:news><news:publication><news:name>KAF Haber</news:name><news:language>tr</news:language></news:publication><news:publication_date>'+escape(x['date'])+'</news:publication_date><news:title>'+escape(x['title'])+'</news:title></news:news></url>')
+    (PUBLIC/'news-sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'+''.join(entries)+'</urlset>',encoding='utf-8')
+
+def render(rows):
+    shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
+    if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
+    prefix,ui=shell.split('__KAF_NEWS__')
+    base=site_base()
+    market=load('market.json',{}) or {}
+    # Same original CSS, logo and UI; only data and route change.
+    script=ui.rsplit('</script>',1)[0]
+    assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
+    (assets/'ui.js').write_text(script,encoding='utf-8')
+    news_script='const KAF_ROWS='+js(rows)+';'
+    (assets/'news.js').write_text(news_script,encoding='utf-8')
+    ui_version=hashlib.sha256(script.encode()).hexdigest()[:12]
+    news_version=hashlib.sha256(news_script.encode()).hexdigest()[:12]
+    # First script tag already belongs to the original shell.
+    prefix=prefix.rsplit('<script>',1)[0]
+    def emit(path,route,title,article=None):
+        head=re.sub(r'<title>.*?</title>','<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
+        if article:
+            desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [article['title']])[0])[:160]
+            head=head.replace('</head>',article_metadata(article,base,path)+'</head>',1)
+            if article.get('kind')=='link':
+                head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
+            head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
+        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',online:true,route:'+js(route)+'};'
+        p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
+        p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
+    emit('index.html','','KAF Haber')
+    for label,k in CATS.items():emit('kategori/'+k+'/index.html','kategori-'+k,label+' | KAF Haber')
+    for x in rows:
+        if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
+    emit('404.html','','KAF Haber')
+    write_sitemaps(rows,base)
+    robots='User-agent: *\nAllow: /\n'
+    if base:robots+='Sitemap: '+base+'/sitemap.xml\nSitemap: '+base+'/news-sitemap.xml\n'
+    (PUBLIC/'robots.txt').write_text(robots,encoding='utf-8')
+    if sum(1 for p in PUBLIC.rglob('*') if p.is_file())>19000:raise RuntimeError('Static file cap reached; publishing aborted')
+def main():
+    rows=collect()
+    previous=load('market.json',{}) or {}
+    current=market_data()
+    rows.extend(own_reports(current,previous))
+    rows.sort(key=lambda x:x['date'],reverse=True)
+    photos(rows)
+    render(rows)
+    print('PUBLISHED DATA',len(rows),'items; original shell preserved')
+if __name__=='__main__':main()
+,title,re.I):continue
+        entries[url]=title
+    return list(entries.items())[:10]
+
+def gazette_report(raw,url,title,day):
+    tree=lx.fromstring(raw)
+    for node in tree.xpath('//script|//style|//iframe|//object|//nav|//form'):
+        node.drop_tree()
+    text=clean(tree.text_content())
+    if not re.search(r'\bMADDE\s+1\b',text,re.I):return None
+    paragraphs=[]
+    for node in tree.xpath('//p'):
+        line=clean(node.text_content())
+        if line and line not in paragraphs:
+            paragraphs.append(line)
+    start=next((i for i,p in enumerate(paragraphs) if re.match(r'^(?:MADDE\s+1\b|Amaç\b|Kapsam\b)',p,re.I)),None)
+    if start is None:return None
+    # Preserve the official wording rather than mechanically changing legal clauses.
+    official=paragraphs[start:]
+    if not 70<=sum(len(p.split()) for p in official)<=6000:return None
+    if not any(re.search(r'\bMADDE\s+\d+\b',p,re.I) for p in official):return None
+    date=day.strftime('%d.%m.%Y')
+    spot=f'{title}, {date} tarihli Resmî Gazete’de yayımlandı. Düzenlemenin resmî metni ve kaynak bağlantısı aşağıda yer alıyor.'
+    body=['## Resmî metin']+official+['## Kaynak ve yayın bilgisi','Bu içerik Resmî Gazete’de yayımlanan düzenlemenin metninden otomatik hazırlanmıştır. KAF Haber tarafından yapılmış bir hukuk yorumu değildir. Yürürlük ve uygulama koşulları için düzenlemenin aslı ve varsa ekleri esas alınmalıdır.']
+    return {'id':'rg-'+hashlib.sha256(url.encode()).hexdigest()[:20],'kind':'official','title':title,'date':day.isoformat(),'source':'Resmî Gazete','author':'KAF Haber Veri Servisi','category':'Gündem','url':url,'spot':spot,'body':body,'content_type':'Resmî mevzuat metni','word_count':sum(len(p.split()) for p in [spot]+body)}
+
+def gazette_reports(known):
+    day=(NOW+dt.timedelta(hours=3)).date()
+    base=f'https://www.resmigazete.gov.tr/eskiler/{day:%Y/%m}/{day:%Y%m%d}.htm'
+    entries=gazette_entries(fetch(base,'resmigazete.gov.tr',1_000_000),day)
+    known_urls={row['url'] for row in known.values()}
+    out=[]
+    for url,title in [(url,title) for url,title in entries if url not in known_urls][:3]:
+        try:
+            row=gazette_report(fetch(url,'resmigazete.gov.tr',2_000_000),url,title,day)
+            if row:out.append(row)
+        except Exception as e:print('GAZETTE DOCUMENT',str(e)[:100])
+    return out
+
 def own_reports(current,previous):
     known={r['id']:r for r in (load('own-reports.json',[]) or [])}
     fx=economy_report(current,previous)
