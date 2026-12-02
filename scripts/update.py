@@ -589,6 +589,7 @@ def enrich_photos(rows):
     prior=load('content-quality.json',{}) or {}
     counts={k:v.get('with_photo',0) for k,v in prior.get('categories',{}).items()}
     for row in sorted(rows,key=lambda x:(counts.get(x['category'],0),x.get('kind')=='link')):
+        if row.get('source')=='PİHA' and row.get('image_rights_confirmed') is True:continue
         matched=editorial_photo(row)
         if matched:
             row.update(matched)
