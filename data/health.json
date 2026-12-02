@@ -1,0 +1,42 @@
+{
+  "Dışişleri Bakanlığı": {
+    "ok": false,
+    "error": "object has no attribute 'version'"
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": false,
+    "error": "HTTP Error 404: "
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
+  },
+  "TFF": {
+    "ok": true,
+    "count": 0
+  },
+  "TBMM": {
+    "ok": true,
+    "count": 0
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
+  },
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 3
+  },
+  "MEB": {
+    "ok": true,
+    "count": 0
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 0
+  }
+}

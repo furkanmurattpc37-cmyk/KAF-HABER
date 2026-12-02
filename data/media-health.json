@@ -1,0 +1,27 @@
+{
+  "nasa-atlantik-firtina": {
+    "status": "cached",
+    "bytes": 109972,
+    "phash": "a9aa5eda5699d08c"
+  },
+  "nasa-himalaya-fotografi": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "nasa-shivelyuch-2026": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "nasa-resolution-2026": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "nasa-georgia-pecan-2026": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "nasa-iwojima-2026": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  }
+}
