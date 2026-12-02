@@ -184,12 +184,21 @@ def pha_api(src):
     retry_at=when(cooldown.get('retry_after'))
     if retry_at and NOW<retry_at:raise ValueError('PHA API rate limit cooldown')
     # Use a rolling window so missed runs are recovered. Stable IDs prevent duplicates.
-    since=(NOW-dt.timedelta(days=14)).isoformat(timespec='seconds')
+    since=(NOW-dt.timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%SZ')
     all_items=[]
+    diagnostic={'filtered_items':0,'archive_items':0,'archive_total':None,'accepted':0,'invalid_id':0,'rejected':{}}
     try:
         for page in (1,2):
             data=pha_request({'since':since,'adet':100,'sayfa':page},key)
             all_items.extend(data['items'])
+            diagnostic['filtered_items']+=len(data['items'])
+            if page==1 and not data['items']:
+                archive=pha_request({'adet':100,'sayfa':1},key)
+                diagnostic['archive_items']=len(archive['items'])
+                total=archive.get('total')
+                diagnostic['archive_total']=total if isinstance(total,int) else None
+                all_items.extend(archive['items'])
+                break
             if not data.get('next') or not data['items']:break
     except HTTPError as e:
         if e.code==429:
@@ -199,9 +208,11 @@ def pha_api(src):
         raise ValueError('PHA API HTTP '+str(e.code)) from None
     normalized=[]
     for item in all_items:
-        if not isinstance(item,dict):continue
+        if not isinstance(item,dict):
+            diagnostic['invalid_id']+=1;continue
         identifier=item.get('id')
-        if not isinstance(identifier,str) or not identifier or len(identifier)>200:continue
+        if not isinstance(identifier,str) or not identifier or len(identifier)>200:
+            diagnostic['invalid_id']+=1;continue
         row=dict(item)
         row['provider_id']=identifier
         # The documented API does not guarantee a public article URL.
@@ -217,12 +228,17 @@ def pha_api(src):
                         row['image']=candidate
                         break
         normalized.append(row)
-    return press_items(src,normalized,limit=200)
+    rows=press_items(src,normalized,limit=200,diagnostic=diagnostic['rejected'])
+    diagnostic['accepted']=len(rows)
+    save('pha-diagnostic.json',diagnostic)
+    return rows
 
 def dedup_key(row):
     return ('pha:'+row['provider_id']) if row.get('provider_id') else row['url']
 
-def press_items(src,items,limit=50):
+def press_items(src,items,limit=50,diagnostic=None):
+    def rejected(reason):
+        if diagnostic is not None:diagnostic[reason]=diagnostic.get(reason,0)+1
     out=[]
     for item in items[:limit]:
         if not isinstance(item,dict):continue
@@ -244,9 +260,13 @@ def press_items(src,items,limit=50):
             if any(t in tagtext for t in terms):cat=category;break
         if src.get('category') in CATS and src['category']!='Gündem' and cat=='Gündem':cat=src['category']
         r=record(dict(src,category=cat),item.get('title'),url,item.get('date_published'))
-        if not r:continue
+        if not r:
+            d=when(item.get('date_published'))
+            rejected('invalid_date' if not d else 'outside_date_window' if not NOW-dt.timedelta(days=14)<=d<=NOW+dt.timedelta(minutes=5) else 'invalid_title_or_url')
+            continue
         raw=item.get('content_html') or ''
-        if not isinstance(raw,str) or len(raw)>200_000:continue
+        if not isinstance(raw,str) or len(raw)>200_000:
+            rejected('invalid_content');continue
         blocks=[]
         try:
             doc=lx.fragment_fromstring(raw,create_parent='div')
@@ -258,9 +278,11 @@ def press_items(src,items,limit=50):
                     blocks.append(('## ' if node.tag in ('h2','h3','h4') else '')+line)
             if not blocks:
                 blocks=[clean(doc.text_content())]
-        except Exception:continue
+        except Exception:
+            rejected('html_parse_error');continue
         blocks=[p for p in blocks if p]
-        if sum(len(p.split()) for p in blocks)<70:continue
+        if sum(len(p.split()) for p in blocks)<70:
+            rejected('under_70_words');continue
         meta=item.get('_press') or {}
         if not isinstance(meta,dict):meta={}
         authors=item.get('authors') or []
