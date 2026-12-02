@@ -233,3 +233,14 @@ footer img{background:none;border:0;padding:0;height:56px}
  #home .edition-band .g4>.c>div{padding:9px 11px}
 }
 
+/* External contributors: honest attribution, no borrowed portraits. */
+.writer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 28px}
+.writer-card{background:#faf9f7;border:1px solid var(--line);border-top:3px solid var(--navy);padding:18px;min-width:0}
+.writer-card .writer-name{font-size:16px;color:var(--navy);font-weight:800}
+.writer-card h2,.writer-card h3{font-size:19px;line-height:1.4;margin:10px 0}
+.writer-card .writer-license{display:inline-block;margin-top:10px;color:var(--red);font-size:12px}
+.writer-card .writer-initials{display:inline-grid;place-items:center;width:36px;height:36px;margin-right:8px;background:var(--navy);color:#fff;font-size:13px}
+#au.writer-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#au .writer-card h3{font-size:16px}
+@media(max-width:850px){#au.writer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.writer-grid,#au.writer-grid{grid-template-columns:1fr}}
