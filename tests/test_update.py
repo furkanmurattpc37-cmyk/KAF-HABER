@@ -172,4 +172,19 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(result['categories']['Spor']['photo_articles'],2)
         self.assertEqual(result['categories']['Spor']['full_text_articles'],1)
         self.assertEqual(result['categories']['Spor']['missing_full_text'],29)
+    def test_piha_private_feed(self):
+        from email.utils import format_datetime
+        secret='private-fixture-token'
+        date=format_datetime(u.NOW)
+        content='<p>'+'Örnek açıklama metni. '*40+'</p>'
+        raw=f'''<rss version="2.0"><channel><title>Fixture</title><link>https://piha.com.tr/</link><description>Test</description><item><title>Örnek ekonomi haberi</title><link>https://panel.piha.com.tr/api?token={secret}</link><guid isPermaLink="false">fixture-one</guid><pubDate>{date}</pubDate><category>Ekonomi</category><description><![CDATA[{content}]]></description><enclosure url="https://panel.piha.com.tr/uploads/photo.jpg" type="image/jpeg" length="100000"/></item></channel></rss>'''.encode()
+        rows,diag=u.piha_parse(raw,'',secret)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['category'],'Ekonomi')
+        self.assertEqual(rows[0]['url'],'https://piha.com.tr/')
+        self.assertTrue(rows[0]['image_rights_confirmed'])
+        self.assertNotIn(secret,str(rows))
+        no_photo=raw.replace(b'/uploads/photo.jpg',b'/uploads/logo.jpg')
+        self.assertEqual(u.piha_parse(no_photo,'',secret)[0],[])
+        self.assertEqual(diag['accepted'],1)
 if __name__=='__main__':unittest.main()
