@@ -40,6 +40,7 @@ jobs:
       - name: Haber ve gorsel toplama
         env:
           PHA_API_KEY: ${{ secrets.PHA_API_KEY }}
+          PIHA_API_TOKEN: ${{ secrets.PIHA_API_TOKEN }}
           KAF_SITE_URL: ${{ vars.KAF_SITE_URL || 'https://kaf-haber.kafhabermedya.workers.dev' }}
         run: python scripts/update.py
       - name: JavaScript kontrolu
