@@ -35,6 +35,8 @@ jobs:
       - name: Test
         run: python -m unittest discover -s tests
       - name: Haber ve gorsel toplama
+        env:
+          KAF_SITE_URL: ${{ vars.KAF_SITE_URL }}
         run: python scripts/update.py
       - name: JavaScript kontrolu
         run: |
