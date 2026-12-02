@@ -342,7 +342,7 @@ def piha_category(value):
     value=''.join(c for c in unicodedata.normalize('NFKD',str(value).lower().replace('ı','i')) if not unicodedata.combining(c)).strip()
     return PIHA_CATEGORIES.get(value) or PIHA_CATEGORIES.get(value.replace(' ','-'))
 
-def piha_parse(raw,category,secret):
+def piha_parse(raw,category,secret,private_media=None):
     if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('PIHA XML DTD rejected')
     parsed=feedparser.parse(raw)
     if not parsed.get('version'):raise ValueError('PIHA response not RSS')
@@ -409,16 +409,22 @@ def piha_parse(raw,category,secret):
                         candidates.extend(child.get(k,'') for k in ('url','href','src'))
                         value=(child.text or '').strip()
                         if value.startswith(('https://','/')):candidates.append(value)
-            image=''
+            image=''; private_image=''
             for candidate in candidates:
                 if not isinstance(candidate,str) or not candidate:continue
                 host=urlsplit(urljoin('https://panel.piha.com.tr/',candidate)).hostname or ''
                 if re.fullmatch(r'[a-zA-Z0-9.-]{1,150}',host):
                     counts['image_hosts'][host]=counts['image_hosts'].get(host,0)+1
+                full=urljoin('https://panel.piha.com.tr/',html.unescape(candidate))
+                p=urlsplit(full)
+                if re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',p.path,re.I):continue
                 u=safe_url(candidate)
-                if u and not re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',urlsplit(u).path,re.I):
+                if u:
                     image=u;break
-            if not image:counts['no_photo']+=1;continue
+                # Private provider image URLs stay in memory, never in repository data.
+                if private_media is not None and allowed(full,'piha.com.tr') and p.hostname=='panel.piha.com.tr' and p.path not in ('/','/login'):
+                    private_image=private_image or full
+            if not image and not private_image:counts['no_photo']+=1;continue
             # Reject any record which would persist its private subscription credential.
             if secret and secret in json.dumps([title,body,tags,entry.get('author','')],ensure_ascii=False):counts['invalid']+=1;continue
             r=record({'name':'PİHA','category':cat,'host':'piha.com.tr'},title,link or PIHA_POLICY,date)
@@ -427,10 +433,64 @@ def piha_parse(raw,category,secret):
             if secret and secret in guid:guid=title
             provider_id='piha:'+hashlib.sha256(guid.encode()).hexdigest()[:24]
             r.update(id=provider_id.replace(':','-'),provider_id=provider_id,kind='release',source='PİHA',author='PİHA',content_type='Ajans haberi',reuse_policy=PIHA_POLICY,body=body,spot=body[0].removeprefix('## '),word_count=words,image_url=image,image_host=urlsplit(image).hostname,image_source=link or PIHA_POLICY,image_rights_confirmed=True,image_policy=PIHA_POLICY,image_alt=title,image_credit='PİHA / Abone haber akışı')
+            if not image and private_image:
+                r.pop('image_url',None);r.pop('image_host',None)
+                r['piha_cache']=hashlib.sha256(('piha-photo:'+r['id']).encode()).hexdigest()[:20]+'.webp'
+                private_media[r['id']]=private_image
             rows.append(r);counts['accepted']+=1
         except Exception:
             counts['invalid']+=1
     return rows,counts
+
+def piha_private_photos(rows,media,secret):
+    directory=PUBLIC/'assets'/'photos'
+    directory.mkdir(parents=True,exist_ok=True)
+    counts={'cached':0,'downloaded':0,'failed':0,'queued':0}
+    prior=load('content-quality.json',{}) or {}
+    category_counts=prior.get('published_categories',{})
+    attempts=0
+    stopped=False
+    Image.MAX_IMAGE_PIXELS=32_000_000
+    class MediaRedirect(HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,headers,newurl):
+            # Never forward private credentials to a third-party domain.
+            if not allowed(newurl,'piha.com.tr'):raise ValueError('PIHA media redirect refused')
+            return super().redirect_request(req,fp,code,msg,headers,newurl)
+    for row in sorted(rows,key=lambda x:category_counts.get(x['category'],0)):
+        url=media.get(row['id'],'')
+        name=row.get('piha_cache','')
+        if not url or not re.fullmatch(r'[a-f0-9]{20}\.webp',name):continue
+        p=directory/name
+        if p.exists():
+            try:
+                with Image.open(p) as im:
+                    if im.format!='WEBP' or min(im.size)<320:raise ValueError('invalid cache')
+                    im.verify()
+                counts['cached']+=1;continue
+            except Exception:p.unlink(missing_ok=True)
+        if stopped or attempts>=24:
+            counts['queued']+=1;continue
+        if not allowed(url,'piha.com.tr') or urlsplit(url).hostname!='panel.piha.com.tr':continue
+        attempts+=1
+        try:
+            req=Request(url,headers={'User-Agent':'KAFHaberSourceReader/1.0','Accept':'image/*'})
+            with build_opener(MediaRedirect()).open(req,timeout=8) as response:
+                raw=response.read(10_000_001)
+            if len(raw)>10_000_000:raise ValueError('media too large')
+            with Image.open(io.BytesIO(raw)) as im:
+                if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<320:raise ValueError('invalid media')
+                im=ImageOps.exif_transpose(im).convert('RGB')
+                im.thumbnail((1600,1600))
+                buf=io.BytesIO();im.save(buf,'WEBP',quality=78,method=4)
+                if len(buf.getvalue())>1_800_000:raise ValueError('media too large')
+                p.write_bytes(buf.getvalue())
+            counts['downloaded']+=1
+        except HTTPError as exc:
+            counts['failed']+=1
+            if exc.code in (429,503):stopped=True
+        except Exception:
+            counts['failed']+=1
+    return counts
 
 def piha_feed(src):
     secret=os.environ.get('PIHA_API_TOKEN','').strip()
@@ -443,6 +503,7 @@ def piha_feed(src):
     selected=['']+[categories[(cursor+i)%len(categories)] for i in range(3)]
     report={}
     rows={}
+    private_media={}
     class NoRedirect(HTTPRedirectHandler):
         def redirect_request(self,req,fp,code,msg,headers,newurl):
             raise ValueError('PIHA redirect refused')
@@ -454,7 +515,7 @@ def piha_feed(src):
             with build_opener(NoRedirect()).open(req,timeout=15) as response:
                 raw=response.read(6_000_001)
             if len(raw)>6_000_000:raise ValueError('PIHA response too large')
-            items,counts=piha_parse(raw,cat,secret)
+            items,counts=piha_parse(raw,cat,secret,private_media)
             report[cat or 'latest']=counts
             for item in items:
                 if item['id'] not in rows or cat:rows[item['id']]=item
@@ -470,7 +531,8 @@ def piha_feed(src):
             report[cat or 'latest']={'error':'RSS fetch or parse failed'}
     state['cursor']=(cursor+3)%len(categories)
     save('piha-state.json',state)
-    save('piha-diagnostic.json',{'checked':NOW.isoformat(),'feeds':report,'unique_accepted':len(rows)})
+    media_counts=piha_private_photos(list(rows.values()),private_media,secret)
+    save('piha-diagnostic.json',{'checked':NOW.isoformat(),'feeds':report,'unique_accepted':len(rows),'private_media':media_counts})
     return list(rows.values())
 
 def collect():
@@ -675,6 +737,18 @@ def photos(rows):
     for x in sorted(rows,key=priority):
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
+        if x.get('source')=='PİHA' and x.get('kind')=='release' and x.get('reuse_policy')==PIHA_POLICY and x.get('image_policy')==PIHA_POLICY and x.get('piha_cache'):
+            name=x['piha_cache']
+            if re.fullmatch(r'[a-f0-9]{20}\.webp',name):
+                p=directory/name
+                try:
+                    with Image.open(p) as im:
+                        if im.format!='WEBP' or min(im.size)<320:raise ValueError('Invalid PIHA cache')
+                        im.verify()
+                    x['image']='/assets/photos/'+name
+                    health[x['id']]={'status':'cached','bytes':p.stat().st_size}
+                except Exception:health[x['id']]={'status':'piha_photo_pending'}
+            continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
         if not allowed(url,host):continue
         is_piha=allowed(url,'piha.com.tr') and x.get('kind')=='release' and x.get('source')=='PİHA' and x.get('reuse_policy')==PIHA_POLICY and x.get('image_policy')==PIHA_POLICY
