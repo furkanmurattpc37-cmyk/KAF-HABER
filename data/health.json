@@ -63,7 +63,7 @@
     "ok": true,
     "count": 0
   },
-  "Press Haber Ajansı – RSS": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
@@ -71,20 +71,20 @@
     "ok": true,
     "count": 6
   },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "Basın Bültenleri": {
+  "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
   },
   "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   }
 }
