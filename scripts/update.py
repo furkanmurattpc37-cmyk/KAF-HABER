@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 import re
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit, urlencode, quote
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.error import HTTPError
 from xml.sax.saxutils import escape
@@ -162,9 +162,69 @@ def press_feed(src):
         raise ValueError('Invalid PHA JSON feed')
     return press_items(src,payload['items'])
 
-def press_items(src,items):
+def pha_request(params, key):
+    # Never send a secret in a URL, redirect it, log it, or save it to public data.
+    url='https://www.press.org.tr/api/v1/haberler?'+urlencode(params)
+    class NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,headers,newurl):
+            raise ValueError('PHA API redirect refused')
+    request=Request(url,headers={'Authorization':'Bearer '+key,'Accept':'application/json','User-Agent':'KAFHaberSourceReader/1.0'})
+    with build_opener(NoRedirect()).open(request,timeout=15) as response:
+        raw=response.read(10_000_001)
+    if len(raw)>10_000_000:raise ValueError('PHA API response too large')
+    payload=json.loads(raw)
+    if not isinstance(payload,dict) or not isinstance(payload.get('items'),list):
+        raise ValueError('Invalid PHA API response')
+    return payload
+
+def pha_api(src):
+    key=os.environ.get('PHA_API_KEY','').strip()
+    if not key:raise ValueError('PHA_API_KEY not configured')
+    cooldown=load('pha-cooldown.json',{}) or {}
+    retry_at=when(cooldown.get('retry_after'))
+    if retry_at and NOW<retry_at:raise ValueError('PHA API rate limit cooldown')
+    # Use a rolling window so missed runs are recovered. Stable IDs prevent duplicates.
+    since=(NOW-dt.timedelta(days=14)).isoformat(timespec='seconds')
+    all_items=[]
+    try:
+        for page in (1,2):
+            data=pha_request({'since':since,'adet':100,'sayfa':page},key)
+            all_items.extend(data['items'])
+            if not data.get('next') or not data['items']:break
+    except HTTPError as e:
+        if e.code==429:
+            value=e.headers.get('Retry-After','') if e.headers else ''
+            until=NOW+dt.timedelta(seconds=int(value)) if value.isdigit() else (when(value) or NOW+dt.timedelta(minutes=15))
+            save('pha-cooldown.json',{'retry_after':max(until,NOW+dt.timedelta(minutes=15)).isoformat()})
+        raise ValueError('PHA API HTTP '+str(e.code)) from None
+    normalized=[]
+    for item in all_items:
+        if not isinstance(item,dict):continue
+        identifier=item.get('id')
+        if not isinstance(identifier,str) or not identifier or len(identifier)>200:continue
+        row=dict(item)
+        row['provider_id']=identifier
+        # The documented API does not guarantee a public article URL.
+        # Use the official public agency page for attribution when absent.
+        url=item.get('url')
+        row['url']=url if isinstance(url,str) and allowed(url,'press.org.tr') else 'https://www.press.org.tr/ajans'
+        row['tags']=[str(v.get('name',''))+' '+str(v.get('slug','')).replace('-',' ') for v in (item.get('sectors') or []) if isinstance(v,dict)]
+        if not row.get('image'):
+            for media in item.get('images') or []:
+                if isinstance(media,dict):
+                    candidate=media.get('download') or media.get('url')
+                    if isinstance(candidate,str) and allowed(candidate,'press.org.tr') and urlsplit(candidate).path.startswith('/gorsel/'):
+                        row['image']=candidate
+                        break
+        normalized.append(row)
+    return press_items(src,normalized,limit=200)
+
+def dedup_key(row):
+    return ('pha:'+row['provider_id']) if row.get('provider_id') else row['url']
+
+def press_items(src,items,limit=50):
     out=[]
-    for item in items[:50]:
+    for item in items[:limit]:
         if not isinstance(item,dict):continue
         url=item.get('url') or item.get('external_url') or item.get('id') or ''
         if not isinstance(url,str):continue
@@ -205,11 +265,14 @@ def press_items(src,items):
         if not isinstance(meta,dict):meta={}
         authors=item.get('authors') or []
         author=next((v.get('name','') for v in authors if isinstance(v,dict) and v.get('name')), '')
-        org=clean(meta.get('organization') if isinstance(meta.get('organization'),str) else author)
+        org=clean(item.get('organization') if isinstance(item.get('organization'),str) else meta.get('organization') if isinstance(meta.get('organization'),str) else author)
         summary=clean(item.get('summary'))
         policy=src.get('reuse_policy','https://www.press.org.tr/ajans/entegrasyon')
         name=src.get('publisher','Press Haber Ajansı (PHA)')
         r.update(kind='release',source=name,author=org or name,body=blocks,spot=summary or blocks[0].removeprefix('## '),content_type='Basın bülteni',reuse_policy=policy,word_count=sum(len(p.split()) for p in blocks))
+        if src.get('type')=='pha_api' and item.get('provider_id'):
+            r['provider_id']=item['provider_id']
+            r['id']='pha-'+hashlib.sha256(item['provider_id'].encode()).hexdigest()[:20]
         image=item.get('image') or ''
         if isinstance(image,str) and allowed(image,src['host']):
             path=urlsplit(image).path
@@ -256,7 +319,7 @@ def collect():
     known={x['id']:x for x in old}
     health={}
     with cf.ThreadPoolExecutor(max_workers=4) as pool:
-        tasks={pool.submit(press_feed if src['type']=='press_json' else release_rss if src['type']=='release_rss' else rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
+        tasks={pool.submit(pha_api if src['type']=='pha_api' else press_feed if src['type']=='press_json' else release_rss if src['type']=='release_rss' else rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
         for job in cf.as_completed(tasks):
             src=tasks[job]
             try:
@@ -265,14 +328,14 @@ def collect():
                     prev=known.get(x['id'])
                     if not prev or prev.get('kind')!='release' or (x.get('kind')=='release' and x.get('word_count',0)>=prev.get('word_count',0)):known[x['id']]=x
             except Exception as e:health[src['name']]={'ok':False,'error':str(e)[:180]}
-    unique=[]; urls={x['url'] for x in seed}; recent={}
+    unique=[]; urls={dedup_key(x) for x in seed}; recent={}
     for x in seed:
         recent.setdefault(x['category'],[]).append(x['title'].casefold())
     for x in sorted(known.values(),key=lambda x:(x.get('kind')=='release',x['date']),reverse=True):
-        if x['url'] in urls:continue
+        if dedup_key(x) in urls:continue
         t=x['title'].casefold(); group=recent.setdefault(x['category'],[])
         if any(fuzz.ratio(t,y)>=94 for y in group[:180]):continue
-        group.append(t);urls.add(x['url']);unique.append(x)
+        group.append(t);urls.add(dedup_key(x));unique.append(x)
         if len(unique)>=2500:break
     save('feed.json',unique)
     save('health.json',health)
