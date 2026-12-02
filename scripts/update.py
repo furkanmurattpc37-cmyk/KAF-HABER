@@ -546,7 +546,12 @@ def piha_feed(src):
     if retry and NOW<retry:return []
     categories=['gundem','ekonomi','dunya','siyaset','spor','saglik','teknoloji','kultur-sanat','magazin','yasam','egitim','kamu']
     cursor=int(state.get('cursor',0))%len(categories)
-    selected=['']+[categories[(cursor+i)%len(categories)] for i in range(3)]
+    progress=load('edition-progress.json',{}) or {}
+    full_counts={k:v.get('full_text_articles',0) for k,v in progress.get('categories',{}).items()}
+    # Two underfilled desks plus one rotating desk: bounded requests and no starvation.
+    rotated=[categories[(cursor+i)%len(categories)] for i in range(len(categories))]
+    priority=sorted(rotated,key=lambda c:full_counts.get(PIHA_CATEGORIES[c],0))
+    selected=['']+priority[:2]+[next(c for c in rotated if c not in priority[:2])]
     report={}
     rows={}
     private_media={}
@@ -575,7 +580,7 @@ def piha_feed(src):
         except Exception:
             # Never print the request URL or exceptions which might contain the token.
             report[cat or 'latest']={'error':'RSS fetch or parse failed'}
-    state['cursor']=(cursor+3)%len(categories)
+    state['cursor']=(cursor+1)%len(categories)
     save('piha-state.json',state)
     media_counts=piha_private_photos(list(rows.values()),private_media,secret)
     save('piha-diagnostic.json',{'checked':NOW.isoformat(),'feeds':report,'unique_accepted':len(rows),'private_media':media_counts})
@@ -771,7 +776,8 @@ def photos(rows):
     health={}
     cooldown=load('media-cooldown.json',{}) or {}
     prior=load('content-quality.json',{}) or {}
-    counts={k:v.get('with_photo',0) for k,v in prior.get('categories',{}).items()}
+    edition=load('edition-progress.json',{}) or {}
+    counts={k:v.get('full_text_articles',0) for k,v in edition.get('categories',{}).items()}
     # Serve cached photos first, then spend a small request budget on underfilled categories.
     def priority(row):
         url=row.get('image_url','')
@@ -820,7 +826,7 @@ def photos(rows):
                         continue
                     new_requests+=1
                 if is_piha:
-                    if piha_requests>=30:
+                    if piha_requests>=45:
                         health[x['id']]={'status':'queued_for_next_run'}
                         continue
                     piha_requests+=1
@@ -1323,7 +1329,7 @@ def edition_progress(rows,ready):
         group=[r for r in ready if r.get('category')==name]
         full=sum(r.get('kind')!='link' and sum(len(p.split()) for p in r.get('body',[]) if isinstance(p,str))>=70 for r in group)
         counts[name]={'photo_articles':len(group),'full_text_articles':full,'target':goal,'missing_full_text':max(0,goal-full)}
-    return {'checked':NOW.isoformat(),'target':sum(goals.values()),'photo_articles':sum(v['photo_articles'] for v in counts.values()),'full_text_articles':sum(v['full_text_articles'] for v in counts.values()),'categories':counts}
+    return {'checked':NOW.isoformat(),'target':sum(goals.values()),'photo_articles':sum(v['photo_articles'] for v in counts.values()),'full_text_articles':sum(v['full_text_articles'] for v in counts.values()),'balanced_full_text_articles':sum(min(v['full_text_articles'],v['target']) for v in counts.values()),'remaining_full_text':sum(v['missing_full_text'] for v in counts.values()),'categories':counts}
 
 def main():
     rows=collect()
