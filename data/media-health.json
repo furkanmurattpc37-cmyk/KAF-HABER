@@ -1,11 +1,56 @@
 {
+  "908e7bc472d5b89bb765": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "76309f1f67afb9958870": {
+    "status": "cached",
+    "bytes": 158040,
+    "phash": "fa64845c930ed16f"
+  },
   "ec3925222f1299e7b6c2": {
     "status": "download_failed",
     "error": "Invalid or tiny source image"
   },
   "5e313324fee720ae9b9e": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "cached",
+    "bytes": 97798,
+    "phash": "b3ca0c36b3d90c67"
+  },
+  "7f48f6c2972138a72c76": {
+    "status": "cached",
+    "bytes": 174068,
+    "phash": "b0416e6b95ac4f35"
+  },
+  "b2d2916f46c5a614fc69": {
+    "status": "cached",
+    "bytes": 181642,
+    "phash": "e18b498f2aaf8a27"
+  },
+  "0fd624bcdcfd9bec755c": {
+    "status": "cached",
+    "bytes": 135084,
+    "phash": "c0c02f93933f3f31"
+  },
+  "c72d9285757a34586620": {
+    "status": "cached",
+    "bytes": 219598,
+    "phash": "d04d1fcbd38c4a1e"
+  },
+  "6cefc631a751a51de0be": {
+    "status": "cached",
+    "bytes": 37358,
+    "phash": "ba83a5719964971d"
+  },
+  "a47d66eec0bfe42f219e": {
+    "status": "cached",
+    "bytes": 216674,
+    "phash": "8f8ec259a4c6d339"
+  },
+  "3e7773da5ec4458a586b": {
+    "status": "cached",
+    "bytes": 35180,
+    "phash": "c7c31d49ed38143e"
   },
   "magazin-lang-lang-akm-20261202": {
     "status": "cached",
@@ -21,6 +66,11 @@
     "status": "cached",
     "bytes": 126676,
     "phash": "d3ccdb40ccd3e4c2"
+  },
+  "d0915d56df3b35acef97": {
+    "status": "cached",
+    "bytes": 106238,
+    "phash": "b5b530746466e2f8"
   },
   "nasa-atlantik-firtina": {
     "status": "cached",
@@ -66,10 +116,19 @@
     "status": "download_failed",
     "error": "Invalid or tiny source image"
   },
+  "97c6b8ad1ef6b3c072b8": {
+    "status": "cached",
+    "bytes": 150116,
+    "phash": "cea0b1ce6e221b3d"
+  },
   "nasa-shivelyuch-2026": {
     "status": "cached",
     "bytes": 164590,
     "phash": "8f82be0c333bcacc"
+  },
+  "e386c44a3662da878429": {
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
   },
   "nasa-resolution-2026": {
     "status": "cached",

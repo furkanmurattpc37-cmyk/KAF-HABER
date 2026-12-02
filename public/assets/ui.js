@@ -29,7 +29,7 @@ document.querySelector('.tick b').textContent='Haber akışı';q('tk',fresh.slic
 q('tr','<b>Gündemdekiler</b>'+[...new Set(P.map(x=>x.category))].slice(0,6).map(t=>`<a class="tg" href="${catlink(slug(t))}">#${e(t)}</a>`).join(''));
 q('ed',slots(editorial(P).slice(0,10),10,'s'));
 q('g1',slots(by('Gündem'),9)||empty('Fotoğraflı gündem haberleri hazırlanıyor.'));
-const eco=by('Ekonomi');q('g2',eco.length?c(eco[0],'big')+`<div>${slots(eco.slice(1),8,'h')}</div>`:empty('Fotoğraflı ekonomi haberleri hazırlanıyor.'));
+const eco=by('Ekonomi');const ecoEl=document.getElementById('g2');ecoEl.classList.toggle('eco-compact',eco.length<5);q('g2',eco.length?(eco.length<5?slots(eco,4):c(eco[0],'big')+`<div>${slots(eco.slice(1),8,'h')}</div>`):empty('Fotoğraflı ekonomi haberleri hazırlanıyor.'));
 q('g3',blk('Dünya',by('Dünya')));q('g4',blk('Spor',by('Spor')));
 q('g7',slots(by('Politika'),9)||empty('Fotoğraflı politika haberleri hazırlanıyor.'));
 q('g8',blk('Sağlık',by('Sağlık')));q('g9',blk('Kültür Sanat',by('Kültür Sanat')));

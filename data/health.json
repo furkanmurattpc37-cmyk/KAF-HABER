@@ -3,10 +3,6 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
-  },
   "TCMB": {
     "ok": true,
     "count": 0
@@ -14,6 +10,10 @@
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -83,6 +83,10 @@
     "ok": true,
     "count": 30
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "TRT Haber – Dosya Haber": {
     "ok": true,
     "count": 8
@@ -90,10 +94,6 @@
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 5
   },
   "Ticaret Bakanlığı": {
     "ok": true,

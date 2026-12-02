@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-02T18:27:15+00:00",
-  "total": 265,
+  "generated_at": "2026-12-02T18:42:11+00:00",
+  "total": 268,
   "categories": {
     "Dünya": {
-      "total": 40,
-      "fresh_48h": 37,
+      "total": 42,
+      "fresh_48h": 39,
       "complete": 3,
       "original": 0,
       "with_photo": 4,
       "long_400_words": 0,
-      "short_source_record": 35
+      "short_source_record": 37
     },
     "Gündem": {
-      "total": 84,
-      "fresh_48h": 74,
+      "total": 83,
+      "fresh_48h": 73,
       "complete": 2,
       "original": 0,
-      "with_photo": 2,
+      "with_photo": 3,
       "long_400_words": 1,
-      "short_source_record": 80
+      "short_source_record": 79
     },
     "Magazin": {
       "total": 32,
       "fresh_48h": 31,
       "complete": 2,
       "original": 0,
-      "with_photo": 2,
+      "with_photo": 3,
       "long_400_words": 0,
       "short_source_record": 30
     },
@@ -34,7 +34,7 @@
       "fresh_48h": 35,
       "complete": 1,
       "original": 1,
-      "with_photo": 2,
+      "with_photo": 5,
       "long_400_words": 0,
       "short_source_record": 34
     },
@@ -56,50 +56,50 @@
       "long_400_words": 0,
       "short_source_record": 11
     },
+    "Kültür Sanat": {
+      "total": 15,
+      "fresh_48h": 6,
+      "complete": 0,
+      "original": 0,
+      "with_photo": 3,
+      "long_400_words": 0,
+      "short_source_record": 13
+    },
     "Sağlık": {
       "total": 13,
       "fresh_48h": 3,
       "complete": 0,
       "original": 0,
-      "with_photo": 1,
+      "with_photo": 2,
       "long_400_words": 0,
       "short_source_record": 12
     },
-    "Kültür Sanat": {
-      "total": 14,
-      "fresh_48h": 5,
+    "Politika": {
+      "total": 2,
+      "fresh_48h": 2,
       "complete": 0,
       "original": 0,
-      "with_photo": 0,
+      "with_photo": 2,
       "long_400_words": 0,
-      "short_source_record": 12
+      "short_source_record": 1
     },
     "Spor": {
       "total": 18,
       "fresh_48h": 9,
       "complete": 1,
       "original": 0,
-      "with_photo": 1,
+      "with_photo": 2,
       "long_400_words": 0,
       "short_source_record": 17
-    },
-    "Politika": {
-      "total": 1,
-      "fresh_48h": 1,
-      "complete": 0,
-      "original": 0,
-      "with_photo": 1,
-      "long_400_words": 0,
-      "short_source_record": 0
     }
   },
-  "fresh_48h": 203,
+  "fresh_48h": 206,
   "complete": 10,
   "original": 1,
-  "with_photo": 16,
+  "with_photo": 27,
   "long_400_words": 1,
-  "short_source_record": 239,
-  "published": 16,
-  "pending_photo": 249,
+  "short_source_record": 242,
+  "published": 27,
+  "pending_photo": 241,
   "public_photo_coverage": 100
 }
