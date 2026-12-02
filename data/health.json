@@ -3,7 +3,7 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "TCMB": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
   },
@@ -11,13 +11,13 @@
     "ok": true,
     "count": 6
   },
+  "TCMB": {
+    "ok": true,
+    "count": 0
+  },
   "TFF": {
     "ok": true,
     "count": 6
-  },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
   },
   "TBMM": {
     "ok": true,
@@ -87,6 +87,14 @@
     "ok": true,
     "count": 8
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 114
+  },
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
@@ -94,13 +102,5 @@
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 125
   }
 }

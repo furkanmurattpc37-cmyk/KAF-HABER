@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-02T20:20:52.792845+00:00",
+  "checked": "2026-12-02T20:27:51.499223+00:00",
   "target": 300,
-  "photo_articles": 181,
-  "full_text_articles": 166,
-  "balanced_full_text_articles": 141,
-  "remaining_full_text": 159,
+  "photo_articles": 222,
+  "full_text_articles": 207,
+  "balanced_full_text_articles": 165,
+  "remaining_full_text": 135,
   "categories": {
     "Gündem": {
       "photo_articles": 57,
@@ -19,16 +19,16 @@
       "missing_full_text": 8
     },
     "Dünya": {
-      "photo_articles": 5,
-      "full_text_articles": 4,
+      "photo_articles": 19,
+      "full_text_articles": 18,
       "target": 30,
-      "missing_full_text": 26
+      "missing_full_text": 12
     },
     "Politika": {
-      "photo_articles": 30,
-      "full_text_articles": 28,
+      "photo_articles": 49,
+      "full_text_articles": 47,
       "target": 30,
-      "missing_full_text": 2
+      "missing_full_text": 0
     },
     "Spor": {
       "photo_articles": 8,
@@ -43,10 +43,10 @@
       "missing_full_text": 9
     },
     "Sağlık": {
-      "photo_articles": 4,
-      "full_text_articles": 3,
+      "photo_articles": 12,
+      "full_text_articles": 11,
       "target": 30,
-      "missing_full_text": 27
+      "missing_full_text": 19
     },
     "Yaşam": {
       "photo_articles": 16,
