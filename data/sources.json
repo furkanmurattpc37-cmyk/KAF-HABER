@@ -133,5 +133,12 @@
     "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
     "host": "trthaber.com",
     "type": "rss"
+  },
+  {
+    "name": "Press Haber Ajansı (PHA)",
+    "category": "Gündem",
+    "url": "https://www.press.org.tr/ajans/feed.json",
+    "host": "press.org.tr",
+    "type": "press_json"
   }
 ]
