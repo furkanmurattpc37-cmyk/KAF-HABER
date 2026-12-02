@@ -25,7 +25,7 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Haber ve gorsel toplama
         run: python scripts/update.py
-      - name: Degisiklikleri kaydet
+      - name: Yayin degisikliklerini kontrol et
         id: changed
         run: |
           git add public data
@@ -33,12 +33,6 @@ jobs:
             echo 'publish=false' >> "$GITHUB_OUTPUT"
           else
             echo 'publish=true' >> "$GITHUB_OUTPUT"
-          fi
-          git config user.name 'KAF Haber bot'
-          git config user.email 'kaf-haber-bot@users.noreply.github.com'
-          if ! git diff --cached --quiet; then
-            git commit -m 'KAF Haber: kaynak guncellemesi'
-            git push
           fi
       - name: Cloudflare Static Assets yayini
         if: ${{ vars.CF_DEPLOY_ENABLED == 'true' && (steps.changed.outputs.publish == 'true' || github.event_name == 'workflow_dispatch') }}
@@ -48,3 +42,12 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: '4'
           command: deploy
+
+      - name: Degisiklikleri kaydet
+        run: |
+          git config user.name 'KAF Haber bot'
+          git config user.email 'kaf-haber-bot@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'KAF Haber: kaynak guncellemesi'
+            git push
+          fi
