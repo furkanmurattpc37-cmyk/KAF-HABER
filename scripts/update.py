@@ -1026,12 +1026,45 @@ def content_quality(rows):
             if k!='total':report[k]+=v
     return report
 
+def retain_published_archive(rows):
+    """Keep previous locally published records, with original dates and credits."""
+    p=PUBLIC/'assets'/'news.js'
+    if not p.exists():return rows
+    try:
+        raw=p.read_text(encoding='utf-8').strip()
+        prefix='const KAF_ROWS='
+        if not raw.startswith(prefix) or not raw.endswith(';'):return rows
+        old=json.loads(raw[len(prefix):-1])
+        if not isinstance(old,list):return rows
+    except (OSError,ValueError):return rows
+    seen={r['id'] for r in rows}
+    urls={dedup_key(r) for r in rows}
+    retained=[]
+    for r in old:
+        if not isinstance(r,dict) or not all(isinstance(r.get(k),str) and r[k] for k in ('id','title','category','date','url','source')):continue
+        if r['category'] not in CATS or r['id'] in seen or dedup_key(r) in urls:continue
+        if r.get('image_rights_confirmed') is not True:continue
+        if not when(r['date']):continue
+        retained.append(r);seen.add(r['id']);urls.add(dedup_key(r))
+        if len(retained)>=3000:break
+    return rows+retained
+
+def edition_progress(rows,ready):
+    goals={k:30 for k in CATS if k!='Video'}
+    counts={}
+    for name,goal in goals.items():
+        group=[r for r in ready if r.get('category')==name]
+        full=sum(r.get('kind')!='link' and sum(len(p.split()) for p in r.get('body',[]) if isinstance(p,str))>=70 for r in group)
+        counts[name]={'photo_articles':len(group),'full_text_articles':full,'target':goal,'missing_full_text':max(0,goal-full)}
+    return {'checked':NOW.isoformat(),'target':sum(goals.values()),'photo_articles':sum(v['photo_articles'] for v in counts.values()),'full_text_articles':sum(v['full_text_articles'] for v in counts.values()),'categories':counts}
+
 def main():
     rows=collect()
     previous=load('market.json',{}) or {}
     current=market_data()
     portal_data()
     rows.extend(own_reports(current,previous))
+    rows=retain_published_archive(rows)
     rows.sort(key=lambda x:x['date'],reverse=True)
     enrich_photos(rows)
     photos(rows)
@@ -1045,6 +1078,7 @@ def main():
     quality['published_categories']={k:sum(r['category']==k for r in ready) for k in CATS}
     quality['published_full_text']=sum(r.get('kind')!='link' and sum(len(p.split()) for p in r.get('body',[]) if isinstance(p,str))>=70 for r in ready)
     save('content-quality.json',quality)
+    save('edition-progress.json',edition_progress(rows,ready))
     print('CONTENT QUALITY',json.dumps(quality,ensure_ascii=False))
     prune_unpublished_pages(ready)
     render(ready)
