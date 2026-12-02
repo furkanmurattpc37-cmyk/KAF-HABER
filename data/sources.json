@@ -32,7 +32,7 @@
   {
     "name": "İzmir Büyükşehir Belediyesi",
     "category": "Gündem",
-    "url": "https://www.izmir.bel.tr/tr/Haberler",
+    "url": "https://www.izmir.bel.tr/tr/HaberArsivi/261",
     "host": "izmir.bel.tr",
     "type": "html",
     "pattern": "/tr/Haberler/[^/?]+/\\d+/\\d+$",
@@ -77,5 +77,61 @@
     "host": "nasa.gov",
     "type": "html",
     "pattern": "/earth/earth-observatory/[^/?]+/$"
+  },
+  {
+    "name": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "url": "https://www.trthaber.com/gundem_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "url": "https://www.trthaber.com/dunya_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "url": "https://www.trthaber.com/ekonomi_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Spor",
+    "category": "Spor",
+    "url": "https://www.trthaber.com/spor_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Yaşam",
+    "category": "Yaşam",
+    "url": "https://www.trthaber.com/yasam_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Sağlık",
+    "category": "Sağlık",
+    "url": "https://www.trthaber.com/saglik_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Kültür Sanat",
+    "category": "Kültür Sanat",
+    "url": "https://www.trthaber.com/kultur_sanat_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
+  },
+  {
+    "name": "TRT Haber – Teknoloji",
+    "category": "Teknoloji",
+    "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
+    "host": "trthaber.com",
+    "type": "rss"
   }
 ]
