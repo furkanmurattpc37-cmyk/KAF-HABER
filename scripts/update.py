@@ -66,9 +66,9 @@ def when(s):
             d=parsedate_to_datetime(s)
             return d.astimezone(UTC) if d and d.tzinfo else None
         except (ValueError,TypeError,OverflowError):return None
-def record(src,title,url,date,candidate=''):
+def record(src,title,url,date,candidate='',max_age_days=14):
     title=clean(title); d=when(date)
-    if not d or not NOW-dt.timedelta(days=14)<=d<=NOW+dt.timedelta(minutes=5):return None
+    if not d or not NOW-dt.timedelta(days=max_age_days)<=d<=NOW+dt.timedelta(minutes=5):return None
     if not title or len(title)>350 or not allowed(url,src['host']):return None
     p=urlsplit(url);url=urlunsplit((p.scheme,p.netloc,p.path,p.query,''))
     row={'id':hashlib.sha256(url.encode()).hexdigest()[:20],'kind':'link','title':title,'date':str(date) if re.fullmatch(r'\d{4}-\d{2}-\d{2}',str(date)) else d.isoformat(timespec='seconds'),'url':url,'source':src['name'],'category':src['category']}
@@ -336,6 +336,7 @@ def release_rss(src):
     return press_items(src,items)
 
 PIHA_POLICY='https://piha.com.tr/'
+PIHA_ARCHIVE_DAYS=60
 PIHA_CATEGORIES={'gundem':'Gündem','ekonomi':'Ekonomi','dunya':'Dünya','siyaset':'Politika','politika':'Politika','spor':'Spor','saglik':'Sağlık','teknoloji':'Teknoloji','bilim-teknoloji':'Teknoloji','kultur-sanat':'Kültür Sanat','kultur ve sanat':'Kültür Sanat','magazin':'Magazin','yasam':'Yaşam','egitim':'Gündem','kamu':'Gündem'}
 def piha_category(value):
     import unicodedata
@@ -365,7 +366,7 @@ def piha_parse(raw,category,secret,private_media=None):
     if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('PIHA XML DTD rejected')
     parsed=feedparser.parse(raw)
     if not parsed.get('version'):raise ValueError('PIHA response not RSS')
-    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'image_rejections':{},'invalid_reasons':{},'https_upgrades':0,'xml_fields':{},'max_body_words':0}
+    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'image_rejections':{},'invalid_reasons':{},'category_labels':{},'https_upgrades':0,'xml_fields':{},'max_body_words':0}
     # Read nonstandard XML tags too. Diagnostics contain field names and sizes only.
     root=ET.fromstring(raw)
     def tagname(node):
@@ -400,7 +401,11 @@ def piha_parse(raw,category,secret,private_media=None):
             link=safe_url(entry.get('link'))
             tags=[v.get('term','') for v in entry.get('tags',[]) if isinstance(v,dict)]
             tags += [clean(f.text) for f in fields if tagname(f)=='category' and f.text]
-            cat=next((v for t in tags if (v:=piha_category(t))),None) or PIHA_CATEGORIES.get(category,'Gündem')
+            explicit_category=next((v for t in tags if (v:=piha_category(t))),None)
+            cat=explicit_category or PIHA_CATEGORIES.get(category,'Gündem')
+            for label in tags:
+                if isinstance(label,str) and re.fullmatch(r'[\w -]{1,40}',label) and (not secret or secret not in label):
+                    counts['category_labels'][label]=counts['category_labels'].get(label,0)+1
             versions=[v.get('value','') for v in entry.get('content',[]) if isinstance(v,dict)]+[entry.get('summary','')]
             for f in fields:
                 if tagname(f) in body_names:
@@ -469,9 +474,9 @@ def piha_parse(raw,category,secret,private_media=None):
             # Reject any record which would persist its private subscription credential.
             if secret and secret in json.dumps([title,body,tags,entry.get('author','')],ensure_ascii=False):invalid('credential_in_content');continue
             if not date:invalid('unrecognized_date');continue
-            if not NOW-dt.timedelta(days=14)<=date<=NOW+dt.timedelta(minutes=5):invalid('date_outside_window');continue
+            if not NOW-dt.timedelta(days=PIHA_ARCHIVE_DAYS)<=date<=NOW+dt.timedelta(minutes=5):invalid('date_outside_window');continue
             if not title or len(title)>350:invalid('invalid_title');continue
-            r=record({'name':'PİHA','category':cat,'host':'piha.com.tr'},title,link or PIHA_POLICY,date.isoformat())
+            r=record({'name':'PİHA','category':cat,'host':'piha.com.tr'},title,link or PIHA_POLICY,date.isoformat(),max_age_days=PIHA_ARCHIVE_DAYS)
             if not r:invalid('record_validation');continue
             raw_guid=next((clean(f.text) for f in fields if tagname(f) in ('guid','id') and f.text),'')
             guid=str(raw_guid or entry.get('id') or (title+'|'+date.isoformat()))
@@ -482,6 +487,7 @@ def piha_parse(raw,category,secret,private_media=None):
                 r.pop('image_url',None);r.pop('image_host',None)
                 r['piha_cache']=hashlib.sha256(('piha-photo:'+r['id']).encode()).hexdigest()[:20]+'.webp'
                 private_media[r['id']]=private_image
+            r['piha_category_basis']='source' if explicit_category else ('feed' if category else 'general')
             rows.append(r);counts['accepted']+=1
         except Exception as exc:
             # Log only exception class, never content, credentials, or URLs.
@@ -555,6 +561,7 @@ def piha_feed(src):
     report={}
     rows={}
     private_media={}
+    latest_ids=set()
     class NoRedirect(HTTPRedirectHandler):
         def redirect_request(self,req,fp,code,msg,headers,newurl):
             raise ValueError('PIHA redirect refused')
@@ -568,8 +575,22 @@ def piha_feed(src):
             if len(raw)>6_000_000:raise ValueError('PIHA response too large')
             items,counts=piha_parse(raw,cat,secret,private_media)
             report[cat or 'latest']=counts
+            ids={item['id'] for item in items}
+            if not cat:latest_ids=ids
+            overlap=len(ids & latest_ids)/max(1,len(ids))
+            counts['latest_overlap_percent']=round(100*overlap) if cat else 100
+            # Some unsupported category filters return the generic feed unchanged.
+            # Never relabel a generic headline just because a different filter was requested.
+            if cat and overlap>=0.5:
+                counts['generic_feed_detected']=True
+                for item in items:
+                    if item.get('piha_category_basis')!='source':
+                        item['category']='Gündem'
+                        item['piha_category_basis']='general'
             for item in items:
-                if item['id'] not in rows or cat:rows[item['id']]=item
+                previous=rows.get(item['id'])
+                if not previous or (previous.get('piha_category_basis')!='source' and item.get('piha_category_basis')=='source'):
+                    rows[item['id']]=item
         except HTTPError as exc:
             report[cat or 'latest']={'http_status':exc.code}
             if exc.code in (401,403,429,503):
