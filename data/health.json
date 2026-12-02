@@ -15,9 +15,9 @@
     "ok": true,
     "count": 6
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "MEB": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "TBMM": {
     "ok": true,
@@ -26,6 +26,10 @@
   "NASA Earth Observatory": {
     "ok": true,
     "count": 3
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -67,21 +71,13 @@
     "ok": true,
     "count": 0
   },
-  "MEB": {
+  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
-    "count": 5
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
+    "count": 0
   },
   "Habertürk – Magazin": {
     "ok": true,
     "count": 30
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": true,
-    "count": 0
   },
   "TRT Haber – Türkiye": {
     "ok": true,
@@ -91,13 +87,17 @@
     "ok": true,
     "count": 8
   },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 86
+  },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
-  "PİHA – Abone RSS": {
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 128
+    "count": 6
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
