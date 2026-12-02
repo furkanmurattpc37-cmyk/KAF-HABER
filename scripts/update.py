@@ -13,6 +13,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.error import HTTPError
 from xml.sax.saxutils import escape
 import feedparser
 from rapidfuzz import fuzz
@@ -45,7 +46,7 @@ def fetch(url,host,limit=2_000_000):
         def redirect_request(self,req,fp,code,msg,headers,newurl):
             if not allowed(newurl,host):raise ValueError('Redirect outside source domain')
             return super().redirect_request(req,fp,code,msg,headers,newurl)
-    with build_opener(Redirect()).open(Request(url,headers={'User-Agent':'KAFHaberSourceReader/1.0','Accept':'*/*'}),timeout=12) as r:
+    with build_opener(Redirect()).open(Request(url,headers={'User-Agent':'KAFHaberSourceReader/1.0 (https://github.com/furkanmurattpc37-cmyk/KAF-HABER)','Accept':'*/*'}),timeout=12) as r:
         if not allowed(r.geturl(),host):raise ValueError('Invalid response URL')
         raw=r.read(limit+1)
     if len(raw)>limit:raise ValueError('Response too large')
@@ -172,6 +173,7 @@ def photos(rows):
     directory=PUBLIC/'assets'/'photos';directory.mkdir(parents=True,exist_ok=True)
     Image.MAX_IMAGE_PIXELS=32_000_000
     health={}
+    cooldown=load('media-cooldown.json',{}) or {}
     for x in rows:
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
@@ -181,6 +183,10 @@ def photos(rows):
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
         try:
             if not p.exists():
+                retry_at=when(cooldown.get(host,''))
+                if retry_at and NOW<retry_at:
+                    health[x['id']]={'status':'rate_limit_cooldown','retry_after':retry_at.isoformat()}
+                    continue
                 raw=fetch(url,host,10_000_000)
                 with Image.open(io.BytesIO(raw)) as im:
                     if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<320:raise ValueError('Invalid or tiny source image')
@@ -194,9 +200,18 @@ def photos(rows):
             with Image.open(p) as im:im.verify()
             x['image']='/assets/photos/'+name
             with Image.open(p) as im:health[x['id']]={'status':'cached','bytes':p.stat().st_size,'phash':str(imagehash.phash(im))}
+        except HTTPError as e:
+            if e.code in (429,503):
+                value=e.headers.get('Retry-After','') if e.headers else ''
+                retry_at=NOW+dt.timedelta(seconds=max(900,int(value))) if value.isdigit() else (when(value) or NOW+dt.timedelta(hours=6))
+                cooldown[host]=max(retry_at,NOW+dt.timedelta(minutes=15)).isoformat()
+                health[x['id']]={'status':'rate_limit_cooldown','retry_after':cooldown[host]}
+            else:
+                health[x['id']]={'status':'download_failed','error':str(e)[:160]}
         except Exception as e:
             health[x['id']]={'status':'download_failed','error':str(e)[:160]}
             # Only successfully validated local images are published.
+    save('media-cooldown.json',cooldown)
     save('media-health.json',health)
     print('MEDIA HEALTH',json.dumps(health,ensure_ascii=False))
 def js(value):
