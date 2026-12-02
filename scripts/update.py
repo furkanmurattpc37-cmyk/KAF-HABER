@@ -30,7 +30,7 @@ DATA=ROOT/'data'
 PUBLIC=ROOT/'public'
 UTC=dt.timezone.utc
 NOW=dt.datetime.now(UTC)
-CATS={'Gündem':'gundem','Ekonomi':'ekonomi','Dünya':'dunya','Politika':'politika','Spor':'spor','Teknoloji':'teknoloji','Sağlık':'saglik','Yaşam':'yasam','Kültür Sanat':'kultur-sanat','Video':'video'}
+CATS={'Gündem':'gundem','Ekonomi':'ekonomi','Dünya':'dunya','Politika':'politika','Spor':'spor','Teknoloji':'teknoloji','Sağlık':'saglik','Yaşam':'yasam','Kültür Sanat':'kultur-sanat','Magazin':'magazin','Video':'video'}
 def load(name, default=None):
     p=DATA/name
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
@@ -448,7 +448,10 @@ def enrich_photos(rows):
     cooldown=when(cache.get('_cooldown'))
     budget=4
     for row in rows:
-        if row.get('image_rights_confirmed'):continue
+        if row.get('image_rights_confirmed'):
+            if not row.get('image_source') and row.get('source')=='NASA Earth Observatory' and allowed(row.get('image_url',''),'assets.science.nasa.gov') and allowed(row.get('url',''),'nasa.gov'):
+                row['image_source']=row['url']
+            continue
         match=archive_topic(row)
         if not match:continue
         query,need,label=match
@@ -711,6 +714,47 @@ def write_sitemaps(rows,base):
         entries.append('<url><loc>'+escape(base+'/haber/'+x['id']+'/')+'</loc><news:news><news:publication><news:name>KAF Haber</news:name><news:language>tr</news:language></news:publication><news:publication_date>'+escape(x['date'])+'</news:publication_date><news:title>'+escape(x['title'])+'</news:title></news:news></url>')
     (PUBLIC/'news-sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'+''.join(entries)+'</urlset>',encoding='utf-8')
 
+ZODIAC_NAMES={'aries':'Koç','taurus':'Boğa','gemini':'İkizler','cancer':'Yengeç','leo':'Aslan','virgo':'Başak','libra':'Terazi','scorpio':'Akrep','sagittarius':'Yay','capricorn':'Oğlak','aquarius':'Kova','pisces':'Balık'}
+def horoscope_data(state,today):
+    cached=state.get('horoscope',{})
+    if cached.get('date')==today and len(cached.get('items',[]))==12:return
+    attempt=when(cached.get('attempt'))
+    if attempt and NOW-attempt<dt.timedelta(hours=2):return
+    try:
+        # Sigastra's documented teaser syndication, with visible credit; no full-text copying.
+        request=Request('https://sigastra.com/api/v1/daily?lang=tr',headers={'User-Agent':'KAFHaber/1.0','Accept':'application/json','Referer':site_base()+'/'})
+        class NoRedirect(HTTPRedirectHandler):
+            def redirect_request(self,req,fp,code,msg,headers,newurl):
+                raise ValueError('Horoscope redirect refused')
+        with build_opener(NoRedirect()).open(request,timeout=12) as response:
+            raw=response.read(350001)
+        if len(raw)>350000:raise ValueError('Horoscope size')
+        payload=json.loads(raw)
+        items=payload.get('items',[])
+        if not isinstance(items,list) or len(items)!=12:raise ValueError('Expected twelve signs')
+        declared=payload.get('date') or payload.get('periodKey')
+        if isinstance(declared,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',declared) and declared!=today:raise ValueError('Horoscope date mismatch')
+        out=[]
+        for i,item in enumerate(items):
+            if not isinstance(item,dict):raise ValueError('Horoscope item')
+            sign=item.get('sign')
+            if isinstance(sign,dict):sign=sign.get('key') or sign.get('slug') or sign.get('name')
+            key=str(sign or item.get('key') or item.get('slug') or '').lower()
+            names=list(ZODIAC_NAMES.values())
+            name=ZODIAC_NAMES.get(key) or next((v for v in names if v.casefold()==key.casefold()),None)
+            if not name:
+                # The provider may localize sign names in name/signName.
+                label=item.get('name') or item.get('signName')
+                name=next((v for v in names if v.casefold()==str(label).casefold()),None)
+            value=clean(item.get('text'))
+            if not name or len(value)<25 or len(value)>1800:raise ValueError('Invalid sign or text')
+            out.append({'name':name,'text':value})
+        if len({x['name'] for x in out})!=12:raise ValueError('Duplicate zodiac signs')
+        state['horoscope']={'date':today,'items':out,'source':'Sigastra','attempt':NOW.isoformat()}
+    except Exception as exc:
+        print('HOROSCOPE',str(exc)[:120])
+        state['horoscope']=dict(cached,attempt=NOW.isoformat())
+
 def portal_data():
     """Cache public service data; no API keys or paid fallback."""
     state=load('portal.json',{}) or {}
@@ -774,6 +818,7 @@ def portal_data():
                 sport={'checked':NOW.isoformat(),'standings':candidates[0]}
                 state['sport']=sport
         except Exception as exc:print('TFF DATA',str(exc)[:100])
+    horoscope_data(state,today)
     save('portal.json',state)
     return state
 
@@ -823,6 +868,7 @@ def render(rows):
     for label,k in CATS.items():emit('kategori/'+k+'/index.html','kategori-'+k,label+' | KAF Haber')
     for x in rows:
         if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
+    emit('burclar/index.html','burclar','Günlük burç yorumları | KAF Haber')
     emit('404.html','','KAF Haber')
     write_sitemaps(rows,base)
     write_rss(rows,base)
