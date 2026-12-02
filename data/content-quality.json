@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T19:17:09+00:00",
-  "total": 274,
+  "generated_at": "2026-12-02T19:19:48+00:00",
+  "total": 275,
   "categories": {
     "Dünya": {
-      "total": 45,
-      "fresh_48h": 42,
+      "total": 46,
+      "fresh_48h": 43,
       "complete": 3,
       "original": 0,
       "with_photo": 4,
       "long_400_words": 0,
-      "short_source_record": 40
+      "short_source_record": 41
     },
     "Gündem": {
       "total": 84,
@@ -93,14 +93,14 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 212,
+  "fresh_48h": 213,
   "complete": 22,
   "original": 2,
   "with_photo": 35,
   "long_400_words": 1,
-  "short_source_record": 236,
+  "short_source_record": 237,
   "published": 35,
-  "pending_photo": 239,
+  "pending_photo": 240,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 4,

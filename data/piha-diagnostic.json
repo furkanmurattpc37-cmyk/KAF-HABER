@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-02T19:19:48.261066+00:00",
+  "feeds": {
+    "latest": {
+      "received": 0,
+      "accepted": 0,
+      "short": 0,
+      "no_photo": 0,
+      "invalid": 0,
+      "image_hosts": {}
+    },
+    "gundem": {
+      "received": 50,
+      "accepted": 0,
+      "short": 30,
+      "no_photo": 0,
+      "invalid": 0,
+      "image_hosts": {}
+    },
+    "ekonomi": {
+      "received": 50,
+      "accepted": 0,
+      "short": 30,
+      "no_photo": 0,
+      "invalid": 0,
+      "image_hosts": {}
+    },
+    "dunya": {
+      "error": "RSS fetch or parse failed"
+    }
+  },
+  "unique_accepted": 0
+}
