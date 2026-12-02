@@ -34,4 +34,20 @@ class SourceTests(unittest.TestCase):
         self.assertIn('## Başlık',rows[0]['body'])
         self.assertTrue(rows[0]['image_rights_confirmed'])
         self.assertNotIn('test',rows[0]['body'])
+    def test_every_record_has_internal_page(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        row={'id':'test-link-123','title':'Test haber','date':u.NOW.isoformat(),'source':'Test kaynak','category':'Gündem','kind':'link','url':'https://example.org/news','excerpt':'Kaynağın kısa haber özeti burada.'}
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            with patch.object(u,'PUBLIC',root):
+                u.render([row])
+            article=root/'haber'/'test-link-123'/'index.html'
+            self.assertTrue(article.is_file())
+            self.assertIn('noindex,follow',article.read_text(encoding='utf-8'))
+            self.assertIn('haber-test-link-123',article.read_text(encoding='utf-8'))
+            ui=(root/'assets'/'ui.js').read_text(encoding='utf-8')
+            self.assertNotIn("x.kind==='link'?x.url",ui)
+            self.assertIn("const link=x=>online?'/haber/'",ui)
+            self.assertIn('RSS alıntısı',ui)
 if __name__=='__main__':unittest.main()
