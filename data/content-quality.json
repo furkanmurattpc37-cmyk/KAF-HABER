@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T15:49:12+00:00",
-  "total": 192,
+  "generated_at": "2026-12-02T17:44:00+00:00",
+  "total": 197,
   "categories": {
-    "Dünya": {
-      "total": 38,
-      "fresh_48h": 35,
-      "complete": 3,
-      "original": 0,
-      "with_photo": 4,
-      "long_400_words": 0,
-      "short_source_record": 33
-    },
     "Gündem": {
-      "total": 43,
-      "fresh_48h": 40,
+      "total": 47,
+      "fresh_48h": 44,
       "complete": 2,
       "original": 0,
       "with_photo": 2,
       "long_400_words": 1,
-      "short_source_record": 39
+      "short_source_record": 43
+    },
+    "Dünya": {
+      "total": 39,
+      "fresh_48h": 36,
+      "complete": 3,
+      "original": 0,
+      "with_photo": 4,
+      "long_400_words": 0,
+      "short_source_record": 34
     },
     "Ekonomi": {
       "total": 39,
@@ -84,10 +84,10 @@
       "short_source_record": 0
     }
   },
-  "fresh_48h": 136,
+  "fresh_48h": 141,
   "complete": 8,
   "original": 1,
   "with_photo": 12,
   "long_400_words": 1,
-  "short_source_record": 168
+  "short_source_record": 173
 }
