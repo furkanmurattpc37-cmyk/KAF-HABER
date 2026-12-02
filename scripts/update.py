@@ -402,13 +402,15 @@ def piha_parse(raw,category,secret,private_media=None):
             for m in entry.get('media_content',[])+entry.get('enclosures',[])+entry.get('media_thumbnail',[]):
                 typ=m.get('type','')
                 if not typ or typ.startswith('image/'):candidates.append(m.get('url') or m.get('href') or '')
-            candidates+=inline_images
             for f in fields:
                 if tagname(f) in image_names:
                     for child in f.iter():
                         candidates.extend(child.get(k,'') for k in ('url','href','src'))
                         value=(child.text or '').strip()
                         if value.startswith(('https://','http://','/')):candidates.append(value)
+            # Prefer the RSS item's designated cover to images embedded in the article body.
+            explicit_candidates=set(c for c in candidates if isinstance(c,str) and c)
+            candidates+=inline_images
             image=''; private_image=''
             def reject(reason):
                 counts['image_rejections'][reason]=counts['image_rejections'].get(reason,0)+1
@@ -424,8 +426,13 @@ def piha_parse(raw,category,secret,private_media=None):
                     full=urlunsplit(('https',p.hostname,p.path,p.query,''))
                     p=urlsplit(full)
                     counts['https_upgrades']+=1
-                if re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',p.path,re.I):
-                    reject('non_article_path');continue
+                # A CMS folder such as /default/news/ or /banner-images/ is not a filename.
+                # For explicitly supplied cover media, check the actual basename, not its folder.
+                filename=p.path.rstrip('/').rsplit('/',1)[-1].lower()
+                stem=filename.rsplit('.',1)[0]
+                placeholder=re.search(r'(?:^|[-_.])(?:logo|avatar|favicon|placeholder|banner|default|no[-_]?image|no[-_]?photo)(?:$|[-_.])',stem)
+                if placeholder or (candidate not in explicit_candidates and re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',p.path,re.I)):
+                    reject('non_article_filename' if placeholder else 'non_article_inline_path');continue
                 u=safe_url(full)
                 if u:
                     image=u;break
