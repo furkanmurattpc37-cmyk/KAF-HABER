@@ -7,13 +7,13 @@
     "ok": true,
     "count": 0
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -63,40 +63,40 @@
     "ok": true,
     "count": 0
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "Press Haber Ajansı – RSS": {
+    "ok": true,
+    "count": 0
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
+  },
+  "Habertürk – Magazin": {
+    "ok": true,
+    "count": 30
+  },
+  "TRT Haber – Türkiye": {
+    "ok": true,
+    "count": 30
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
+  },
+  "TRT Haber – Dosya Haber": {
+    "ok": true,
+    "count": 8
+  },
+  "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
   "MEB": {
     "ok": true,
     "count": 6
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": true,
-    "count": 0
-  },
-  "Habertürk – Magazin": {
-    "ok": true,
-    "count": 30
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
-  },
-  "TRT Haber – Türkiye": {
-    "ok": true,
-    "count": 30
-  },
-  "TRT Haber – Dosya Haber": {
-    "ok": true,
-    "count": 8
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
   }
 }
