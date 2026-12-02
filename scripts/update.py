@@ -351,10 +351,11 @@ def collect():
                     if not prev or prev.get('kind')!='release' or (x.get('kind')=='release' and x.get('word_count',0)>=prev.get('word_count',0)):known[x['id']]=x
             except Exception as e:health[src['name']]={'ok':False,'error':str(e)[:180]}
     unique=[]; urls={dedup_key(x) for x in seed}; recent={}
+    seed_ids={x['id'] for x in seed}
     for x in seed:
         recent.setdefault(x['category'],[]).append(x['title'].casefold())
     for x in sorted(known.values(),key=lambda x:(x.get('kind')=='release',x['date']),reverse=True):
-        if dedup_key(x) in urls:continue
+        if x['id'] in seed_ids or dedup_key(x) in urls:continue
         t=x['title'].casefold(); group=recent.setdefault(x['category'],[])
         if any(fuzz.ratio(t,y)>=94 for y in group[:180]):continue
         group.append(t);urls.add(dedup_key(x));unique.append(x)
