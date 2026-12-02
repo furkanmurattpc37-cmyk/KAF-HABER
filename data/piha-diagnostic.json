@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T19:46:51.695510+00:00",
+  "checked": "2026-12-02T19:48:52.080134+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -81,34 +81,36 @@
       },
       "max_body_words": 876
     },
-    "gundem": {
+    "ekonomi": {
       "received": 50,
-      "accepted": 47,
-      "short": 3,
+      "accepted": 20,
+      "short": 2,
       "no_photo": 0,
-      "invalid": 0,
+      "invalid": 28,
       "image_hosts": {
-        "panel.piha.com.tr": 47
+        "panel.piha.com.tr": 48
       },
       "image_rejections": {},
-      "invalid_reasons": {},
+      "invalid_reasons": {
+        "date_outside_window": 28
+      },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 11,
+        "title": 13,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 54,
-        "detail": 897,
+        "description": 64,
+        "detail": 751,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 891
+      "max_body_words": 751
     }
   },
-  "unique_accepted": 61,
+  "unique_accepted": 81,
   "private_media": {
     "cached": 0,
     "downloaded": 0,
