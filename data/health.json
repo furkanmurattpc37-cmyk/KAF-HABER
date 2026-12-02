@@ -7,10 +7,6 @@
     "ok": true,
     "count": 0
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
@@ -18,6 +14,10 @@
   "TFF": {
     "ok": true,
     "count": 6
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "TBMM": {
     "ok": true,
@@ -43,6 +43,10 @@
     "ok": true,
     "count": 9
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 8
@@ -50,10 +54,6 @@
   "TRT Haber – Sağlık": {
     "ok": true,
     "count": 12
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
@@ -71,10 +71,6 @@
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
-  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
@@ -82,6 +78,10 @@
   "Habertürk – Magazin": {
     "ok": true,
     "count": 30
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   },
   "TRT Haber – Türkiye": {
     "ok": true,
@@ -95,12 +95,12 @@
     "ok": true,
     "count": 6
   },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 89
-  },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 86
   }
 }
