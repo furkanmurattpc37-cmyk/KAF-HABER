@@ -51,6 +51,10 @@
     "ok": true,
     "count": 12
   },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
     "count": 13
@@ -64,14 +68,6 @@
     "count": 0
   },
   "Press Haber Ajansı – RSS": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
@@ -97,10 +93,14 @@
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 86
+    "count": 89
   },
-  "Ticaret Bakanlığı": {
+  "Basın Bültenleri": {
     "ok": true,
-    "count": 6
+    "count": 0
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
   }
 }
