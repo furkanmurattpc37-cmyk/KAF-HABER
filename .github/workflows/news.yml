@@ -1,6 +1,17 @@
 name: KAF Haber - otomatik haber yayini
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'src/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - 'data/seed.json'
+      - 'data/sources.json'
+      - 'wrangler.jsonc'
+      - '.github/workflows/news.yml'
   schedule:
     - cron: '2,17,32,47 * * * *'
 permissions:
@@ -25,6 +36,10 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Haber ve gorsel toplama
         run: python scripts/update.py
+      - name: JavaScript kontrolu
+        run: |
+          node --check public/assets/ui.js
+          node --check public/assets/news.js
       - name: Yayin degisikliklerini kontrol et
         id: changed
         run: |
