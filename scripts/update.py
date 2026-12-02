@@ -337,7 +337,7 @@ def release_rss(src):
 
 PIHA_POLICY='https://piha.com.tr/'
 PIHA_ARCHIVE_DAYS=60
-PIHA_CATEGORIES={'gundem':'Gündem','ekonomi':'Ekonomi','dunya':'Dünya','siyaset':'Politika','politika':'Politika','spor':'Spor','saglik':'Sağlık','teknoloji':'Teknoloji','bilim-teknoloji':'Teknoloji','kultur-sanat':'Kültür Sanat','kultur ve sanat':'Kültür Sanat','magazin':'Magazin','yasam':'Yaşam','egitim':'Gündem','kamu':'Gündem'}
+PIHA_CATEGORIES={'guncel':'Gündem','gundem':'Gündem','basketbol':'Spor','futbol':'Spor','voleybol':'Spor','ekonomi':'Ekonomi','dunya':'Dünya','siyaset':'Politika','politika':'Politika','spor':'Spor','saglik':'Sağlık','teknoloji':'Teknoloji','bilim-teknoloji':'Teknoloji','kultur-sanat':'Kültür Sanat','kultur ve sanat':'Kültür Sanat','magazin':'Magazin','yasam':'Yaşam','egitim':'Gündem','kamu':'Gündem'}
 def piha_category(value):
     import unicodedata
     value=''.join(c for c in unicodedata.normalize('NFKD',str(value).lower().replace('ı','i')) if not unicodedata.combining(c)).strip()
@@ -554,10 +554,15 @@ def piha_feed(src):
     cursor=int(state.get('cursor',0))%len(categories)
     progress=load('edition-progress.json',{}) or {}
     full_counts={k:v.get('full_text_articles',0) for k,v in progress.get('categories',{}).items()}
-    # Two underfilled desks plus one rotating desk: bounded requests and no starvation.
+    # Prioritize desks below their target, and rotate among them instead of
+    # repeatedly polling the same two slow or exhausted feeds.
     rotated=[categories[(cursor+i)%len(categories)] for i in range(len(categories))]
-    priority=sorted(rotated,key=lambda c:full_counts.get(PIHA_CATEGORIES[c],0))
-    selected=['']+priority[:2]+[next(c for c in rotated if c not in priority[:2])]
+    sequence=int(state.get('sequence',0))+1
+    last_polled=state.get('last_polled',{}) or {}
+    deficit=[c for c in rotated if full_counts.get(PIHA_CATEGORIES[c],0)<30]
+    pool=deficit if len(deficit)>=3 else rotated
+    priority=sorted(pool,key=lambda c:(last_polled.get(c,0)>=sequence-1 and c in last_polled,full_counts.get(PIHA_CATEGORIES[c],0)>=30,last_polled.get(c,0),full_counts.get(PIHA_CATEGORIES[c],0)))
+    selected=['']+priority[:3]
     report={}
     rows={}
     private_media={}
@@ -575,6 +580,7 @@ def piha_feed(src):
             if len(raw)>6_000_000:raise ValueError('PIHA response too large')
             items,counts=piha_parse(raw,cat,secret,private_media)
             report[cat or 'latest']=counts
+            if cat:last_polled[cat]=sequence
             ids={item['id'] for item in items}
             if not cat:latest_ids=ids
             overlap=len(ids & latest_ids)/max(1,len(ids))
@@ -602,6 +608,8 @@ def piha_feed(src):
             # Never print the request URL or exceptions which might contain the token.
             report[cat or 'latest']={'error':'RSS fetch or parse failed'}
     state['cursor']=(cursor+1)%len(categories)
+    state['sequence']=sequence
+    state['last_polled']=last_polled
     save('piha-state.json',state)
     media_counts=piha_private_photos(list(rows.values()),private_media,secret)
     save('piha-diagnostic.json',{'checked':NOW.isoformat(),'feeds':report,'unique_accepted':len(rows),'private_media':media_counts})
