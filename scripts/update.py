@@ -157,11 +157,16 @@ def press_feed(src):
     payload=json.loads(fetch(src['url'],src['host'],5_000_000))
     if not isinstance(payload,dict) or not isinstance(payload.get('items'),list):
         raise ValueError('Invalid PHA JSON feed')
+    return press_items(src,payload['items'])
+
+def press_items(src,items):
     out=[]
-    for item in payload['items'][:50]:
+    for item in items[:50]:
         if not isinstance(item,dict):continue
-        url=item.get('url') or item.get('external_url') or ''
-        if not isinstance(url,str) or not allowed(url,src['host']):continue
+        url=item.get('url') or item.get('external_url') or item.get('id') or ''
+        if not isinstance(url,str):continue
+        url=urljoin(src['url'],url)
+        if not allowed(url,src['host']):continue
         tags=item.get('tags') or []
         tagtext=' '.join(str(t) for t in tags).casefold()
         cat='Gündem'
@@ -174,6 +179,7 @@ def press_feed(src):
             ('Yaşam',('turizm','yaşam','gıda','eğitim','çevre','sosyal')),
         ]:
             if any(t in tagtext for t in terms):cat=category;break
+        if src.get('category') in CATS and src['category']!='Gündem' and cat=='Gündem':cat=src['category']
         r=record(dict(src,category=cat),item.get('title'),url,item.get('date_published'))
         if not r:continue
         raw=item.get('content_html') or ''
@@ -194,14 +200,52 @@ def press_feed(src):
         if sum(len(p.split()) for p in blocks)<70:continue
         meta=item.get('_press') or {}
         if not isinstance(meta,dict):meta={}
-        org=clean(meta.get('organization') if isinstance(meta.get('organization'),str) else '')
+        authors=item.get('authors') or []
+        author=next((v.get('name','') for v in authors if isinstance(v,dict) and v.get('name')), '')
+        org=clean(meta.get('organization') if isinstance(meta.get('organization'),str) else author)
         summary=clean(item.get('summary'))
-        r.update(kind='release',source='Press Haber Ajansı (PHA)',author=org or 'Press Haber Ajansı (PHA)',body=blocks,spot=summary or blocks[0].removeprefix('## '),content_type='Basın bülteni',reuse_policy='https://www.press.org.tr/ajans/entegrasyon',word_count=sum(len(p.split()) for p in blocks))
+        policy=src.get('reuse_policy','https://www.press.org.tr/ajans/entegrasyon')
+        name=src.get('publisher','Press Haber Ajansı (PHA)')
+        r.update(kind='release',source=name,author=org or name,body=blocks,spot=summary or blocks[0].removeprefix('## '),content_type='Basın bülteni',reuse_policy=policy,word_count=sum(len(p.split()) for p in blocks))
         image=item.get('image') or ''
-        if isinstance(image,str) and allowed(image,'press.org.tr') and urlsplit(image).path.startswith('/gorsel/'):
-            r.update(image_url=image,image_host='press.org.tr',image_source=url,image_rights_confirmed=True,image_policy='https://www.press.org.tr/ucretsiz-haber-api',image_alt=r['title'],image_credit=(org or 'Basın bülteni sağlayıcısı')+' / Press Haber Ajansı (PHA)')
+        if isinstance(image,str) and allowed(image,src['host']):
+            path=urlsplit(image).path
+            # Use supplied release media only; never arbitrary page banners/logos.
+            permitted=(src['host']=='press.org.tr' and path.startswith('/gorsel/')) or (src['host']=='basinbultenleri.com' and not re.search(r'logo|avatar|favicon|placeholder',path,re.I))
+            if permitted:
+                r.update(image_url=image,image_host=src['host'],image_source=url,image_rights_confirmed=True,image_policy=policy,image_alt=r['title'],image_credit=(org or 'Basın bülteni sağlayıcısı')+' / '+name)
         out.append(r)
     return out
+
+
+def release_rss(src):
+    raw=fetch(src['url'],src['host'],5_000_000)
+    if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('DTD rejected')
+    parsed=feedparser.parse(raw)
+    if not parsed.get('version'):raise ValueError('Not a recognized release RSS')
+    items=[]
+    for en in parsed.entries[:35]:
+        url=urljoin(src['url'],en.get('link',''))
+        if not allowed(url,src['host']):continue
+        content=next((v.get('value','') for v in en.get('content',[]) if v.get('value')), '')
+        image=''
+        for m in en.get('media_content',[])+en.get('enclosures',[])+en.get('media_thumbnail',[]):
+            u=m.get('url') or m.get('href') or ''
+            typ=m.get('type','')
+            if u and (not typ or typ.startswith('image/')):
+                image=urljoin(url,u);break
+        date=en.get('published') or en.get('updated')
+        # On this expressly licensed provider, retrieve release body if RSS is excerpt-only.
+        if src['host']=='basinbultenleri.com' and len(clean(content).split())<70:
+            try:
+                from trafilatura import extract
+                page_raw=fetch(url,src['host'])
+                body=extract(page_raw.decode('utf-8','replace'),include_comments=False,include_tables=False,favor_precision=True)
+                if body:
+                    content=''.join('<p>'+html.escape(p)+'</p>' for p in body.splitlines() if p.strip())
+            except Exception as e:print('release article',str(e)[:100])
+        items.append({'url':url,'title':en.get('title'),'date_published':date,'content_html':content,'summary':en.get('summary',''),'tags':[v.get('term','') for v in en.get('tags',[])],'authors':[{'name':en.get('author','')}],'image':image})
+    return press_items(src,items)
 
 def collect():
     old=load('feed.json',[]) or []
@@ -209,12 +253,14 @@ def collect():
     known={x['id']:x for x in old}
     health={}
     with cf.ThreadPoolExecutor(max_workers=4) as pool:
-        tasks={pool.submit(press_feed if src['type']=='press_json' else rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
+        tasks={pool.submit(press_feed if src['type']=='press_json' else release_rss if src['type']=='release_rss' else rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
         for job in cf.as_completed(tasks):
             src=tasks[job]
             try:
                 items=job.result();health[src['name']]={'ok':True,'count':len(items)}
-                for x in items:known[x['id']]=x
+                for x in items:
+                    prev=known.get(x['id'])
+                    if not prev or prev.get('kind')!='release' or (x.get('kind')=='release' and x.get('word_count',0)>=prev.get('word_count',0)):known[x['id']]=x
             except Exception as e:health[src['name']]={'ok':False,'error':str(e)[:180]}
     unique=[]; urls={x['url'] for x in seed}; recent={}
     for x in seed:
@@ -238,9 +284,10 @@ def photos(rows):
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
-        if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr') or not allowed(url,host):continue
+        if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr','basinbultenleri.com') or not allowed(url,host):continue
         if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy')=='https://creativecommons.org/licenses/by-sa/4.0/'):continue
         if host=='press.org.tr' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://www.press.org.tr/ajans/entegrasyon' and urlsplit(url).path.startswith('/gorsel/')):continue
+        if host=='basinbultenleri.com' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://basinbultenleri.com/ozellikler/yayincilar'):continue
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
         try:
             if not p.exists():
