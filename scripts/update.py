@@ -346,7 +346,7 @@ def piha_parse(raw,category,secret,private_media=None):
     if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('PIHA XML DTD rejected')
     parsed=feedparser.parse(raw)
     if not parsed.get('version'):raise ValueError('PIHA response not RSS')
-    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'xml_fields':{},'max_body_words':0}
+    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'image_rejections':{},'https_upgrades':0,'xml_fields':{},'max_body_words':0}
     # Read nonstandard XML tags too. Diagnostics contain field names and sizes only.
     root=ET.fromstring(raw)
     def tagname(node):
@@ -408,22 +408,32 @@ def piha_parse(raw,category,secret,private_media=None):
                     for child in f.iter():
                         candidates.extend(child.get(k,'') for k in ('url','href','src'))
                         value=(child.text or '').strip()
-                        if value.startswith(('https://','/')):candidates.append(value)
+                        if value.startswith(('https://','http://','/')):candidates.append(value)
             image=''; private_image=''
+            def reject(reason):
+                counts['image_rejections'][reason]=counts['image_rejections'].get(reason,0)+1
             for candidate in candidates:
                 if not isinstance(candidate,str) or not candidate:continue
                 host=urlsplit(urljoin('https://panel.piha.com.tr/',candidate)).hostname or ''
                 if re.fullmatch(r'[a-zA-Z0-9.-]{1,150}',host):
                     counts['image_hosts'][host]=counts['image_hosts'].get(host,0)+1
-                full=urljoin('https://panel.piha.com.tr/',html.unescape(candidate))
+                full=urljoin('https://panel.piha.com.tr/',html.unescape(candidate.strip()))
                 p=urlsplit(full)
-                if re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',p.path,re.I):continue
-                u=safe_url(candidate)
+                # Upgrade only the provider's own legacy HTTP media URLs. Never send tokens over HTTP.
+                if p.scheme=='http' and p.hostname in ('panel.piha.com.tr','piha.com.tr','www.piha.com.tr') and not p.username and not p.password and p.port in (None,80):
+                    full=urlunsplit(('https',p.hostname,p.path,p.query,''))
+                    p=urlsplit(full)
+                    counts['https_upgrades']+=1
+                if re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',p.path,re.I):
+                    reject('non_article_path');continue
+                u=safe_url(full)
                 if u:
                     image=u;break
                 # Private provider image URLs stay in memory, never in repository data.
                 if private_media is not None and allowed(full,'piha.com.tr') and p.hostname=='panel.piha.com.tr' and p.path not in ('/','/login'):
                     private_image=private_image or full
+                else:
+                    reject('unapproved_host_or_scheme' if not allowed(full,'piha.com.tr') else 'unsafe_or_unsupported_provider_url')
             if not image and not private_image:counts['no_photo']+=1;continue
             # Reject any record which would persist its private subscription credential.
             if secret and secret in json.dumps([title,body,tags,entry.get('author','')],ensure_ascii=False):counts['invalid']+=1;continue
