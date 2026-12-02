@@ -176,7 +176,8 @@ def photos(rows):
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
-        if host!='assets.science.nasa.gov' or not allowed(url,host):continue
+        if host not in ('assets.science.nasa.gov','upload.wikimedia.org') or not allowed(url,host):continue
+        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy')=='https://creativecommons.org/licenses/by-sa/4.0/'):continue
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
         try:
             if not p.exists():
@@ -186,6 +187,8 @@ def photos(rows):
                     im=ImageOps.exif_transpose(im).convert('RGB');im.thumbnail((1600,1600))
                     ph=str(imagehash.phash(im))
                     b=io.BytesIO();im.save(b,'WEBP',quality=80,method=4)
+                    if len(b.getvalue())>350_000:
+                        im.thumbnail((1280,1280));b=io.BytesIO();im.save(b,'WEBP',quality=76,method=4)
                     if len(b.getvalue())>1_800_000:raise ValueError('Image size limit')
                     p.write_bytes(b.getvalue())
             with Image.open(p) as im:im.verify()
