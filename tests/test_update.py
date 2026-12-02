@@ -91,4 +91,21 @@ class SourceTests(unittest.TestCase):
         self.assertTrue(rows[0]['image_rights_confirmed'])
         self.assertEqual(call.call_count,1)
         self.assertNotIn('test-placeholder',str(rows))
+    def test_original_economy_report(self):
+        today=u.NOW.date().isoformat()
+        yesterday=(u.NOW.date()-dt.timedelta(days=1)).isoformat()
+        report=u.economy_report({'date':today,'rates':{'USD':40.0,'EUR':45.0}},{'date':yesterday,'rates':{'USD':39.0,'EUR':44.0}})
+        self.assertEqual(report['kind'],'original')
+        self.assertEqual(report['author'],'KAF Haber Veri Servisi')
+        self.assertIn('40,0000',report['spot'])
+        self.assertIn('## Önceki kayıtla karşılaştırma',report['body'])
+        self.assertTrue(report['url'].startswith('https://www.tcmb.gov.tr/kurlar/'))
+    def test_original_earthquake_report(self):
+        item={'id':'example-quake','properties':{'type':'earthquake','status':'reviewed','mag':4.7,'time':int(u.NOW.timestamp()*1000),'url':'https://earthquake.usgs.gov/earthquakes/eventpage/example-quake'},'geometry':{'coordinates':[32.0,39.0,10.0]}}
+        rows=u.quake_reports({'features':[item]})
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['kind'],'original')
+        self.assertEqual(rows[0]['source'],'USGS')
+        item['properties']['status']='automatic'
+        self.assertEqual(u.quake_reports({'features':[item]}),[])
 if __name__=='__main__':unittest.main()
