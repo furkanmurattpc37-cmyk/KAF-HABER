@@ -1,5 +1,25 @@
 [
   {
+    "id": "905c2d6fceebf3d210fc",
+    "kind": "link",
+    "title": "IMF: Suriye'nin toparlanması ivme kazandı",
+    "date": "2026-12-02T18:16:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/imf-suriyenin-toparlanmasi-ivme-kazandi-965244.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Uluslararası Para Fonu (IMF), Suriye'nin toparlanmasının ivme kazandığını, ekonomik büyümenin bu yıl çift haneli rakamlara ulaşabileceğini bildirdi."
+  },
+  {
+    "id": "d343385d755e4d520035",
+    "kind": "link",
+    "title": "2 ilde eğitime kar tatili",
+    "date": "2026-12-02T17:00:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/2-ilde-egitime-kar-tatili-965242.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Yoğun kar yağışı ve soğuk hava nedeniyle Çanakkale ve Konya'nın bazı ilçelerinde yarın eğitime ara verildi."
+  },
+  {
     "id": "9bece25ee772dd09d0c7",
     "kind": "link",
     "title": "Türkiye, Suriye ve Ürdün'den ulaştırma iş birliği hamlesi",
@@ -26,6 +46,17 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel (VUB) ile yürüttüğü tüm ikili iş birliği faaliyetlerini tek taraflı olarak askıya aldığını açıkladı."
+  },
+  {
+    "id": "d7b7697df2b40c20491d",
+    "kind": "link",
+    "title": "Kalp krizi geçirdi",
+    "date": "2026-12-02T15:57:41+00:00",
+    "url": "https://www.haberturk.com/magazin/ahmet-gunestekin-kalp-krizi-gecirdi-3931883",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796227012/3931883/jpg/200x113",
+    "excerpt": "Ünlü sanatçı Ahmet Güneştekin'in sergisi sırasında kalp krizi geçirdiği ve anjiyo olacağı öğrenildi"
   },
   {
     "id": "9259de115d4e4d690b9b",
@@ -65,6 +96,16 @@
     "category": "Gündem"
   },
   {
+    "id": "e47ecf7faed39748b915",
+    "kind": "link",
+    "title": "Mecidiyeköy'de İETT otobüsü ile otomobil çarpıştı: 10 yaralı",
+    "date": "2026-12-02T15:01:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti-10-yarali-965234.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Mecidiyeköy'de otomobil ile özel halk otobüsünün çarpışması sonucu 10 kişi yaralandı."
+  },
+  {
     "id": "a7dc8c6c922dcaf075af",
     "kind": "link",
     "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
@@ -93,6 +134,27 @@
     "excerpt": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 60 bin liraya geriledi."
   },
   {
+    "id": "65df14c25e79f7d062aa",
+    "kind": "link",
+    "title": "Gökçeada ve Bozcaada hatlarında bazı feribot seferlerine fırtına engeli",
+    "date": "2026-12-02T14:15:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/gokceada-ve-bozcaada-hatlarinda-bazi-feribot-seferlerine-firtina-engeli-965229.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Ege Denizi'nin kuzeyindeki olumsuz hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi."
+  },
+  {
+    "id": "eb16dbfe6d3da6777e66",
+    "kind": "link",
+    "title": "\"İyi ki varsın sevgilim\"",
+    "date": "2026-12-02T14:13:05+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/engin-altan-duzyatan-dan-esine-romantik-kutlama-3931860",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796220491/3931860/jpg/200x113",
+    "excerpt": "Ünlü oyuncu Engin Altan Düzyatan, 38 yaşına basan eşi Neslişah Alkoçlar'ın doğum gününü sosyal medya hesabından kutladı"
+  },
+  {
     "id": "ec3925222f1299e7b6c2",
     "kind": "link",
     "title": "İngiltere Deniz Ticaret Operasyonları: Hürmüz Boğazı'nda bir LNG tankeri vuruldu",
@@ -101,6 +163,69 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Hürmüz Boğazı'nda bir LNG tankerinin kaynağı belirsiz bir mühimmatla vurulduğunu bildirdi."
+  },
+  {
+    "id": "287979fc03a3e0dfc45b",
+    "kind": "link",
+    "title": "En çok dinlenen sanatçı oldu",
+    "date": "2026-12-02T13:59:53+00:00",
+    "url": "https://www.haberturk.com/magazin/spotifyda-2026nin-en-cok-dinlenen-sanatcisi-bad-bunny-oldu-3931855",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796219963/3931855/jpg/200x113",
+    "excerpt": "Bad Bunny, Spotify’da dünya genelinde yılın en çok dinlenen sanatçısı oldu ve bu ünvanı beşinci kez elde ederek rekora imza attı"
+  },
+  {
+    "id": "d8ba0e8c5e1b7405fc66",
+    "kind": "link",
+    "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra faaliyetlerine başladı",
+    "date": "2026-12-02T13:56:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi-965226.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Suriye'nin Ankara Büyükelçiliği, 14 yıl aradan sonra elçilik faaliyetlerine yeniden başladı."
+  },
+  {
+    "id": "cb75469f51dc47faf08a",
+    "kind": "link",
+    "title": "Adı geri alındı",
+    "date": "2026-12-02T13:51:33+00:00",
+    "url": "https://www.haberturk.com/magazin/john-wayne-in-adi-verildigi-havaalanindan-geri-alindi-3931771",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796203331/3931771/jpg/200x113",
+    "excerpt": "Oscar'lı Western yıldızı John Wayne'in adı 50 yıl önce verildiği havaalanından kaldırıldı"
+  },
+  {
+    "id": "d990590835b7e503574f",
+    "kind": "link",
+    "title": "Sertavul Geçidi'nde araç geçişleri kontrollü sağlanıyor",
+    "date": "2026-12-02T13:49:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/sertavul-gecidinde-arac-gecisleri-kontrollu-saglaniyor-965225.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Mersin'in Mut ilçesini Karaman'a bağlayan Sertavul Geçidi'nde olumsuz hava koşulları nedeniyle araç geçişleri kontrollü sağlanıyor."
+  },
+  {
+    "id": "adb54369192371d96664",
+    "kind": "link",
+    "title": "\"Aksine kendisi mağdur durumda\"",
+    "date": "2026-12-02T13:48:18+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/dolunay-soysert-e-uzaklastirma-karari-3931800",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796219302/3931800/jpg/200x113",
+    "excerpt": "KONDA Araştırma ve Danışmanlık Şirketi Yönetim Kurulu Başkanı Aydın Erdem'in eşi Beyhan T."
+  },
+  {
+    "id": "1e3996c1af1627b1ee4f",
+    "kind": "link",
+    "title": "Şanlıurfa'da ele geçirilen 750 kilogram sahte pekmez imha edildi",
+    "date": "2026-12-02T13:39:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/sanliurfada-ele-gecirilen-750-kilogram-sahte-pekmez-imha-edildi-965224.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Şanlıurfa'nın Siverek ilçesinde zabıta ekiplerince el konulan yaklaşık 750 kilogram pekmez imha edildi."
   },
   {
     "id": "5e313324fee720ae9b9e",
@@ -169,6 +294,17 @@
     "category": "Dünya"
   },
   {
+    "id": "abe3f3acd2c6749df0a5",
+    "kind": "link",
+    "title": "Şarkıcı Chameleone hayatını kaybetti",
+    "date": "2026-12-02T12:50:40+00:00",
+    "url": "https://www.haberturk.com/magazin/sarkici-jose-chameleone-hayatini-kaybetti-3931833",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796214808/3931833/jpg/200x113",
+    "excerpt": "Barış, yoksulluk ve silahsızlanma gibi toplumsal konuları şarkılarına taşıyan, Doğu Afrika'da tanınan Ugandalı şarkıcı Jose Chameleone, 47 yaşında hayata veda etti"
+  },
+  {
     "id": "4897c06df84a3e5524a4",
     "kind": "link",
     "title": "'Konuşamaz' denilen otizmli Tarhan, atletizmde iki kez Türkiye şampiyonu oldu",
@@ -188,6 +324,15 @@
     "category": "Gündem"
   },
   {
+    "id": "363c0c76a01e53423702",
+    "kind": "link",
+    "title": "Malatya Çevre Yolu hizmete açıldı",
+    "date": "2026-12-02T12:34:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/malatya-cevre-yolu-hizmete-acildi-965214.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem"
+  },
+  {
     "id": "0ff3b02e093831a16327",
     "kind": "link",
     "title": "Deprem konutlarında peşin ödeme indiriminin ayrıntıları belli oldu",
@@ -195,6 +340,16 @@
     "url": "https://www.trthaber.com/haber/ekonomi/deprem-konutlarinda-pesin-odeme-indiriminin-ayrintilari-belli-oldu-965212.html",
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi"
+  },
+  {
+    "id": "a3b8d93ab3bd05ef8abb",
+    "kind": "link",
+    "title": "Tartıştığı sürücüyü bıçakla tehdit eden sürücüye 420 bin lira ceza",
+    "date": "2026-12-02T12:21:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/tartistigi-surucuyu-bicakla-tehdit-eden-surucuye-420-bin-lira-ceza-965209.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Aksaray'da trafikte bir sürücüyle tartışan şüphelilerden birine 420 bin lira, diğerine 180 bin lira ceza uygulandı."
   },
   {
     "id": "b1ac6ec72f7d24cb8caa",
@@ -311,6 +466,16 @@
     "category": "Ekonomi"
   },
   {
+    "id": "1dfb9d40f46eb83a0562",
+    "kind": "link",
+    "title": "18 il için sarı kodlu uyarı: Kar, sağanak ve fırtınaya dikkat",
+    "date": "2026-12-02T11:40:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/18-il-icin-sari-kodlu-uyari-kar-saganak-ve-firtinaya-dikkat-965197.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul, Bursa ve Adana'nın da aralarında bulunduğu 18 ilde beklenen fırtına, kar yağışı ve sağanak nedeniyle \"sarı\" kodlu uyarıda bulunuldu."
+  },
+  {
     "id": "0ad0ea3f868f5d94807d",
     "kind": "link",
     "title": "İletişim Başkanı Duran'dan Batı Şeria'daki kilise saldırılarına tepki",
@@ -319,6 +484,17 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "İletişim Başkanı Burhanettin Duran, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da kiliselere gerçekleştirdiği saldırılara tepki gösterdi."
+  },
+  {
+    "id": "f53267149bc863349c56",
+    "kind": "link",
+    "title": "Üzerinde tarih taşıyor",
+    "date": "2026-12-02T11:29:43+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/prenses-kate-middleton-kraliyet-resepsiyonunda-uzerinde-tarih-tasiyor-3931809",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796211069/3931809/jpg/200x113",
+    "excerpt": "Prenses Kate Middleton, kanser tedavisi nedeniyle son üç yıldır katılmadığı Diplomatlar Heyeti resepsiyonuna ev sahipliği yaptı."
   },
   {
     "id": "d4e7779dee3fd6463e98",
@@ -427,6 +603,16 @@
     "excerpt": "Rusya'dan İran'a mısır taşıyan bir yük gemisinin Hazar Denizi kıyısında yer alan Enzeli Limanı açıklarında battığı bildirildi."
   },
   {
+    "id": "b2d2916f46c5a614fc69",
+    "kind": "link",
+    "title": "Baklava ve keçe yapımı UNESCO korumasına alındı",
+    "date": "2026-12-02T09:52:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/baklava-ve-kece-yapimi-unesco-korumasina-alindi-965184.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Baklava yapımına ilişkin zanaatkarlık bilgisi ve kültürel uygulamalar ile geleneksel keçe yapımı UNESCO İnsanlığın Somut Olmayan Kültürel Mirasının Temsili Listesi'ne kaydedildi."
+  },
+  {
     "id": "d81f0ba22dffd0f97311",
     "kind": "link",
     "title": "Rusya: Ukraynanın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırdık",
@@ -435,6 +621,17 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "Rusya Savunma Bakanlığı, Ukrayna’nın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırı düzenlediklerini duyurdu."
+  },
+  {
+    "id": "9251f8bb2c4753b54961",
+    "kind": "link",
+    "title": "\"Çünkü sen hastasın!\"",
+    "date": "2026-12-02T09:41:40+00:00",
+    "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-in-yeni-bolumunden-bir-on-izleme-daha-yayinlandi-3931780",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796204485/3931780/jpg/200x113",
+    "excerpt": "SHOW TV'nin sevilen dizisi 'Sevdan Bir Ateş'in 13'üncü bölümünden bir ön izleme sahnesi daha izleyiciyle buluştu"
   },
   {
     "id": "04a4d33f573da02af8d7",
@@ -513,6 +710,16 @@
     "excerpt": "Milli Eğitim Bakanı Yusuf Tekin, \"YÖK değerlendirmeyi yaparken üniversitenin saygınlığı ile ilgili kısma değerlendirme yapmaz."
   },
   {
+    "id": "27970d49d8a359f892f1",
+    "kind": "link",
+    "title": "Yağışlı sonbaharın ardından kış normalden daha sıcak geçebilir",
+    "date": "2026-12-02T09:01:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/yagisli-sonbaharin-ardindan-kis-normalden-daha-sicak-gecebilir-965173.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Türkiye'de 2026 su yılı yağışları uzun yıllar ortalamasının üzerinde gerçekleşti."
+  },
+  {
     "id": "dd753d344ca07f579a46",
     "kind": "link",
     "title": "Cumhurbaşkanı Erdoğan: Soyguncuları bu millete okutamazsınız",
@@ -589,6 +796,16 @@
     "excerpt": "İstanbul'da kasım ayında fiyatı en çok artan ve azalan ürünler belli oldu."
   },
   {
+    "id": "22490cfe9eb573fb4587",
+    "kind": "link",
+    "title": "Boşanma aşamasındaki eşini yaralayan sanığa 17 yıl 11 ay hapis",
+    "date": "2026-12-02T08:42:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/bosanma-asamasindaki-esini-yaralayan-saniga-17-yil-11-ay-hapis-965165.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Bursa'nın Yıldırım ilçesinde boşanma aşamasındaki eşini silahla yaralayan sanık 17 yıl 11 ay hapis cezasına çarptırıldı."
+  },
+  {
     "id": "ac3a398ce5dcde9d98f7",
     "kind": "link",
     "title": "Para millilerden 11 ayda 249'u altın 693 madalya",
@@ -624,7 +841,7 @@
     "title": "Türkiyenin hareket alanı genişliyor",
     "date": "2026-12-02T08:30:00+00:00",
     "url": "https://www.trthaber.com/haber/gundem/turkiyenin-hareket-alani-genisliyor-965149.html",
-    "source": "TRT Haber – Gündem",
+    "source": "TRT Haber – Dosya Haber",
     "category": "Gündem",
     "excerpt": "Türkiye, son yıllarda Libya’dan Mısır’a Suriye ve Irak’tan Somali, Sudan, Karabağ’a kadar farklı coğrafyalarda yeni bir süreç inşa ediyor."
   },
@@ -677,6 +894,27 @@
     "category": "Dünya"
   },
   {
+    "id": "bd4d14f7ee5332344c7e",
+    "kind": "link",
+    "title": "Makak maymunundan tarantulaya 1286 egzotik hayvan ele geçirildi",
+    "date": "2026-12-02T08:14:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/makak-maymunundan-tarantulaya-1286-egzotik-hayvan-ele-gecirildi-965148.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul'da hayvan kaçakçılığına yönelik yıl boyunca düzenlenen 26 operasyonda, aralarında maymun, papağan, bukalemun ve tarantulaların da bulunduğu 1286 egzotik hayvan ele geçirildi."
+  },
+  {
+    "id": "310d5e67df04db1a230b",
+    "kind": "link",
+    "title": "'Kızılcık Şerbeti'nden yeni tanıtım",
+    "date": "2026-12-02T08:12:50+00:00",
+    "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nden-yeni-tanitim-3931732",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796198877/3931732/jpg/200x113",
+    "excerpt": "SHOW TV’nin fenomen dizisi 'Kızılcık Şerbeti'nin yeni bölümünden 3'üncü tanıtım paylaşıldı"
+  },
+  {
     "id": "94a4c83739c08abb243e",
     "kind": "link",
     "title": "WSJ: Rus uzmanlar, İran'a kıtalararası balistik füze teknolojileri konusunda yardım ediyor",
@@ -684,6 +922,16 @@
     "url": "https://www.trthaber.com/haber/dunya/wsj-rus-uzmanlar-irana-kitalararasi-balistik-fuze-teknolojileri-konusunda-yardim-ediyor-965151.html",
     "source": "TRT Haber – Dünya",
     "category": "Dünya"
+  },
+  {
+    "id": "6f8adb1a8c7da0559243",
+    "kind": "link",
+    "title": "22 ilde dolandırıcılık operasyonu: 250 şüpheli tutuklandı",
+    "date": "2026-12-02T08:11:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/22-ilde-dolandiricilik-operasyonu-250-supheli-tutuklandi-965152.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İçişleri Bakanlığı, 22 ilde nitelikli dolandırıcılığa yönelik operasyonlarda gözaltına alınan 250 şüphelinin tutuklandığını açıkladı."
   },
   {
     "id": "a91699d4ca39607303c3",
@@ -703,6 +951,28 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı."
+  },
+  {
+    "id": "e715bf0e19894c057872",
+    "kind": "link",
+    "title": "Sette başlayan aşk mahkemede bitti",
+    "date": "2026-12-02T08:01:24+00:00",
+    "url": "https://www.haberturk.com/magazin/amanda-seyfried-dokuz-yillik-esi-thomas-sadoski-ye-bosanma-davasi-acti-3931731",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796198430/3931731/jpg/200x113",
+    "excerpt": "Amanda Seyfried ve Thomas Sadoski'nin film setinde başlayan aşkı mahkemede bitti."
+  },
+  {
+    "id": "493a4c6ad640fe5dcbe5",
+    "kind": "link",
+    "title": "\"Kendine daha çok aşık ediyorsun\"",
+    "date": "2026-12-02T08:00:53+00:00",
+    "url": "https://www.haberturk.com/magazin/muhtemel-ask-in-yeni-bolumunden-bir-tanitim-daha-yayinlandi-3931633",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796198374/3931633/jpg/200x113",
+    "excerpt": "SHOW TV'nin sevilen dizisi 'Muhtemel Aşk'ın merakla beklenen yeni bölümünden bir tanıtım daha ekrana geldi"
   },
   {
     "id": "6cefc631a751a51de0be",
@@ -743,6 +1013,38 @@
     "category": "Ekonomi"
   },
   {
+    "id": "db54496cd2b1bc531d16",
+    "kind": "link",
+    "title": "İstanbul için soğuk hava ve poyraz uyarısı",
+    "date": "2026-12-02T07:19:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbul-icin-soguk-hava-ve-poyraz-uyarisi-965145.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul'da önümüzdeki üç gün boyunca etkili olacak poyraz fırtınası hissedilen sıcaklıkları sıfıra yaklaştıracak."
+  },
+  {
+    "id": "58ec3031e6e1ce0d980a",
+    "kind": "link",
+    "title": "Yeni bölüm tanıtımı yayınlandı",
+    "date": "2026-12-02T07:17:50+00:00",
+    "url": "https://www.haberturk.com/magazin/guldur-guldur-show-un-yeni-bolum-tanitimi-yayinlandi-3931710",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796195853/3931710/jpg/200x113",
+    "excerpt": "SHOW TV'nin sevilen programı 'Güldür Güldür Show'un yeni bölüm tanıtımı izleyiciyle buluştu"
+  },
+  {
+    "id": "58f47dc99184b9894006",
+    "kind": "link",
+    "title": "İkinci torunu oldu",
+    "date": "2026-12-02T07:14:41+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/8-cocuklu-alec-baldwin-in-ikinci-torunu-oldu-ireland-baldwin-dogum-yapti-3931690",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796195531/3931690/jpg/200x113",
+    "excerpt": "Alec Baldwin'in eski eşi Kim Basinger'dan olan en büyük kızı Ireland Baldwin, ikinci çocuğunu dünyaya getirdi."
+  },
+  {
     "id": "05551a09f16bf41ad9af",
     "kind": "link",
     "title": "Otomobil ve hafif ticari araç pazarı daraldı",
@@ -761,6 +1063,16 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da küresel endeks sağlayıcısı MSCI'nın teknik heyetiyle bir araya geldi."
+  },
+  {
+    "id": "1ec8c613905652d329fe",
+    "kind": "link",
+    "title": "Ankara'da dondurucu soğuklar ve kar hafta boyunca sürecek",
+    "date": "2026-12-02T07:07:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/ankarada-dondurucu-soguklar-ve-kar-hafta-boyunca-surecek-965139.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Başkent Ankara'da başlayan kar yağışı ve soğuk hava dalgası önümüzdeki bir haftalık süreçte etkisini sürdürecek."
   },
   {
     "id": "df86acab877ae78495ca",
@@ -793,6 +1105,17 @@
     "excerpt": "Orta Doğu Teknik Üniversitesi (ODTÜ), Ekrem İmamoğlu'na diploma veren Belçika'daki Vrije Universiteit Brussel ile ikili işbirliklerinin tek taraflı askıya alındığını bildirdi."
   },
   {
+    "id": "a3f9bd03222903ff6140",
+    "kind": "link",
+    "title": "Efsane aktör hayatını kaybetti",
+    "date": "2026-12-02T06:51:14+00:00",
+    "url": "https://www.haberturk.com/magazin/sir-michael-caine-den-aci-haber-3931603",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796187650/3931603/jpg/200x113",
+    "excerpt": "Oscar ödüllü efsanevi İngiliz aktör Sir Michael Caine, 93 yaşında Londra'daki evinde hayatını kaybetti."
+  },
+  {
     "id": "74c3075873feb86be22a",
     "kind": "link",
     "title": "Kış kapıyı sert çaldı: Türkiye haftayı kar altında geçirecek",
@@ -812,6 +1135,16 @@
     "excerpt": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da kiliselere gerçekleştirdiği saldırılara tepki gösterdi."
   },
   {
+    "id": "c8f8f59061b8bed6df53",
+    "kind": "link",
+    "title": "Sarıyer'de kuru yük gemisi karaya oturdu",
+    "date": "2026-12-02T06:25:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/sariyerde-kuru-yuk-gemisi-karaya-oturdu-965127.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Türkeli Demir Sahası'nda demirli bulunan ve ağır hava koşulları nedeniyle su alan \"ALYA BEREN\" isimli kuru yük gemisi karaya oturdu."
+  },
+  {
     "id": "9652e4a122b3409b6dbb",
     "kind": "link",
     "title": "Altın güne nasıl başladı? İşte fiyatlar...",
@@ -822,6 +1155,27 @@
     "excerpt": "Gram altın, güne düşüşle başlamasının ardından 5 bin 884 liradan işlem görüyor."
   },
   {
+    "id": "8ea5f1aa1a57908377c3",
+    "kind": "link",
+    "title": "Yeni nesil suç örgütlerine operasyon: 24 şüpheli gözaltında",
+    "date": "2026-12-02T05:55:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/yeni-nesil-suc-orgutlerine-operasyon-24-supheli-gozaltinda-965122.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul merkezli 5 ilde suç örgütüne yönelik düzenlenen operasyonda 24 şüpheli gözaltına alındı."
+  },
+  {
+    "id": "3e7773da5ec4458a586b",
+    "kind": "link",
+    "title": "MSG'nin yeni başkanı yeniden Candan Erçetin",
+    "date": "2026-12-02T05:53:19+00:00",
+    "url": "https://www.haberturk.com/magazin/msg-nin-yeni-baskani-yeniden-candan-ercetin-3931677",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796190730/3931677/jpg/200x113",
+    "excerpt": "Musiki Eseri Sahipleri Grubu Meslek Birliği’nde, Ferhat Göçer'in ayrılığının ardından yapılan seçimde ünlü sanatçı Candan Erçetin 2018'in ardından yeniden başkanlığa seçildi"
+  },
+  {
     "id": "5fcc47558bb49bf7a7bd",
     "kind": "link",
     "title": "Türkiye'den Batı Şeria'daki kiliselere yönelik saldırılara tepki",
@@ -830,6 +1184,79 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "Dışişleri Bakanlığı, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da iki kiliseye yönelik saldırı ve kundaklama eylemlerinin ardından uluslararası toplumu gerekli adımları atmaya çağırdı."
+  },
+  {
+    "id": "b18a1988b8e5e2467804",
+    "kind": "link",
+    "title": "O sözlerine açıklık getirdi",
+    "date": "2026-12-02T05:44:15+00:00",
+    "url": "https://www.haberturk.com/magazin/alisan-dan-demet-akalin-a-soyledigi-okan-kurt-seninle-evlenmez-sozlerine-iliskin-aciklama-3931669",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/02/ver1796189674/3931669/jpg/200x113",
+    "excerpt": "Geçmişte yakın arkadaşı Demet Akalın'a Okan Kurt için \"O seninle evlenmez\" diyen Alişan, yıllar sonra konuya açıklık getirdi; \"Ailesi şarkıcı istemez diye düşündüm\""
+  },
+  {
+    "id": "841b3fca29960fc96409",
+    "kind": "link",
+    "title": "\"Evlilik sözleşmesi yüzünden ayrıldım\"",
+    "date": "2026-12-02T05:19:56+00:00",
+    "url": "https://www.haberturk.com/magazin/irmak-arici-evlilik-sozlesmesi-yuzunden-ayrildim-3931628",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796186055/3931628/jpg/200x113",
+    "excerpt": "Şarkıcı Irmak Arıcı, evlilik hazırlığı yaptığı Selim Şenoğlu ile evlilik sözleşmesi nedeniyle ayrıldığını açıkladı."
+  },
+  {
+    "id": "4f22671625e2d0aca12f",
+    "kind": "link",
+    "title": "Usta oyuncu karaciğer nakli oldu",
+    "date": "2026-12-02T05:15:59+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/ilyas-ilbey-karaciger-nakli-oldu-3931615",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796150205/3931615/jpg/200x113",
+    "excerpt": "Haziran ayında karaciğer rahatsızlığı yaşadığı öğrenilen ve bir süredir tedavi gören oyuncu İlyas İlbey, sosyal medya hesabından yaptığı paylaşımla karaciğer nakli olduğunu açıkladı"
+  },
+  {
+    "id": "0af38f82ff46d394ebe3",
+    "kind": "link",
+    "title": "Çanakkale Boğazı'nda karaya oturan 274 metrelik tanker kurtarıldı",
+    "date": "2026-12-02T04:17:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/canakkale-bogazinda-karaya-oturan-274-metrelik-tanker-kurtarildi-965116.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Çanakkale Boğazı'nda makineleri arızalandıktan sonra sürüklenerek karaya oturan 274 metre uzunluğundaki boş tanker, Kıyı Emniyeti Genel Müdürlüğü ekiplerinin operasyonuyla kurtarıldı."
+  },
+  {
+    "id": "0becd479799003912db6",
+    "kind": "link",
+    "title": "Seyir halindeyken yanan otomobil demir yığınına döndü",
+    "date": "2026-12-02T03:38:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/seyir-halindeyken-yanan-otomobil-demir-yiginina-dondu-965112.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kırıkkale'de seyir halindeki bir otomobilde henüz bilinmeyen bir nedenle yangın çıktı."
+  },
+  {
+    "id": "b3792c1f053575135085",
+    "kind": "link",
+    "title": "Deniz ulaşımında hava engeli: Çok sayıda sefer yapılamayacak",
+    "date": "2026-12-02T03:25:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Hava koşulları nedeniyle, Bursa Deniz Otobüsleri (BUDO) ile Gökçeada ve Bozcaada hatlarında bazı seferler iptal edildi."
+  },
+  {
+    "id": "7a6ed0a963dc71a7cb7c",
+    "kind": "link",
+    "title": "Başkentte kar etkili oldu",
+    "date": "2026-12-02T01:55:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/baskentte-kar-etkili-oldu-965100.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Ankara'da gece saatlerinde kar yağışı etkisini gösterdi."
   },
   {
     "id": "65522ffa8c9b574e9328",
@@ -880,6 +1307,77 @@
     "category": "Spor"
   },
   {
+    "id": "ca383ddf426db1d41961",
+    "kind": "link",
+    "title": "Bursa'da fabrikada çıkan yangın söndürüldü",
+    "date": "2026-12-01T23:20:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/bursada-fabrikada-cikan-yangin-sonduruldu-965099.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Bursa'nın Osmangazi ilçesinde bir kereste fabrikasında çıkan yangın söndürüldü."
+  },
+  {
+    "id": "e2b08285052eca03dda4",
+    "kind": "link",
+    "title": "İstanbul'da Silivri ve Çatalca'da kar yağışı etkili oldu",
+    "date": "2026-12-01T22:41:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-silivri-ve-catalcada-kar-yagisi-etkili-oldu-965098.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Silivri ve Çatalca ilçelerinin yüksek kesimlerinde kar yağışı etkisini gösterdi."
+  },
+  {
+    "id": "30898901b8adb8acd86a",
+    "kind": "link",
+    "title": "Hakkari'nin Yüksekova ilçesinde eğitime bir gün ara verildi",
+    "date": "2026-12-01T21:58:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/hakkarinin-yuksekova-ilcesinde-egitime-bir-gun-ara-verildi-965094.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Hakkari'nin Yüksekova ilçesinde olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi."
+  },
+  {
+    "id": "593c44f04da6aad83d45",
+    "kind": "link",
+    "title": "Konyanın bazı ilçelerinde eğitime kar engeli",
+    "date": "2026-12-01T21:43:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/konyanin-bazi-ilcelerinde-egitime-kar-engeli-965093.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Konya’da etkili olan kar nedeniyle 2 Aralık'ta Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir ilçelerinde eğitime bir gün ara verildi."
+  },
+  {
+    "id": "6c8675ab356c9cdf1dff",
+    "kind": "link",
+    "title": "Üsküdar'da yol çöktü, tek katlı ev tahliye edildi",
+    "date": "2026-12-01T21:28:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/uskudarda-yol-coktu-tek-katli-ev-tahliye-edildi-965091.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Üsküdar’da yolda meydana gelen çökme nedeniyle yolun yanındaki bir gecekondu tedbir amaçlı tahliye edildi."
+  },
+  {
+    "id": "51f94f17055b03e318b0",
+    "kind": "link",
+    "title": "7 ilde eğitime kar engeli",
+    "date": "2026-12-01T21:06:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-965089.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Gümüşhane, Ordu, Isparta, Tekirdağ, Kırklareli'nin bazı ilçelerinde yarın eğitime ara verildi."
+  },
+  {
+    "id": "241e9486051053eaaee7",
+    "kind": "link",
+    "title": "Eğlence hız kesmiyor",
+    "date": "2026-12-01T20:25:49+00:00",
+    "url": "https://www.haberturk.com/magazin/guldur-guldur-show-da-eglence-hiz-kesmiyor-3931630",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796156699/3931630/jpg/200x113",
+    "excerpt": "SHOW TV'nin sevilen programı 'Güldür Güldür Show'un yeni bölümünden tanıtım yayınlandı"
+  },
+  {
     "id": "6156e6b49dc2c2343120",
     "kind": "link",
     "title": "SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
@@ -890,6 +1388,16 @@
     "excerpt": "Sermaye Piyasası Kurulu (SPK), A1 Capital, Bulls ve Pardus portföy yönetim şirketlerinin kurucusu olduğu toplam 26 fonun alım ve satım işlemlerine yeniden açıldığını duyurdu."
   },
   {
+    "id": "35f180d973dfec24ca85",
+    "kind": "link",
+    "title": "İstanbul'da yüksek kesimlerde kar bekleniyor",
+    "date": "2026-12-01T19:19:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-yuksek-kesimlerde-kar-bekleniyor-965086.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul'da bu gece saatlerinden itibaren kuvvetli yağmur, Çatalca, Silivri ve Arnavutköy'ün yüksek kesimlerinde ise karla karışık yağmur ve yer yer kar yağışı bekleniyor."
+  },
+  {
     "id": "29382d84de21624a472d",
     "kind": "link",
     "title": "İçişleri Bakanı Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı",
@@ -898,6 +1406,16 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "İçişleri Bakanı Çiftçi, Yunanistan Göç ve İltica Bakanı Plevris ile görüşmesinde, \"Son dönemde siyah maskeli şahıslar tarafından sınırımızda gerçekleştirilen geri itmelerde artış trendi görmekteyiz."
+  },
+  {
+    "id": "ca39d101eebf49e903e9",
+    "kind": "link",
+    "title": "Ankara'da resmi belgede sahtecilik soruşturmasında 11 kişi gözaltına alındı",
+    "date": "2026-12-01T17:28:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/ankarada-resmi-belgede-sahtecilik-sorusturmasinda-11-kisi-gozaltina-alindi-965082.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Ankara Cumhuriyet Başsavcılığınca resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarına yönelik yürütülen soruşturma kapsamında 11 kişi gözaltına alındı."
   },
   {
     "id": "d295aad0d8e4b4797f5d",
@@ -929,6 +1447,17 @@
     "category": "Ekonomi"
   },
   {
+    "id": "ddc69489a7fd47c7ae7d",
+    "kind": "link",
+    "title": "Aşıkların derbi paylaşımı",
+    "date": "2026-12-01T15:37:21+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/akin-akinozu-ve-melis-uzunoglu-ndan-derbi-paylasimi-3931566",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796138283/3931566/jpg/200x113",
+    "excerpt": "Ünlü oyuncu Akın Akınözü ve sevgilisi Melis Uzunoğlu, Beşiktaş-Galatasaray derbisini arkadaşlarıyla birlikte izledi."
+  },
+  {
     "id": "8b6309623d4c54223c7f",
     "kind": "link",
     "title": "Emine Erdoğan, Şeyha Fatima bint Mubarak ile görüştü",
@@ -937,6 +1466,17 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "Emine Erdoğan, Birleşik Arap Emirlikleri (BAE) Devlet Başkanı Muhammed bin Zayid Al Nahyan'ın annesi Şeyha Fatima bint Mubarak ile bir araya geldi."
+  },
+  {
+    "id": "db9a1a5354ea0237b981",
+    "kind": "link",
+    "title": "55'inci yaşını ailesiyle kutladı",
+    "date": "2026-12-01T14:23:57+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/ilker-aksum-55-inci-yasini-ailesiyle-kutladi-3931548",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796135028/3931548/jpg/200x113",
+    "excerpt": "55 yaşına basan oyuncu İlker Aksum için eşi Dilay Ekmekçioğlu doğum günü kutlaması düzenledi."
   },
   {
     "id": "cb85694818679a467483",
@@ -958,6 +1498,17 @@
     "excerpt": "Cumhurbaşkanlığı İletişim Başkanlığınca \"Yapay Zeka ve İletişim Forumu\" düzenlendi."
   },
   {
+    "id": "f9f1421cd8b1d214247e",
+    "kind": "link",
+    "title": "Eski asistanı oyuncuyu ifşa etti",
+    "date": "2026-12-01T14:05:34+00:00",
+    "url": "https://www.haberturk.com/magazin/meg-ryan-in-eski-asistani-actigi-davayla-oyuncuyu-ifsa-etti-3931541",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796133507/3931541/jpg/200x113",
+    "excerpt": "Meg Ryan'ın eski asistanı, oyuncuyla çalışırken kötü muameleye maruz kaldığını iddia ederek davacı oldu"
+  },
+  {
     "id": "33d00bb405dd8ec9c3e7",
     "kind": "link",
     "title": "Altın günü artışla kapattı",
@@ -966,6 +1517,17 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 87 bin liraya çıktı."
+  },
+  {
+    "id": "253d1e552576e202ae76",
+    "kind": "link",
+    "title": "\"Yapay zekâ tamamen yasaklanmalı\"",
+    "date": "2026-12-01T13:51:48+00:00",
+    "url": "https://www.haberturk.com/magazin/fazil-say-yapay-zek-tamamen-yasaklanmali-3931532",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796132084/3931532/jpg/200x113",
+    "excerpt": "Ünlü müzisyen Fazıl Say, yapay zekâ tarafından üretilen müziklere tepki göstererek tamamen yasaklanmaları gerektiğini söyledi."
   },
   {
     "id": "e4c6208fd94dde970eee",
@@ -1008,6 +1570,17 @@
     "excerpt": "Adana sıkması ve yüksük çorbasına Türk Patent ve Marka Kurumunca coğrafi işaret tescil belgesi verildi."
   },
   {
+    "id": "8f0bcf4f3dc112cf2781",
+    "kind": "link",
+    "title": "Eski eşleriyle bir araya geldi",
+    "date": "2026-12-01T12:18:01+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/angelina-jolie-iki-eski-esiyle-yillar-sonra-bir-araya-geldi-3931483",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796124804/3931483/jpg/200x113",
+    "excerpt": "Başından üç evlilik geçen Angelina Jolie, Brad Pitt ile çekişmeli dava süreci yaşamış olsa da diğer eşleriyle dostane ilişkisini sürdürdüğünü kanıtladı"
+  },
+  {
     "id": "c95c08682987c75ebfed",
     "kind": "link",
     "title": "Bakan Bolat: Net mal ve hizmet ihracatı ekonomik büyümeye pozitif katkı sağladı",
@@ -1015,6 +1588,17 @@
     "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-net-mal-ve-hizmet-ihracati-ekonomik-buyumeye-pozitif-katki-sagladi-965043.html",
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi"
+  },
+  {
+    "id": "8ae858e6c505bcef0363",
+    "kind": "link",
+    "title": "Leyla'nın acısı konakta yankılanıyor",
+    "date": "2026-12-01T11:35:50+00:00",
+    "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-in-yeni-bolumunden-bir-tanitim-daha-yayinlandi-3931494",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796124927/3931494/jpg/200x113",
+    "excerpt": "SHOW TV'nin sevilen dizisi 'Sevdan Bir Ateş'in 13'üncü bölümünden bir tanıtım daha izleyiciyle buluştu"
   },
   {
     "id": "41fc992c99a71628eac6",
@@ -1034,6 +1618,28 @@
     "source": "TRT Haber – Teknoloji",
     "category": "Teknoloji",
     "excerpt": "Geleceğin Sürdürülebilir Gıda Sistemleri İçin Avrupa Ortaklığı (FutureFoodS) kapsamında desteklenecek projelerle, gıda ürünlerindeki çevresel beyanların doğruluğu denetlenecek ve sağlıklı gıdaya erişim artırılacak."
+  },
+  {
+    "id": "a335647f1f63a7eb0924",
+    "kind": "link",
+    "title": "Ünlülerin Formula 1 heyecanı",
+    "date": "2026-12-01T09:20:41+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/unlu-isimler-2026-formula-1-katar-grand-prix-sinde-bulustu-3931440",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796116835/3931440/jpg/200x113",
+    "excerpt": "27–29 Kasım'da Katar'daki Lusail Pisti'nde düzenlenen 2026 Formula 1 gece yarışı, motor sporları tutkunları ile Türkiye'den ünlü isimleri bir araya getirdi"
+  },
+  {
+    "id": "d46f06d7feb4814eb60f",
+    "kind": "link",
+    "title": "Sevgilisinin çocuklarına annelik yaptı",
+    "date": "2026-12-01T09:20:32+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/sydney-sweeney-sevgilisinin-cocuklarina-annelik-yapti-3931441",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796116736/3931441/jpg/200x113",
+    "excerpt": "Sydney Sweeney, evlenme hazırlığı yaptığı sevgilisi Scooter Braun'un üç çocuğuyla hafta sonu birlikte vakit geçirip eğlenirken görüntülendi"
   },
   {
     "id": "1553d5b1aa7308284a3f",
@@ -1066,6 +1672,17 @@
     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, büyüme rakamlarını, \"Zorlu küresel koşullara rağmen ekonomimiz 9 ayda yıllık yüzde 2,6 büyüdü."
   },
   {
+    "id": "dd39ab08008789725e1a",
+    "kind": "link",
+    "title": "İkinci tanıtım yayınlandı",
+    "date": "2026-12-01T08:37:55+00:00",
+    "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nin-yeni-bolumunden-ikinci-tanitim-yayinlandi-3931430",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796113523/3931430/jpg/200x113",
+    "excerpt": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nin yeni bölümünden ikinci tanıtım izleyiciyle buluştu"
+  },
+  {
     "id": "d2014d31d20632beb489",
     "kind": "link",
     "title": "Borsa İstanbul'da yukarı yönde devre kesici yeniden uygulamada",
@@ -1084,6 +1701,16 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Sermaye Piyasası Kurulu (SPK), 101 gerçek kişi ve 5 tüzel kişi hakkında borsa ve teşkilatlanmış diğer piyasalarda 2 yıl işlem yasağı kararı verdi."
+  },
+  {
+    "id": "1474c7344a2175d6b66d",
+    "kind": "link",
+    "title": "\"Bir entelektüelden canavara dönüştü\"",
+    "date": "2026-12-01T08:23:42+00:00",
+    "url": "https://www.haberturk.com/magazin/cinsel-saldiri-hukumlusu-russell-brand-i-suclayan-kadin-kimligini-acikladi-ve-ilk-kez-konustu-3931424",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796113309/3931424/jpg/200x113"
   },
   {
     "id": "3a7d75d6d83f8130e722",
@@ -1112,6 +1739,17 @@
     "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-elektrik-kurulu-gucu-128-bin-334-megavata-ulasti-965000.html",
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi"
+  },
+  {
+    "id": "8ed43aba6e1493aae9df",
+    "kind": "link",
+    "title": "'Menekşe' genç yeteneklerin buluşma noktası",
+    "date": "2026-12-01T07:50:06+00:00",
+    "url": "https://www.haberturk.com/magazin/show-tv-nin-yeni-gunluk-dizisi-menekse-genc-yeteneklerin-bulusma-noktasi-3931418",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/01/ver1796111389/3931418/jpg/200x113",
+    "excerpt": "SHOW TV'nin yeni günlük dizisi 'Menekşe', güçlü hikâyesi ve genç oyunculardan oluşan dikkat çekici kadrosuyla günlük diziler arasında fark yaratmaya hazırlanıyor"
   },
   {
     "id": "d0915d56df3b35acef97",
@@ -1299,8 +1937,8 @@
     "title": "Sinemaya adanmış bir ömür: Ahmet Uluçay",
     "date": "2026-11-30T05:40:00+00:00",
     "url": "https://www.trthaber.com/haber/kultur-sanat/sinemaya-adanmis-bir-omur-ahmet-ulucay-964846.html",
-    "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem",
     "excerpt": "İlk uzun metrajlı filmi \"Karpuz Kabuğundan Gemiler Yapmak\" ve kısa filmleriyle yurt içinde ve yurt dışında çok sayıda ödül kazanan Ahmet Uluçay, vefatının 17."
   },
   {
@@ -1414,8 +2052,8 @@
     "title": "Restoranlarda şeffaf menü dönemi",
     "date": "2026-11-27T10:03:00+00:00",
     "url": "https://www.trthaber.com/haber/yasam/restoranlarda-seffaf-menu-donemi-964649.html",
-    "source": "TRT Haber – Yaşam",
-    "category": "Yaşam",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem",
     "excerpt": "Restoran ve kafe menülerinde artık yalnızca yemeklerin adı ve fiyatı değil; içerik, alerjen ve kalori bilgileri de yer alacak."
   },
   {
@@ -1427,6 +2065,15 @@
     "source": "TRT Haber – Spor",
     "category": "Spor",
     "excerpt": "Türkiye Futbol Federasyonu (TFF), Süper Lig ve 1."
+  },
+  {
+    "id": "4619a6d75d6e89f8ca89",
+    "kind": "link",
+    "title": "Türkiye zoru başardı: Denizaltı harbinde örneği olmayan sistemler",
+    "date": "2026-11-27T08:00:00+00:00",
+    "url": "https://www.trthaber.com/haber/savunma/turkiye-zoru-basardi-denizalti-harbinde-ornegi-olmayan-sistemler-964619.html",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem"
   },
   {
     "id": "ab2c02edd9eeb2c2824a",
@@ -1576,6 +2223,15 @@
     "excerpt": "Erzincan’ın Kemah ilçesinde yürütülen Tarihi Erzincan Arkeopark Projesi kapsamında gerçekleştirilen kazılarda, 2’si mumyalı 18 mezar gün yüzüne çıkarıldı."
   },
   {
+    "id": "e2fb6360a5b66e47bba8",
+    "kind": "link",
+    "title": "Mega El Nino Türkiyeyi nasıl etkileyecek?",
+    "date": "2026-11-23T09:46:00+00:00",
+    "url": "https://www.trthaber.com/haber/cevre/mega-el-nino-turkiyeyi-nasil-etkileyecek-964203.html",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem"
+  },
+  {
     "id": "095d5de341dfa43e2de8",
     "kind": "link",
     "title": "'KIZILELMA' konulu anma pulu 29 Kasım'da tedavüle sunulacak",
@@ -1586,6 +2242,16 @@
     "excerpt": "Bakan Uraloğlu, \"Türkiye'nin İlk İnsansız Savaş Uçağı KIZILELMA\" konulu anma pulu ve ilk gün zarfını 29 Kasım'da tedavüle sunacaklarını açıkladı."
   },
   {
+    "id": "68d02e08be0e58f730c7",
+    "kind": "link",
+    "title": "Evdeki hangi davranışlar çocuğu zorbalığa itiyor?",
+    "date": "2026-11-21T14:17:00+00:00",
+    "url": "https://www.trthaber.com/haber/cocuk/evdeki-hangi-davranislar-cocugu-zorbaliga-itiyor-964128.html",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem",
+    "excerpt": "“Sana vurana sen de vur”, “Kendini ezdirme”..."
+  },
+  {
     "id": "b41992e4caf4fb244f75",
     "kind": "link",
     "title": "Van Gölü'ndeki toksik riskler üç boyutlu haritayla belirlenecek",
@@ -1594,6 +2260,16 @@
     "source": "TRT Haber – Teknoloji",
     "category": "Teknoloji",
     "excerpt": "Van Yüzüncü Yıl Üniversitesinde (YYÜ) yürütülen projeyle Van Gölü'ndeki toksik kirleticiler farklı bölgelerde ve derinliklerde incelenerek gölün üç boyutlu kirlilik haritası çıkarılacak"
+  },
+  {
+    "id": "90c55a17cb9d7ee22540",
+    "kind": "link",
+    "title": "İmam hatiplerin kurucusu: Celal Hoca",
+    "date": "2026-11-21T07:00:00+00:00",
+    "url": "https://www.trthaber.com/haber/egitim/imam-hatiplerin-kurucusu-celal-hoca-964036.html",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem",
+    "excerpt": "Ömrü boyunca imam hatip okullarının açılması ve yaygınlaşması için mücadele eden Türkiye'nin ilk İmam Hatip Lisesi Müdürü Mahmut Celalettin Ökten vefatının 65."
   },
   {
     "id": "725889ce14b47b5c65c9",
@@ -1652,6 +2328,16 @@
     "source": "TRT Haber – Yaşam",
     "category": "Yaşam",
     "excerpt": "Emniyet Genel Müdürlüğü bünyesinde çalışan atlı polisler, zorlu eğitim süreçlerinden geçerek görevlerine hazırlanıyor."
+  },
+  {
+    "id": "544d3dca6afeef8953e1",
+    "kind": "link",
+    "title": "Türkiyede hortumlar neden sıklaştı?",
+    "date": "2026-11-19T07:44:00+00:00",
+    "url": "https://www.trthaber.com/haber/cevre/turkiyede-hortumlar-neden-siklasti-963771.html",
+    "source": "TRT Haber – Dosya Haber",
+    "category": "Gündem",
+    "excerpt": "Hortum olayları ülkemizde son yıllarda daha sık gözlemleniyor."
   },
   {
     "id": "42702c4dcfbb38d8963b",

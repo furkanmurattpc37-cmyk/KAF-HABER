@@ -7,6 +7,11 @@
     "status": "download_failed",
     "error": "Invalid or tiny source image"
   },
+  "magazin-lang-lang-akm-20261202": {
+    "status": "cached",
+    "bytes": 31226,
+    "phash": "93a664d951f693a4"
+  },
   "nasa-japonya-kar-20261202": {
     "status": "cached",
     "bytes": 262114,
@@ -32,10 +37,20 @@
     "bytes": 159890,
     "phash": "d48f8383e1f56178"
   },
+  "izmir-eshot-hatlari-20261201": {
+    "status": "cached",
+    "bytes": 224242,
+    "phash": "b5d7d5145064caba"
+  },
   "tbmm-idari-yapi-gorusmesi-20261201": {
     "status": "cached",
     "bytes": 235698,
     "phash": "cc9dbc2c70674873"
+  },
+  "magazin-mika-istanbul-20261130": {
+    "status": "cached",
+    "bytes": 33750,
+    "phash": "9e69611c7c6f8394"
   },
   "sgk-denetmen-sozlu-sinav-2026": {
     "status": "cached",

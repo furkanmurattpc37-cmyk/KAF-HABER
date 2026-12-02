@@ -1,24 +1,33 @@
 {
-  "generated_at": "2026-12-02T18:22:56+00:00",
-  "total": 197,
+  "generated_at": "2026-12-02T18:27:15+00:00",
+  "total": 265,
   "categories": {
-    "Gündem": {
-      "total": 47,
-      "fresh_48h": 44,
-      "complete": 2,
-      "original": 0,
-      "with_photo": 2,
-      "long_400_words": 1,
-      "short_source_record": 43
-    },
     "Dünya": {
-      "total": 39,
-      "fresh_48h": 36,
+      "total": 40,
+      "fresh_48h": 37,
       "complete": 3,
       "original": 0,
       "with_photo": 4,
       "long_400_words": 0,
-      "short_source_record": 34
+      "short_source_record": 35
+    },
+    "Gündem": {
+      "total": 84,
+      "fresh_48h": 74,
+      "complete": 2,
+      "original": 0,
+      "with_photo": 2,
+      "long_400_words": 1,
+      "short_source_record": 80
+    },
+    "Magazin": {
+      "total": 32,
+      "fresh_48h": 31,
+      "complete": 2,
+      "original": 0,
+      "with_photo": 2,
+      "long_400_words": 0,
+      "short_source_record": 30
     },
     "Ekonomi": {
       "total": 39,
@@ -30,13 +39,13 @@
       "short_source_record": 34
     },
     "Yaşam": {
-      "total": 12,
+      "total": 11,
       "fresh_48h": 4,
       "complete": 0,
       "original": 0,
-      "with_photo": 1,
+      "with_photo": 2,
       "long_400_words": 0,
-      "short_source_record": 9
+      "short_source_record": 8
     },
     "Teknoloji": {
       "total": 13,
@@ -57,13 +66,13 @@
       "short_source_record": 12
     },
     "Kültür Sanat": {
-      "total": 15,
+      "total": 14,
       "fresh_48h": 5,
       "complete": 0,
       "original": 0,
       "with_photo": 0,
       "long_400_words": 0,
-      "short_source_record": 13
+      "short_source_record": 12
     },
     "Spor": {
       "total": 18,
@@ -84,13 +93,13 @@
       "short_source_record": 0
     }
   },
-  "fresh_48h": 141,
-  "complete": 8,
+  "fresh_48h": 203,
+  "complete": 10,
   "original": 1,
-  "with_photo": 13,
+  "with_photo": 16,
   "long_400_words": 1,
-  "short_source_record": 173,
-  "published": 7,
-  "pending_photo": 190,
+  "short_source_record": 239,
+  "published": 16,
+  "pending_photo": 249,
   "public_photo_coverage": 100
 }
