@@ -63,25 +63,21 @@
     "ok": true,
     "count": 0
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
   },
-  "Basın Bültenleri": {
+  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
   },
   "Habertürk – Magazin": {
     "ok": true,
     "count": 30
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": true,
-    "count": 0
   },
   "TRT Haber – Türkiye": {
     "ok": true,
@@ -91,16 +87,20 @@
     "ok": true,
     "count": 8
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 0
+    "count": 6
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "Basın Bültenleri": {
     "ok": true,
-    "count": 6
+    "count": 0
   }
 }
