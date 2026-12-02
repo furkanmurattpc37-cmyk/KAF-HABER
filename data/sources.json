@@ -188,5 +188,13 @@
     "url": "https://www.trthaber.com/dosya_haber_articles.rss",
     "host": "trthaber.com",
     "type": "rss"
+  },
+  {
+    "name": "PİHA – Abone RSS",
+    "category": "Gündem",
+    "url": "https://panel.piha.com.tr/api",
+    "host": "piha.com.tr",
+    "type": "piha_feed",
+    "reuse_policy": "https://piha.com.tr/"
   }
 ]
