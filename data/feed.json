@@ -36,7 +36,7 @@
     "date": "2026-12-02T12:09:00+00:00",
     "url": "https://panel.piha.com.tr/141082",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:d4baa5a5f0b0ff852b6a1f81",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -59,7 +59,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İnegöl’de Engelli Öğrencilerden Renkli ve Heyecan Dolu Yarışma",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-98f387cc178e63ebe73c2caa",
@@ -664,7 +665,7 @@
     "date": "2026-12-02T07:09:00+00:00",
     "url": "https://panel.piha.com.tr/141081",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:06fe6e483c9690b1dfcec45e",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -687,7 +688,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Muratpaşa’da Engelli Bireylerin Kent Yaşamına Katılımı Masaya Yatırıldı",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-c648d457c4773edfaba34039",
@@ -696,7 +698,7 @@
     "date": "2026-12-02T06:56:00+00:00",
     "url": "https://panel.piha.com.tr/141080",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:c648d457c4773edfaba34039",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -723,7 +725,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İzmir’de Yeni Yıl Coşkusu Kültürpark’ta Yaşanacak",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-18c6ba972b687d7127a09cc3",
@@ -732,7 +735,7 @@
     "date": "2026-12-02T06:36:00+00:00",
     "url": "https://panel.piha.com.tr/141063",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:18c6ba972b687d7127a09cc3",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -754,7 +757,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "MERCEK Merkezleri Vatandaşlara Meslek Kapılarını Açıyor",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-bd821aff9040d7692726e338",
@@ -792,7 +796,7 @@
     "date": "2026-12-02T06:12:00+00:00",
     "url": "https://panel.piha.com.tr/141056",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Sağlık",
     "provider_id": "piha:e41b0960a6a16d26729ee0cb",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -811,7 +815,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Bursa’da Miniklere Ağız ve Diş Sağlığı Eğitimi",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-df5b008e169b88eea2295d25",
@@ -1053,7 +1058,7 @@
     "date": "2026-12-01T09:23:00+00:00",
     "url": "https://panel.piha.com.tr/141032",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Kültür Sanat",
     "provider_id": "piha:ea6dc6e02048cf482541a719",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1075,7 +1080,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Muğla’da İki Özel Sergi Sanatseverlerin Beğenisine Sunuldu",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-727137f4aa3007fe5ce397c2",
@@ -1119,7 +1125,7 @@
     "date": "2026-12-01T09:13:00+00:00",
     "url": "https://panel.piha.com.tr/141030",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:3fe26e9da1080b520c714f3b",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1149,7 +1155,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Giresun’un Yeşil Alanlarına 450 Yeni Ağaç Dikilecek",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-ce857004f587d6d8519fc4a5",
@@ -1158,7 +1165,7 @@
     "date": "2026-12-01T09:08:00+00:00",
     "url": "https://panel.piha.com.tr/141026",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Sağlık",
     "provider_id": "piha:ce857004f587d6d8519fc4a5",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1181,7 +1188,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Denizli’de Ücretsiz HPV Aşısında Üçüncü Doz Süreci Başladı",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-25a3320585c4455d18a26c08",
@@ -1190,7 +1198,7 @@
     "date": "2026-12-01T09:04:00+00:00",
     "url": "https://panel.piha.com.tr/141029",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Kültür Sanat",
     "provider_id": "piha:25a3320585c4455d18a26c08",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1209,7 +1217,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Ordu’da Otobüs Terminalleri Mini Kütüphanelerle Renklendi",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-acc74940bf17a8275fef49a9",
@@ -1280,7 +1289,7 @@
     "date": "2026-12-01T08:32:00+00:00",
     "url": "https://panel.piha.com.tr/141055",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:42be721704739d0c515c5f9d",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1299,7 +1308,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İnegöl Belediyesi’nden 827 Üniversite Öğrencisine 3,3 Milyon TL’lik Eğitim Desteği",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-93d4ad0999814c469e4b6932",
@@ -1366,7 +1376,7 @@
     "date": "2026-12-01T08:18:00+00:00",
     "url": "https://panel.piha.com.tr/141033",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:a2ba6087a0e9336de16a562e",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1386,7 +1396,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Sakarya’da Çocukların Gelişimine Katkı Sağlayan Etkinlikler Sürüyor",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-24047bc227be77260799bade",
@@ -1551,7 +1562,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Ticaret Bakanlığı’ndan E-İhracat Desteklerinde Yeni Düzenleme",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-bc25a7b90b0573c3dedb3466",
@@ -1656,7 +1668,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Türkiye Ekonomisi Üçüncü Çeyrekte Yüzde 3 Büyüme Kaydetti",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-02e181c37b36e617dfd387ca",
@@ -1665,7 +1678,7 @@
     "date": "2026-12-01T06:51:00+00:00",
     "url": "https://panel.piha.com.tr/141028",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Sağlık",
     "provider_id": "piha:02e181c37b36e617dfd387ca",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1687,7 +1700,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Mersin Büyükşehir Belediyesi’nden Sağlıklı Yaşam İçin Yeni Adımlar",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-590a92183603350cb7ab50c9",
@@ -1749,7 +1763,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kayseri’de Güneş Enerjili Sistemlerle Hayvancılığa Büyük Destek",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-a90fc7b8b6e6e439a5fff69b",
@@ -1785,7 +1800,7 @@
     "date": "2026-11-30T11:20:00+00:00",
     "url": "https://panel.piha.com.tr/141023",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Kültür Sanat",
     "provider_id": "piha:77806e19176b20b1b213b942",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1811,7 +1826,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Sinema Destek Bütçesinde 2027 Yılı İçin Yüzde 36 Artış",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-b9de3a028c3fd214c683833a",
@@ -1820,7 +1836,7 @@
     "date": "2026-11-30T11:09:00+00:00",
     "url": "https://panel.piha.com.tr/141025",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:b9de3a028c3fd214c683833a",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1844,7 +1860,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Sakarya’da Okullar Arasında Sıfır Atık Yarışması Başladı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-62fffae248c96a3fcbf380e7",
@@ -1876,7 +1894,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Gabar’da Petrol Üretimi 84 Bin Varile Ulaştı, Yeni Keşif Müjdesi Geldi",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-47368dd12f2958fb517ea251",
@@ -1885,7 +1904,7 @@
     "date": "2026-11-30T10:48:00+00:00",
     "url": "https://panel.piha.com.tr/141021",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:47368dd12f2958fb517ea251",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1912,7 +1931,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Antalya’da Yerel Ürünler Kurutularak Katma Değerli Hale Getiriliyor",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-2a54b03c527f38439a22f3a0",
@@ -1980,7 +2000,7 @@
     "date": "2026-11-30T10:23:00+00:00",
     "url": "https://panel.piha.com.tr/141024",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Kültür Sanat",
     "provider_id": "piha:86b84b53a6d50b65c6c4ae00",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2003,7 +2023,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Beylikdüzü, İBB Kış Festivali’ne Ev Sahipliği Yaptı",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-412b13aa52bd2a5143b553dd",
@@ -2098,7 +2119,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Türkiye’nin Ekim Ayı İhracatında Cumhuriyet Tarihi Rekoru",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-8a7326e97e1c1badd19f457a",
@@ -2107,7 +2129,7 @@
     "date": "2026-11-30T09:45:00+00:00",
     "url": "https://panel.piha.com.tr/141000",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:8a7326e97e1c1badd19f457a",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2125,7 +2147,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Sakarya Büyükşehir Belediyesinden Çocukların Gelişimine Destek",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-4611cc85268317d887498e7c",
@@ -2233,7 +2257,7 @@
     "date": "2026-11-30T09:22:00+00:00",
     "url": "https://panel.piha.com.tr/141020",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Kültür Sanat",
     "provider_id": "piha:4059c4193a4e69aa1d3df8e9",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2259,7 +2283,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İnegöl’de Çocuk Tiyatrosu Etkinlikleri Kış Sezonunda Başladı",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-dc26c5a51d65771537c378cf",
@@ -2268,7 +2293,7 @@
     "date": "2026-11-30T09:18:00+00:00",
     "url": "https://panel.piha.com.tr/141004",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:dc26c5a51d65771537c378cf",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2295,7 +2320,8 @@
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İzmit’in Yeni Yaşam Alanı FuarPark Mimarlık Dünyasının İlgisini Çekti",
     "image_credit": "PİHA / Abone haber akışı",
-    "piha_category_basis": "source"
+    "piha_category_basis": "editorial",
+    "agency_category": "Gündem"
   },
   {
     "id": "piha-0539de634690d6b4d8cfd568",
@@ -2447,7 +2473,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Hizmet Üretici Fiyatlarında Ekim Ayında Yıllık Artış Yüzde 34,40 Oldu",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-0d24d632941047843b969b3e",
@@ -2519,7 +2546,7 @@
     "date": "2026-11-27T09:57:00+00:00",
     "url": "https://panel.piha.com.tr/140969",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:cf8fece491c3e040c64c2554",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2540,7 +2567,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İzmir’de Öğrenciler İklim Bilinci Kazandı, Okul Bahçesine Zeytin Fidanı Dikildi",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-3099371e70252dd6877a04ba",
@@ -2743,7 +2772,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Cevdet Yılmaz’dan Fon Soruşturmasına İlişkin Ödeme Açıklaması",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-8499908e48d569f846b21fa9",
@@ -2772,7 +2802,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Getac’tan Savunma Personeline Özel Yeni Nesil Mobil Bilgisayarlar",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-873b2dfe8374cd03a7ded844",
@@ -2781,7 +2812,7 @@
     "date": "2026-11-26T09:28:00+00:00",
     "url": "https://panel.piha.com.tr/140954",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:873b2dfe8374cd03a7ded844",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2801,7 +2832,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "MEB’den 2027 LGS Adaylarına Örnek Soru ve Çözümlü Video Desteği",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-3643e4f3e406c8db4663e318",
@@ -2966,7 +2999,7 @@
     "date": "2026-11-25T09:07:00+00:00",
     "url": "https://panel.piha.com.tr/140922",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:bcb6742eb7b1560fafa71a08",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2985,7 +3018,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Bursa’da Üniversite Adaylarına 17 Merkezde TYT Deneme Sınavı Fırsatı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-44b36a32a21d0b5b2d81fdca",
@@ -3058,7 +3093,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Huawei’den Enerji Depolama Alanında Önemli Başarı: LUTERRA™ Yangın Testini Geçti",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-efe483f6e8a0b93c05be158a",
@@ -3127,7 +3163,7 @@
     "date": "2026-11-24T10:14:00+00:00",
     "url": "https://panel.piha.com.tr/140902",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Yaşam",
     "provider_id": "piha:80c074001de1a499efd2fcb3",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -3148,7 +3184,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Çayırova’da Kadınlar Bilgi Evleri’nde Okuma Yazma Öğreniyor",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-84f3579f18b57af656587efa",
@@ -3319,7 +3357,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "TÜİK Kasım 2026 Güven Endekslerini Açıkladı: İnşaatta Düşüş, Hizmet ve Perakendede Artış",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-6898681fc543ff56ba84f07c",
@@ -3418,7 +3457,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kasım Ayı Enflasyon Beklentilerinde Farklılaşma: Hanehalkında Gerileme, Piyasada Artış",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-e3dd4c1189aee477d55ead14",
@@ -3515,7 +3555,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Ticaret Bakanlığı’ndan 10 Ayda 401 Bin Firmaya Denetim!",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-96615677919d0ace31df2ad6",
@@ -3549,7 +3590,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kayseri’nin Yeşil Ulaşım Vizyonu COP31’de Tanıtıldı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-07d6511acc4a832a978c1a7a",
@@ -3606,7 +3648,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Türkiye’nin Net Uluslararası Yatırım Pozisyonu Eksi 320,4 Milyar Dolar Oldu",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-9aa784cbda8c7d377450c07e",
@@ -3743,7 +3786,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "EPDK’dan Akaryakıt Fiyatlarının Hesaplanmasına İlişkin Yeni Düzenleme",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-4a6e0ae296dc7128c610967e",
@@ -3831,7 +3875,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Midyat’ın Geleneksel Telkâri Sanatı COP31’de İklim Mücadelesiyle Buluştu",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-24898389f263d1923300cbd7",
@@ -3864,7 +3909,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kayseri’de KASKİ’nin Güneş Enerjisi Yatırımıyla Kurulu Gücü 7,86 Megavata Çıkacak",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-b1259da74ad20b6171c1b5c5",
@@ -3925,7 +3971,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İşsizlik Oranı Üçüncü Çeyrekte Yüzde 8,1’e Yükseldi",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-fd2441434537265a44cc204a",
@@ -3955,7 +4002,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Cengiz Enerji, Pakistan Elektrik Dağıtım Sektörüne Yatırım İçin Harekete Geçti",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-0566061676cc9af2b1986407",
@@ -3986,7 +4034,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İnşaat Malzemeleri İhracatı Eylülde 3 Milyar Doları Aştı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-50783b714bb13e69b94e3085",
@@ -3995,7 +4044,7 @@
     "date": "2026-11-19T08:07:00+00:00",
     "url": "https://panel.piha.com.tr/140790",
     "source": "PİHA",
-    "category": "Gündem",
+    "category": "Kültür Sanat",
     "provider_id": "piha:50783b714bb13e69b94e3085",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -4014,7 +4063,9 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kocaeli’de Dijital Bağımlılığa Tiyatro ve Psikoeğitimle Dikkat Çekildi",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "agency_category": "Gündem",
+    "piha_category_basis": "editorial"
   },
   {
     "id": "piha-000205e54ddf8bc751249089",
@@ -4422,6 +4473,41 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-1ff36dae445a08f47237d0fd",
+    "kind": "release",
+    "title": "Yabancılara Konut Satışında Ekim Ayında Artış Kaydedildi",
+    "date": "2026-11-17T08:53:00+00:00",
+    "url": "https://panel.piha.com.tr/140727",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:1ff36dae445a08f47237d0fd",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK) verilerine göre, ekimde ilk el konut satışları geçen yılın aynı ayına kıyasla yüzde 13,1 azalarak 50 bin 105’e, ikinci el satışlar ise yüzde 28,5 düşüşle 80 bin 967’ye geriledi. Toplam satışlarda ilk el konutların payı yüzde 38,2, ikinci el konutların payı yüzde 61,8 olarak kaydedildi.",
+      "İpotekli konut satışları yıllık bazda yüzde 5,7 azalarak 23 bin 286 oldu. Diğer satış türleriyle yapılan konut satışları da yüzde 26,3 düşüşle 107 bin 786’ya indi. Toplam satışlar içinde ipotekli satışların payı yüzde 17,8, diğer satışların payı yüzde 82,2 olarak gerçekleşti.",
+      "Takvim etkilerinden arındırılmış verilere göre, ekimde ilk el konut satışları yıllık bazda yüzde 7,4, ikinci el satışları yüzde 24 azaldı. Mevsim ve takvim etkilerinden arındırılmış serilerde ise bir önceki aya göre ilk el satışlar yüzde 4,8, ikinci el satışlar yüzde 1,4 geriledi.",
+      "YABANCILARA 2 BİN 259 KONUT SATILDI",
+      "Yabancılara yapılan konut satışları ekimde geçen yılın aynı ayına göre yüzde 0,9 artarak 2 bin 259 oldu. Bu satışların toplam konut satışları içindeki payı yüzde 1,7 olarak hesaplandı.",
+      "Ocak-ekim döneminde yabancılara yapılan konut satışları ise yıllık bazda yüzde 3,6 azalarak 17 bin 567’ye düştü. Ekimde ülke uyruklarına göre en fazla konut satışı 477 ile Rusya Federasyonu vatandaşlarına yapıldı. Rusya’yı 193 satışla İran, 159 satışla Irak vatandaşları izledi.",
+      "İŞYERİ SATIŞLARINDA İLK EL ARTTI",
+      "Türkiye genelinde ilk el işyeri satışları ekimde yıllık bazda yüzde 4,5 artarak 5 bin 519’a yükseldi. İkinci el işyeri satışları ise yüzde 19,2 düşüşle 10 bin 970 oldu.",
+      "İpotekli işyeri satışları yüzde 37,4 artarak 724’e çıkarken, diğer satış türleriyle yapılan işyeri satışları yüzde 14 azalarak 15 bin 765’e geriledi.",
+      "Takvim etkilerinden arındırılmış verilere göre ilk el işyeri satışları yıllık bazda yüzde 11,3 artarken, ikinci el satışlar yüzde 14 azaldı. Mevsim ve takvim etkilerinden arındırılmış serilerde ise bir önceki aya göre ilk el işyeri satışları yüzde 1,8, ikinci el satışlar yüzde 1,1 düşüş gösterdi."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK) verilerine göre, ekimde ilk el konut satışları geçen yılın aynı ayına kıyasla yüzde 13,1 azalarak 50 bin 105’e, ikinci el satışlar ise yüzde 28,5 düşüşle 80 bin 967’ye geriledi. Toplam satışlarda ilk el konutların payı yüzde 38,2, ikinci el konutların payı yüzde 61,8 olarak kaydedildi.",
+    "word_count": 303,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261117-yabancilara-konut-satisinda-ekim-ayinda-artis-kaydedildi-151423.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140727",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Yabancılara Konut Satışında Ekim Ayında Artış Kaydedildi",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-acf7f2300467949bcb200925",
     "kind": "release",
     "title": "Saadet Partisi Bursa Gençlik Kollarında Yeni Dönem",
@@ -4452,6 +4538,39 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-9d055f78737bc5607071ce12",
+    "kind": "release",
+    "title": "Reklam Kurulu’ndan 35,8 Milyon Liralık İdari Para Cezası",
+    "date": "2026-11-17T07:37:00+00:00",
+    "url": "https://panel.piha.com.tr/140734",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:9d055f78737bc5607071ce12",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Ticaret Bakanlığı'ndan yapılan açıklamaya göre Reklam Kurulu, 375’inci toplantısında 141 dosyayı değerlendirdi. Dosyaların 22’sinde incelenen tanıtımların mevzuata aykırı olmadığı sonucuna varıldı. Kurulun ele aldığı başlıklardan biri indirim reklamları oldu.",
+      "Bakanlık, bir firmanın mağazasında tüm ürünlerde her gün yüksek oranlarda indirim yapıldığı yönündeki reklamlarını gerçeğe uygun biçimde kanıtlayamadığını bildirdi. Tüketicilerde sürekli ve yüksek oranlı indirim algısı oluşturduğu değerlendirilen reklamlar nedeniyle firmaya 5 milyon lira idari para cezası verilmesine ve reklamların durdurulmasına karar verildi.",
+      "MOBİL TARİFELERDE TAAHHÜT SÜRESİ İNCELEMESİ",
+      "Kurul, mobil telefon tarifelerinin “12 ay” veya “12 fatura dönemi” ifadeleriyle tanıtılmasına ilişkin dosyaları da inceledi. Bakanlık açıklamasında, fatura kesim tarihine bağlı olarak tüketicinin fiilen beklediğinden daha kısa süreyle tarifeden yararlanabildiği ve taahhüt süresinin yaklaşık bir aya kadar kısalabildiği belirtildi.",
+      "Tüketicilere sunulan süre algısıyla fiilî taahhüt süresi arasındaki farkın yanıltıcı bulunduğu, söz konusu tanıtımlar hakkında durdurma cezası uygulandığı kaydedildi.",
+      "TAKSİT KOŞULLARI VE ÇEVRİM İÇİ YORUMLAR",
+      "Bir firmanın taksit imkânlarına ilişkin tanıtımlarında, taksit kısıtlamasına tabi ürünlerle taksit yapılabilen ürünlerin aynı alışverişte alınması halinde tüm alışverişe taksit uygulanamayacağı bilgisini vermediği tespit edildi. Bakanlık, eksik bilgilendirme nedeniyle ilgili reklamlar hakkında durdurma cezası verildiğini açıkladı.",
+      "Elektronik ticaret alanında ise yurt dışından yapılan ürün puanlamalarının ve yıldız değerlendirmelerinin kaynağının tüketicilere bildirilmediği belirlendi. Bu durumun tüketicilerin satın alma tercihlerini yanıltabileceği değerlendirilerek uygulama haksız ticari uygulama kapsamında ele alındı ve ilgili dosya için idari ceza kararı verildi. Bakanlık, tüketicilerin ekonomik menfaatlerinin korunması ve yanıltıcı reklamların önlenmesi amacıyla denetimlerin sürdürüleceğini duyurdu."
+    ],
+    "spot": "Ticaret Bakanlığı'ndan yapılan açıklamaya göre Reklam Kurulu, 375’inci toplantısında 141 dosyayı değerlendirdi. Dosyaların 22’sinde incelenen tanıtımların mevzuata aykırı olmadığı sonucuna varıldı. Kurulun ele aldığı başlıklardan biri indirim reklamları oldu.",
+    "word_count": 230,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261117-reklam-kurulundan-358-milyon-liralik-idari-para-cezasi-753391.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140734",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Reklam Kurulu’ndan 35,8 Milyon Liralık İdari Para Cezası",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-b99b724cc594024ef675c1df",
     "kind": "release",
     "title": "Maltepe Belediyesi’nden YKS’ye Hazırlanan Gençlere Çok Yönlü Destek",
@@ -4476,6 +4595,33 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Maltepe Belediyesi’nden YKS’ye Hazırlanan Gençlere Çok Yönlü Destek",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-5619f5aec11e941a093d54da",
+    "kind": "release",
+    "title": "Melikgazi’de Emlak Vergisi İkinci Taksit Ödemeleri İçin Son Gün 30 Kasım",
+    "date": "2026-11-17T06:45:00+00:00",
+    "url": "https://panel.piha.com.tr/140749",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:5619f5aec11e941a093d54da",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Bir vatandaş olarak herkesin vergi görevini yerine getirmesi gerektiğini hatırlatan Kayseri Melikgazi Belediye Başkanı Doç. Dr. Mustafa Palancıoğlu, “Her yıl iki taksit halinde alınan Emlak, Çevre Temizlik ve İlan Reklam Vergilerinin 2. taksit ödemeleri başladı. Vergi mükellefleri ödemelerini son gün olan 30 Kasım 2026 Pazartesi gününe kadar gerçekleştirebilir. Vergilerini ödemek isteyen vatandaşlarımız, belediyemizin ana hizmet binasında bulunan veznelerden hafta içi 08.30 ile 19.00 arası ödeme yapabilir. Hafta sonu ise saat 09.00 ile 17.00 arası ödeme yapmak isteyenler için veznelerimiz açık bulunacak.",
+      "Belediyeye gelme imkânı olmayan vatandaşlarımız ise ebelediye.melikgazi.bel.tr internet adresimizden kredi kartı veya banka kartı ile de ödeme yapabilir. Bu vergiler Melikgazi’mizde hizmet ve yatırıma dönüşüyor. Melikgazi Belediyesi olarak rekor anlamda birçok hizmeti hayata geçiriyoruz. Kamu hizmetlerimizin sürdürülebilirliği açısından vergi yükümlülüklerinin zamanında yerine getirilmesi önemlidir. Ödeme konusunda sunduğumuz kolaylıklarla vatandaşlarımız zaman kaybetmeden hızlı bir şekilde ödeme yapabilirler. Mükelleflerimizin gecikme zammına maruz kalmamaları için belirtilen süre içinde vergilerini ödemeleri gerekiyor. Vergilerimizi ödeyerek vatandaşlık görevimizi yerine getirelim. Emlak borcunu ödeyen tüm duyarlı vatandaşlarımıza teşekkür ederim.” dedi."
+    ],
+    "spot": "Bir vatandaş olarak herkesin vergi görevini yerine getirmesi gerektiğini hatırlatan Kayseri Melikgazi Belediye Başkanı Doç. Dr. Mustafa Palancıoğlu, “Her yıl iki taksit halinde alınan Emlak, Çevre Temizlik ve İlan Reklam Vergilerinin 2. taksit ödemeleri başladı. Vergi mükellefleri ödemelerini son gün olan 30 Kasım 2026 Pazartesi gününe kadar gerçekleştirebilir. Vergilerini ödemek isteyen vatandaşlarımız, belediyemizin ana hizmet binasında bulunan veznelerden hafta içi 08.30 ile 19.00 arası ödeme yapabilir. Hafta sonu ise saat 09.00 ile 17.00 arası ödeme yapmak isteyenler için veznelerimiz açık bulunacak.",
+    "word_count": 164,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261117-melikgazide-emlak-vergisi-ikinci-taksit-odemeleri-icin-son-gun-30-kasim-151918.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140749",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Melikgazi’de Emlak Vergisi İkinci Taksit Ödemeleri İçin Son Gün 30 Kasım",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -4604,6 +4750,44 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-c1784dce8415ad4b93cac21d",
+    "kind": "release",
+    "title": "İnşaat Üretimi ve Yeni İşlerde Artış, Sektörel Güvende Düşüş",
+    "date": "2026-11-16T09:11:00+00:00",
+    "url": "https://panel.piha.com.tr/140705",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:c1784dce8415ad4b93cac21d",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İnşaat Malzemesi Sanayicileri Derneği (Türkiye İMSAD), KPMG iş birliğiyle hazırladığı Aylık Sektör Raporu’nun Eylül 2026 sonuçlarını açıkladı. Raporda üretim, dış ticaret, inşaat faaliyetleri, maliyetler, güven göstergeleri ve konut satışları değerlendirildi.",
+      "Rapora göre, Ağustos 2026’da incelenen 19 inşaat malzemesi sanayi alt sektörünün 8’inde üretim geçen yılın aynı ayına göre artarken, 11’inde geriledi.",
+      "Üretimi en fazla artan alt sektör, yüzde 10,4’lük yükselişle metal yapı ve yapı parçaları oldu. Seramik kaplama malzemeleri üretimi yüzde 9,9; inşaat amaçlı beton ürünleri ile mermer ve granit üretimi yüzde 7,5; inşaat amaçlı alçı ürünleri üretimi yüzde 6,7 arttı. Tuğla ve kiremitte yüzde 3, elektrikli aydınlatma ekipmanlarında yüzde 2, çimentoda ise yüzde 0,9 artış kaydedildi.",
+      "En belirgin düşüş yüzde 32,2 ile seramik sağlık gereçleri üretiminde görüldü. Yalıtımlı kablo üretimi yüzde 17,9, ısıtma, soğutma ve havalandırma donanımları yüzde 15,8, armatür, musluk, valf ve vana üretimi yüzde 14,9, plastik inşaat malzemeleri üretimi ise yüzde 12,7 geriledi. Demir ve çelik inşaat ürünlerinde üretim yüzde 6,4; ahşap inşaat malzemeleri ile kilit ve donanım eşyalarında yüzde 4,1; hazır betonda yüzde 2,5 azaldı. Metalden kapı ve pencere üretimindeki düşüş yüzde 1,4, inşaat boya ve verniklerindeki düşüş yüzde 0,9 oldu.",
+      "İHRACAT ARTARKEN İTHALAT DAHA HIZLI YÜKSELDİ",
+      "Raporda yer verilen verilere göre, inşaat malzemesi sanayisi ihracatı Eylül 2026’da yıllık bazda yüzde 6,4 arttı. Bu artış, incelenen alt sektörlerin 19’unda ihracat gerilemesine rağmen gerçekleşti.",
+      "Aynı dönemde ithalat, 21 alt sektörde artış kaydederek yıllık bazda yüzde 21 yükseldi. Raporda, dış pazarlardaki performansın ürün gruplarına göre farklılaştığı belirtildi.",
+      "İNŞAAT ÜRETİM ENDEKSİ 127,5’E ÇIKTI",
+      "Toplam İnşaat Üretim Endeksi, ikinci çeyrekte başlayan yükselişini ağustosta da sürdürerek 127,5 seviyesine ulaştı. Tüm alt endekslerde aylık artış kaydedilirken, toplam endeks geçen yılın aynı ayına göre 2,8 puan yükseldi.",
+      "Yıllık bazda en güçlü performans, 17,4 puan artışla Bina Dışı Yapıların İnşaatı Üretim Endeksi’nde görüldü. Özel İnşaat Faaliyetleri Üretim Endeksi geçen yılın aynı ayıyla aynı seviyede kalırken, Bina İnşaatı Üretim Endeksi 1,2 puan geriledi.",
+      "Türkiye genelinde konut satışları Eylül 2026’da bir önceki aya göre yüzde 11,8 artarak 142 bin 390 oldu. Satışlar geçen yılın aynı ayına göre ise yüzde 9,3 azaldı.",
+      "İlk el konut satışları yıllık bazda yüzde 3,9 artışla 51 bin 519’a yükselirken, ikinci el satışlar yüzde 15,3 düşüşle 90 bin 871 olarak gerçekleşti. İpotekli konut satışları aylık yüzde 5,7, yıllık yüzde 5,1 artarak 23 bin 397’ye ulaştı.",
+      "Yılın ilk 9 ayında toplam konut satışı, geçen yılın aynı dönemine göre yüzde 7,2 azalarak 1 milyon 92 bin 919 oldu. Bu dönemde ilk el satışlar yüzde 0,6, ikinci el satışlar yüzde 10 geriledi. Raporda, dokuz aylık düşüşte ikinci el konut piyasasındaki daralmanın belirleyici olduğu, eylül ayındaki aylık artışın ise kısa vadeli toparlanmaya işaret ettiği değerlendirildi."
+    ],
+    "spot": "Türkiye İnşaat Malzemesi Sanayicileri Derneği (Türkiye İMSAD), KPMG iş birliğiyle hazırladığı Aylık Sektör Raporu’nun Eylül 2026 sonuçlarını açıkladı. Raporda üretim, dış ticaret, inşaat faaliyetleri, maliyetler, güven göstergeleri ve konut satışları değerlendirildi.",
+    "word_count": 430,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/270289757c.png",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140705",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "İnşaat Üretimi ve Yeni İşlerde Artış, Sektörel Güvende Düşüş",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-8ed0e4fc6ece0a9c29a3a33e",
     "kind": "release",
     "title": "Konya’dan Potada ve Filede Çifte Galibiyet!",
@@ -4641,6 +4825,69 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-5f08d9ff086c6c257776cf8c",
+    "kind": "release",
+    "title": "Türkiye’nin Ekim Ayı İhracatı 25,9 Milyar Dolara Ulaştı",
+    "date": "2026-11-16T08:31:00+00:00",
+    "url": "https://panel.piha.com.tr/140712",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:5f08d9ff086c6c257776cf8c",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Ekim ayında 42 ilin ihracatı geçen yılın aynı ayına göre artış gösterdi. Beş ilde üç haneli, 22 ilde ise çift haneli ihracat artışı kaydedildi.",
+      "İhracat sıralamasında İstanbul’u 3 milyar 773 milyon dolarla Kocaeli, 1 milyar 955 milyon dolarla Bursa, 1 milyar 953 milyon dolarla İzmir ve 1 milyar 392 milyon dolarla Ankara izledi. Tekirdağ, Mersin, Gaziantep, Sakarya ve Manisa da en fazla ihracat yapan ilk 10 il arasında yer aldı.",
+      "Ekim ayında ihracat artışına en fazla katkı sağlayan iller, 553 milyon dolarlık artışla Kocaeli, 456 milyon dolarla İstanbul, 296 milyon dolarla Mersin, 289 milyon dolarla Ankara ve 220 milyon dolarla Tekirdağ oldu. Bakanlık açıklamasına göre, aylık ihracat artışının yüzde 67,4’ü İstanbul, Kocaeli ve Mersin’in katkısıyla gerçekleşti.",
+      "Ocak-ekim döneminde ihracat, geçen yılın aynı dönemine göre yüzde 5,5 artarak 236,8 milyar dolara çıktı. Aynı dönemde yıllıklandırılmış ihracat yüzde 5,2 artışla 285,6 milyar dolar olarak kaydedildi. İlk 10 ayda 53 ilin ihracatı artarken 30 il 1 milyar doların üzerinde ihracat gerçekleştirdi.",
+      "Bu dönemde ihracat artışına en fazla katkı sağlayan iller Kocaeli, İstanbul, Ankara, Mersin ve Bursa oldu. Kocaeli 2 milyar 337 milyon dolarlık artışla ilk sırada yer alırken, İstanbul’un artışı 1 milyar 776 milyon, Ankara’nınki 1 milyar 771 milyon dolar oldu. Bakanlık, dönem genelindeki ihracat artışının yüzde 47,4’ünün Kocaeli, İstanbul ve Ankara’dan kaynaklandığını bildirdi.",
+      "EN FAZLA İHRACAT OTOMOTİV SEKTÖRÜNDE",
+      "Ekim ayında ihracata en fazla katkı sağlayan ürün grupları motorlu kara taşıtları, kazanlar ve makineler ile elektrikli makine ve cihazlar oldu. Motorlu kara taşıtlarında Kocaeli, Bursa ve Sakarya; kazanlar ve makinelerde İstanbul, Bursa ve Tekirdağ; elektrikli makine ve cihazlarda ise İstanbul, Kocaeli ve Ankara öne çıktı.",
+      "Ticaret Bakanlığı, ihracatçıların uluslararası pazarlardaki konumunu güçlendirmek, pazar ve ürün çeşitliliğini artırmak amacıyla destek ve politika çalışmalarının sürdürüldüğünü açıkladı."
+    ],
+    "spot": "Ekim ayında 42 ilin ihracatı geçen yılın aynı ayına göre artış gösterdi. Beş ilde üç haneli, 22 ilde ise çift haneli ihracat artışı kaydedildi.",
+    "word_count": 281,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261116-turkiyenin-ekim-ayi-ihracati-259-milyar-dolara-ulasti-442047.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140712",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türkiye’nin Ekim Ayı İhracatı 25,9 Milyar Dolara Ulaştı",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-463b582be138b451125e210d",
+    "kind": "release",
+    "title": "Türkiye’de Ücretli Çalışan Sayısı 16,4 Milyonu Aştı",
+    "date": "2026-11-16T08:06:00+00:00",
+    "url": "https://panel.piha.com.tr/140720",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:463b582be138b451125e210d",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı eylül ayına ilişkin ücretli çalışan istatistiklerini yayımladı. Buna göre, geçen yılın eylül ayında 16 milyon 180 bin 976 olan ücretli çalışan sayısı, bu yılın aynı ayında 16 milyon 448 bin 397 olarak kaydedildi.",
+      "Yıllık değişimde ücretli çalışan sayısı sanayi sektöründe yüzde 1,2 azalırken inşaatta yüzde 2,0, ticaret-hizmet sektöründe ise yüzde 3,0 arttı.",
+      "AYLIK ARTIŞ YÜZDE 0,2",
+      "Sanayi, inşaat ve ticaret-hizmet sektörleri toplamında ücretli çalışan sayısı, eylül ayında bir önceki aya kıyasla yüzde 0,2 artış gösterdi.",
+      "Aylık değişim sektörlere göre incelendiğinde ücretli çalışan sayısı sanayide yüzde 0,2 azalırken inşaatta yüzde 0,1, ticaret-hizmet sektöründe yüzde 0,4 arttı."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı eylül ayına ilişkin ücretli çalışan istatistiklerini yayımladı. Buna göre, geçen yılın eylül ayında 16 milyon 180 bin 976 olan ücretli çalışan sayısı, bu yılın aynı ayında 16 milyon 448 bin 397 olarak kaydedildi.",
+    "word_count": 101,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261116-turkiyede-ucretli-calisan-sayisi-164-milyonu-asti-523273.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140720",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türkiye’de Ücretli Çalışan Sayısı 16,4 Milyonu Aştı",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-cb0e8f4966cfdde15126835a",
     "kind": "release",
     "title": "Cenk Eren’den Sanat Hayatının 30. Yılına Görkemli Kutlama",
@@ -4669,6 +4916,37 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-619b2edeba65eb273cd18035",
+    "kind": "release",
+    "title": "Sigortada Yeni Dönem: Tüketiciler Poliçeleri Doğrudan Şirketlerden Alabilecek",
+    "date": "2026-11-13T15:35:00+00:00",
+    "url": "https://panel.piha.com.tr/140676",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:619b2edeba65eb273cd18035",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Bütünleşik Sigortalar Hakkında Yönetmelik, bugünkü Resmi Gazete’de yayımlanarak yürürlüğe girdi. SEDDK’nın açıklamasına göre düzenleme, sigortaya alışveriş anında erişimi kolaylaştırmayı ve bu süreçte yaşanabilecek istismarları önlemeyi amaçlıyor.",
+      "Yeni uygulamayla tüketiciler; beyaz eşya, elektronik cihaz, telefon, tablet, mobilya, gözlük, saat, giyim ve ev ürünleri gibi alışverişlerde kırılma, kayıp, hırsızlık, arıza ve hasar risklerine karşı sigorta yaptırabilecek. Bu sigortalar, herhangi bir aracıya gerek olmadan doğrudan sigorta şirketlerinden temin edilebilecek.",
+      "Seyahat, ulaşım ve konaklama hizmetlerinin iptali ya da kesintiye uğraması; fatura koruma, siber güvenlik, kısa süreli araç kiralama, spor merkezi üyeliği ve etkinlik biletleriyle ilgili riskler de düzenleme kapsamına alındı. Ev hayvanlarının hastalanması, kaybolması veya çalınmasına yönelik teminatlar ile vize ve ikamet izni başvurularında gereken sigortalar da bu yolla sunulabilecek. Bireysel kredilerle bağlantılı hayat, borç ödeme ve ferdi kaza sigortaları da kapsama dâhil edildi.",
+      "SİGORTA SATIN ALMAK ZORUNLU TUTULAMAYACAK",
+      "Düzenlemeyle sigortanın, ilgili mal veya hizmeti satın almanın şartı hâline getirilmesi yasaklandı. Sigortayı almayan tüketicinin satış koşullarının aleyhine değiştirilmesine de izin verilmeyecek.",
+      "Poliçe düzenlenmeden önce tüketicinin bilgilendirilmesi, kimliğinin doğrulanması ve güvenli yöntemlerle onayının alınması esasları belirlendi."
+    ],
+    "spot": "Bütünleşik Sigortalar Hakkında Yönetmelik, bugünkü Resmi Gazete’de yayımlanarak yürürlüğe girdi. SEDDK’nın açıklamasına göre düzenleme, sigortaya alışveriş anında erişimi kolaylaştırmayı ve bu süreçte yaşanabilecek istismarları önlemeyi amaçlıyor.",
+    "word_count": 171,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-sigortada-yeni-donem-tuketiciler-policeleri-dogrudan-sirketlerden-alabilecek-577608.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140676",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Sigortada Yeni Dönem: Tüketiciler Poliçeleri Doğrudan Şirketlerden Alabilecek",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-175d2727dc6ca2a6d848d67a",
     "kind": "release",
     "title": "Denizli’de Amatör Sporculara Ücretsiz Fizyoterapist Desteği",
@@ -4692,6 +4970,40 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Denizli’de Amatör Sporculara Ücretsiz Fizyoterapist Desteği",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-ec4b6f92c8970045ecb72268",
+    "kind": "release",
+    "title": "Cari İşlemler Hesabı Eylül’de 2,7 Milyar Dolar Fazla Verdi",
+    "date": "2026-11-13T11:25:00+00:00",
+    "url": "https://panel.piha.com.tr/140693",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:ec4b6f92c8970045ecb72268",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Ticaret Bakanı Ömer Bolat, 2026 yılı eylül ayı cari işlemler hesabı verilerine ilişkin değerlendirmesini paylaştı. Buna göre, geçen yılın eylül ayında 585 milyon dolar olan cari işlemler fazlası, bu yılın aynı ayında 2,7 milyar dolara yükseldi. Yılın ilk 9 ayında cari işlemler açığı 28 milyar dolar olarak kaydedildi.",
+      "Yıllıklandırılmış cari işlemler açığı, ağustostaki 41,3 milyar dolardan eylülde 39,2 milyar dolara geriledi. Altın ve enerji hariç yıllıklandırılmış cari işlemler hesabında ise 27,9 milyar dolar fazla verildi.",
+      "HİZMET İHRACATI 127,2 MİLYAR DOLARA ULAŞTI",
+      "Bolat’ın paylaştığı bilgilere göre, yıllıklandırılmış hizmet ihracatı eylülde geçen yılın aynı ayına kıyasla yüzde 3,7 artarak 127,2 milyar dolara yükseldi. Yıllıklandırılmış seyahat gelirleri 61,6 milyar dolar, taşımacılık gelirleri ise 45,1 milyar dolar oldu. Mal ve hizmet ihracatının toplamı da Eylül itibarıyla yıllık bazda yüzde 4,8 artışla 410,9 milyar dolara çıktı.",
+      "ÜÇÜNCÜ ÇEYREKTE 7,5 MİLYAR DOLAR FAZLA",
+      "Bolat, 2026’nın üçüncü çeyreğinde cari işlemler dengesinin geçen yılın aynı dönemine göre yüzde 8 artışla 7,5 milyar dolar fazla verdiğini belirtti. Yılın ikinci çeyreğinde cari açığın millî gelire oranı yıllıklandırılmış bazda yüzde 2,3 olarak gerçekleşti. Bolat, üçüncü çeyrekte bu oranın ikinci çeyreğe yakın ve 2002-2025 dönemindeki yüzde 3,4’lük tarihsel ortalamanın altında kalmasının beklendiğini kaydetti.",
+      "Açıklamada, cari açığın millî gelire oranının 2025 yılında yüzde 1,9 olduğu da belirtildi.",
+      "EKİM AYINDA DA FAZLA BEKLENİYOR",
+      "Bolat, Ekim ayında dış ticaret açığının geçen yılın aynı ayına göre yüzde 11,4 azalarak 6,7 milyar dolar olduğunu bildirdi. Bu gelişmeyle ekim ayında da cari işlemler hesabında fazla verilmesinin beklendiğini belirten Bolat, böylece temmuz, ağustos, eylül ve ekim aylarında art arda fazla öngörüldüğünü ifade etti. Küresel enerji ve emtia fiyatlarındaki yüksek seyir ile oynaklığın cari denge açısından yukarı yönlü risk oluşturmayı sürdürdüğüne dikkat çeken Bolat, yılın kalanında ihracattaki dayanıklı görünümün cari işlemler dengesini desteklemesinin beklendiğini söyledi."
+    ],
+    "spot": "Ticaret Bakanı Ömer Bolat, 2026 yılı eylül ayı cari işlemler hesabı verilerine ilişkin değerlendirmesini paylaştı. Buna göre, geçen yılın eylül ayında 585 milyon dolar olan cari işlemler fazlası, bu yılın aynı ayında 2,7 milyar dolara yükseldi. Yılın ilk 9 ayında cari işlemler açığı 28 milyar dolar olarak kaydedildi.",
+    "word_count": 285,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-cari-islemler-hesabi-eylulde-27-milyar-dolar-fazla-verdi-474834.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140693",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Cari İşlemler Hesabı Eylül’de 2,7 Milyar Dolar Fazla Verdi",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -4780,6 +5092,42 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Sakaryaspor Akademisi’nden U16 Millî Takımı’na Bir Davet Daha",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-1b6700aa58452d59719df533",
+    "kind": "release",
+    "title": "İthalat Fiyatlarındaki Artış Dış Ticaret Haddini Geriletti",
+    "date": "2026-11-12T08:14:00+00:00",
+    "url": "https://panel.piha.com.tr/140641",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:1b6700aa58452d59719df533",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Eylül ayına ilişkin dış ticaret endekslerini açıkladı. Verilere göre ihracat birim değer endeksi geçen yılın aynı ayına kıyasla yüzde 7, ihracat miktar endeksi ise yüzde 7,8 arttı.",
+      "İhracat birim değer endeksinde en yüksek artış yüzde 59,9 ile yakıtlarda gerçekleşti. Ham maddelerde yüzde 12,6, imalat sanayinde yüzde 3,8, gıda, içecek ve tütünde ise yüzde 0,2 artış kaydedildi.",
+      "İhracat miktar endeksinde ise gıda, içecek ve tütün yüzde 17,6, ham maddeler yüzde 11,6, imalat sanayi yüzde 4,8 artış gösterdi. Yakıt ihracat miktarı ise yüzde 18,6 azaldı.",
+      "İTHALAT FİYATLARINDAKİ ARTIŞ DAHA YÜKSEK",
+      "İthalat birim değer endeksi Eylül ayında yıllık bazda yüzde 12,7 yükseldi. Bu dönemde yakıtlarda yüzde 52,4, ham maddelerde yüzde 12,4, imalat sanayinde yüzde 4,1 artış yaşandı. Gıda, içecek ve tütün grubunda ise yüzde 1,4 düşüş görüldü.",
+      "İthalat miktar endeksi aynı dönemde yüzde 6,3 geriledi. Gıda, içecek ve tütün ithalat miktarı yüzde 15 artarken imalat sanayinde yüzde 1,6 artış kaydedildi. Ham maddelerde yüzde 1,1, yakıtlarda yüzde 2,1 düşüş gerçekleşti.",
+      "Mevsim ve takvim etkilerinden arındırılmış verilere göre ihracat miktar endeksi, ağustos ayındaki 145,3 seviyesinden eylülde 145,5'e yükseldi. Artış yüzde 0,1 oldu.",
+      "Aynı dönemde ithalat miktar endeksi 111,7'den 113,5'e çıkarak yüzde 1,6 arttı.",
+      "Takvim etkilerinden arındırılmış verilere göre ise ihracat miktar endeksi yıllık yüzde 7,8 artışla 146,9'a yükselirken ithalat miktar endeksi yüzde 6,3 azalarak 110,3'e geriledi.",
+      "Dış ticaretin en önemli göstergelerinden biri olan dış ticaret haddi de Eylül ayında düşüş gösterdi. 2025 yılı Eylül ayında 92,7 olan dış ticaret haddi, 2026 yılı Eylül ayında 4,7 puan azalarak 88,0 seviyesine indi.",
+      "Böylece ithalat birim değer endeksindeki artışın ihracat birim değer endeksindeki artışı aşmasıyla dış ticaret haddindeki gerileme dikkat çekti."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Eylül ayına ilişkin dış ticaret endekslerini açıkladı. Verilere göre ihracat birim değer endeksi geçen yılın aynı ayına kıyasla yüzde 7, ihracat miktar endeksi ise yüzde 7,8 arttı.",
+    "word_count": 269,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261112-ithalat-fiyatlarindaki-artis-dis-ticaret-haddini-geriletti-369306.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140641",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "İthalat Fiyatlarındaki Artış Dış Ticaret Haddini Geriletti",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -4878,6 +5226,67 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-776f3037917e507f0349236c",
+    "kind": "release",
+    "title": "İMES OSB’de Ahmet Tokkan Güven Tazeledi",
+    "date": "2026-11-12T07:29:00+00:00",
+    "url": "https://panel.piha.com.tr/140664",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:776f3037917e507f0349236c",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "İMES Organize Sanayi Bölgesi (İMES OSB) 3. Olağan Genel Kurulu, bölge katılımcılarının ve davetlilerin geniş katılımıyla İMES OSB Süheyl Erboz Konferans Salonu’nda gerçekleştirildi.",
+      "Genel Kurulda; İstanbul Sanayi Odası Başkanı Adnan Dalgakıran, İMES Sanayi Sitesi Başkanı Kemal Akar, Yalova Makina İhtisas OSB Yönetim Kurulu Başkanı Direnç Özdemir, İMES OSB Yönetim Kurulu Başkanı Ahmet Tokkan ve beraberindeki yöneticiler ile bölge katılımcıları yer aldı.",
+      "Genel Kurul kapsamında gerçekleştirilen seçim ve oylama sonucunda, İMES OSB Yönetim Kurulu Başkanı Ahmet Tokkan ve beraberindeki yönetim ekibi, katılımcıların oy birliğiyle yeni dönemde de yönetim görevini üstlenmek üzere seçildi.",
+      "Yeni dönemde de İMES OSB’nin sanayi altyapısının geliştirilmesi, bölgenin üretim ve istihdam kapasitesinin güçlendirilmesi ve katılımcı firmalara yönelik çalışmaların sürdürülmesi hedefleniyor.",
+      "İMES OSB yönetimi, Genel Kurula katılım sağlayan tüm konuklara, bölge katılımcılarına ve organizasyonun gerçekleştirilmesinde emeği geçenlere teşekkür ederek yeni dönemin İMES OSB ve sanayi camiası için hayırlı olmasını temenni etti."
+    ],
+    "spot": "İMES Organize Sanayi Bölgesi (İMES OSB) 3. Olağan Genel Kurulu, bölge katılımcılarının ve davetlilerin geniş katılımıyla İMES OSB Süheyl Erboz Konferans Salonu’nda gerçekleştirildi.",
+    "word_count": 142,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261112-imes-osbde-ahmet-tokkan-guven-tazeledi-297935.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140664",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "İMES OSB’de Ahmet Tokkan Güven Tazeledi",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-d0f7c0816ddfa3c22fcf5013",
+    "kind": "release",
+    "title": "Kayseri Şeker’den Üreticilere 202 Milyon TL’lik Söküm Avansı Desteği",
+    "date": "2026-11-12T06:45:00+00:00",
+    "url": "https://panel.piha.com.tr/140649",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:d0f7c0816ddfa3c22fcf5013",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Pancar hasadının önemli aşamalarından biri olan söküm döneminde gerçekleştirilen ödeme, üreticilerin tarımsal faaliyetlerini sürdürürken ihtiyaç duydukları finansman kaynaklarına katkı sağlıyor. Üretim maliyetleri ve sezon içerisinde ortaya çıkan ekonomik ihtiyaçların karşılanması açısından önem taşıyan söküm avansı, Kayseri Şeker’in üreticisiyle sürdürdüğü güçlü iş birliğinin ve üretimin her aşamasında çiftçisini destekleme anlayışının somut göstergelerinden biri olarak öne çıkıyor.",
+      "Kayseri Pancar Ekicileri Kooperatifi Yönetim Kurulu Başkanı Hüseyin Akay, gerçekleştirilen söküm avansı ödemelerine ilişkin değerlendirmesinde, çiftçinin üretim sürecinde desteklenmesinin yalnızca mevcut üretim döneminin değil, tarımın geleceğinin de önemli bir gerekliliği olduğunu vurguladı.",
+      "Başkan Akay, üreticinin ekonomik açıdan desteklenmesinin tarımsal üretimin devamlılığına ve çiftçinin üretim motivasyonuna doğrudan katkı sunduğuna dikkat çekerek şu ifadeleri kullandı: “Kayseri Şeker olarak bizim en önemli önceliklerimizden biri, çiftçimizin üretim sürecini güvenle sürdürebilmesine katkı sağlamaktır. Pancar tarımı, yılın farklı dönemlerinde büyük emek, özveri ve ekonomik kaynak gerektiren önemli bir üretim faaliyetidir. Bu süreçte çiftçimizin ihtiyaçlarını gözetmek, ekonomik açıdan desteklenmesini sağlamak ve üretim gücünü korumak büyük önem taşıyor.",
+      "Şeker sektörünün içinde bulunduğu ekonomik zorluklara ve sektör genelinde yaşanan sıkıntılara rağmen, çiftçimizin emeğini ve alın terini önceleyen bir anlayışla bu ödemenin gerçekleştirilmesine büyük önem veriyoruz. Mevcut şartların getirdiği tüm zorluklara rağmen üreticimizin yanında durmak, ekonomik yükünü bir nebze olsun hafifletmek ve üretimin sürdürülebilirliğine katkı sunmak adına önemli fedakârlıklar ortaya koyuyoruz. Kayseri Şeker olarak çiftçimizi desteklemeyi yalnızca bir görev değil, aynı zamanda üretime ve geleceğimize karşı bir sorumluluk olarak görüyoruz.",
+      "Gerçekleştirdiğimiz 201 milyon 998 bin 359 TL tutarındaki söküm avansı ödemesinin, çiftçilerimizin söküm dönemindeki ihtiyaçlarına katkı sağlamasını temenni ediyorum. Biz, çiftçimizin gücünü Kayseri Şeker’in gücü olarak görüyoruz. Çünkü biliyoruz ki çiftçilerimizin güçlü olması, tarımsal üretimin güçlü olması demektir. Çiftçimizin emeğini, alın terini ve üretime olan bağlılığını önemsiyor; bu emeğin sürdürülebilir bir üretim yapısıyla desteklenmesini temel sorumluluklarımız arasında değerlendiriyoruz.",
+      "Biz Kayseri Şeker olarak bugüne kadar olduğu gibi bundan sonra da çiftçimizin yanında olmaya, pancar tarımının gelişmesi ve sürdürülebilirliğinin sağlanması için çalışmalarımızı kararlılıkla sürdürmeye devam edeceğiz. Birlik, beraberlik ve dayanışma içerisinde üretimin bereketini hep birlikte büyütmeyi diliyor, aziz çiftçilerimize hayırlı ve bereketli olmasını temenni ediyorum.”"
+    ],
+    "spot": "Pancar hasadının önemli aşamalarından biri olan söküm döneminde gerçekleştirilen ödeme, üreticilerin tarımsal faaliyetlerini sürdürürken ihtiyaç duydukları finansman kaynaklarına katkı sağlıyor. Üretim maliyetleri ve sezon içerisinde ortaya çıkan ekonomik ihtiyaçların karşılanması açısından önem taşıyan söküm avansı, Kayseri Şeker’in üreticisiyle sürdürdüğü güçlü iş birliğinin ve üretimin her aşamasında çiftçisini destekleme anlayışının somut göstergelerinden biri olarak öne çıkıyor.",
+    "word_count": 328,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261112-kayseri-sekerden-ureticilere-202-milyon-tllik-sokum-avansi-destegi-934830.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140649",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Kayseri Şeker’den Üreticilere 202 Milyon TL’lik Söküm Avansı Desteği",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-f8c369bb7f22cc2f344e4b65",
     "kind": "release",
     "title": "Nurten Yontar’dan Çalışma Gücü Kaybı Yaşayan Vatandaşların Haklarına İlişkin Açıklama",
@@ -4907,6 +5316,37 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-9737809d68f668aed30c9ade",
+    "kind": "release",
+    "title": "Hazır Beton Sektöründe Faaliyetler Toparlandı, Güven ve Beklentiler Geriledi",
+    "date": "2026-11-11T11:05:00+00:00",
+    "url": "https://panel.piha.com.tr/140633",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:9737809d68f668aed30c9ade",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye Hazır Beton Birliğinin (THBB) açıkladığı verilere göre, eylül ayında sert düşüş yaşayan Faaliyet Endeksi ekimde sınırlı yükseliş gösterdi. Ancak endeksin 100 eşik değerinin altında kalması, sektördeki faaliyetlerin yavaş seyrini sürdürdüğüne işaret etti.",
+      "Güven Endeksi ekimde yeniden düşerken Beklenti Endeksi’ndeki gerileme de devam etti. Bu iki endeksteki düşüşün etkisiyle bileşik Hazır Beton Endeksi yatay seyretti. Endekslerin eşik değerin altında kalması, sektör genelinde baskının sürdüğünü gösterdi.",
+      "Ekim ayındaki yıllık değişimlerde Beklenti Endeksi yüzde 1,5, Faaliyet Endeksi yüzde 1,4, bileşik Hazır Beton Endeksi yüzde 1,2 ve Güven Endeksi yüzde 0,8 geriledi.",
+      "“FİNANSMANA ERİŞİM TOPARLANMAYI ZORLAŞTIRIYOR”",
+      "THBB Yönetim Kurulu Başkanı Yavuz Işık, verilerin sektörde kalıcı bir iyileşmenin henüz başlamadığını gösterdiğini belirtti. Faaliyetlerdeki sınırlı toparlanmaya karşın güven ve beklentideki gerilemenin temkinli görünümün sürdüğüne işaret ettiğini söyledi.",
+      "Işık, yüksek faiz oranları, sıkılaşan kredi koşulları ve proje finansmanındaki güçlüklerin yeni yatırımları yavaşlattığını, mevcut saha çalışmalarını da sınırladığını ifade etti. Sektörde kalıcı toparlanmanın finansman kanallarının açılmasına ve kaynakların reel sektör için erişilebilir hâle gelmesine bağlı olduğunu kaydetti."
+    ],
+    "spot": "Türkiye Hazır Beton Birliğinin (THBB) açıkladığı verilere göre, eylül ayında sert düşüş yaşayan Faaliyet Endeksi ekimde sınırlı yükseliş gösterdi. Ancak endeksin 100 eşik değerinin altında kalması, sektördeki faaliyetlerin yavaş seyrini sürdürdüğüne işaret etti.",
+    "word_count": 160,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261111-hazir-beton-sektorunde-faaliyetler-toparlandi-guven-ve-beklentiler-geriledi-637282.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140633",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Hazır Beton Sektöründe Faaliyetler Toparlandı, Güven ve Beklentiler Geriledi",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-36ada346b0e69bd4a9498500",
     "kind": "release",
     "title": "Ankara’da Atatürk İçin 706 Sporcu Aynı Parkurda Buluştu",
@@ -4930,6 +5370,35 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Ankara’da Atatürk İçin 706 Sporcu Aynı Parkurda Buluştu",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-800fb7771d45cf2ab006a32a",
+    "kind": "release",
+    "title": "Merkez Bankası İki Elektronik Para Kuruluşunun Faaliyet İznini İptal Etti",
+    "date": "2026-11-11T08:36:00+00:00",
+    "url": "https://panel.piha.com.tr/140620",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:800fb7771d45cf2ab006a32a",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Bugünkü Resmi Gazete'de yayımlanan kararlara göre, iki elektronik para kuruluşunun faaliyet izinleri iptal edildi.",
+      "Türkiye Cumhuriyet Merkez Bankası tarafından alınan ilk kararla, A Ödeme ve Elektronik Para Hizmetleri A.Ş.'ye 27 Ekim 2022 tarihli ve 11333/20932 sayılı kararla verilen elektronik para kuruluşu olarak faaliyet gösterme izni kaldırıldı.",
+      "OZAN ELEKTRONİK PARA'NIN DA İZNİ İPTAL EDİLDİ",
+      "Yayımlanan ikinci kararla Ozan Elektronik Para A.Ş.'nin faaliyet izni de iptal edildi. Şirkete, 6 Eylül 2019 tarihli ve 8538 sayılı Bankacılık Düzenleme ve Denetleme Kurulu kararıyla verilen elektronik para kuruluşu olarak faaliyet gösterme izninin iptaline karar verildi."
+    ],
+    "spot": "Bugünkü Resmi Gazete'de yayımlanan kararlara göre, iki elektronik para kuruluşunun faaliyet izinleri iptal edildi.",
+    "word_count": 90,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261111-merkez-bankasi-iki-elektronik-para-kurulusunun-faaliyet-iznini-iptal-etti-531574.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140620",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Merkez Bankası İki Elektronik Para Kuruluşunun Faaliyet İznini İptal Etti",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -4962,6 +5431,71 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Türkiye Üçüncüsü Ağrılı Boksör Yusuf Saltan’dan İl Müdürlerine Ziyaret",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-f6cfcc267dcc6a6e368df872",
+    "kind": "release",
+    "title": "Ticaret Satışlarında Gerileme: Perakende Sektörü Büyümesini Sürdürdü",
+    "date": "2026-11-11T07:30:00+00:00",
+    "url": "https://panel.piha.com.tr/140604",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:f6cfcc267dcc6a6e368df872",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Eylül ayına ilişkin Ticaret Satış Hacim Endeksi verilerini açıkladı.",
+      "Buna göre ticaret satış hacmi, geçen yılın aynı ayına kıyasla yüzde 5,6 azaldı. Alt sektörler incelendiğinde, motorlu kara taşıtları ve motosikletlerin toptan ve perakende ticareti ile onarımına ilişkin satış hacmi yüzde 9,6 geriledi.",
+      "Toptan ticaret satış hacminde yüzde 10,9'luk düşüş yaşanırken, perakende ticaret satış hacmi ise yüzde 7,7 artış gösterdi.",
+      "AYLIK VERİLERDE DE GERİLEME VAR",
+      "Eylül ayında ticaret satış hacmi bir önceki aya göre yüzde 0,7 azaldı.",
+      "Aynı dönemde toptan ticaret satış hacmi yüzde 1,3 gerilerken, motorlu kara taşıtları ve motosikletlerin ticareti ile onarımına ilişkin satış hacmi yüzde 0,2 arttı. Perakende ticaret satış hacminde ise aylık yüzde 0,1 artış kaydedildi.",
+      "PERAKENDE TİCARET POZİTİF AYRIŞTI",
+      "TÜİK verileri, Eylül ayında toplam ticaret hacmindeki daralmaya karşın perakende satışların hem yıllık hem de aylık bazda artış gösterdiğini ortaya koydu.",
+      "Yıllık bazda yüzde 7,7, aylık bazda ise yüzde 0,1 yükselen perakende satışlar, diğer ticaret kalemlerinden pozitif ayrıştı. En belirgin gerileme ise yıllık yüzde 10,9 düşüşle toptan ticaret hacminde yaşandı."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Eylül ayına ilişkin Ticaret Satış Hacim Endeksi verilerini açıkladı.",
+    "word_count": 169,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261111-ticaret-satislarinda-gerileme-perakende-sektoru-buyumesini-surdurdu-758995.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140604",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Ticaret Satışlarında Gerileme: Perakende Sektörü Büyümesini Sürdürdü",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-9063af04f2c5742d4c265ef9",
+    "kind": "release",
+    "title": "Türkiye’de Ciro Endeksi Eylülde Yıllık Yüzde 28,5 Arttı",
+    "date": "2026-11-11T07:12:00+00:00",
+    "url": "https://panel.piha.com.tr/140616",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:9063af04f2c5742d4c265ef9",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Eylül ayına ilişkin ciro endeksi verilerini açıkladı. Buna göre sanayi, inşaat, ticaret ve hizmet sektörlerinin toplam ciro endeksi, geçen yılın aynı ayına kıyasla yüzde 28,5 arttı.",
+      "Sektörler bazında yıllık değişim incelendiğinde en yüksek artış yüzde 34,8 ile hizmet sektöründe gerçekleşti. Sanayi sektörü cirosu yüzde 33,4, inşaat sektörü cirosu yüzde 28,3, ticaret sektörü cirosu ise yüzde 24,5 yükseldi.",
+      "AYLIK CİRO ARTIŞI YÜZDE 2,4",
+      "Toplam ciro endeksi, Eylül ayında bir önceki aya göre de yüzde 2,4 artış gösterdi.",
+      "Aylık bazda sektörlerin performansına bakıldığında sanayi cirosu yüzde 3,6 artarak ilk sırada yer aldı. Hizmet sektöründe yüzde 2,6, inşaat ve ticaret sektörlerinde ise ayrı ayrı yüzde 1,8 artış kaydedildi.",
+      "Böylece Eylül ayında hem yıllık hem de aylık bazda tüm ana sektörlerde ciro artışı yaşandı. Yıllık artışta hizmet, aylık artışta ise sanayi sektörü öne çıktı."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Eylül ayına ilişkin ciro endeksi verilerini açıkladı. Buna göre sanayi, inşaat, ticaret ve hizmet sektörlerinin toplam ciro endeksi, geçen yılın aynı ayına kıyasla yüzde 28,5 arttı.",
+    "word_count": 136,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261111-turkiyede-ciro-endeksi-eylulde-yillik-yuzde-285-artti-26126.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140616",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türkiye’de Ciro Endeksi Eylülde Yıllık Yüzde 28,5 Arttı",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -5021,6 +5555,42 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Emel Sayın, Yeşilçam’ın Unutulmaz Şarkılarını Senfoni Orkestrasıyla Seslendirecek",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-f052dd1629cb3a0626f0bba0",
+    "kind": "release",
+    "title": "Türkiye ile AB Arasında Elektronik İmza ve Mühürlerin Tanınması İçin İş Birliği Başladı",
+    "date": "2026-11-11T06:22:00+00:00",
+    "url": "https://panel.piha.com.tr/140617",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:f052dd1629cb3a0626f0bba0",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Ticaret Bakanlığı, Ulaştırma ve Altyapı Bakanlığı ile Bilgi Teknolojileri ve İletişim Kurumu koordinasyonunda yürütülen çalışmalar kapsamında, Türkiye ile AB arasında elektronik imza ve elektronik mühürlerin karşılıklı tanınmasına yönelik yeni bir süreç başladı.",
+      "DİJİTAL ENTEGRASYON İÇİN İLK ADIM ATILDI",
+      "9 Kasım 2026’da Moldova’nın başkenti Kişinev’de düzenlenen AB-Orta Asya Dijital Bağlantısallık Platformu toplantısı kapsamında, Avrupa Komisyonu ile iş birliğinin başlatılması amacıyla Niyet Beyanı teati edildi.",
+      "Söz konusu adım, Türkiye-AB ekonomik ve ticari ilişkilerinin dijital boyutunun güçlendirilmesi açısından önemli bir gelişme olarak değerlendiriliyor.",
+      "TÜRK FİRMALARINA NE SAĞLAYACAK?",
+      "Elektronik imza ve mühürlerin karşılıklı tanınmasına yönelik iş birliğinin hayata geçirilmesiyle Türk firmalarının AB ile gerçekleştirdiği dijital işlemlerin kolaylaşması bekleniyor. Düzenlemenin özellikle kamu ihalelerine uzaktan katılım, ticari süreçlerin dijital ortamda takibi ve ticaretin finansmanı gibi alanlarda önemli kolaylıklar sağlaması hedefleniyor. AB'nin ürün uygunluğu, sürdürülebilirlik, izlenebilirlik ve gümrük işlemlerine ilişkin dijital sistemleriyle uyumun geliştirilmesi de sürecin öncelikleri arasında yer alıyor.",
+      "TEKNİK GÖRÜŞMELER BU AY",
+      "Niyet Beyanı doğrultusunda Türkiye'de ilgili kurum ve kuruluşların katılımıyla bir Ulusal Çalışma Grubu oluşturulacak. Bu kapsamda elektronik imzaların karşılıklı tanınması için gerekli hukuki, idari ve teknik koşullar değerlendirilecek.",
+      "Avrupa Komisyonu ile ilk teknik toplantının Kasım 2026 içerisinde gerçekleştirilmesi konusunda da mutabakata varıldı.",
+      "Avrupa Komisyonu, sürecin EU4Digital III Bölgesel Programı gibi mekanizmalar üzerinden finansal olarak desteklenmesine yönelik iş birliği seçeneklerinin araştırılmasına da açık olduğunu bildirdi.",
+      "Atılan adımla Türkiye-AB Gümrük Birliği'nin dijital altyapısının güçlendirilmesi ve Türk ihracatçılarının Avrupa pazarındaki dijital ticaret süreçlerine daha etkin katılımının sağlanması amaçlanıyor."
+    ],
+    "spot": "Ticaret Bakanlığı, Ulaştırma ve Altyapı Bakanlığı ile Bilgi Teknolojileri ve İletişim Kurumu koordinasyonunda yürütülen çalışmalar kapsamında, Türkiye ile AB arasında elektronik imza ve elektronik mühürlerin karşılıklı tanınmasına yönelik yeni bir süreç başladı.",
+    "word_count": 232,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261111-turkiye-ile-ab-arasinda-elektronik-imza-ve-muhurlerin-taninmasi-icin-is-birligi-basladi-999406.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140617",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türkiye ile AB Arasında Elektronik İmza ve Mühürlerin Tanınması İçin İş Birliği Başladı",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -5119,6 +5689,44 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Öğrenci Yurtlarında Disiplin Yönetmeliği Değişti: İtiraz Süresi 5 Gün",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-fbdafef8dd158c170fd61ee5",
+    "kind": "release",
+    "title": "Yatırım Araçlarında Getiri Tablosu Değişti: Mevduat ve DİBS Öne Çıktı",
+    "date": "2026-11-10T07:58:00+00:00",
+    "url": "https://panel.piha.com.tr/140594",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:fbdafef8dd158c170fd61ee5",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), finansal yatırım araçlarının reel getiri oranlarını açıkladı. Enflasyondan arındırılmış verilere göre yatırım araçlarının performansı aylık, üç aylık, altı aylık ve yıllık dönemlerde farklılık gösterdi. Veriler, kısa vadede mevduat faizinin, orta ve uzun vadede ise DİBS'in reel getiri açısından öne çıktığını ortaya koydu. BIST 100 endeksi ise açıklanan dört dönemin tamamında en fazla reel kayıp yaşatan yatırım aracı oldu.",
+      "AYLIK VE 3 AYLIKTA MEVDUAT FAİZİ ZİRVEDE",
+      "Aylık değerlendirmede en yüksek reel getiri, Yurt İçi Üretici Fiyat Endeksi (Yİ-ÜFE) ile indirgendiğinde yüzde 1,31, Tüketici Fiyat Endeksi (TÜFE) ile indirgendiğinde yüzde 0,39 ile mevduat faizinde gerçekleşti.",
+      "Yİ-ÜFE'ye göre DİBS yüzde 0,91 reel getiri sağlarken dolar yüzde 0,04, euro yüzde 2,65, külçe altın yüzde 4,70 ve BIST 100 endeksi yüzde 14,53 kaybettirdi.",
+      "TÜFE'ye göre ise DİBS yüzde 0,01 reel getiri sağladı. Dolar yüzde 0,95, euro yüzde 3,53, altın yüzde 5,57 ve BIST 100 endeksi yüzde 15,31 oranında yatırımcısına kaybettirdi.",
+      "Üç aylık değerlendirmede mevduat faizi, Yİ-ÜFE ile indirgendiğinde yüzde 2,90, TÜFE ile indirgendiğinde yüzde 2,92 reel getiriyle ilk sırada yer aldı.",
+      "Aynı dönemde BIST 100 endeksi, Yİ-ÜFE'ye göre yüzde 21,13, TÜFE'ye göre yüzde 21,11 oranında reel kayıpla en fazla kaybettiren yatırım aracı oldu.",
+      "ALTI AYLIK VE YILLIK GETİREDE ZİRVE DİBS'İN",
+      "Altı aylık verilere göre en yüksek reel getiri Devlet İç Borçlanma Senetlerinde gerçekleşti. DİBS, Yİ-ÜFE ile indirgendiğinde yüzde 3,95, TÜFE ile indirgendiğinde yüzde 5,59 kazandırdı.",
+      "BIST 100 endeksi ise aynı dönemde Yİ-ÜFE'ye göre yüzde 25,17, TÜFE'ye göre yüzde 23,98 kayıpla yatırımcısına en fazla kaybettiren araç oldu.",
+      "Yıllık değerlendirmede de en yüksek reel getiri DİBS'te görüldü. Devlet İç Borçlanma Senetleri, Yİ-ÜFE ile indirgendiğinde yüzde 5,96, TÜFE ile indirgendiğinde yüzde 4,04 reel getiri sağladı.",
+      "Yıllık dönemde Yİ-ÜFE'ye göre mevduat faizi yüzde 2,15 reel getiri sağlarken dolar yüzde 7,24, külçe altın yüzde 10,06, euro yüzde 10,63 ve BIST 100 endeksi yüzde 13,52 kaybettirdi.",
+      "TÜFE ile indirgendiğinde ise mevduat faizinin reel getirisi yüzde 0,29 oldu. Dolar yüzde 8,92, altın yüzde 11,70, euro yüzde 12,26 ve BIST 100 endeksi yüzde 15,09 oranında yatırımcısına kaybettirdi."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), finansal yatırım araçlarının reel getiri oranlarını açıkladı. Enflasyondan arındırılmış verilere göre yatırım araçlarının performansı aylık, üç aylık, altı aylık ve yıllık dönemlerde farklılık gösterdi. Veriler, kısa vadede mevduat faizinin, orta ve uzun vadede ise DİBS'in reel getiri açısından öne çıktığını ortaya koydu. BIST 100 endeksi ise açıklanan dört dönemin tamamında en fazla reel kayıp yaşatan yatırım aracı oldu.",
+    "word_count": 328,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261110-yatirim-araclarinda-getiri-tablosu-degisti-mevduat-ve-dibs-one-cikti-304128.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140594",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Yatırım Araçlarında Getiri Tablosu Değişti: Mevduat ve DİBS Öne Çıktı",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -5337,6 +5945,70 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-fdc04fd5ef08be7d5e7d17bc",
+    "kind": "release",
+    "title": "Türkiye’nin Bal Üretimi ve İhracatı Artış Gösterdi: Binboğa’dan Yeni Tasarım",
+    "date": "2026-11-06T08:38:00+00:00",
+    "url": "https://panel.piha.com.tr/140540",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:fdc04fd5ef08be7d5e7d17bc",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "1973’te arıcılar tarafından kurulan Kooperatif Balı Binboğa, ambalaj ve etiket tasarımını yeniledi. Şirket, yeni tasarımda bal damlası ve peteğin geometrik yapısından ilham alırken, “Kooperatif Balı” ifadesini daha görünür hale getirdi.",
+      "Kooperatifin Genel Müdürü Halil Muhçi, yenileme kararının markanın üretim geçmişini ve kooperatif yapısını ambalaja daha iyi yansıtma amacı taşıdığını belirtti. Muhçi’nin aktardığına göre kooperatifin 1.560’ı aşkın üyesi ve 15 binden fazla arıcının yer aldığı bir üretim ağı bulunuyor. Yıllık üretim hacmi 9 bin 500 ton olan şirket, 2025’te 7 bin 600 ton paketlenmiş ürün satışı gerçekleştirdi. Üretim altyapısını güçlendirmek üzere 2 milyar 900 milyon liralık fabrika yatırımı da sürüyor.",
+      "Yeni etiketlerde bal çeşitlerinin daha kolay ayırt edilmesi ve QR kodlarla ürünün türü, geldiği bölge ve üretim süreci hakkında bilgi sunulması planlanıyor. Muhçi, uygulamanın tüketicilerin ürünün kaynağı ve üretim süreci hakkında daha fazla bilgi edinmesini amaçladığını söyledi.",
+      "YURT DIŞI PAZARLARINDA BÜYÜME HEDEFİ",
+      "Şirket, kısa ve orta vadede Orta Doğu, Amerika ve Avrupa pazarlarında 700 tonluk hacme ulaşmayı; uzun vadede ise uluslararası zincir ve indirim marketleri başta olmak üzere 2 bin tonluk hacme erişmeyi hedefliyor.",
+      "Kooperatifin gelecek dönem planları arasında çocuklara yönelik porsiyon ürünleri, pratik kapaklı ambalajlar ve otel-restoran kanalına uygun seçenekler de bulunuyor. Şirket ayrıca balın kahvaltı dışındaki farklı yemek ve tariflerde kullanımını yaygınlaştırmayı amaçlıyor."
+    ],
+    "spot": "1973’te arıcılar tarafından kurulan Kooperatif Balı Binboğa, ambalaj ve etiket tasarımını yeniledi. Şirket, yeni tasarımda bal damlası ve peteğin geometrik yapısından ilham alırken, “Kooperatif Balı” ifadesini daha görünür hale getirdi.",
+    "word_count": 204,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261106-turkiyenin-bal-uretimi-ve-ihracati-artis-gosterdi-binbogadan-yeni-tasarim-867440.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140540",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türkiye’nin Bal Üretimi ve İhracatı Artış Gösterdi: Binboğa’dan Yeni Tasarım",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-9282693d3c3a21589d1c7c30",
+    "kind": "release",
+    "title": "Hizmet ve Ticaret Sektöründe 2025 Yılının Enerji Tüketim Şampiyonu Elektrik Oldu",
+    "date": "2026-11-06T07:10:00+00:00",
+    "url": "https://panel.piha.com.tr/140518",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:9282693d3c3a21589d1c7c30",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Enerji tüketiminde elektrik yüzde 53,4'lük payla ilk sırada yer alırken, doğal gaz yüzde 37,8, petrol ürünleri ise yüzde 4,5 pay aldı. Veriler, hizmet ve ticaret faaliyetlerinde elektrik tüketiminin ağırlığını ortaya koydu.",
+      "Alt sektörler itibarıyla enerji tüketiminde en büyük pay yüzde 26,5 ile toptan ve perakende ticaret; motorlu kara taşıtlarının ve motosikletlerin onarımı sektörüne ait oldu.",
+      "Bu sektörü yüzde 24,5 ile kamu yönetimi ve savunma; zorunlu sosyal güvenlik, yüzde 17,7 ile konaklama ve yiyecek hizmeti faaliyetleri izledi.",
+      "Böylece söz konusu üç alt sektör, hizmet-ticaret sektörünün toplam nihai enerji tüketiminde önemli bir ağırlık oluşturdu.",
+      "TİCARET SEKTÖRÜNDE ELEKTRİK TÜKETİMİ YÜZDE 70,3",
+      "Enerji tüketiminin en yüksek olduğu toptan ve perakende ticaret sektöründe de elektrik ilk sıradaki enerji kaynağı oldu.",
+      "Bu alt sektörde tüketilen enerjinin yüzde 70,3'ünü elektrik oluşturdu. Elektriği yüzde 18,2 ile doğal gaz, yüzde 5,9 ile katı fosil yakıtlar takip etti.",
+      "Araştırmanın dikkat çeken verilerinden biri de veri merkezlerinin elektrik tüketimi oldu. TÜİK verilerine göre, Türkiye'deki veri merkezlerinde 2025 yılında tüketilen elektrik miktarı 3 bin 97 terajul olarak gerçekleşti. Bu miktar yaklaşık 860 GWh elektrik tüketimine karşılık geldi."
+    ],
+    "spot": "Enerji tüketiminde elektrik yüzde 53,4'lük payla ilk sırada yer alırken, doğal gaz yüzde 37,8, petrol ürünleri ise yüzde 4,5 pay aldı. Veriler, hizmet ve ticaret faaliyetlerinde elektrik tüketiminin ağırlığını ortaya koydu.",
+    "word_count": 175,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/22799b60dd.png",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140518",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Hizmet ve Ticaret Sektöründe 2025 Yılının Enerji Tüketim Şampiyonu Elektrik Oldu",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-0671cbab0c3c86ff08552cec",
     "kind": "release",
     "title": "İzmirli Çiftçilere Tarımsal Destek Tek Uygulamada",
@@ -5479,6 +6151,107 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "piha-30fafa7f74fd4c6b4e02639c",
+    "kind": "release",
+    "title": "Türk Somonu İhracatta Zirveye Yerleşti: Su Ürünleri Gelirinin Yüzde 35’i Somondan",
+    "date": "2026-11-06T06:26:00+00:00",
+    "url": "https://panel.piha.com.tr/140521",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:30fafa7f74fd4c6b4e02639c",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Su ürünleri sektörünün Ekim ayında gerçekleştirdiği 275 milyon 650 bin dolarlık ihracatın yüzde 35'ini tek başına karşılayan Türk somonu, balık türleri arasında ihracat lideri oldu.",
+      "Türk somonu ihracatı, 2025 yılının ekim ayına göre yüzde 54 artış göstererek 61 milyon 880 bin dolardan 95 milyon 71 bin dolara yükseldi. Bu performansıyla hem levrek hem de çipurayı geride bırakan Türk somonu, aylık ihracatta zirveye yerleşti.",
+      "TÜRK SOMONU 10 AYDA 526 MİLYON DOLARI AŞTI",
+      "Türk somonunun 2026 yılının ocak-ekim dönemindeki ihracat performansını değerlendiren Ege Su Ürünleri ve Hayvansal Mamuller İhracatçıları Birliği Başkanı Ufuk Atakan Demir, “Türk somonu ihracatımız 10 aylık dönemde yüzde 22 artışla 430,7 milyon dolardan 526,2 milyon dolara yükseldi. Türk somonu, bu performansıyla çipurayı geride bırakarak Türkiye'nin en çok ihraç edilen ikinci balık türü olmayı başardı.” dedi.",
+      "Türk somonunun ürün gruplarına göre ihracat dağılımı hakkında da bilgi veren Demir, sözlerini şöyle sürdürdü: “Türk somonumuz en çok dondurulmuş ürün olarak talep görüyor. Ocak-ekim döneminde dondurulmuş Türk somonu ihracatımız 353,3 milyon dolara ulaştı. Taze soğutulmuş Türk somonu ihracatımız 154,3 milyon dolar oldu. Dondurulmuş fileto ihracatımız 16,8 milyon dolar, taze soğutulmuş fileto ihracatımız ise 1,7 milyon dolar olarak gerçekleşti. 2026 yılı sonu için ortaya koyduğumuz 650 milyon dolarlık ihracat hedefine emin adımlarla ilerliyoruz.”",
+      "TÜRK SOMONU MİKTAR BAZINDA DA İHRACAT LİDERİ",
+      "Türk somonunun miktar bazındaki ihracat performansına da dikkat çeken Demir, 2026 yılının ilk 10 ayında ihracat miktarının yüzde 21 artışla 65 bin 333 tondan 78 bin 890 tona yükseldiğini ve miktar bazında en çok ihraç edilen balık olduğunu belirtti.",
+      "Ege Su Ürünleri ve Hayvansal Mamuller İhracatçıları Birliğinin Türk somonu ihracatındaki güçlü konumuna vurgu yapan Demir, “Türk somonu ihracatında miktar bazında da liderliğe ulaştık. Bu ihracatın 38 bin tonunu Birliğimiz üyesi ihracatçılar gerçekleştirdi ve ülkemize 256 milyon dolar döviz kazandırdı. Böylece Türk somonu ihracatının hem miktar hem de döviz tutarı bakımından yaklaşık yüzde 49'unu Ege Bölgesi'nden gerçekleştirmiş olduk.” diye konuştu.",
+      "TÜRK SOMONUNUN EN BÜYÜK PAZARI RUSYA",
+      "Türk somonu ihracatında Rusya Federasyonu, 345 milyon dolarlık ihracatla ilk sırada yer aldı. Rusya'yı 75 milyon dolarla Belarus, 27 milyon dolarla Vietnam takip etti. Bu üç ülke, Türk somonunun en önemli ihraç pazarları oldu.",
+      "Türk su ürünleri sektörü, 2026 yılının ocak-ekim döneminde ihracatını yüzde 20 artırarak 1 milyar 789 milyon dolardan 2 milyar 140 milyon dolara yükseltti. Türkiye'nin 2026 yılının son iki ayında ortaya koyacağı performansla 2,5 milyar doları aşması bekleniyor.",
+      "Ege Su Ürünleri ve Hayvansal Mamuller İhracatçıları Birliği, 2026 yılının ocak-ekim döneminde gerçekleştirdiği 1 milyar 377 milyon dolarlık su ürünleri ihracatıyla Türkiye'nin toplam su ürünleri ihracatından yüzde 64,3 pay aldı.",
+      "Tür bazında değerlendirildiğinde levrek, 2026 yılının ilk 10 ayında ihracatını yüzde 21 artırarak 549 milyon dolardan 666 milyon dolara çıkardı ve liderliğini korudu. Türk somonu 526 milyon dolarlık ihracatla ikinci sıraya yükselirken çipura 509 milyon dolarlık ihracatla üçüncü sırada yer aldı.",
+      "Türk su ürünleri sektörünün ihracatına alabalık 113 milyon dolar, orkinos 78 milyon dolar, kaya levreği ise 26,7 milyon dolar katkı sağladı."
+    ],
+    "spot": "Su ürünleri sektörünün Ekim ayında gerçekleştirdiği 275 milyon 650 bin dolarlık ihracatın yüzde 35'ini tek başına karşılayan Türk somonu, balık türleri arasında ihracat lideri oldu.",
+    "word_count": 474,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/c32162d6b6.png",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140521",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türk Somonu İhracatta Zirveye Yerleşti: Su Ürünleri Gelirinin Yüzde 35’i Somondan",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-926b776ddfc5b81a21769e5b",
+    "kind": "release",
+    "title": "BDDK’dan Golden Global Yatırım Bankası İçin Faaliyet İzni İptali",
+    "date": "2026-11-06T06:09:00+00:00",
+    "url": "https://panel.piha.com.tr/140523",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:926b776ddfc5b81a21769e5b",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Golden Global Yatırım Bankası A.Ş.’nin bankacılık faaliyet izninin kaldırılmasına karar verdi.",
+      "Kurulun 4 Kasım 2026 tarihli toplantısında aldığı 11593 sayılı karar, 6 Kasım 2026 tarihli Resmî Gazete’de yayımlandı.",
+      "BDDK, Golden Global Yatırım Bankası A.Ş.’nin faaliyet iznini 5411 sayılı Bankacılık Kanunu’nun 71’inci maddesinin birinci fıkrasının (c) bendi kapsamında kaldırdı.",
+      "BANKANIN GELECEĞİ MERAK KONUSU",
+      "Faaliyet izninin kaldırılması kararı sonrasında Golden Global Yatırım Bankası'nın faaliyetlerine ilişkin sürecin nasıl ilerleyeceği ve müşterileri ile diğer paydaşları açısından ne gibi sonuçlar doğuracağı merak konusu oldu."
+    ],
+    "spot": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Golden Global Yatırım Bankası A.Ş.’nin bankacılık faaliyet izninin kaldırılmasına karar verdi.",
+    "word_count": 85,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261106-bddkdan-golden-global-yatirim-bankasi-icin-faaliyet-izni-iptali-586029.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140523",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "BDDK’dan Golden Global Yatırım Bankası İçin Faaliyet İzni İptali",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-cd4ca302a88839cfbf44de89",
+    "kind": "release",
+    "title": "Genç Tasarımcıların Yaratıcılığı Ayakkabı Sektörüne Yön Veriyor",
+    "date": "2026-11-05T21:26:00+00:00",
+    "url": "https://panel.piha.com.tr/140543",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:cd4ca302a88839cfbf44de89",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Hedef kitlesinin merkezinde genç yetenekler ve sanayicilerin yer aldığı bu proje seçkisi; bir tarafta deri giysisi, ayakkabı, saraciye, aksesuar ve endüstriyel tasarım projeleri üreten öğrencileri, diğer tarafta da bu özgün fikirleri ticari bir güce dönüştürecek olan üretici ve ihracatçı firmaları bir araya getirme düşüncesi ile başlamış. Tasarım ve mühendislik eğitimi alan genç yeteneklerin, sürdürülebilir, yenilikçi ve Ar-Ge ve inovasyon odaklı projelerini doğrudan sanayici ile buluşturarak ve iki taraf arasında güçlü ve kalıcı bir iletişim köprüsü kurmayı hedefliyor.",
+      "Seçici Kurul Başkanlığını Dokuz Eylül Üniversitesi Güzel Sanatlar Fakültesi Tekstil ve Moda Tasarımı Bölümü Aksesuar Tasarımı Anasanat Dalı'ndan Öğretim Görevlisi Canan Erdönmez’in üstlendiği komitede; Ayakkabı Yan Sanayicileri Derneği Yönetim Kurulu Başkanı Sait Salıcı, Konya Selçuk Üniversitesi Mimarlık ve Tasarım Fakültesi Ayakkabı Tasarımı ve Üretimi Bölümü Bölüm Başkanı Prof. Dr. Ahmet Uzun, Dokuz Eylül Üniversitesi Güzel Sanatlar Fakültesi Tekstil ve Moda Tasarımı Bölümü Aksesuar Tasarımı Anasanat Dalı Başkanı Öğretim Görevlisi Mustafa Kula, Dokuz Eylül Üniversitesi Güzel Sanatlar Fakültesi Tekstil ve Moda Tasarımı Bölümü Aksesuar Tasarımı Anasanat Dalı Öğretim Görevlisi Pelin Dikmen, Ege Üniversitesi Mühendislik Fakültesi Deri Mühendisliği Bölümü Öğretim Üyesi Doç. Dr. Ali Yorgancıoğlu, TÜRDEV Yönetim Kurulu Başkanı Emel Güven Bardız, İDMİB Eğitim Komitesi Başkanı ve Petek Saraciye temsilcisi Hamdi Saraçkardeşler, İDMİB Sürdürülebilirlik Komitesi Eş Başkanı Melani Bakkaloğlu Turan, Deri Ürün Tasarımcısı Bahadır Köse ve Ayakkabı Yan Sanayicileri Derneği Yönetim Kurulu Üyesi Oğuz Aksu yer aldı.",
+      "Türkiye’nin dört bir yanından üniversitelerin ilgili bölümlerinden katılan geleceğin tasarımcıları; Dokuz Eylül Üniversitesi, Konya Selçuk Üniversitesi, Harran Üniversitesi, Ankara Hacı Bayram Veli Üniversitesi ve Kırıkkale Üniversitesi’nden projeleriyle seçkide yer aldılar. Genç yetenekler; \"Anadoludan Miras\" temalı Selçuklu, Lidya, Urartu, Frigya, Antik Roma’nın yanı sıra Göbeklitepe’nin dikilitaşları, Karagül, Hiphop, Faeloria New Look, Genderless, Neo Yokai, Ahenk’i Palmet, Zanaatın İzi - Kadim İzler, Derinin Portresi, Nakş-ı Zaman ve Sonbahar gibi toplam 18 özgün proje ve seçkiyle jüriden tam not aldı.",
+      "Projenin bugüne kadar centilmenlikle, kararlılıkla ve sürekli büyüyen bir ivmeyle sürdürdüğü bu tasarım buluşmalarının önemine dikkat çeken AYSAD Genel Koordinatörü Mukadder Bozkaya, “Bu bir yarışma değil. 17 birincisi olan ve genç zihinlerin yaratıcı enerjisiyle köklü zanaat birikimimizi buluşturan çok kıymetli bir proje seçkisidir. Temel amacımız: lise, yüksekokul ve üniversitelerde deri ürün tasarımı ile deri mühendisliği eğitimi alan genç yeteneklerin yenilikçi, sürdürülebilir fikirlerini sanayiyle buluşturmak ve gençlerimizin öncülük ettiği bu fikirleri ticari bir güce dönüştürmek ve ihracatçılarımızın küresel pazarlardaki rekabet gücünü artırmak.",
+      "Sektörün mevcut durumunu düşündüğümüzde, deri (ayakkabı/saraciye/konfeksiyon) sektörünün yeniden canlanabilmesi, güçlü bir ivme yakalayabilmesi ve katma değerini arttırmasının yolu “özgün tasarımdan“ “özgün marka kimliği” oluşturmasından geçiyor.",
+      "Genç yeteneklerimizi sektörümüzün çok değerli üreticileri ve markalarıyla aynı çatı altında buluşturmaktan, fikirlerinin endüstriyel üretime dönüşmesine katkı sağlamaktan sektörümüzün gelecekteki tasarım vizyonunun ne kadar güçlü olduğunu kanıtlamış olmaktan büyük gurur ve mutluluk duyuyoruz” değerlendirmesinde bulundu.",
+      "Gençlere duyulan inancın ve sağlanan desteğin en somut göstergesi olan bu seçki, tasarımların endüstriyel üretime ve ticari vizyona dönüşmesinde köprü rolü üstleniyor. Ülkenin dört bir yanından katılan genç adayların vizyoner dokunuşlarıyla zenginleşen bu değerli çalışmaların, 75. AYSAF Uluslararası Ayakkabı Yan Sanayi Fuarı’nda sergilenecek olması hem sektörel dinamizm hem de uluslararası tanıtım açısından büyük bir anlam taşıyor. \"Tasarlıyoruz Dericesine\", geçmişin izlerini bugünün tasarımı ve yarının endüstriyel gücüyle buluşturarak sektöre katma değer sunmaya devam ediyor."
+    ],
+    "spot": "Hedef kitlesinin merkezinde genç yetenekler ve sanayicilerin yer aldığı bu proje seçkisi; bir tarafta deri giysisi, ayakkabı, saraciye, aksesuar ve endüstriyel tasarım projeleri üreten öğrencileri, diğer tarafta da bu özgün fikirleri ticari bir güce dönüştürecek olan üretici ve ihracatçı firmaları bir araya getirme düşüncesi ile başlamış. Tasarım ve mühendislik eğitimi alan genç yeteneklerin, sürdürülebilir, yenilikçi ve Ar-Ge ve inovasyon odaklı projelerini doğrudan sanayici ile buluşturarak ve iki taraf arasında güçlü ve kalıcı bir iletişim köprüsü kurmayı hedefliyor.",
+    "word_count": 513,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261106-genc-tasarimcilarin-yaraticiligi-ayakkabi-sektorune-yon-veriyor-337382.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140543",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Genç Tasarımcıların Yaratıcılığı Ayakkabı Sektörüne Yön Veriyor",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-774ae4da4c2d1ddc2db495e8",
     "kind": "release",
     "title": "Çocukların Güvenliği İçin “Çocuklar Güvende” Uygulaması Tanıtıldı",
@@ -5538,6 +6311,41 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "DEPSAŞ Enerji Sporcularından Dünya Şampiyonası’nda 9 Madalyalık Başarı",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-4b9d46ef74f84b62c7748021",
+    "kind": "release",
+    "title": "TMO, Naturel Haşhaş Tohumlarını Kilogramı 145 TL’den Satışa Sunuyor",
+    "date": "2026-11-04T09:40:00+00:00",
+    "url": "https://panel.piha.com.tr/140483",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:4b9d46ef74f84b62c7748021",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Toprak Mahsulleri Ofisi (TMO), Afyon Alkaloidleri Fabrikası İşletme Müdürlüğü stoklarında bulunan eski yıl mahsulü mavi renkli naturel haşhaş tohumlarının satışına ilişkin duyuru yayımladı.",
+      "Kasım ayı itibarıyla satışa sunulan haşhaş tohumları, kişi ve kuruluş ayrımı yapılmaksızın peşin ödeme karşılığında serbest olarak satışa açıldı.",
+      "KİLOGRAM FİYATI 145 TL",
+      "Gıda amaçlı kullanılacak ve yüzde 2 yabancı madde içeriğine sahip haşhaş tohumunun kilogram fiyatı 145 TL olarak belirlendi. Açıklanan fiyata KDV, borsa, diğer yasal yükümlülükler ve manipülasyon bedelinin dahil olmadığı bildirildi.",
+      "Stok miktarına yüksek talep gelmesi durumunda tahsis yöntemiyle satış yapılacak. Belirlenen miktar ve fiyat Kasım ayı sonuna kadar geçerli olacak.",
+      "SON BAŞVURU TARİHİ 11 KASIM",
+      "TMO tarafından açıklanan satış takvimine göre talep toplama son günü11 Kasım 2026, saat 17.00 olarak duyurulurken, tahsis sonuçlarının bildirilm tarihi 13 Kasım 2026, ödeme için son gün 27 Kasım ve ürün teslimatı için son gün ise 30 Kasım 2026 olarak açıklandı.",
+      "Haşhaş tohumu satın almak isteyen kişi ve kuruluşların, satın alma şartlarını kabul ettiklerine ilişkin taahhütnameyi imzalaması ve talep formunu doldurması gerekiyor.",
+      "Hazırlanan belgeler en yakın TMO işyerine teslim edilecek.",
+      "Satışa ilişkin tüm iş ve işlemlerin Afyon Alkaloidleri Fabrikası İşletme Müdürlüğü tarafından yürütülecek."
+    ],
+    "spot": "Toprak Mahsulleri Ofisi (TMO), Afyon Alkaloidleri Fabrikası İşletme Müdürlüğü stoklarında bulunan eski yıl mahsulü mavi renkli naturel haşhaş tohumlarının satışına ilişkin duyuru yayımladı.",
+    "word_count": 185,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261104-tmo-naturel-hashas-tohumlarini-kilogrami-145-tlden-satisa-sunuyor-339981.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140483",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "TMO, Naturel Haşhaş Tohumlarını Kilogramı 145 TL’den Satışa Sunuyor",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -5626,6 +6434,56 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Erdoğan, Seul’de Güney Koreli Dev Şirketlerin Yöneticileriyle Buluştu",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-8c75a9caf68bf332df5bf371",
+    "kind": "release",
+    "title": "EİB’nin 10 Aylık İhracatı 16,2 Milyar Dolara Ulaştı: 20 Milyar Dolar Hedefine Yaklaşıyor",
+    "date": "2026-11-04T07:34:00+00:00",
+    "url": "https://panel.piha.com.tr/140478",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:8c75a9caf68bf332df5bf371",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Ege İhracatçı Birlikleri (EİB), 2026 yılının son çeyreğine ihracat artışıyla başladı. Ocak-ekim döneminde ihracatını yüzde 6 artırarak 15,3 milyar dolardan 16,2 milyar dolara yükselten EİB, 20 milyar dolarlık yıllık ihracat hedefine bir adım daha yaklaştı.",
+      "Birlik bünyesindeki 12 ihracatçı birliğinden 7’si ekim ayında geçen yılın aynı dönemine göre ihracatını artırırken, 5 birlikte düşüş yaşandı. Son 12 aylık ihracat performansını da yüzde 5 artıran EİB, 18,5 milyar dolardan 19 milyar 364 milyon dolara ulaştı. Birliğin 20 milyar dolarlık hedefi yakalaması için 636 milyon dolarlık ihracat artışı gerekiyor.",
+      "Tarım sektörü ekim ayında ihracatını yüzde 8 artırarak 692 milyon dolardan 750 milyon dolara çıkarırken, sanayi sektörü 793 milyon dolarlık ihracat gerçekleştirdi. Madencilik sektörü ise yüzde 34’lük artışla 126 milyon dolardan 168,5 milyon dolara yükseldi.",
+      "SU ÜRÜNLERİ VE HAYVANSAL MAMULLER İHRACATTA İLK SIRADA",
+      "Ege Su Ürünleri ve Hayvansal Mamuller İhracatçıları Birliği, ekim ayında ihracatını yüzde 4 artırarak 186,8 milyon dolara çıkardı ve EİB bünyesinde en fazla ihracat gerçekleştiren birlik oldu. Eylül ayında zirveyi devralan birlik, ekim ayında da liderliğini korudu.",
+      "Ege Tütün İhracatçıları Birliği ise ihracatını yüzde 64 artırarak 125,8 milyon dolara ulaştırdı. Eylül ayındaki yükselişini ekimde de sürdüren tütün sektörü, EİB bünyesinde ihracatını oransal olarak en fazla artıran birlik oldu.",
+      "DEMİR VE DEMİRDIŞI METALLERİN 10 AYLIK İHRACATI 2 MİLYAR DOLARI AŞTI",
+      "Ege Demir ve Demirdışı Metaller İhracatçıları Birliği, ekim ayında gerçekleştirdiği 185,5 milyon dolarlık ihracatla ikinci sırada yer aldı. Birliğin ocak-ekim dönemindeki toplam ihracatı ise 2 milyar 104 milyon dolara ulaşarak zirvedeki konumunu korudu.",
+      "Ege Maden İhracatçıları Birliği de ekim ayında ihracatını yüzde 34 artırarak 168,5 milyon dolara çıkardı. On aylık dönemde yüzde 20 büyüme kaydeden madencilik sektörü, 1 milyar 397 milyon dolarlık ihracat hacmine ulaştı ve EİB bünyesinde yılın ilk 10 ayında en yüksek ihracat artışını gerçekleştiren sektör oldu.",
+      "KURU MEYVE, YAŞ MEYVE VE HUBUBAT İHRACATI 100 MİLYON DOLARI GEÇTİ",
+      "Kuru üzüm, kuru incir ve kuru kayısı sezonunun başlamasıyla ihracat hareketliliği yaşayan Ege Kuru Meyve ve Mamulleri İhracatçıları Birliği, ekim ayında 127,8 milyon dolarlık dış satım gerçekleştirdi.",
+      "Ege Yaş Meyve Sebze İhracatçıları Birliği 112,5 milyon dolarlık, Ege Hububat Bakliyat Yağlı Tohumlar ve Mamulleri İhracatçıları Birliği ise 102,5 milyon dolarlık ihracata imza attı. Böylece her iki birlik de 100 milyon dolar sınırını aşan ihracatçı birlikleri arasında yer aldı.",
+      "HAZIR GİYİM İHRACATINDA BEŞ AY SONRA DÜŞÜŞ",
+      "Beş aydır ihracat artışı kaydeden Ege Hazır Giyim ve Konfeksiyon İhracatçıları Birliği, ekim ayında yüzde 9 gerileme yaşadı. Birliğin ihracatı 101 milyon dolardan 91,7 milyon dolara düştü.",
+      "Ege Mobilya Kâğıt ve Orman Ürünleri İhracatçıları Birliği 69,3 milyon dolarlık ihracat gerçekleştirirken, Ege Tekstil ve Hammaddeleri İhracatçıları Birliği yüzde 6 artışla 29,2 milyon dolara ulaştı.",
+      "Ege Zeytin ve Zeytinyağı İhracatçıları Birliği yüzde 4 artışla 21 milyon 959 bin dolarlık, Ege Deri ve Deri Mamulleri İhracatçıları Birliği ise yüzde 3 yükselişle 11 milyon 70 bin dolarlık ihracat kaydetti.",
+      "EGE BÖLGESİ'NİN İHRACATI 24,7 MİLYAR DOLARA YÜKSELDİ",
+      "Türkiye İhracatçılar Meclisi verilerine göre Ege Bölgesi'nin ekim ayı ihracatı, geçen yılın aynı dönemine kıyasla yüzde 3,3 artarak 2 milyar 532 milyon dolardan 2 milyar 616 milyon dolara çıktı.",
+      "Bölgenin ocak-ekim dönemindeki toplam ihracatı ise yüzde 4,5 artışla 23 milyar 701 milyon dolardan 24 milyar 772 milyon dolara yükseldi. Böylece 10 aylık dönemde ihracata 1 milyar 71 milyon dolarlık katkı sağlandı.",
+      "Ekim ayında İzmir 1 milyar 261 milyon dolarlık ihracatla ilk sırada yer aldı. Denizli 462 milyon dolarla ikinci, Manisa ise 410 milyon dolarla üçüncü oldu.",
+      "Muğla 133,4 milyon dolarlık ihracatla dördüncü sırada bulunurken Aydın 117,7 milyon, Balıkesir ise 116,8 milyon dolarlık ihracat gerçekleştirdi. Afyonkarahisar 41,7 milyon, Uşak 37,5 milyon ve Kütahya 35,7 milyon dolarlık ihracatla sıralandı.",
+      "ABD, EKİM AYINDA ALMANYA'YI GERİDE BIRAKTI",
+      "Ege İhracatçı Birlikleri, ekim ayında toplam 187 ülkeye ihracat gerçekleştirdi. Amerika Birleşik Devletleri, yüzde 50'lik artışla 175 milyon dolara ulaşan ihracat hacmiyle ilk sıraya yerleşti ve Almanya'yı geride bıraktı.",
+      "Almanya 153,5 milyon dolarla ikinci, İtalya 115 milyon dolarla üçüncü sırada yer aldı. İngiltere 80,4 milyon dolarla dördüncü, Hollanda ise 69,5 milyon dolarla beşinci oldu.",
+      "Ülke grupları bazında Avrupa Birliği ülkeleri, 758 milyon dolarlık ihracat talebiyle ilk sıradaki yerini korudu. Amerika kıtasına 223 milyon dolarlık, Orta Doğu ülkelerine ise 168 milyon dolarlık ihracat yapıldı."
+    ],
+    "spot": "Ege İhracatçı Birlikleri (EİB), 2026 yılının son çeyreğine ihracat artışıyla başladı. Ocak-ekim döneminde ihracatını yüzde 6 artırarak 15,3 milyar dolardan 16,2 milyar dolara yükselten EİB, 20 milyar dolarlık yıllık ihracat hedefine bir adım daha yaklaştı.",
+    "word_count": 670,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261104-eibnin-10-aylik-ihracati-162-milyar-dolara-ulasti-20-milyar-dolar-hedefine-yaklasiyor-936900.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140478",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "EİB’nin 10 Aylık İhracatı 16,2 Milyar Dolara Ulaştı: 20 Milyar Dolar Hedefine Yaklaşıyor",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -5773,6 +6631,39 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-b612b63bfea1f76bea8e6b20",
+    "kind": "release",
+    "title": "Üretici Enflasyonu Ekimde Yüzde 27,41’e Yükseldi",
+    "date": "2026-11-03T10:13:00+00:00",
+    "url": "https://panel.piha.com.tr/140446",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:b612b63bfea1f76bea8e6b20",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Ekim ayına ilişkin Yurt İçi Üretici Fiyat Endeksi verilerini açıkladı. Buna göre Yİ-ÜFE, ekim ayında bir önceki aya göre yüzde 1,65 artarken, geçen yılın aynı ayına kıyasla yüzde 27,41 yükseldi.",
+      "Üretici fiyatlarındaki artış, yılın başından bu yana yüzde 25,41'e ulaşırken, on iki aylık ortalamalara göre artış yüzde 27,83 olarak kaydedildi.",
+      "MADENCİLİKTE YILLIK ARTIŞ YÜZDE 35,12",
+      "Sanayinin dört sektöründe yıllık bazda artış görüldü. Ekim ayında madencilik ve taş ocakçılığında yüzde 35,12, imalat sektöründe yüzde 29,04, su temininde yüzde 28,91 ve elektrik, gaz üretimi ve dağıtımında yüzde 9,07 artış gerçekleşti.",
+      "Ana sanayi grupları incelendiğinde ise yıllık en yüksek artış yüzde 33,42 ile enerji grubunda yaşandı. Ara mallarında yüzde 28,66, dayanıksız tüketim mallarında yüzde 25,12, dayanıklı tüketim mallarında yüzde 23,25 ve sermaye mallarında yüzde 21,24 artış kaydedildi.",
+      "İMALAT FİYATLARI AYLIK YÜZDE 1,79 ARTTI",
+      "Yİ-ÜFE'nin aylık değişiminde imalat ürünlerindeki artış öne çıktı. Ekim ayında madencilik ve taş ocakçılığında yüzde 4,00, imalatta yüzde 1,79 ve su temininde yüzde 1,73 artış gerçekleşirken, elektrik ve gaz üretimi ile dağıtımında yüzde 0,80 azalış görüldü.",
+      "Ana sanayi gruplarında aylık bazda en yüksek artış yüzde 2,00 ile ara mallarında gerçekleşti. Bu grubu yüzde 1,74 ile dayanıksız tüketim malları, yüzde 1,33 ile enerji, yüzde 0,92 ile sermaye malları ve yüzde 0,91 ile dayanıklı tüketim malları izledi."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Ekim ayına ilişkin Yurt İçi Üretici Fiyat Endeksi verilerini açıkladı. Buna göre Yİ-ÜFE, ekim ayında bir önceki aya göre yüzde 1,65 artarken, geçen yılın aynı ayına kıyasla yüzde 27,41 yükseldi.",
+    "word_count": 211,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261103-uretici-enflasyonu-ekimde-yuzde-2741e-yukseldi-529351.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140446",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Üretici Enflasyonu Ekimde Yüzde 27,41’e Yükseldi",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-b8d707fbad4dfde5d773c299",
     "kind": "release",
     "title": "Lykos Yarı Maratonu 24 Ekim 2027’de Üçüncü Kez Düzenlenecek",
@@ -5900,6 +6791,43 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Bursa Osmangazi’de Voleybol Sahasında Dostluk ve Rekabet Buluştu",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-8d52f78864be16d5aa7f04b1",
+    "kind": "release",
+    "title": "Ekim Ayı Enflasyon Rakamları Açıklandı: Yıllık Artış Yüzde 29,77",
+    "date": "2026-11-03T07:03:00+00:00",
+    "url": "https://panel.piha.com.tr/140426",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:8d52f78864be16d5aa7f04b1",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Ekim ayına ilişkin Tüketici Fiyat Endeksi verilerini açıkladı.",
+      "Buna göre tüketici fiyatları ekim ayında bir önceki aya göre yüzde 2,58 artarken, yıllık enflasyon yüzde 29,77 olarak gerçekleşti.",
+      "TÜFE'deki artış, 2025 yılının aralık ayına göre yüzde 27,52, on iki aylık ortalamalara göre ise yüzde 31,23 oldu.",
+      "KONUT HARCAMALARINDA YILLIK ARTIŞ YÜZDE 40,24",
+      "Yıllık bazda en yüksek ağırlığa sahip üç ana harcama grubunda artış sürdü. Gıda ve alkolsüz içeceklerde yüzde 27,73, ulaştırmada yüzde 36,39, konut, su, elektrik, gaz ve diğer yakıtlarda yüzde 40,24 artış kaydedildi.",
+      "Yıllık enflasyona en yüksek katkıyı 6,81 puanla gıda ve alkolsüz içecekler yaptı. Ulaştırmanın katkısı 6,10, konut grubunun katkısı ise 4,71 yüzde puan oldu.",
+      "EKİM AYINDA GIDA FİYATLARI YÜZDE 3,50 ARTTI",
+      "Aylık değişimlerde de gıda fiyatları öne çıktı. Ekim ayında gıda ve alkolsüz içecekler yüzde 3,50, konut harcamaları yüzde 2,84, ulaştırma ise yüzde 2,02 arttı.",
+      "Aylık enflasyona gıda grubunun katkısı 0,84, ulaştırmanın 0,36, konut grubunun ise 0,34 yüzde puan olarak hesaplandı.",
+      "TÜİK verilerine göre, endekste yer alan 174 alt harcama grubunun 134'ünde fiyat artışı yaşandı. 29 alt grubun endeksinde düşüş görülürken, 11 alt grupta değişim kaydedilmedi.",
+      "İşlenmemiş gıda, enerji, alkollü içecekler, tütün ve altın hariç tutularak hesaplanan özel kapsamlı TÜFE göstergesi (B) de Ekim ayında yükseldi.",
+      "Buna göre çekirdek enflasyon aylık yüzde 2,00, yıllık yüzde 28,46 arttı. Bu göstergede yıllık artış 2025 yılının aralık ayına göre yüzde 25,87, 12 aylık ortalamalara göre ise yüzde 30,45 olarak gerçekleşti."
+    ],
+    "spot": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı Ekim ayına ilişkin Tüketici Fiyat Endeksi verilerini açıkladı.",
+    "word_count": 235,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261103-ekim-ayi-enflasyon-rakamlari-aciklandi-yillik-artis-yuzde-2977-602690.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140426",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Ekim Ayı Enflasyon Rakamları Açıklandı: Yıllık Artış Yüzde 29,77",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
@@ -6072,6 +7000,37 @@
     "piha_category_basis": "source"
   },
   {
+    "id": "piha-e76c51cf994063c5cf4cf26c",
+    "kind": "release",
+    "title": "Türkiye ve Libya Arasında 5 Milyar Dolarlık Ticaret Hedefi Yeniden Gündemde",
+    "date": "2026-11-02T08:30:00+00:00",
+    "url": "https://panel.piha.com.tr/140406",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:e76c51cf994063c5cf4cf26c",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Türkiye ile Libya arasındaki ekonomik ve ticari iş birliğinin geliştirilmesine yönelik temaslar İstanbul’da devam etti. Ticaret Bakanı Prof. Dr. Ömer Bolat, Libya Ulusal Birlik Hükümeti Ekonomi ve Ticaret Bakanı Suheyl Abdulmuttalib Busheha ile bir araya gelerek iki ülke arasındaki ticaret ve yatırım fırsatlarını ele aldı.",
+      "Toplantı sonrasında değerlendirmelerde bulunan Bakan Bolat, 500 yılı aşkın geçmişe dayanan Türkiye-Libya ilişkilerinin ekonomik boyutunu daha da ileri taşımayı hedeflediklerini ifade etti. Bolat, iki ülke arasındaki ticaret hacminin 5 milyar ABD dolarına yükseltilmesi konusunda ortak hedefin bir kez daha teyit edildiğini açıkladı.",
+      "Görüşmede ayrıca, iki ülkenin iş dünyasını buluşturacak Birleşik Ekonomik ve Ticaret Komitesi (JETCO) Birinci Toplantısı çerçevesinde Türkiye-Libya İş ve Yatırım Forumu düzenlenmesi konusu da değerlendirildi.",
+      "TÜRK ŞİRKETLERİNİN LİBYA'DAKİ SORUNLARI DA GÖRÜŞÜLDÜ",
+      "Görüşmede, yurt dışındaki ilk projelerini Libya'da üstlenen Türk şirketlerinin karşılaştığı sorunların giderilmesine yönelik kaydedilen ilerleme de değerlendirildi.",
+      "Bakan Bolat, önümüzdeki dönemde iki ülke arasındaki ekonomik iş birliğinin hukuki altyapısını daha da geliştirmeyi, ticaret ve yatırım ilişkilerini güçlendirmeyi hedeflediklerini ifade etti."
+    ],
+    "spot": "Türkiye ile Libya arasındaki ekonomik ve ticari iş birliğinin geliştirilmesine yönelik temaslar İstanbul’da devam etti. Ticaret Bakanı Prof. Dr. Ömer Bolat, Libya Ulusal Birlik Hükümeti Ekonomi ve Ticaret Bakanı Suheyl Abdulmuttalib Busheha ile bir araya gelerek iki ülke arasındaki ticaret ve yatırım fırsatlarını ele aldı.",
+    "word_count": 158,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261102-turkiye-ve-libya-arasinda-5-milyar-dolarlik-ticaret-hedefi-yeniden-gundemde-109616.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140406",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Türkiye ve Libya Arasında 5 Milyar Dolarlık Ticaret Hedefi Yeniden Gündemde",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
     "id": "piha-2312a301bb41a691c529b4fa",
     "kind": "release",
     "title": "Tarkan’dan COP31 İçin İklim Krizine Karşı İngilizce “Uyan” Çağrısı",
@@ -6100,6 +7059,39 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Tarkan’dan COP31 İçin İklim Krizine Karşı İngilizce “Uyan” Çağrısı",
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
+  },
+  {
+    "id": "piha-090c7f7f523f611242038bce",
+    "kind": "release",
+    "title": "Bitkisel Üretim Desteklerinde Yeni Dönem: Ekim ve Destekleme Şartları Değişti",
+    "date": "2026-11-02T08:09:00+00:00",
+    "url": "https://panel.piha.com.tr/140405",
+    "source": "PİHA",
+    "category": "Ekonomi",
+    "provider_id": "piha:090c7f7f523f611242038bce",
+    "author": "PİHA",
+    "content_type": "Ajans haberi",
+    "reuse_policy": "https://piha.com.tr/",
+    "body": [
+      "Tarım ve Orman Bakanlığının bitkisel üretim desteklemelerine yönelik hazırladığı yeni düzenleme, Resmî Gazete’de yayımlanarak yürürlüğe girdi. 2025-2027 dönemini kapsayan destekleme tebliğinde yapılan değişikliklerle üretim denetimleri, ekim kuralları ve desteklerden yararlanma koşulları yeniden şekillendirildi.",
+      "Yeni düzenleme kapsamında, Coğrafi Bilgi Sistemleri, uzaktan algılama teknolojileri ve insansız hava araçları kullanılarak gerçekleştirilen üretim kontrollerinde yeni tutanak uygulamasına geçilecek. Arazi üzerinde yapılan incelemelerde ise Üretim Yılı Planlı Üretim Arazi Tespit Tutanağı esas alınacak. Böylece denetim süreçlerinde kullanılacak belgeler yeniden belirlenmiş oldu.",
+      "BİYOLOJİK VE BİYOTEKNİK MÜCADELEYE AYRI DESTEK",
+      "Düzenlemede öne çıkan yeniliklerden biri biyolojik ve biyoteknik mücadele desteklerine ilişkin oldu. Açık alanda aynı ürün üzerinde iki farklı zararlı organizmaya karşı ruhsatlı mücadele ürünlerinin kullanılması halinde, her iki uygulama da ayrı ayrı desteklenebilecek.",
+      "KURU TARIMDA ÜRÜN EKİMİNE YENİ DÜZENLEME",
+      "Kuru tarım yapılan arazilerde arpa, buğday, çavdar, tritikale ve yulafın arka arkaya ekilmesine olanak sağlandı. Bunun yanı sıra Hatay'ın Kumlu ve Reyhanlı havzalarında yetiştirilen patates ve havuç için destekleme uygulamalarına yönelik özel hükümler getirildi.",
+      "Bazı destekleme hükümleri yürürlükten kaldırılırken, 2027 yılı için geçerli olacak asgari alan şartı da yeniden düzenlendi. Buna göre ilgili desteklemelerden yararlanabilmek için en az 10 dekar arazi şartı uygulanacak.",
+      "Tebliğin 3 ve 8'inci maddelerinde yer alan değişiklikler, 1 Ocak 2026 tarihinden itibaren geçerli olmak üzere yayımlandığı gün yürürlüğe girdi. Diğer düzenlemelerin ise 1 Ocak 2027 itibarıyla uygulanmaya başlanacağı bildirildi."
+    ],
+    "spot": "Tarım ve Orman Bakanlığının bitkisel üretim desteklemelerine yönelik hazırladığı yeni düzenleme, Resmî Gazete’de yayımlanarak yürürlüğe girdi. 2025-2027 dönemini kapsayan destekleme tebliğinde yapılan değişikliklerle üretim denetimleri, ekim kuralları ve desteklerden yararlanma koşulları yeniden şekillendirildi.",
+    "word_count": 215,
+    "image_url": "https://panel.piha.com.tr/files/uploads/news/default/20261102-bitkisel-uretim-desteklerinde-yeni-donem-ekim-ve-destekleme-sartlari-degisti-637945.webp",
+    "image_host": "panel.piha.com.tr",
+    "image_source": "https://panel.piha.com.tr/140405",
+    "image_rights_confirmed": true,
+    "image_policy": "https://piha.com.tr/",
+    "image_alt": "Bitkisel Üretim Desteklerinde Yeni Dönem: Ekim ve Destekleme Şartları Değişti",
     "image_credit": "PİHA / Abone haber akışı",
     "piha_category_basis": "source"
   },
