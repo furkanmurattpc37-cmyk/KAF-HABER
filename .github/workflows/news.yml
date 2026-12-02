@@ -26,6 +26,9 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -52,20 +55,30 @@ jobs:
           else
             echo 'publish=true' >> "$GITHUB_OUTPUT"
           fi
+      - name: Degisiklikleri kaydet
+        id: save
+        run: |
+          git config user.name 'KAF Haber bot'
+          git config user.email 'kaf-haber-bot@users.noreply.github.com'
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo 'Newer main revision exists; next run will publish it.'
+            exit 0
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'KAF Haber: kaynak guncellemesi'
+            if ! git push origin HEAD:main; then
+              echo 'ready=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
       - name: Cloudflare Static Assets yayini
-        if: ${{ vars.CF_DEPLOY_ENABLED == 'true' && (steps.changed.outputs.publish == 'true' || github.event_name == 'workflow_dispatch') }}
+        if: ${{ steps.save.outputs.ready == 'true' && vars.CF_DEPLOY_ENABLED == 'true' && (steps.changed.outputs.publish == 'true' || github.event_name == 'workflow_dispatch') }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: '4'
           command: deploy
-
-      - name: Degisiklikleri kaydet
-        run: |
-          git config user.name 'KAF Haber bot'
-          git config user.email 'kaf-haber-bot@users.noreply.github.com'
-          if ! git diff --cached --quiet; then
-            git commit -m 'KAF Haber: kaynak guncellemesi'
-            git push
-          fi
