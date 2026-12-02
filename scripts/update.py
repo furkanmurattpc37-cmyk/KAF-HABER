@@ -443,11 +443,27 @@ def prune_unpublished_pages(ready):
             p.unlink()
             if not any(p.parent.iterdir()):p.parent.rmdir()
 
+# Individually reviewed archive photographs, matched only to the indicated topics.
+EDITOR_PHOTOS=[["^altın fiyatlarında son durum$","Gold bullion bars.jpg","Stevebidmead","Altın külçeleri, 2018","https://creativecommons.org/publicdomain/zero/1.0/","Ekonomi"],["Bakan Bayraktar: Türkiye, LNG","Aristarchos LNG Tanker.jpg","Andrew Bone","Aristarchos LNG tankeri, 9 Nisan 2026","https://creativecommons.org/licenses/by/4.0/","Ekonomi"],["Togg T10X dört aydır","Togg T10X, Istanbul (P1180131).jpg","Matti Blume (MB-one)","Togg T10X, İstanbul, Mart 2024","https://creativecommons.org/licenses/by-sa/4.0/","Ekonomi"],["Bakan Fidan NATO toplantısına","Hakan Fidan (2025).jpg","Kremlin.ru","Hakan Fidan, 26 Mayıs 2025","https://creativecommons.org/licenses/by/4.0/","Politika"],["Boğaziçi Üniversitesi, Vrije","Bogaziçi Üniversitesi - Hisar Kampüsü.jpg","Yashfaahmad123","Boğaziçi Üniversitesi Hisar Kampüsü, 2025","https://creativecommons.org/publicdomain/zero/1.0/","Gündem"],["ODTÜ, Ekrem İmamoğlu","ODTU.jpg","Mistiqueman","ODTÜ Mimarlık Fakültesi, 2012","https://creativecommons.org/licenses/by-sa/3.0/","Gündem"],["Baklava ve keçe yapımı","Baklavas and sarmas.jpg","E4024","Baklava ve sarma tatlıları, 2017","https://creativecommons.org/licenses/by-sa/4.0/","Kültür Sanat"],["Şebi Arus etkinlikleri","Mevlana Museum, Konya 01.jpg","Murat Özsoy 1958","Konya Mevlana Müzesi iç mekânı, 2019","https://creativecommons.org/licenses/by-sa/4.0/","Kültür Sanat"],["Pergede 1800 yıllık","PERGE.jpg","Mehmety11maz","Perge Antik Kenti, 2024; yeni bulunan heykel değildir","https://creativecommons.org/licenses/by-sa/4.0/","Kültür Sanat"],["112 acil sağlık ekipleri son bir yılda","Emergency Ambulance (Sağlık Bakanlığı) (Türkiye).jpg","Zalasem1","Sağlık Bakanlığı ambulansı, Batman, 2023","https://creativecommons.org/licenses/by/4.0/","Sağlık"],["MSG'nin yeni başkanı yeniden Candan","Candan Erçetin 024.JPG","https://plus.google.com/112459355875814011981/posts?banner=pwa","Candan Erçetin konseri, 2012","https://creativecommons.org/licenses/by-sa/3.0/","Magazin"],["Beşiktaş kafilesi yurda döndü","Vodafone Park, Istanbul (from outside).jpg","Olos88","Beşiktaş stadyumu dış görünümü, arşiv","https://creativecommons.org/publicdomain/zero/1.0/","Spor"],["Ayasofya'nın altındaki 1600 yıllık","Exterior of Hagia Sophia-.jpg","Yair-haklai","Ayasofya dış görünümü, arşiv; tünel fotoğrafı değildir","https://creativecommons.org/licenses/by-sa/4.0/","Kültür Sanat"]]
+def editorial_photo(row):
+    for phrase,file,author,alt,license_url,category in EDITOR_PHOTOS:
+        if not re.search(phrase,row['title'],re.I):continue
+        name=file.replace(' ','_')
+        digest=hashlib.md5(name.encode('utf-8')).hexdigest()
+        encoded=quote(name,safe='')
+        row['category']=category
+        return {'image_url':'https://upload.wikimedia.org/wikipedia/commons/'+digest[0]+'/'+digest[:2]+'/'+encoded,'image_host':'upload.wikimedia.org','image_source':'https://commons.wikimedia.org/wiki/File:'+encoded,'image_credit':author+' / Wikimedia Commons (WebP boyutlandırma)','image_alt':alt+' — arşiv','image_policy':license_url,'image_archive':True,'image_rights_confirmed':True,'image_match':'reviewed_subject'}
+    return None
+
 def enrich_photos(rows):
     cache=load('photo-topics.json',{}) or {}
     cooldown=when(cache.get('_cooldown'))
     budget=4
     for row in rows:
+        matched=editorial_photo(row)
+        if matched:
+            row.update(matched)
+            continue
         if row.get('image_rights_confirmed'):
             if not row.get('image_source') and row.get('source')=='NASA Earth Observatory' and allowed(row.get('image_url',''),'assets.science.nasa.gov') and allowed(row.get('url',''),'nasa.gov'):
                 row['image_source']=row['url']
