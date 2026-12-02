@@ -3,10 +3,6 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
@@ -19,9 +15,13 @@
     "ok": true,
     "count": 6
   },
-  "TBMM": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
+  },
+  "TCMB": {
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "NASA Earth Observatory": {
     "ok": true,
@@ -30,6 +30,10 @@
   "TRT Haber – Gündem": {
     "ok": true,
     "count": 30
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   },
   "TRT Haber – Dünya": {
     "ok": true,
@@ -42,10 +46,6 @@
   "TRT Haber – Spor": {
     "ok": true,
     "count": 9
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
   },
   "TRT Haber – Yaşam": {
     "ok": true,
@@ -63,13 +63,17 @@
     "ok": true,
     "count": 10
   },
+  "Press Haber Ajansı – RSS": {
+    "ok": true,
+    "count": 0
+  },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 0
   },
-  "Press Haber Ajansı – RSS": {
-    "ok": true,
-    "count": 0
+  "MEB": {
+    "ok": false,
+    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -87,9 +91,9 @@
     "ok": true,
     "count": 8
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
+  "TBMM": {
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "PİHA – Abone RSS": {
     "ok": true,
@@ -98,9 +102,5 @@
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
   }
 }

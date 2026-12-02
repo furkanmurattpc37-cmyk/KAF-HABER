@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T19:35:27.359540+00:00",
+  "checked": "2026-12-02T19:36:39.751535+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -26,57 +26,32 @@
       },
       "max_body_words": 891
     },
-    "gundem": {
+    "siyaset": {
       "received": 50,
       "accepted": 0,
-      "short": 3,
+      "short": 1,
       "no_photo": 0,
-      "invalid": 47,
+      "invalid": 49,
       "image_hosts": {
-        "panel.piha.com.tr": 47
+        "panel.piha.com.tr": 49
       },
       "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 11,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 54,
-        "detail": 897,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 891
-    },
-    "ekonomi": {
-      "received": 50,
-      "accepted": 0,
-      "short": 2,
-      "no_photo": 0,
-      "invalid": 48,
-      "image_hosts": {
-        "panel.piha.com.tr": 48
-      },
-      "image_rejections": {},
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 13,
+        "title": 12,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
         "description": 64,
-        "detail": 751,
+        "detail": 1400,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 751
+      "max_body_words": 1397
     },
-    "dunya": {
+    "spor": {
       "received": 50,
       "accepted": 0,
       "short": 5,
@@ -88,18 +63,43 @@
       "image_rejections": {},
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 13,
+        "title": 11,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 60,
-        "detail": 799,
+        "description": 58,
+        "detail": 630,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 793
+      "max_body_words": 619
+    },
+    "saglik": {
+      "received": 50,
+      "accepted": 0,
+      "short": 3,
+      "no_photo": 0,
+      "invalid": 47,
+      "image_hosts": {
+        "panel.piha.com.tr": 47
+      },
+      "image_rejections": {},
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 10,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 65,
+        "detail": 468,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 464
     }
   },
   "unique_accepted": 0,
