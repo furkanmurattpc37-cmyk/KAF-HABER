@@ -1455,7 +1455,7 @@
     "date": "2026-12-01T07:53:00+00:00",
     "url": "https://panel.piha.com.tr/141043",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:c334225ba96feb45d93e47b7",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1475,7 +1475,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kemeraltı’nda Su Baskınlarına Karşı 185 Milyon Liralık Altyapı Yatırımı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-c345491acfdd6b62aa7248ca",
@@ -1484,7 +1485,7 @@
     "date": "2026-12-01T07:41:00+00:00",
     "url": "https://panel.piha.com.tr/141045",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:c345491acfdd6b62aa7248ca",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1514,7 +1515,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Konya’da Savunma Sanayisine Yönelik KAPSAM Programı Tanıtıldı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-1983c7a9bd7c0da1c1b5a9fd",
@@ -1596,7 +1598,7 @@
     "date": "2026-12-01T07:15:00+00:00",
     "url": "https://panel.piha.com.tr/141041",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:b30c253aecbc2f2bfec6339b",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1619,7 +1621,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Kocaeli’de Üreticilere Yüzde 50 Hibeli Gübre Desteği",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-061f02fee40063698cc7005c",
@@ -1662,7 +1665,7 @@
     "date": "2026-12-01T06:51:00+00:00",
     "url": "https://panel.piha.com.tr/141028",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:02e181c37b36e617dfd387ca",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1683,7 +1686,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Mersin Büyükşehir Belediyesi’nden Sağlıklı Yaşam İçin Yeni Adımlar",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-590a92183603350cb7ab50c9",
@@ -1692,7 +1696,7 @@
     "date": "2026-12-01T06:42:00+00:00",
     "url": "https://panel.piha.com.tr/141044",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:590a92183603350cb7ab50c9",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1712,7 +1716,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Başkan Eyüp Kahveci’den Vali Musa Işın’a Veda Ziyareti",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-55ccc4bfa74eba909a00aaba",
@@ -1780,7 +1785,7 @@
     "date": "2026-11-30T11:20:00+00:00",
     "url": "https://panel.piha.com.tr/141023",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:77806e19176b20b1b213b942",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1805,7 +1810,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Sinema Destek Bütçesinde 2027 Yılı İçin Yüzde 36 Artış",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-b9de3a028c3fd214c683833a",
@@ -1879,7 +1885,7 @@
     "date": "2026-11-30T10:48:00+00:00",
     "url": "https://panel.piha.com.tr/141021",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:47368dd12f2958fb517ea251",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1905,7 +1911,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Antalya’da Yerel Ürünler Kurutularak Katma Değerli Hale Getiriliyor",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-2a54b03c527f38439a22f3a0",
@@ -1944,7 +1951,7 @@
     "date": "2026-11-30T10:39:00+00:00",
     "url": "https://panel.piha.com.tr/141012",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:194a4dafcff4c6003bf9cd64",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1963,7 +1970,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Yıldırım’da Şeyh Edebali’nin Mirası Panelde Ele Alındı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-86b84b53a6d50b65c6c4ae00",
@@ -1972,7 +1980,7 @@
     "date": "2026-11-30T10:23:00+00:00",
     "url": "https://panel.piha.com.tr/141024",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:86b84b53a6d50b65c6c4ae00",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -1994,7 +2002,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Beylikdüzü, İBB Kış Festivali’ne Ev Sahipliği Yaptı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-412b13aa52bd2a5143b553dd",
@@ -2003,7 +2012,7 @@
     "date": "2026-11-30T10:20:00+00:00",
     "url": "https://panel.piha.com.tr/140999",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:412b13aa52bd2a5143b553dd",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2023,7 +2032,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Malatya Büyükşehir Belediyesinden 30 Otobüs Şoförü Alımı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-a6801b07f78525ec6d692c06",
@@ -2186,7 +2196,7 @@
     "date": "2026-11-30T09:27:00+00:00",
     "url": "https://panel.piha.com.tr/141003",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:9195d290dd806d1d1e1c9e97",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2213,7 +2223,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Mesudiye’de Tarımsal Sulama Altyapısı Güçlendiriliyor",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-4059c4193a4e69aa1d3df8e9",
@@ -2222,7 +2233,7 @@
     "date": "2026-11-30T09:22:00+00:00",
     "url": "https://panel.piha.com.tr/141020",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:4059c4193a4e69aa1d3df8e9",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2247,7 +2258,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İnegöl’de Çocuk Tiyatrosu Etkinlikleri Kış Sezonunda Başladı",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-dc26c5a51d65771537c378cf",
@@ -2256,7 +2268,7 @@
     "date": "2026-11-30T09:18:00+00:00",
     "url": "https://panel.piha.com.tr/141004",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:dc26c5a51d65771537c378cf",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2282,7 +2294,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "İzmit’in Yeni Yaşam Alanı FuarPark Mimarlık Dünyasının İlgisini Çekti",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-0539de634690d6b4d8cfd568",
@@ -2385,7 +2398,7 @@
     "date": "2026-11-30T08:24:00+00:00",
     "url": "https://panel.piha.com.tr/141002",
     "source": "PİHA",
-    "category": "Yaşam",
+    "category": "Gündem",
     "provider_id": "piha:959b3356ddd278bfaef7f6d8",
     "author": "PİHA",
     "content_type": "Ajans haberi",
@@ -2403,7 +2416,8 @@
     "image_rights_confirmed": true,
     "image_policy": "https://piha.com.tr/",
     "image_alt": "Maltepe’de İş Yerlerine Çevre ve Sıfır Atık Denetimi",
-    "image_credit": "PİHA / Abone haber akışı"
+    "image_credit": "PİHA / Abone haber akışı",
+    "piha_category_basis": "source"
   },
   {
     "id": "piha-32df3f12996218b49abdd64c",

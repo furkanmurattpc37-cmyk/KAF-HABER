@@ -1,9 +1,12 @@
 {
-  "cursor": 5,
-  "sequence": 1,
+  "cursor": 6,
+  "sequence": 2,
   "last_polled": {
     "kultur-sanat": 1,
     "magazin": 1,
-    "spor": 1
+    "spor": 1,
+    "saglik": 2,
+    "yasam": 2,
+    "dunya": 2
   }
 }
