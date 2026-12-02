@@ -141,4 +141,16 @@ class SourceTests(unittest.TestCase):
         self.assertTrue(photo['image_rights_confirmed'])
         self.assertTrue(photo['image_source'].startswith('https://commons.wikimedia.org/wiki/File:'))
         self.assertIsNone(u.reviewed_archive('unknown'))
+    def test_league_report_deduplicates_table(self):
+        from unittest.mock import patch
+        table=[[i,'Test takım '+str(i),13,40-i] for i in range(1,19)]
+        portal={'sport':{'checked':u.NOW.isoformat(),'standings':table}}
+        photo={'id':'tff-disiplin-sevkleri-20261201','image_rights_confirmed':True,'image_alt':'TFF arşiv'}
+        with patch.object(u,'load',return_value=[photo]):
+            row=u.league_report(portal,{})
+            self.assertEqual(row['category'],'Spor')
+            self.assertEqual(row['kind'],'original')
+            self.assertTrue(row['image_rights_confirmed'])
+            self.assertIsNone(u.league_report(portal,{row['id']:row}))
+            self.assertIsNone(u.league_report({'sport':{'checked':u.NOW.isoformat(),'standings':table[:3]}},{}))
 if __name__=='__main__':unittest.main()
