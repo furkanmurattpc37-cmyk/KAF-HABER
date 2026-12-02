@@ -7,13 +7,13 @@
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
   "TCMB": {
     "ok": true,
     "count": 0
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
   },
   "TFF": {
     "ok": true,
@@ -43,6 +43,10 @@
     "ok": true,
     "count": 9
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 8
@@ -67,21 +71,17 @@
     "ok": true,
     "count": 0
   },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
   },
   "MEB": {
     "ok": true,
-    "count": 5
+    "count": 6
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   },
   "Ticaret Bakanlığı": {
     "ok": true,

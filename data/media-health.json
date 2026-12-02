@@ -1,4 +1,9 @@
 {
+  "nasa-japonya-kar-20261202": {
+    "status": "cached",
+    "bytes": 262114,
+    "phash": "d7cf9e3c64610992"
+  },
   "nasa-atlantik-firtina": {
     "status": "cached",
     "bytes": 109972,
@@ -13,6 +18,16 @@
     "status": "cached",
     "bytes": 159890,
     "phash": "d48f8383e1f56178"
+  },
+  "tbmm-idari-yapi-gorusmesi-20261201": {
+    "status": "cached",
+    "bytes": 235698,
+    "phash": "cc9dbc2c70674873"
+  },
+  "sgk-denetmen-sozlu-sinav-2026": {
+    "status": "cached",
+    "bytes": 220720,
+    "phash": "e2a49cd303e93957"
   },
   "nasa-himalaya-fotografi": {
     "status": "cached",
@@ -32,6 +47,11 @@
     "status": "cached",
     "bytes": 434880,
     "phash": "a3bcd398aa8a34b5"
+  },
+  "sgk-ilac-listesi-2026-46": {
+    "status": "cached",
+    "bytes": 220720,
+    "phash": "e2a49cd303e93957"
   },
   "nasa-georgia-pecan-2026": {
     "status": "cached",

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T15:34:17+00:00",
+  "generated_at": "2026-12-02T15:49:12+00:00",
   "total": 192,
   "categories": {
     "Dünya": {
-      "total": 37,
-      "fresh_48h": 34,
-      "complete": 0,
+      "total": 38,
+      "fresh_48h": 35,
+      "complete": 3,
       "original": 0,
-      "with_photo": 3,
+      "with_photo": 4,
       "long_400_words": 0,
       "short_source_record": 33
     },
@@ -16,7 +16,7 @@
       "fresh_48h": 40,
       "complete": 2,
       "original": 0,
-      "with_photo": 1,
+      "with_photo": 2,
       "long_400_words": 1,
       "short_source_record": 39
     },
@@ -39,20 +39,20 @@
       "short_source_record": 9
     },
     "Teknoloji": {
-      "total": 14,
-      "fresh_48h": 5,
-      "complete": 0,
+      "total": 13,
+      "fresh_48h": 4,
+      "complete": 1,
       "original": 0,
       "with_photo": 1,
       "long_400_words": 0,
-      "short_source_record": 12
+      "short_source_record": 11
     },
     "Sağlık": {
       "total": 13,
       "fresh_48h": 3,
       "complete": 0,
       "original": 0,
-      "with_photo": 0,
+      "with_photo": 1,
       "long_400_words": 0,
       "short_source_record": 12
     },
@@ -79,15 +79,15 @@
       "fresh_48h": 1,
       "complete": 0,
       "original": 0,
-      "with_photo": 0,
+      "with_photo": 1,
       "long_400_words": 0,
       "short_source_record": 0
     }
   },
   "fresh_48h": 136,
-  "complete": 4,
+  "complete": 8,
   "original": 1,
-  "with_photo": 8,
+  "with_photo": 12,
   "long_400_words": 1,
-  "short_source_record": 169
+  "short_source_record": 168
 }
