@@ -437,6 +437,69 @@ def market_data():
     except Exception as e:print('MARKET',str(e)[:150])
     return previous
 
+def trnum(value, digits=2):
+    return f'{value:,.{digits}f}'.replace(',','_').replace('.',',').replace('_','.')
+
+def economy_report(current,previous=None):
+    """Original Turkish data report; never republishes a news outlet's prose."""
+    if not current or not current.get('date'):return None
+    day=dt.date.fromisoformat(current['date'])
+    if not NOW.date()-dt.timedelta(days=3)<=day<=NOW.date():return None
+    rates=current.get('rates',{})
+    if not all(isinstance(rates.get(k),(float,int)) and math.isfinite(rates[k]) and rates[k]>0 for k in ('USD','EUR')):return None
+    names={'USD':'ABD doları','EUR':'Euro','GBP':'İngiliz sterlini'}
+    label=day.strftime('%d.%m.%Y')
+    spot=f'TCMB tarafından {label} tarihli gösterge döviz satış kurları yayımlandı. ABD doları {trnum(rates["USD"],4)} TL, euro {trnum(rates["EUR"],4)} TL olarak açıklandı.'
+    paragraphs=['## Gösterge satış kurları']
+    for key,name in names.items():
+        val=rates.get(key)
+        if not isinstance(val,(float,int)) or not math.isfinite(val) or val<=0:continue
+        paragraphs.append(f'{name} için bir birim yabancı paranın gösterge satış karşılığı {trnum(val,4)} TL oldu. Bu kur üzerinden 100 {name} için hesaplanan karşılık {trnum(100*val)} TL.')
+    if previous and previous.get('date','')<current['date'] and previous.get('date'):
+        compare=[]
+        for key,name in names.items():
+            val=rates.get(key); old=previous.get('rates',{}).get(key)
+            if isinstance(val,(int,float)) and isinstance(old,(int,float)) and math.isfinite(val) and math.isfinite(old) and old>0:
+                change=(val/old-1)*100
+                compare.append(f'{name} satış kuru {previous["date"]} tarihli {trnum(old,4)} TL seviyesinden {trnum(val,4)} TL seviyesine geldi. İki veri arasındaki değişim yüzde {trnum(change)} olarak hesaplandı.')
+        if compare:paragraphs+=['## Önceki kayıtla karşılaştırma']+compare
+    paragraphs+=['## Kur verisi nasıl okunmalı?','Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.','## Veri kaynağı ve yöntem','Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir.']
+    return {'id':'tcmb-kur-'+day.isoformat(),'kind':'original','title':f'Dolar ve euroda TCMB’nin {label} tarihli gösterge kurları','date':day.isoformat(),'source':'TCMB','author':'KAF Haber Veri Servisi','category':'Ekonomi','url':f'https://www.tcmb.gov.tr/kurlar/{day:%Y%m}/{day:%d%m%Y}.xml','spot':spot,'body':paragraphs,'content_type':'Otomatik veri haberi','word_count':sum(len(p.split()) for p in [spot]+paragraphs)}
+
+def quake_reports(payload):
+    rows=[]
+    if not isinstance(payload,dict) or not isinstance(payload.get('features'),list):raise ValueError('Invalid USGS response')
+    for item in payload['features'][:30]:
+        try:
+            p=item['properties']; coords=item['geometry']['coordinates']
+            if p.get('type')!='earthquake' or p.get('status')!='reviewed':continue
+            identifier=item['id']; mag=float(p['mag']); lng,lat,depth=map(float,coords[:3])
+            date=dt.datetime.fromtimestamp(p['time']/1000,UTC)
+            url=p['url']
+            if not (isinstance(identifier,str) and 0<len(identifier)<=100 and allowed(url,'earthquake.usgs.gov') and all(math.isfinite(v) for v in (mag,lng,lat,depth)) and 4.5<=mag<=10 and -180<=lng<=180 and -90<=lat<=90 and 0<=depth<=800 and NOW-dt.timedelta(days=3)<=date<=NOW):continue
+            local=date+dt.timedelta(hours=3)
+            when_tr=local.strftime('%d.%m.%Y %H:%M')
+            title=f'USGS deprem kaydı: {trnum(mag,1)} büyüklüğünde deprem ({trnum(lat)}°, {trnum(lng)}°)'
+            spot=f'ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle {when_tr} itibarıyla {trnum(mag,1)} büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları {trnum(lat,3)}° enlem, {trnum(lng,3)}° boylam olarak bildirildi.'
+            body=['## Depremin ölçüm bilgileri',f'USGS kataloğunda hesaplanan odak derinliği {trnum(depth,1)} kilometre. Olayın büyüklüğü {trnum(mag,1)} olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.','## Kaydın kapsamı','Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.','## Resmî kaynaklar','USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır.']
+            rows.append({'id':'usgs-'+hashlib.sha256(identifier.encode()).hexdigest()[:20],'kind':'original','title':title,'date':date.isoformat(timespec='seconds'),'source':'USGS','author':'KAF Haber Veri Servisi','category':'Gündem','url':url,'spot':spot,'body':body,'content_type':'Otomatik veri haberi','word_count':sum(len(v.split()) for v in [spot]+body)})
+        except (KeyError,TypeError,ValueError,OverflowError):continue
+    return rows
+
+def own_reports(current,previous):
+    known={r['id']:r for r in (load('own-reports.json',[]) or [])}
+    fx=economy_report(current,previous)
+    if fx and (fx['id'] not in known or previous.get('date')!=current.get('date')):
+        known[fx['id']]=fx
+    try:
+        params={'format':'geojson','eventtype':'earthquake','minmagnitude':4.5,'starttime':(NOW-dt.timedelta(days=3)).strftime('%Y-%m-%dT%H:%M:%S'),'minlatitude':33,'maxlatitude':43,'minlongitude':24,'maxlongitude':46,'orderby':'time','limit':30}
+        raw=fetch('https://earthquake.usgs.gov/fdsnws/event/1/query?'+urlencode(params),'earthquake.usgs.gov',1_500_000)
+        for row in quake_reports(json.loads(raw)):known[row['id']]=row
+    except Exception as e:print('USGS',str(e)[:140])
+    rows=sorted(known.values(),key=lambda r:r['date'],reverse=True)[:365]
+    save('own-reports.json',rows)
+    return rows
+
 def site_base():
     base=os.environ.get('KAF_SITE_URL','').strip().rstrip('/')
     p=urlsplit(base)
@@ -511,9 +574,11 @@ def render(rows):
     if sum(1 for p in PUBLIC.rglob('*') if p.is_file())>19000:raise RuntimeError('Static file cap reached; publishing aborted')
 def main():
     rows=collect()
+    previous=load('market.json',{}) or {}
+    current=market_data()
+    rows.extend(own_reports(current,previous))
     rows.sort(key=lambda x:x['date'],reverse=True)
     photos(rows)
-    market_data()
     render(rows)
     print('PUBLISHED DATA',len(rows),'items; original shell preserved')
 if __name__=='__main__':main()
