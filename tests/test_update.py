@@ -78,4 +78,17 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(len(result),1)
         self.assertEqual(result[0]['kind'],'release')
         self.assertTrue(result[0]['image_rights_confirmed'])
+    def test_pha_api_adapter(self):
+        from unittest.mock import patch
+        src={'host':'press.org.tr','name':'PHA API','category':'Gündem','url':'https://www.press.org.tr/api/v1/haberler','type':'pha_api'}
+        item={'id':'press-test-1','slug':'test','title':'Test bülteni','summary':'Test spotu','date_published':u.NOW.isoformat(),'content_html':'<p>'+' '.join(['örnek']*90)+'</p>','organization':'Test Kurumu','sectors':[{'slug':'finans','name':'Finans'}],'images':[{'download':'https://www.press.org.tr/gorsel/test/buyuk.jpg'}]}
+        with patch.dict('os.environ',{'PHA_API_KEY':'test-placeholder'}), patch.object(u,'load',return_value={}), patch.object(u,'pha_request',return_value={'items':[item],'next':None}) as call:
+            rows=u.pha_api(src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['provider_id'],'press-test-1')
+        self.assertEqual(rows[0]['category'],'Ekonomi')
+        self.assertEqual(rows[0]['author'],'Test Kurumu')
+        self.assertTrue(rows[0]['image_rights_confirmed'])
+        self.assertEqual(call.call_count,1)
+        self.assertNotIn('test-placeholder',str(rows))
 if __name__=='__main__':unittest.main()
