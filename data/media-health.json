@@ -1,7 +1,7 @@
 {
   "908e7bc472d5b89bb765": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
   },
   "76309f1f67afb9958870": {
     "status": "cached",
@@ -9,8 +9,8 @@
     "phash": "fa64845c930ed16f"
   },
   "ec3925222f1299e7b6c2": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
   },
   "5e313324fee720ae9b9e": {
     "status": "cached",
@@ -62,6 +62,14 @@
     "bytes": 262114,
     "phash": "d7cf9e3c64610992"
   },
+  "54d27e032c0cb7fca483": {
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
+  },
+  "9b32ea22ad6dcbf5d507": {
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
+  },
   "tcmb-kur-2026-12-02": {
     "status": "cached",
     "bytes": 126676,
@@ -97,6 +105,10 @@
     "bytes": 235698,
     "phash": "cc9dbc2c70674873"
   },
+  "0f17abd4c9c0f0ba69c3": {
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
+  },
   "magazin-mika-istanbul-20261130": {
     "status": "cached",
     "bytes": 33750,
@@ -113,8 +125,8 @@
     "phash": "9e21671f7dcc0741"
   },
   "kultur-sanat-sempozyumu": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image"
+    "status": "rate_limit_cooldown",
+    "retry_after": "2026-12-02T18:57:11.800708+00:00"
   },
   "97c6b8ad1ef6b3c072b8": {
     "status": "cached",

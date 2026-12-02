@@ -1,5 +1,26 @@
 [
   {
+    "id": "4229551dbe1bff06a9b4",
+    "title": "Kim bu siyah maskeliler?",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/kim-bu-siyah-maskeliler-965250.html",
+    "candidate": ""
+  },
+  {
+    "id": "89e193b5f0315558119d",
+    "title": "Trumpın F35 açıklaması Yunanistanda geniş yankı uyandırdı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/trumpin-f-35-aciklamasi-yunanistanda-genis-yanki-uyandirdi-965249.html",
+    "candidate": ""
+  },
+  {
+    "id": "572295c303b38f496e3d",
+    "title": "ABD Senatosu, Epstein dosyalarının açıklanmasını kolaylaştıracak yasa tasarısını kabul etti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abd-senatosu-epstein-dosyalarinin-aciklanmasini-kolaylastiracak-yasa-tasarisini-kabul-etti-965248.html",
+    "candidate": ""
+  },
+  {
     "id": "c1c460fd60126b92b485",
     "title": "Trump: Rusya G20'ye katılacak, Putinin gelip gelmeyeceğini bilmiyorum",
     "source": "TRT Haber – Dünya",
@@ -854,6 +875,20 @@
     "candidate": ""
   },
   {
+    "id": "54d27e032c0cb7fca483",
+    "title": "Süper Kupa’nın 2027 ocak takvimi ve final şehirleri belli oldu",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?ftxtID=52091&pageID=267",
+    "candidate": ""
+  },
+  {
+    "id": "9b32ea22ad6dcbf5d507",
+    "title": "U19 Kadın Millî Takımı’nın Avrupa Şampiyonası eleme takvimi",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?ftxtID=52090&pageID=283",
+    "candidate": ""
+  },
+  {
     "id": "65522ffa8c9b574e9328",
     "title": "Haberler",
     "source": "Ankara Büyükşehir Belediyesi",
@@ -873,20 +908,6 @@
     "source": "Ticaret Bakanlığı",
     "url": "https://ticaret.gov.tr/haberler/taksitle-alisveriste-tuketicilerimizin-haklari-guvence-altinda-ticaret-bakanligindan-onemli-uyarilar",
     "candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
-  },
-  {
-    "id": "9b32ea22ad6dcbf5d507",
-    "title": "U19 Kad�n Mill� Tak�m�m�z, Portekiz'e 4-1 Ma�lup Oldu",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52090",
-    "candidate": ""
-  },
-  {
-    "id": "54d27e032c0cb7fca483",
-    "title": "Turkcell S�per Kupa 2026 Final Merkezleri Belli Oldu",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52091",
-    "candidate": ""
   },
   {
     "id": "rg-1c0680f9e29bdecec558",
@@ -1331,8 +1352,8 @@
   },
   {
     "id": "0f17abd4c9c0f0ba69c3",
-    "title": "Bakan Memişoğlu: 1,5 milyon kayıtlı hastamıza evde sağlık hizmeti sunuyoruz",
-    "source": "TRT Haber – Sağlık",
+    "title": "Evde sağlık hizmetlerinden yararlanan kayıtlı hasta sayısı 1,5 milyona ulaştı",
+    "source": "Sağlık Bakanı açıklaması / TRT Haber",
     "url": "https://www.trthaber.com/haber/saglik/bakan-memisoglu-15-milyon-kayitli-hastamiza-evde-saglik-hizmeti-sunuyoruz-964905.html",
     "candidate": ""
   },

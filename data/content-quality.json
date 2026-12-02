@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T18:42:11+00:00",
-  "total": 268,
+  "generated_at": "2026-12-02T18:51:24+00:00",
+  "total": 271,
   "categories": {
     "Dünya": {
-      "total": 42,
-      "fresh_48h": 39,
+      "total": 45,
+      "fresh_48h": 42,
       "complete": 3,
       "original": 0,
       "with_photo": 4,
       "long_400_words": 0,
-      "short_source_record": 37
+      "short_source_record": 40
     },
     "Gündem": {
       "total": 83,
@@ -59,20 +59,20 @@
     "Kültür Sanat": {
       "total": 15,
       "fresh_48h": 6,
-      "complete": 0,
+      "complete": 3,
       "original": 0,
       "with_photo": 3,
       "long_400_words": 0,
-      "short_source_record": 13
+      "short_source_record": 10
     },
     "Sağlık": {
       "total": 13,
       "fresh_48h": 3,
-      "complete": 0,
+      "complete": 2,
       "original": 0,
       "with_photo": 2,
       "long_400_words": 0,
-      "short_source_record": 12
+      "short_source_record": 10
     },
     "Politika": {
       "total": 2,
@@ -86,20 +86,20 @@
     "Spor": {
       "total": 18,
       "fresh_48h": 9,
-      "complete": 1,
+      "complete": 3,
       "original": 0,
       "with_photo": 2,
       "long_400_words": 0,
-      "short_source_record": 17
+      "short_source_record": 15
     }
   },
-  "fresh_48h": 206,
-  "complete": 10,
+  "fresh_48h": 209,
+  "complete": 17,
   "original": 1,
   "with_photo": 27,
   "long_400_words": 1,
-  "short_source_record": 242,
+  "short_source_record": 238,
   "published": 27,
-  "pending_photo": 241,
+  "pending_photo": 244,
   "public_photo_coverage": 100
 }

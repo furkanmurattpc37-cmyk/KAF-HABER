@@ -1,5 +1,34 @@
 [
   {
+    "id": "4229551dbe1bff06a9b4",
+    "kind": "link",
+    "title": "Kim bu siyah maskeliler?",
+    "date": "2026-12-02T18:42:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/kim-bu-siyah-maskeliler-965250.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "İçişleri Bakanı Mustafa Çiftçi’nin Yunanistan sınırında siyah maskeli kişilerin düzensiz göçmenleri geri itme vakalarında artış yaşandığını belirtmesi, gözleri yeniden bu kişilere çevirdi."
+  },
+  {
+    "id": "89e193b5f0315558119d",
+    "kind": "link",
+    "title": "Trumpın F35 açıklaması Yunanistanda geniş yankı uyandırdı",
+    "date": "2026-12-02T18:40:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/trumpin-f-35-aciklamasi-yunanistanda-genis-yanki-uyandirdi-965249.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "ABD Başkanı Donald Trump'ın, Türkiye'nin F-35 programına dönüşüne ilişkin, \"Türkiye'ye F-35'leri vereceğiz\" açıklaması Yunanistan'da geniş yankı uyandırdı."
+  },
+  {
+    "id": "572295c303b38f496e3d",
+    "kind": "link",
+    "title": "ABD Senatosu, Epstein dosyalarının açıklanmasını kolaylaştıracak yasa tasarısını kabul etti",
+    "date": "2026-12-02T18:37:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/abd-senatosu-epstein-dosyalarinin-aciklanmasini-kolaylastiracak-yasa-tasarisini-kabul-etti-965248.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
     "id": "c1c460fd60126b92b485",
     "kind": "link",
     "title": "Trump: Rusya G20'ye katılacak, Putinin gelip gelmeyeceğini bilmiyorum",
@@ -632,16 +661,6 @@
     "excerpt": "Rusya'dan İran'a mısır taşıyan bir yük gemisinin Hazar Denizi kıyısında yer alan Enzeli Limanı açıklarında battığı bildirildi."
   },
   {
-    "id": "b2d2916f46c5a614fc69",
-    "kind": "link",
-    "title": "Baklava ve keçe yapımı UNESCO korumasına alındı",
-    "date": "2026-12-02T09:52:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/baklava-ve-kece-yapimi-unesco-korumasina-alindi-965184.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Baklava yapımına ilişkin zanaatkarlık bilgisi ve kültürel uygulamalar ile geleneksel keçe yapımı UNESCO İnsanlığın Somut Olmayan Kültürel Mirasının Temsili Listesi'ne kaydedildi."
-  },
-  {
     "id": "d81f0ba22dffd0f97311",
     "kind": "link",
     "title": "Rusya: Ukraynanın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırdık",
@@ -769,15 +788,6 @@
     "excerpt": "500 yıllık geçmişe sahip İstanbul simidi “coğrafi işaret” alarak tescillendi."
   },
   {
-    "id": "0fd624bcdcfd9bec755c",
-    "kind": "link",
-    "title": "112 acil sağlık ekipleri son bir yılda 7 milyondan fazla vakaya müdahale etti",
-    "date": "2026-12-02T08:50:00+00:00",
-    "url": "https://www.trthaber.com/haber/saglik/112-acil-saglik-ekipleri-son-bir-yilda-7-milyondan-fazla-vakaya-mudahale-etti-965171.html",
-    "source": "TRT Haber – Sağlık",
-    "category": "Sağlık"
-  },
-  {
     "id": "a763bb7e9e5dfee80526",
     "kind": "link",
     "title": "WMO'dan Türkiye'nin COP31 organizasyonuna övgü",
@@ -795,15 +805,6 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi."
-  },
-  {
-    "id": "c72d9285757a34586620",
-    "kind": "link",
-    "title": "Gönüller Konya'da buluşacak: Şebi Arus etkinlikleri bu yıl sokaklara ve meydanlara taşınıyor",
-    "date": "2026-12-02T08:45:00+00:00",
-    "url": "https://www.trthaber.com/haber/kultur-sanat/gonuller-konyada-bulusacak-seb-i-arus-etkinlikleri-bu-yil-sokaklara-ve-meydanlara-tasiniyor-965167.html",
-    "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat"
   },
   {
     "id": "f9f3119b925feb3aa32e",
@@ -1318,24 +1319,6 @@
     "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
-    "id": "9b32ea22ad6dcbf5d507",
-    "kind": "link",
-    "title": "U19 Kad�n Mill� Tak�m�m�z, Portekiz'e 4-1 Ma�lup Oldu",
-    "date": "2026-12-02",
-    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52090",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
-    "id": "54d27e032c0cb7fca483",
-    "kind": "link",
-    "title": "Turkcell S�per Kupa 2026 Final Merkezleri Belli Oldu",
-    "date": "2026-12-02",
-    "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52091",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
     "id": "ca383ddf426db1d41961",
     "kind": "link",
     "title": "Bursa'da fabrikada çıkan yangın söndürüldü",
@@ -1781,16 +1764,6 @@
     "excerpt": "SHOW TV'nin yeni günlük dizisi 'Menekşe', güçlü hikâyesi ve genç oyunculardan oluşan dikkat çekici kadrosuyla günlük diziler arasında fark yaratmaya hazırlanıyor"
   },
   {
-    "id": "d0915d56df3b35acef97",
-    "kind": "link",
-    "title": "Pergede 1800 yıllık kadın heykeli gün yüzüne çıktı",
-    "date": "2026-12-01T07:37:00+00:00",
-    "url": "https://www.trthaber.com/haber/kultur-sanat/pergede-1800-yillik-kadin-heykeli-gun-yuzune-cikti-964997.html",
-    "source": "TRT Haber – Kültür Sanat",
-    "category": "Kültür Sanat",
-    "excerpt": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Perge Antik Kenti’nde yürütülen kazılarda, MS 2."
-  },
-  {
     "id": "958cfd6451b5703fdae1",
     "kind": "link",
     "title": "2025'te kültür harcamaları arttı",
@@ -1931,15 +1904,6 @@
     "url": "https://www.trthaber.com/haber/spor/derbide-kazanan-yok-964938.html",
     "source": "TRT Haber – Spor",
     "category": "Spor"
-  },
-  {
-    "id": "0f17abd4c9c0f0ba69c3",
-    "kind": "link",
-    "title": "Bakan Memişoğlu: 1,5 milyon kayıtlı hastamıza evde sağlık hizmeti sunuyoruz",
-    "date": "2026-11-30T11:41:00+00:00",
-    "url": "https://www.trthaber.com/haber/saglik/bakan-memisoglu-15-milyon-kayitli-hastamiza-evde-saglik-hizmeti-sunuyoruz-964905.html",
-    "source": "TRT Haber – Sağlık",
-    "category": "Sağlık"
   },
   {
     "id": "4eeb45159ae01107bd0c",

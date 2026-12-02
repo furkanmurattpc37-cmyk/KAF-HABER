@@ -37,7 +37,9 @@ q('g5',slots(by('Video').filter(x=>x.video_url),6,'','pl')||empty('Yayımlanmı�
 q('g6',slots(editorial(P.filter(x=>['Teknoloji','Yaşam'].includes(x.category))),12)||empty('Fotoğraflı teknoloji ve yaşam haberleri hazırlanıyor.'));
 q('magazin-grid',slots(by('Magazin'),12)||empty('Fotoğraflı magazin haberleri hazırlanıyor.'));
 const photoFlow=editorial(P.filter(x=>x.image));let shownPhotos=0;
-function appendPhotoNews(){const batch=photoFlow.slice(shownPhotos,shownPhotos+12);if(batch.length){document.getElementById('more-news').insertAdjacentHTML('beforeend',slots(batch,12));shownPhotos+=batch.length;}const btn=document.getElementById('load-more-news');btn.disabled=shownPhotos>=photoFlow.length;q('flow-count',shownPhotos+' / '+photoFlow.length+' fotoğraflı haber');}
+function balancePhotoGrid(el){const cards=Array.from(el.children).filter(x=>x.classList.contains('c'));for(const card of cards)card.classList.remove('tail-two','tail-three','tail-one');const n=cards.length,rem=n%4;if(!rem)return;if(rem===1&&n>=5){cards.slice(-5,-3).forEach(x=>x.classList.add('tail-two'));cards.slice(-3).forEach(x=>x.classList.add('tail-three'));}else if(rem===1){cards.at(-1).classList.add('tail-one');}else{cards.slice(-rem).forEach(x=>x.classList.add(rem===2?'tail-two':'tail-three'));}}
+
+function appendPhotoNews(){const batch=photoFlow.slice(shownPhotos,shownPhotos+12);if(batch.length){document.getElementById('more-news').insertAdjacentHTML('beforeend',slots(batch,12));shownPhotos+=batch.length;}balancePhotoGrid(document.getElementById('more-news'));const btn=document.getElementById('load-more-news');btn.disabled=shownPhotos>=photoFlow.length;q('flow-count',shownPhotos+' / '+photoFlow.length+' fotoğraflı haber');}
 document.getElementById('load-more-news').onclick=appendPhotoNews;appendPhotoNews();
 if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>{if(entries.some(v=>v.isIntersecting)&&shownPhotos<photoFlow.length)appendPhotoNews();if(shownPhotos>=photoFlow.length)io.disconnect();},{rootMargin:'400px'});io.observe(document.getElementById('load-more-news'));}
 
