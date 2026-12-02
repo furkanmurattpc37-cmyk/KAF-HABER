@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:07:58+00:00",
+  "generated_at": "2026-12-02T19:11:20+00:00",
   "total": 274,
   "categories": {
     "Dünya": {
@@ -43,7 +43,7 @@
       "fresh_48h": 35,
       "complete": 3,
       "original": 1,
-      "with_photo": 5,
+      "with_photo": 7,
       "long_400_words": 0,
       "short_source_record": 32
     },
@@ -96,15 +96,15 @@
   "fresh_48h": 212,
   "complete": 22,
   "original": 2,
-  "with_photo": 33,
+  "with_photo": 35,
   "long_400_words": 1,
   "short_source_record": 236,
-  "published": 33,
-  "pending_photo": 241,
+  "published": 35,
+  "pending_photo": 239,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 4,
-    "Ekonomi": 5,
+    "Ekonomi": 7,
     "Dünya": 4,
     "Politika": 2,
     "Spor": 5,
@@ -115,5 +115,5 @@
     "Magazin": 3,
     "Video": 0
   },
-  "published_full_text": 18
+  "published_full_text": 20
 }
