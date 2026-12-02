@@ -1,5 +1,31 @@
 [
   {
+    "id": "nasa-japonya-kar-20261202",
+    "kind": "editorial",
+    "title": "Japon Alpleri’nde sonbahar ve kış aynı uydu karesinde buluştu",
+    "date": "2026-12-02",
+    "category": "Dünya",
+    "source": "NASA Earth Observatory",
+    "author": "KAF Haber",
+    "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+    "body": [
+      "NASA, Japonya'nın dağlık bölgelerinde sonbahar renkleri ile erken kar yağışını bir arada gösteren uydu görüntüsünü 2 Aralık'ta yayımladı. Görüntü, Landsat 9 uydusu tarafından 23 Kasım'da kaydedildi.",
+      "## Minami Alpleri beyaza büründü",
+      "Tokyo'nun yaklaşık 150 kilometre batısındaki Güney Japon Alpleri'nde yüksek kesimler karla kaplanırken daha alçak ormanlık yamaçlarda sarı ve kızıl yapraklar görülüyor. Sıradağlarda 3 bin metreyi aşan zirveler bulunuyor.",
+      "NASA'nın aktardığı bilgilere göre 19 Kasım'da Japon Denizi üzerinden gelen soğuk ve nemli hava, dağlık bölgelerde kar yağışına yol açtı. Kuzey ve orta kesimlerde bazı noktalarda kar kalınlığı 44 santimetreye kadar ulaştı.",
+      "## Fuji Dağı’nda geciken kar",
+      "Ülkenin en yüksek zirvesi Fuji'de sezonun ilk kar örtüsünün 30 Ekim'de, normalden yaklaşık dört hafta sonra oluştuğu bildirildi. Kasım sonundaki uydu karesinde dağın zirvesi tamamen beyaz görünüyor.",
+      "25 Kasım'da kuzeyde yeniden kar yağışı yaşandı. NASA'nın yayımladığı uydu verileri, farklı yükseltilerde mevsim geçişinin nasıl değiştiğini aynı görüntüde ortaya koyuyor."
+    ],
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_lrg.jpg?fit=clip&h=1200&w=1600",
+    "image_host": "assets.science.nasa.gov",
+    "image_source": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+    "image_policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "image_credit": "NASA Earth Observatory / Lauren Dauphin, USGS Landsat verisi",
+    "image_alt": "Japon Alpleri ve Fuji Dağı, 23 Kasım 2026 Landsat 9 uydu görüntüsü",
+    "image_rights_confirmed": true
+  },
+  {
     "id": "nasa-atlantik-firtina",
     "title": "ABD’nin Atlantik kıyılarındaki fırtınanın izleri uzaydan görüntülendi",
     "category": "Dünya",
@@ -7,8 +33,13 @@
     "source": "NASA Earth Observatory",
     "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
     "body": [
-      "NASA, kasım ayının son günlerinde ABD’nin doğu kıyılarını etkileyen fırtınanın ardından çekilen uydu görüntülerini yayımladı.",
-      "Terra uydusunun 28 Kasım’da elde ettiği görüntülerde Kuzey Carolina, Virginia ve Maryland kıyılarındaki suların renk değişimi görülüyor. NASA, dalga ve akıntıların deniz tabanındaki tortuları hareketlendirmesinin bu değişimde etkili olabileceğini belirtiyor."
+      "ABD'nin doğu kıyılarında kasım sonunda etkili olan fırtınanın denizde bıraktığı izler, NASA'nın 1 Aralık tarihli uydu görüntüsü karşılaştırmasıyla ortaya kondu.",
+      "## Fırtına öncesi ve sonrası",
+      "Terra uydusundaki MODIS cihazı bölgeyi 18 ve 28 Kasım'da görüntüledi. İlk kayıtta koyu mavi görünen kıyı sularında ikinci kayıtta kahverengi, yeşil ve turkuaz tonları dikkat çekiyor. Değişim, Kuzey Carolina, Virginia ve Maryland kıyıları boyunca izlenebiliyor.",
+      "NASA'nın değerlendirmesine göre rüzgâr ve dalgaların deniz dibindeki tortuları suya karıştırması, bu renk değişiminin olası nedenlerinden biri. Yağışın ardından kabaran nehirlerin kıyıya taşıdığı maddeler de etkili olmuş olabilir.",
+      "## Kıyılarda ulaşım aksadı",
+      "NASA'nın aktardığı ön meteoroloji raporlarına göre Cape Hatteras'ta 26 Kasım'da rüzgâr yaklaşık 100 kilometre/saat hıza ulaştı. North River'ın batısında yağış 23 santimetreyi geçti. Outer Banks bölgesinde bazı yollar su ve kum nedeniyle geçici olarak kapandı.",
+      "Maryland eyaletindeki Annapolis'te su seviyesinin yaklaşık 1,37 metreye ulaştığı bildirildi. Uydu görüntüleri, fırtınanın geniş bir kıyı şeridinde etkili olduğunu gösteriyor."
     ],
     "reviewed": true,
     "author": "KAF Haber",
@@ -221,8 +252,13 @@
     "source": "NASA Earth Observatory",
     "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
     "body": [
-      "NASA, Uluslararası Uzay İstasyonu’ndan çekilen Himalaya fotoğrafını 30 Kasım’da paylaştı.",
-      "13 Kasım’da Nepal-Çin sınır bölgesini gösteren kare, gün batımına yaklaşık on dakika kala kaydedildi. Alçalan güneş ışığı karla kaplı zirveleri aydınlatırken vadiler gölgede kaldı."
+      "Uluslararası Uzay İstasyonu'ndan çekilen bir fotoğraf, Himalayaların gün batımında aldığı altın renkli görünümü gözler önüne serdi. NASA görüntüyü 30 Kasım'da yayımladı.",
+      "## Zirveler aydınlık, vadiler gölgede",
+      "13 Kasım'da Nepal ve Çin sınırına yakın Tibet Platosu üzerinde kaydedilen fotoğraf, yerel saatle 17.03'te çekildi. Güneş ufkun yalnızca iki derece üzerindeydi ve batmasına yaklaşık on dakika kalmıştı. Bölgede dağ zirveleri yakın vadilerin 3 ila 6 kilometre üzerinde yükselebiliyor.",
+      "## Renklerin bilimsel açıklaması",
+      "Alpenglow adı verilen optik olayda güneş ışığı atmosferde daha uzun bir yol kat ederken mavi dalga boyları daha fazla saçılıyor. Sarı, turuncu ve kırmızı tonları belirginleşiyor. Karın ışığı yansıtması da zirvelerdeki parlaklığı artırıyor.",
+      "## Uzaydan gün batımı",
+      "Dünya çevresindeki turunu yaklaşık 90 dakikada tamamlayan uzay istasyonunun mürettebatı, bir gün içinde çok sayıda gün doğumu ve gün batımı gözlemleyebiliyor. Bu kare Expedition 75 ekibinden bir astronot tarafından kaydedildi. NASA'nın yayımladığı görüntüde kontrast düzenlemesi yapıldı."
     ],
     "reviewed": true,
     "author": "KAF Haber",
@@ -298,8 +334,13 @@
     "source": "NASA Earth Observatory",
     "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
     "body": [
-      "NASA Earth Observatory, Rusya’nın Kamçatka Yarımadası’ndaki Şiveluç Yanardağı’nın Landsat 9 ile 8 Kasım 2026’da kaydedilen görüntüsünü 27 Kasım’da yayımladı.",
-      "Görüntüde bulut tabakasının üstünde kalan zirve ve krater alanı seçiliyor. NASA, yanardağdaki etkinliğin aylardır sürdüğünü ve uydu gözlemlerinin sıcaklık anomalilerini izlemeye yardımcı olduğunu aktardı."
+      "Rusya'nın Kamçatka Yarımadası'nda bulunan Şiveluç Yanardağı, Landsat 9 uydusunun yeni yayımlanan görüntüsünde bulutların arasından görüldü.",
+      "## Bulutların üzerinde kalan krater",
+      "8 Kasım 2026 tarihli görüntüyü NASA 27 Kasım'da paylaştı. Dağın 3.283 metre yüksekliğindeki zirvesi bulutların üzerinde kalırken yaklaşık dokuz kilometre genişliğindeki kaldera içinde koyu renkli lav kubbesi seçiliyor.",
+      "Lav kubbeleri, yoğun magmanın yüzeye çıkmasıyla oluşabiliyor. Şiveluç'ta bu yapıların büyüyüp çökmesi volkanik etkinliğin önemli bir parçası. Uydu verileri, bulutlu havalarda da sıcaklık farklılıklarının izlenmesine yardımcı oluyor.",
+      "## Kül hareketleri takip ediliyor",
+      "NASA'nın aktardığı KVERT raporuna göre görüntünün çekildiği gün yeniden havalanan kül doğuya doğru yaklaşık 120 kilometre taşındı. Volkanik külün yüksek irtifalara ulaşması havacılık açısından risk oluşturabiliyor.",
+      "Temmuz 2026'da külün Alaska hava sahasına kadar taşındığı ve bazı uçuşların iptal edildiği bildirilmişti. Yeni uydu görüntüsü, volkanın güncel jeolojik gözlemlerinin bir parçası; kendi başına yeni bir patlama veya zarar bildirimi anlamına gelmiyor."
     ],
     "reviewed": true,
     "author": "KAF Haber",
