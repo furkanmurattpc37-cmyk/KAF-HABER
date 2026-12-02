@@ -514,6 +514,7 @@ def photos(rows):
         name=hashlib.sha256(url.encode()).hexdigest()+'.webp'
         return (not (directory/(name[:20]+'.webp')).exists(),counts.get(row['category'],0),row.get('kind')=='link',-((when(row['date']) or NOW).timestamp()))
     new_requests=0
+    old_health=load('media-health.json',{}) or {}
     for x in sorted(rows,key=priority):
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
@@ -525,6 +526,11 @@ def photos(rows):
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
         try:
             if not p.exists():
+                previous=old_health.get(x['id'],{})
+                checked=when(previous.get('checked'))
+                if previous.get('status')=='download_failed' and previous.get('url')==url and checked and NOW-checked<dt.timedelta(hours=12):
+                    health[x['id']]=previous
+                    continue
                 retry_at=when(cooldown.get(host,''))
                 if retry_at and NOW<retry_at:
                     health[x['id']]={'status':'rate_limit_cooldown','retry_after':retry_at.isoformat()}
@@ -554,9 +560,9 @@ def photos(rows):
                 cooldown[host]=max(retry_at,NOW+dt.timedelta(minutes=15)).isoformat()
                 health[x['id']]={'status':'rate_limit_cooldown','retry_after':cooldown[host]}
             else:
-                health[x['id']]={'status':'download_failed','error':str(e)[:160]}
+                health[x['id']]={'status':'download_failed','error':str(e)[:160],'url':url,'checked':NOW.isoformat()}
         except Exception as e:
-            health[x['id']]={'status':'download_failed','error':str(e)[:160]}
+            health[x['id']]={'status':'download_failed','error':str(e)[:160],'url':url,'checked':NOW.isoformat()}
             # Only successfully validated local images are published.
     save('media-cooldown.json',cooldown)
     save('media-health.json',health)
@@ -694,8 +700,88 @@ def gazette_reports(known):
         except Exception as e:print('GAZETTE DOCUMENT',str(e)[:100])
     return out
 
+def league_report(portal,previous_reports):
+    sport=portal.get('sport',{})
+    checked=when(sport.get('checked'))
+    table=sport.get('standings',[])
+    if not checked or not NOW-dt.timedelta(hours=24)<=checked<=NOW+dt.timedelta(minutes=5):return None
+    if not isinstance(table,list) or len(table)!=18:return None
+    if any(not isinstance(r,list) or len(r)!=4 or not isinstance(r[0],int) or not isinstance(r[1],str) or not isinstance(r[2],int) or not isinstance(r[3],int) for r in table):return None
+    if [r[0] for r in table]!=list(range(1,19)):return None
+    if any(not 0<=r[2]<=38 or not -20<=r[3]<=114 for r in table):return None
+    digest=hashlib.sha256(json.dumps(table,ensure_ascii=False).encode()).hexdigest()[:20]
+    identifier='tff-puan-'+digest
+    if identifier in previous_reports:return None
+    photo=next((r for r in load('seed.json',[]) if r.get('id')=='tff-disiplin-sevkleri-20261201' and r.get('image_rights_confirmed') is True),None)
+    if not photo:return None
+    day=(checked+dt.timedelta(hours=3)).strftime('%d.%m.%Y')
+    leader,second=table[:2]
+    spot=f'TFF’nin {day} tarihinde kontrol edilen resmî Süper Lig puan cetvelinde {leader[1]} {leader[3]} puanla birinci, {second[1]} {second[3]} puanla ikinci sırada bulunuyor.'
+    body=['## Süper Lig’de üst sıralar',f'İlk iki sıra arasındaki puan farkı {leader[3]-second[3]}. Bu karşılaştırma, takımların resmî cetveldeki mevcut puanlarına dayanıyor. Oynanan maç sayıları farklı olabileceği için puan farkı tek başına sezon sonu sıralamasını göstermez.']
+    for lo,hi,label in [(0,6,'İlk altı sıra'),(6,12,'Orta sıralar'),(12,18,'Son altı sıra')]:
+        body.append('## '+label)
+        body.append('; '.join(f'{rank}. {team}: {played} maç, {points} puan' for rank,team,played,points in table[lo:hi])+'.')
+    body+=['## Veri kaynağı','Bu haber TFF’nin güncel puan cetvelindeki sayısal bilgilerden otomatik hazırlanmıştır. Tabloda daha sonra yapılan değişiklikler için federasyonun resmî sayfası esas alınmalıdır. Görsel federasyonun Riva tesislerine ait arşiv fotoğrafıdır; bir maç görüntüsü değildir.']
+    row={'id':identifier,'kind':'original','title':f'Süper Lig puan durumu: {leader[1]} {leader[3]} puanla ilk sırada','date':checked.isoformat(timespec='seconds'),'category':'Spor','source':'TFF','author':'KAF Haber Veri Servisi','url':'https://www.tff.org/?pageID=198','spot':spot,'body':body,'word_count':sum(len(p.split()) for p in [spot]+body),'content_type':'Otomatik veri haberi'}
+    row.update({k:v for k,v in photo.items() if k.startswith('image_')})
+    return row
+
+def eeas_releases():
+    """Read official Turkish press texts, not third-party photographs."""
+    host='eeas.europa.eu'
+    index='https://www.eeas.europa.eu/turkey_tr?s=230'
+    tree=lx.fromstring(fetch(index,host,3_000_000))
+    urls=[]
+    for href in tree.xpath('//a[@href]/@href'):
+        u=urljoin(index,href)
+        parts=urlsplit(u)
+        if not allowed(u,host) or not re.fullmatch(r'/delegations/(?:turkiye|t%C3%BCrkiye)/[a-zA-Z0-9_%.-]+_tr',parts.path,re.I):continue
+        u=urlunsplit((parts.scheme,parts.netloc,parts.path,'',''))
+        if u not in urls:urls.append(u)
+        if len(urls)>=8:break
+    out=[]
+    for u in urls:
+        try:
+            raw=fetch(u,host,2_000_000)
+            tree=lx.fromstring(raw)
+            title=clean(' '.join(tree.xpath('//h1[1]//text()')))
+            if not title or re.search(r'ihale|iş ilanı|staj|biz kimiz|ekibimiz|iletişim ekibi',title,re.I):continue
+            main=tree.xpath('//main') or tree.xpath('//article')
+            if not main:continue
+            context=clean(main[0].text_content())
+            if not re.search(r'Basın ve İletişim Ekibi|PRESS AND INFORMATION TEAM OF THE DELEGATION TO TÜRKİYE',context,re.I):continue
+            dates=re.findall(r'\b\d{2}\.\d{2}\.\d{4}\b',context)
+            if not dates:continue
+            date=dt.datetime.strptime(dates[0],'%d.%m.%Y').date().isoformat()
+            r=record({'name':'AB Türkiye Delegasyonu','host':host,'category':'Dünya'},title,u,date)
+            if not r:continue
+            content=main[0].xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," field--name-body ")]')
+            if not content:continue
+            body=[]
+            for p in content[0].xpath('.//p|.//h2|.//h3'):
+                line=clean(p.text_content())
+                if line and line not in body:body.append(('## ' if p.tag in ('h2','h3') else '')+line)
+            if not 100<=sum(len(p.split()) for p in body)<=3000:continue
+            if re.search(r'©|tüm hakları saklıdır|all rights reserved|reproduced with permission', ' '.join(body),re.I):continue
+            if re.search(r'film|sinema|festival|sergi|kültür|sanat',title,re.I):r['category']='Kültür Sanat'
+            elif re.search(r'ticaret|ekonomi|yatırım|enerji|finans',title,re.I):r['category']='Ekonomi'
+            elif re.search(r'diplomasi|dışişleri|siyasi|ortak açıklama',title,re.I):r['category']='Politika'
+            r.update(kind='release',author='AB Türkiye Delegasyonu – Basın ve İletişim Ekibi',content_type='Kaynak gösterilerek yayımlanan resmî açıklama',reuse_policy='https://www.eeas.europa.eu/eeas/legal-notice_en?s=176',spot=body[0],body=body,word_count=sum(len(p.split()) for p in body))
+            out.append(r)
+        except Exception as exc:print('EEAS',str(exc)[:120])
+    return out
+
 def own_reports(current,previous):
     known={r['id']:r for r in (load('own-reports.json',[]) or [])}
+    league=league_report(load('portal.json',{}) or {},known)
+    if league:known[league['id']]=league
+    state=load('eeas-state.json',{}) or {}
+    checked=when(state.get('checked'))
+    if not checked or NOW-checked>dt.timedelta(hours=3):
+        try:
+            for row in eeas_releases():known[row['id']]=row
+        except Exception as exc:print('EEAS INDEX',str(exc)[:120])
+        save('eeas-state.json',{'checked':NOW.isoformat()})
     fx=economy_report(current,previous)
     if fx and (fx['id'] not in known or previous.get('date')!=current.get('date')):
         known[fx['id']]=fx
