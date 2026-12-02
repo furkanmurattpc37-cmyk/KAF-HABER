@@ -3,7 +3,7 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+  "TCMB": {
     "ok": true,
     "count": 0
   },
@@ -11,13 +11,13 @@
     "ok": true,
     "count": 6
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "TFF": {
     "ok": true,
     "count": 6
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
   },
   "TBMM": {
     "ok": true,
@@ -67,11 +67,11 @@
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
-  "Basın Bültenleri": {
+  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
   },
@@ -87,20 +87,20 @@
     "ok": true,
     "count": 8
   },
-  "Press Haber Ajansı – Ücretsiz API": {
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
   "MEB": {
     "ok": true,
-    "count": 5
+    "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 81
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
+    "count": 125
   }
 }
