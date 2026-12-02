@@ -1,32 +1,101 @@
 {
-  "checked": "2026-12-02T19:19:48.261066+00:00",
+  "checked": "2026-12-02T19:23:04.701234+00:00",
   "feeds": {
     "latest": {
-      "received": 0,
-      "accepted": 0,
-      "short": 0,
-      "no_photo": 0,
-      "invalid": 0,
-      "image_hosts": {}
-    },
-    "gundem": {
       "received": 50,
       "accepted": 0,
-      "short": 30,
-      "no_photo": 0,
+      "short": 4,
+      "no_photo": 46,
       "invalid": 0,
-      "image_hosts": {}
+      "image_hosts": {
+        "panel.piha.com.tr": 138,
+        "www.igfhaber.com": 19
+      },
+      "xml_fields": {
+        "title": 11,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 59,
+        "detail": 897,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 891
     },
-    "ekonomi": {
+    "siyaset": {
       "received": 50,
       "accepted": 0,
-      "short": 30,
-      "no_photo": 0,
+      "short": 1,
+      "no_photo": 49,
       "invalid": 0,
-      "image_hosts": {}
+      "image_hosts": {
+        "panel.piha.com.tr": 147,
+        "www.igfhaber.com": 21
+      },
+      "xml_fields": {
+        "title": 12,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 64,
+        "detail": 1400,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 1397
     },
-    "dunya": {
-      "error": "RSS fetch or parse failed"
+    "spor": {
+      "received": 50,
+      "accepted": 0,
+      "short": 5,
+      "no_photo": 45,
+      "invalid": 0,
+      "image_hosts": {
+        "panel.piha.com.tr": 135,
+        "www.igfhaber.com": 23
+      },
+      "xml_fields": {
+        "title": 11,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 58,
+        "detail": 630,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 619
+    },
+    "saglik": {
+      "received": 50,
+      "accepted": 0,
+      "short": 3,
+      "no_photo": 47,
+      "invalid": 0,
+      "image_hosts": {
+        "panel.piha.com.tr": 141,
+        "www.igfhaber.com": 14
+      },
+      "xml_fields": {
+        "title": 10,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 65,
+        "detail": 468,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 464
     }
   },
   "unique_accepted": 0

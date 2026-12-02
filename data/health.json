@@ -7,10 +7,6 @@
     "ok": true,
     "count": 0
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
@@ -19,13 +15,21 @@
     "ok": true,
     "count": 6
   },
+  "TCMB": {
+    "ok": false,
+    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
   "TBMM": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "NASA Earth Observatory": {
     "ok": true,
-    "count": 6
+    "count": 3
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -35,33 +39,21 @@
     "ok": true,
     "count": 30
   },
-  "TRT Haber – Ekonomi": {
-    "ok": true,
-    "count": 30
-  },
   "TRT Haber – Spor": {
     "ok": true,
     "count": 9
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "TRT Haber – Ekonomi": {
     "ok": true,
-    "count": 0
-  },
-  "TRT Haber – Yaşam": {
-    "ok": true,
-    "count": 8
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 2
+    "count": 30
   },
   "TRT Haber – Sağlık": {
     "ok": true,
     "count": 12
+  },
+  "TRT Haber – Yaşam": {
+    "ok": true,
+    "count": 8
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
@@ -79,6 +71,10 @@
     "ok": true,
     "count": 0
   },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
+  },
   "Habertürk – Magazin": {
     "ok": true,
     "count": 30
@@ -91,7 +87,11 @@
     "ok": true,
     "count": 8
   },
-  "Press Haber Ajansı – Ücretsiz API": {
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
