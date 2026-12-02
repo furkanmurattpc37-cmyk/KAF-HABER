@@ -595,12 +595,93 @@ def write_sitemaps(rows,base):
         entries.append('<url><loc>'+escape(base+'/haber/'+x['id']+'/')+'</loc><news:news><news:publication><news:name>KAF Haber</news:name><news:language>tr</news:language></news:publication><news:publication_date>'+escape(x['date'])+'</news:publication_date><news:title>'+escape(x['title'])+'</news:title></news:news></url>')
     (PUBLIC/'news-sitemap.xml').write_text(head+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'+''.join(entries)+'</urlset>',encoding='utf-8')
 
+def portal_data():
+    """Cache public service data; no API keys or paid fallback."""
+    state=load('portal.json',{}) or {}
+    today=(NOW+dt.timedelta(hours=3)).date().isoformat()
+    coords={'İstanbul':(41.0082,28.9784),'Ankara':(39.9334,32.8597),'İzmir':(38.4237,27.1428)}
+    weather=state.setdefault('weather',{})
+    prayers=state.setdefault('prayer',{})
+    for city,(lat,lon) in coords.items():
+        cached=weather.get(city,{})
+        expiry=when(cached.get('expires'))
+        if not expiry or expiry<=NOW:
+            try:
+                url='https://api.met.no/weatherapi/locationforecast/2.0/compact?'+urlencode({'lat':lat,'lon':lon})
+                req=Request(url,headers={'User-Agent':'KAFHaber/1.0 github.com/furkanmurattpc37-cmyk/KAF-HABER','Accept':'application/json'})
+                with build_opener().open(req,timeout=10) as response:
+                    if not allowed(response.geturl(),'api.met.no'):raise ValueError('Unexpected weather domain')
+                    raw=response.read(2_000_001)
+                    expires=when(response.headers.get('Expires')) or NOW+dt.timedelta(hours=2)
+                if len(raw)>2_000_000:raise ValueError('Weather size')
+                data=json.loads(raw)['properties']['timeseries'][0]
+                temp=float(data['data']['instant']['details']['air_temperature'])
+                if not math.isfinite(temp) or not -60<=temp<=65:raise ValueError('Temperature range')
+                symbol=data['data'].get('next_1_hours',{}).get('summary',{}).get('symbol_code','')
+                weather[city]={'temp':round(temp),'symbol':symbol,'time':data['time'],'expires':max(expires,NOW+dt.timedelta(hours=1)).isoformat()}
+            except Exception as exc:print('WEATHER',city,str(exc)[:100])
+        if prayers.get(city,{}).get('date')!=today:
+            try:
+                day=dt.date.fromisoformat(today)
+                url='https://api.aladhan.com/v1/timings/'+day.strftime('%d-%m-%Y')+'?'+urlencode({'latitude':lat,'longitude':lon,'method':13,'school':1,'timezonestring':'Europe/Istanbul'})
+                value=json.loads(fetch(url,'api.aladhan.com',300_000))['data']
+                if value['date']['gregorian']['date']!=day.strftime('%d-%m-%Y'):raise ValueError('Prayer date')
+                times={}
+                for name,key in [('İmsak','Fajr'),('Güneş','Sunrise'),('Öğle','Dhuhr'),('İkindi','Asr'),('Akşam','Maghrib'),('Yatsı','Isha')]:
+                    t=value['timings'][key].split()[0]
+                    if not re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d',t):raise ValueError('Prayer time')
+                    times[name]=t
+                prayers[city]={'date':today,'times':times}
+            except Exception as exc:print('PRAYER',city,str(exc)[:100])
+    sport=state.get('sport',{})
+    checked=when(sport.get('checked'))
+    if not checked or NOW-checked>dt.timedelta(hours=3):
+        try:
+            raw=fetch('https://www.tff.org/?pageID=198','tff.org',5_000_000)
+            tree=lx.fromstring(raw)
+            candidates=[]
+            for table in tree.xpath('//table'):
+                rows=[]
+                for tr in table.xpath('./tr|./tbody/tr'):
+                    cells=[' '.join(td.text_content().split()) for td in tr.xpath('./td|./th')]
+                    if len(cells)<9:continue
+                    tail=cells[-8:]
+                    if not all(re.fullmatch(r'-?\d+',x) for x in tail):continue
+                    rank_team=' '.join(cells[:-8]).strip()
+                    match=re.match(r'^(\d{1,2})\s*\.?\s*(.+)$',rank_team)
+                    if not match:continue
+                    rank=int(match[1]); team=match[2].strip(); nums=list(map(int,tail))
+                    if not (1<=rank<=20 and 0<=nums[0]<=38 and nums[1]+nums[2]+nums[3]==nums[0] and len(team)>2):continue
+                    rows.append([rank,team,nums[0],nums[-1]])
+                if len(rows)==18 and [x[0] for x in rows]==list(range(1,19)):candidates.append(rows)
+            if candidates:
+                sport={'checked':NOW.isoformat(),'standings':candidates[0]}
+                state['sport']=sport
+        except Exception as exc:print('TFF DATA',str(exc)[:100])
+    save('portal.json',state)
+    return state
+
+def write_rss(rows,base):
+    if not base:return
+    rss=ET.Element('rss',version='2.0')
+    channel=ET.SubElement(rss,'channel')
+    for name,value in [('title','KAF Haber'),('link',base),('description','KAF Haber güncel haber akışı'),('language','tr')]:ET.SubElement(channel,name).text=value
+    from email.utils import format_datetime
+    for row in rows[:50]:
+        item=ET.SubElement(channel,'item')
+        link=base+'/haber/'+row['id']+'/'
+        for name,value in [('title',row['title']),('link',link),('guid',link),('description',row.get('spot') or row.get('excerpt') or (row.get('body') or [row['title']])[0])]:ET.SubElement(item,name).text=value
+        date=when(row.get('date'))
+        if date:ET.SubElement(item,'pubDate').text=format_datetime(date)
+    ET.ElementTree(rss).write(PUBLIC/'rss.xml',encoding='utf-8',xml_declaration=True)
+
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
     if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
     prefix,ui=shell.split('__KAF_NEWS__')
     base=site_base()
     market=load('market.json',{}) or {}
+    portal=load('portal.json',{}) or {}
     # Same original CSS, logo and UI; only data and route change.
     script=ui.rsplit('</script>',1)[0]
     assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
@@ -619,7 +700,7 @@ def render(rows):
             if article.get('kind')=='link':
                 head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
             head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
-        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',online:true,route:'+js(route)+'};'
+        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',portal:'+js(portal)+',online:true,route:'+js(route)+'};'
         p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
     emit('index.html','','KAF Haber')
@@ -628,6 +709,7 @@ def render(rows):
         if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
     emit('404.html','','KAF Haber')
     write_sitemaps(rows,base)
+    write_rss(rows,base)
     robots='User-agent: *\nAllow: /\n'
     if base:robots+='Sitemap: '+base+'/sitemap.xml\nSitemap: '+base+'/news-sitemap.xml\n'
     (PUBLIC/'robots.txt').write_text(robots,encoding='utf-8')
@@ -651,6 +733,7 @@ def main():
     rows=collect()
     previous=load('market.json',{}) or {}
     current=market_data()
+    portal_data()
     rows.extend(own_reports(current,previous))
     rows.sort(key=lambda x:x['date'],reverse=True)
     photos(rows)
