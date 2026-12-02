@@ -460,7 +460,9 @@ def enrich_photos(rows):
     cache=load('photo-topics.json',{}) or {}
     cooldown=when(cache.get('_cooldown'))
     budget=4
-    for row in rows:
+    prior=load('content-quality.json',{}) or {}
+    counts={k:v.get('with_photo',0) for k,v in prior.get('categories',{}).items()}
+    for row in sorted(rows,key=lambda x:(counts.get(x['category'],0),x.get('kind')=='link')):
         matched=editorial_photo(row)
         if matched:
             row.update(matched)
@@ -504,12 +506,20 @@ def photos(rows):
     Image.MAX_IMAGE_PIXELS=32_000_000
     health={}
     cooldown=load('media-cooldown.json',{}) or {}
-    for x in rows:
+    prior=load('content-quality.json',{}) or {}
+    counts={k:v.get('with_photo',0) for k,v in prior.get('categories',{}).items()}
+    # Serve cached photos first, then spend a small request budget on underfilled categories.
+    def priority(row):
+        url=row.get('image_url','')
+        name=hashlib.sha256(url.encode()).hexdigest()+'.webp'
+        return (not (directory/(name[:20]+'.webp')).exists(),counts.get(row['category'],0),row.get('kind')=='link',-((when(row['date']) or NOW).timestamp()))
+    new_requests=0
+    for x in sorted(rows,key=priority):
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
         if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr','basinbultenleri.com') or not allowed(url,host):continue
-        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy') in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/','https://commons.wikimedia.org/wiki/Template:PD-self')):continue
+        if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy') in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/','https://commons.wikimedia.org/wiki/Template:PD-self','https://creativecommons.org/publicdomain/mark/1.0/')):continue
         if host=='press.org.tr' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://www.press.org.tr/ajans/entegrasyon' and urlsplit(url).path.startswith('/gorsel/')):continue
         if host=='basinbultenleri.com' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://basinbultenleri.com/ozellikler/yayincilar'):continue
         name=hashlib.sha256(url.encode()).hexdigest()[:20]+'.webp';p=directory/name
@@ -519,6 +529,11 @@ def photos(rows):
                 if retry_at and NOW<retry_at:
                     health[x['id']]={'status':'rate_limit_cooldown','retry_after':retry_at.isoformat()}
                     continue
+                if host=='upload.wikimedia.org':
+                    if new_requests>=4:
+                        health[x['id']]={'status':'queued_for_next_run'}
+                        continue
+                    new_requests+=1
                 raw=fetch(url,host,10_000_000)
                 with Image.open(io.BytesIO(raw)) as im:
                     if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<320:raise ValueError('Invalid or tiny source image')
@@ -924,6 +939,8 @@ def main():
     quality['published']=len(ready)
     quality['pending_photo']=len(rows)-len(ready)
     quality['public_photo_coverage']=100
+    quality['published_categories']={k:sum(r['category']==k for r in ready) for k in CATS}
+    quality['published_full_text']=sum(r.get('kind')!='link' and sum(len(p.split()) for p in r.get('body',[]) if isinstance(p,str))>=70 for r in ready)
     save('content-quality.json',quality)
     print('CONTENT QUALITY',json.dumps(quality,ensure_ascii=False))
     prune_unpublished_pages(ready)
