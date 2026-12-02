@@ -121,4 +121,24 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(row['source'],'Resmî Gazete')
         self.assertGreater(row['word_count'],90)
         self.assertIn('## Resmî metin',row['body'])
+    def test_photo_publication_gate(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from PIL import Image
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            directory=root/'assets'/'photos'
+            directory.mkdir(parents=True)
+            name='a'*20+'.webp'
+            Image.new('RGB',(640,480),'white').save(directory/name,'WEBP')
+            row={'id':'test-photo','image':'/assets/photos/'+name,'image_rights_confirmed':True,'image_credit':'Test','image_policy':'https://example.org/license','image_alt':'Test','image_source':'https://example.org/photo'}
+            with patch.object(u,'PUBLIC',root):
+                self.assertEqual(u.publishable_photos([row]),[row])
+                self.assertEqual(u.publishable_photos([dict(row,image=''),dict(row,image_rights_confirmed=False),dict(row,image='/assets/photos/'+'b'*20+'.webp')]),[])
+    def test_reviewed_archive(self):
+        photo=u.reviewed_archive('LNG tanker')
+        self.assertTrue(photo['image_archive'])
+        self.assertTrue(photo['image_rights_confirmed'])
+        self.assertTrue(photo['image_source'].startswith('https://commons.wikimedia.org/wiki/File:'))
+        self.assertIsNone(u.reviewed_archive('unknown'))
 if __name__=='__main__':unittest.main()
