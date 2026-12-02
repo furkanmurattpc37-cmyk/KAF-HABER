@@ -1,99 +1,18 @@
 {
-  "908e7bc472d5b89bb765": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
-  },
-  "76309f1f67afb9958870": {
+  "nasa-himalaya-fotografi": {
     "status": "cached",
-    "bytes": 158040,
-    "phash": "fa64845c930ed16f"
-  },
-  "ec3925222f1299e7b6c2": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
-  },
-  "5e313324fee720ae9b9e": {
-    "status": "cached",
-    "bytes": 97798,
-    "phash": "b3ca0c36b3d90c67"
-  },
-  "7f48f6c2972138a72c76": {
-    "status": "cached",
-    "bytes": 174068,
-    "phash": "b0416e6b95ac4f35"
-  },
-  "b2d2916f46c5a614fc69": {
-    "status": "cached",
-    "bytes": 181642,
-    "phash": "e18b498f2aaf8a27"
+    "bytes": 380134,
+    "phash": "9e21671f7dcc0741"
   },
   "0fd624bcdcfd9bec755c": {
     "status": "cached",
     "bytes": 135084,
     "phash": "c0c02f93933f3f31"
   },
-  "c72d9285757a34586620": {
-    "status": "cached",
-    "bytes": 219598,
-    "phash": "d04d1fcbd38c4a1e"
-  },
-  "6cefc631a751a51de0be": {
-    "status": "cached",
-    "bytes": 37358,
-    "phash": "ba83a5719964971d"
-  },
-  "a47d66eec0bfe42f219e": {
-    "status": "cached",
-    "bytes": 216674,
-    "phash": "8f8ec259a4c6d339"
-  },
-  "3e7773da5ec4458a586b": {
-    "status": "cached",
-    "bytes": 35180,
-    "phash": "c7c31d49ed38143e"
-  },
-  "magazin-lang-lang-akm-20261202": {
-    "status": "cached",
-    "bytes": 31226,
-    "phash": "93a664d951f693a4"
-  },
-  "nasa-japonya-kar-20261202": {
-    "status": "cached",
-    "bytes": 262114,
-    "phash": "d7cf9e3c64610992"
-  },
-  "54d27e032c0cb7fca483": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
-  },
-  "9b32ea22ad6dcbf5d507": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
-  },
-  "tcmb-kur-2026-12-02": {
-    "status": "cached",
-    "bytes": 126676,
-    "phash": "d3ccdb40ccd3e4c2"
-  },
-  "d0915d56df3b35acef97": {
-    "status": "cached",
-    "bytes": 106238,
-    "phash": "b5b530746466e2f8"
-  },
-  "nasa-atlantik-firtina": {
-    "status": "cached",
-    "bytes": 109972,
-    "phash": "a9aa5eda5699d08c"
-  },
   "tff-disiplin-sevkleri-20261201": {
     "status": "cached",
     "bytes": 141072,
     "phash": "97fba062ce9c6243"
-  },
-  "izmir-kemeralti-altyapi-20261201": {
-    "status": "cached",
-    "bytes": 159890,
-    "phash": "d48f8383e1f56178"
   },
   "izmir-eshot-hatlari-20261201": {
     "status": "cached",
@@ -105,9 +24,50 @@
     "bytes": 235698,
     "phash": "cc9dbc2c70674873"
   },
-  "0f17abd4c9c0f0ba69c3": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
+  "nasa-resolution-2026": {
+    "status": "cached",
+    "bytes": 434880,
+    "phash": "a3bcd398aa8a34b5"
+  },
+  "sgk-ilac-listesi-2026-46": {
+    "status": "cached",
+    "bytes": 220720,
+    "phash": "e2a49cd303e93957"
+  },
+  "6cefc631a751a51de0be": {
+    "status": "cached",
+    "bytes": 37358,
+    "phash": "ba83a5719964971d"
+  },
+  "97c6b8ad1ef6b3c072b8": {
+    "status": "cached",
+    "bytes": 150116,
+    "phash": "cea0b1ce6e221b3d"
+  },
+  "b2d2916f46c5a614fc69": {
+    "status": "cached",
+    "bytes": 181642,
+    "phash": "e18b498f2aaf8a27"
+  },
+  "c72d9285757a34586620": {
+    "status": "cached",
+    "bytes": 219598,
+    "phash": "d04d1fcbd38c4a1e"
+  },
+  "magazin-lang-lang-akm-20261202": {
+    "status": "cached",
+    "bytes": 31226,
+    "phash": "93a664d951f693a4"
+  },
+  "d0915d56df3b35acef97": {
+    "status": "cached",
+    "bytes": 106238,
+    "phash": "b5b530746466e2f8"
+  },
+  "izmir-kemeralti-altyapi-20261201": {
+    "status": "cached",
+    "bytes": 159890,
+    "phash": "d48f8383e1f56178"
   },
   "magazin-mika-istanbul-20261130": {
     "status": "cached",
@@ -119,47 +79,99 @@
     "bytes": 220720,
     "phash": "e2a49cd303e93957"
   },
-  "nasa-himalaya-fotografi": {
+  "a47d66eec0bfe42f219e": {
     "status": "cached",
-    "bytes": 380134,
-    "phash": "9e21671f7dcc0741"
+    "bytes": 216674,
+    "phash": "8f8ec259a4c6d339"
   },
-  "kultur-sanat-sempozyumu": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
-  },
-  "97c6b8ad1ef6b3c072b8": {
+  "3e7773da5ec4458a586b": {
     "status": "cached",
-    "bytes": 150116,
-    "phash": "cea0b1ce6e221b3d"
+    "bytes": 35180,
+    "phash": "c7c31d49ed38143e"
+  },
+  "nasa-japonya-kar-20261202": {
+    "status": "cached",
+    "bytes": 262114,
+    "phash": "d7cf9e3c64610992"
+  },
+  "nasa-atlantik-firtina": {
+    "status": "cached",
+    "bytes": 109972,
+    "phash": "a9aa5eda5699d08c"
   },
   "nasa-shivelyuch-2026": {
     "status": "cached",
     "bytes": 164590,
     "phash": "8f82be0c333bcacc"
   },
-  "e386c44a3662da878429": {
-    "status": "rate_limit_cooldown",
-    "retry_after": "2026-12-02T18:57:11.800708+00:00"
-  },
-  "nasa-resolution-2026": {
+  "nasa-iwojima-2026": {
     "status": "cached",
-    "bytes": 434880,
-    "phash": "a3bcd398aa8a34b5"
+    "bytes": 300108,
+    "phash": "b0d835eab2d0d9aa"
   },
-  "sgk-ilac-listesi-2026-46": {
+  "tcmb-kur-2026-12-02": {
     "status": "cached",
-    "bytes": 220720,
-    "phash": "e2a49cd303e93957"
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
   },
   "nasa-georgia-pecan-2026": {
     "status": "cached",
     "bytes": 523490,
     "phash": "9731ff1180ac7363"
   },
-  "nasa-iwojima-2026": {
+  "76309f1f67afb9958870": {
     "status": "cached",
-    "bytes": 300108,
-    "phash": "b0d835eab2d0d9aa"
+    "bytes": 158040,
+    "phash": "fa64845c930ed16f"
+  },
+  "5e313324fee720ae9b9e": {
+    "status": "cached",
+    "bytes": 97798,
+    "phash": "b3ca0c36b3d90c67"
+  },
+  "7f48f6c2972138a72c76": {
+    "status": "cached",
+    "bytes": 174068,
+    "phash": "b0416e6b95ac4f35"
+  },
+  "54d27e032c0cb7fca483": {
+    "status": "cached",
+    "bytes": 80768,
+    "phash": "c5296ab52f970e38"
+  },
+  "9b32ea22ad6dcbf5d507": {
+    "status": "cached",
+    "bytes": 186806,
+    "phash": "b5c3d2ad8c43297c"
+  },
+  "who-dunya-aids-20261201": {
+    "status": "cached",
+    "bytes": 170298,
+    "phash": "ee9a0a3f34c2da15"
+  },
+  "0f17abd4c9c0f0ba69c3": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image"
+  },
+  "cf28b3939b990ba60c8c": {
+    "status": "queued_for_next_run"
+  },
+  "kultur-sanat-sempozyumu": {
+    "status": "queued_for_next_run"
+  },
+  "908e7bc472d5b89bb765": {
+    "status": "queued_for_next_run"
+  },
+  "e386c44a3662da878429": {
+    "status": "queued_for_next_run"
+  },
+  "ec3925222f1299e7b6c2": {
+    "status": "queued_for_next_run"
+  },
+  "05551a09f16bf41ad9af": {
+    "status": "queued_for_next_run"
+  },
+  "628d41474ba65f1da5a3": {
+    "status": "queued_for_next_run"
   }
 }

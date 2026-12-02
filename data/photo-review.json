@@ -700,13 +700,6 @@
     "candidate": "https://im.haberturk.com/l/2026/12/01/ver1796198374/3931633/jpg/200x113"
   },
   {
-    "id": "cf28b3939b990ba60c8c",
-    "title": "Yeni asgari ücret için ilk toplantı tarihi belli oldu",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-965141.html",
-    "candidate": ""
-  },
-  {
     "id": "acadcb442b03801395db",
     "title": "Emine Erdoğan'dan 'Gelin Hazineleri' sergisine ilişkin paylaşım",
     "source": "TRT Haber – Gündem",
@@ -740,13 +733,6 @@
     "source": "Habertürk – Magazin",
     "url": "https://www.haberturk.com/magazin/foto/8-cocuklu-alec-baldwin-in-ikinci-torunu-oldu-ireland-baldwin-dogum-yapti-3931690",
     "candidate": "https://im.haberturk.com/l/2026/12/02/ver1796195531/3931690/jpg/200x113"
-  },
-  {
-    "id": "05551a09f16bf41ad9af",
-    "title": "Otomobil ve hafif ticari araç pazarı daraldı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/otomobil-ve-hafif-ticari-arac-pazari-daraldi-965138.html",
-    "candidate": ""
   },
   {
     "id": "ae668da32ba34988ecbb",
@@ -875,17 +861,17 @@
     "candidate": ""
   },
   {
-    "id": "54d27e032c0cb7fca483",
-    "title": "Süper Kupa’nın 2027 ocak takvimi ve final şehirleri belli oldu",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?ftxtID=52091&pageID=267",
+    "id": "cf28b3939b990ba60c8c",
+    "title": "2027 asgari ücreti için ilk toplantı 9 Aralık'ta",
+    "source": "Çalışma ve Sosyal Güvenlik Bakanlığı açıklaması / TRT Haber",
+    "url": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-965141.html",
     "candidate": ""
   },
   {
-    "id": "9b32ea22ad6dcbf5d507",
-    "title": "U19 Kadın Millî Takımı’nın Avrupa Şampiyonası eleme takvimi",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?ftxtID=52090&pageID=283",
+    "id": "05551a09f16bf41ad9af",
+    "title": "Otomotiv pazarında kasım satışları yüzde 29,3 geriledi",
+    "source": "ODMD verileri / OYDER",
+    "url": "https://oyder-tr.org/duyuru/otomobil-ve-hafif-ticari-arac-pazari-kasim-2026",
     "candidate": ""
   },
   {
@@ -1211,13 +1197,6 @@
     "candidate": ""
   },
   {
-    "id": "628d41474ba65f1da5a3",
-    "title": "Türkiye'nin elektrik kurulu gücü 128 bin 334 megavata ulaştı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-elektrik-kurulu-gucu-128-bin-334-megavata-ulasti-965000.html",
-    "candidate": ""
-  },
-  {
     "id": "8ed43aba6e1493aae9df",
     "title": "'Menekşe' genç yeteneklerin buluşma noktası",
     "source": "Habertürk – Magazin",
@@ -1257,6 +1236,13 @@
     "title": "İzmir’in erişilebilirlik projelerine kongrede iki ödül",
     "source": "İzmir Büyükşehir Belediyesi",
     "url": "https://izmir.bel.tr/tr/Haberler/uluslararasi-kongrede-izmir-e-iki-odul/59925/156",
+    "candidate": ""
+  },
+  {
+    "id": "628d41474ba65f1da5a3",
+    "title": "Türkiye'nin elektrik kurulu gücünde yenilenebilir kaynakların payı yüzde 63,3",
+    "source": "Enerji ve Tabii Kaynaklar Bakanlığı",
+    "url": "https://enerji.gov.tr/haber-detay?id=31989",
     "candidate": ""
   },
   {

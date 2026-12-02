@@ -11,13 +11,13 @@
     "ok": true,
     "count": 0
   },
-  "TFF": {
-    "ok": true,
-    "count": 6
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "TFF": {
+    "ok": true,
+    "count": 5
   },
   "TBMM": {
     "ok": true,
@@ -63,6 +63,10 @@
     "ok": true,
     "count": 6
   },
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 2
+  },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 0
@@ -74,10 +78,6 @@
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
-  },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 2
   },
   "Habertürk – Magazin": {
     "ok": true,
@@ -93,7 +93,7 @@
   },
   "MEB": {
     "ok": true,
-    "count": 6
+    "count": 5
   },
   "Basın Bültenleri": {
     "ok": true,
