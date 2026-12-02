@@ -346,7 +346,14 @@ def piha_parse(raw,category,secret):
     if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('PIHA XML DTD rejected')
     parsed=feedparser.parse(raw)
     if not parsed.get('version'):raise ValueError('PIHA response not RSS')
-    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{}}
+    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{},'xml_fields':{},'max_body_words':0}
+    # Read nonstandard XML tags too. Diagnostics contain field names and sizes only.
+    root=ET.fromstring(raw)
+    def tagname(node):
+        return node.tag.rsplit('}',1)[-1].lower() if isinstance(node.tag,str) else ''
+    xml_items=[v for v in root.iter() if tagname(v) in ('item','entry')]
+    body_names={'content','encoded','body','detail','details','description','text','fulltext','full_text','articlebody','article_body','newscontent','news_content','haber','icerik','içerik','metin','haber_metni','habericerik','haber_icerik'}
+    image_names={'image','img','photo','picture','resim','foto','fotograf','gorsel','imageurl','image_url','photo_url','thumbnail','enclosure','media'}
     rows=[]
     def safe_url(value):
         if not isinstance(value,str) or not value:return ''
@@ -356,30 +363,52 @@ def piha_parse(raw,category,secret):
         if not allowed(u,'piha.com.tr') or re.search(r'token|secret|api.?key|auth|signature',p.query,re.I):return ''
         if p.path.rstrip('/') in ('/api','/login'):return ''
         return urlunsplit((p.scheme,p.netloc,p.path,p.query,''))
-    for entry in parsed.entries[:30]:
+    for index,entry in enumerate(parsed.entries[:50]):
         try:
+            node=xml_items[index] if index<len(xml_items) else None
+            fields=list(node) if node is not None else []
+            for f in fields:
+                key=tagname(f)
+                if re.fullmatch(r'[a-z0-9_.-]{1,60}',key):
+                    n=len(' '.join(f.itertext()).split())
+                    counts['xml_fields'][key]=max(n,counts['xml_fields'].get(key,0))
             title=clean(entry.get('title'))
             date=entry.get('published') or entry.get('updated') or entry.get('created')
             link=safe_url(entry.get('link'))
             tags=[v.get('term','') for v in entry.get('tags',[]) if isinstance(v,dict)]
             cat=next((v for t in tags if (v:=piha_category(t))),None) or PIHA_CATEGORIES.get(category,'Gündem')
-            content=next((v.get('value','') for v in entry.get('content',[]) if v.get('value')),'') or entry.get('summary','')
-            if not isinstance(content,str) or len(content)>250000:counts['invalid']+=1;continue
-            doc=lx.fragment_fromstring(content,create_parent='div')
-            for el in doc.xpath('.//script|.//style|.//iframe|.//object|.//form'):el.drop_tree()
-            body=[]
-            for el in doc.xpath('.//p|.//h2|.//h3|.//h4|.//li|.//blockquote'):
-                line=clean(el.text_content())
-                if line and line not in body:body.append(('## ' if el.tag in ('h2','h3','h4') else '')+line)
-            if not body:body=[clean(doc.text_content())]
-            words=sum(len(p.split()) for p in body)
+            versions=[v.get('value','') for v in entry.get('content',[]) if isinstance(v,dict)]+[entry.get('summary','')]
+            for f in fields:
+                if tagname(f) in body_names:
+                    versions.append((f.text or '')+''.join(ET.tostring(c,encoding='unicode') for c in f))
+            body=[]; words=0; inline_images=[]
+            for content in versions:
+                if not isinstance(content,str) or not content.strip() or len(content)>250000:continue
+                try:doc=lx.fragment_fromstring(html.unescape(content),create_parent='div')
+                except (ValueError,TypeError):continue
+                for el in doc.xpath('.//script|.//style|.//iframe|.//object|.//form'):el.drop_tree()
+                blocks=[]
+                for el in doc.xpath('.//p|.//h2|.//h3|.//h4|.//li|.//blockquote'):
+                    line=clean(el.text_content())
+                    if line and line not in blocks:blocks.append(('## ' if el.tag in ('h2','h3','h4') else '')+line)
+                if not blocks:blocks=[clean(doc.text_content())]
+                n=sum(len(p.split()) for p in blocks)
+                inline_images+=doc.xpath('.//img/@src|.//img/@data-src')
+                if n>words:body=blocks;words=n
+            counts['max_body_words']=max(words,counts['max_body_words'])
             if words<70:counts['short']+=1;continue
             # Only the authenticated publisher feed's explicit article media is eligible.
             candidates=[]
             for m in entry.get('media_content',[])+entry.get('enclosures',[])+entry.get('media_thumbnail',[]):
                 typ=m.get('type','')
                 if not typ or typ.startswith('image/'):candidates.append(m.get('url') or m.get('href') or '')
-            candidates+=doc.xpath('.//img/@src')
+            candidates+=inline_images
+            for f in fields:
+                if tagname(f) in image_names:
+                    for child in f.iter():
+                        candidates.extend(child.get(k,'') for k in ('url','href','src'))
+                        value=(child.text or '').strip()
+                        if value.startswith(('https://','/')):candidates.append(value)
             image=''
             for candidate in candidates:
                 if not isinstance(candidate,str) or not candidate:continue
