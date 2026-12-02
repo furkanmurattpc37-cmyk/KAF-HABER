@@ -213,4 +213,24 @@ class SourceTests(unittest.TestCase):
                 self.assertEqual(u.piha_private_photos(rows,media,secret)['cached'],1)
                 row['image']='/assets/photos/'+row['piha_cache']
                 self.assertEqual(u.publishable_photos(rows),rows)
+    def test_piha_legacy_http_provider_media(self):
+        from email.utils import format_datetime
+        secret='private-fixture-token'
+        date=format_datetime(u.NOW)
+        content='<p>'+'Örnek haber metni. '*40+'</p>'
+        def fixture(url):
+            return f'''<rss version="2.0"><channel><title>Fixture</title><link>https://piha.com.tr/</link><description>Test</description><item><title>Örnek teknoloji haberi</title><guid isPermaLink="false">fixture-legacy</guid><pubDate>{date}</pubDate><category>Teknoloji</category><detail><![CDATA[{content}]]></detail><image><![CDATA[{url}]]></image></item></channel></rss>'''.encode()
+        rows,diag=u.piha_parse(fixture('http://panel.piha.com.tr:80/uploads/photo.jpg'),'teknoloji',secret,{})
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['image_url'],'https://panel.piha.com.tr/uploads/photo.jpg')
+        self.assertGreaterEqual(diag['https_upgrades'],1)
+        media={}
+        rows,diag=u.piha_parse(fixture('http://panel.piha.com.tr/api?token='+secret+'&image=42'),'teknoloji',secret,media)
+        self.assertEqual(len(rows),1)
+        self.assertNotIn(secret,str(rows))
+        self.assertTrue(media[rows[0]['id']].startswith('https://'))
+        self.assertEqual(u.piha_parse(fixture('http://panel.piha.com.tr.example.org/photo.jpg'),'teknoloji',secret,{})[0],[])
+        rows,diag=u.piha_parse(fixture('https://panel.piha.com.tr/uploads/logo.jpg'),'teknoloji',secret,{})
+        self.assertEqual(rows,[])
+        self.assertGreaterEqual(diag['image_rejections']['non_article_path'],1)
 if __name__=='__main__':unittest.main()
