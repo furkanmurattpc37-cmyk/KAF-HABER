@@ -335,13 +335,122 @@ def release_rss(src):
         items.append({'url':url,'title':en.get('title'),'date_published':date,'content_html':content,'summary':en.get('summary',''),'tags':[v.get('term','') for v in en.get('tags',[])],'authors':[{'name':en.get('author','')}],'image':image})
     return press_items(src,items)
 
+PIHA_POLICY='https://piha.com.tr/'
+PIHA_CATEGORIES={'gundem':'Gündem','ekonomi':'Ekonomi','dunya':'Dünya','siyaset':'Politika','politika':'Politika','spor':'Spor','saglik':'Sağlık','teknoloji':'Teknoloji','bilim-teknoloji':'Teknoloji','kultur-sanat':'Kültür Sanat','kultur ve sanat':'Kültür Sanat','magazin':'Magazin','yasam':'Yaşam','egitim':'Gündem','kamu':'Gündem'}
+def piha_category(value):
+    import unicodedata
+    value=''.join(c for c in unicodedata.normalize('NFKD',str(value).lower().replace('ı','i')) if not unicodedata.combining(c)).strip()
+    return PIHA_CATEGORIES.get(value) or PIHA_CATEGORIES.get(value.replace(' ','-'))
+
+def piha_parse(raw,category,secret):
+    if re.search(br'<!\s*(DOCTYPE|ENTITY)',raw,re.I):raise ValueError('PIHA XML DTD rejected')
+    parsed=feedparser.parse(raw)
+    if not parsed.get('version'):raise ValueError('PIHA response not RSS')
+    counts={'received':len(parsed.entries),'accepted':0,'short':0,'no_photo':0,'invalid':0,'image_hosts':{}}
+    rows=[]
+    def safe_url(value):
+        if not isinstance(value,str) or not value:return ''
+        u=urljoin('https://panel.piha.com.tr/',value)
+        if secret and (secret in u or secret in str(value)):return ''
+        p=urlsplit(u)
+        if not allowed(u,'piha.com.tr') or re.search(r'token|secret|api.?key|auth|signature',p.query,re.I):return ''
+        if p.path.rstrip('/') in ('/api','/login'):return ''
+        return urlunsplit((p.scheme,p.netloc,p.path,p.query,''))
+    for entry in parsed.entries[:30]:
+        try:
+            title=clean(entry.get('title'))
+            date=entry.get('published') or entry.get('updated') or entry.get('created')
+            link=safe_url(entry.get('link'))
+            tags=[v.get('term','') for v in entry.get('tags',[]) if isinstance(v,dict)]
+            cat=next((v for t in tags if (v:=piha_category(t))),None) or PIHA_CATEGORIES.get(category,'Gündem')
+            content=next((v.get('value','') for v in entry.get('content',[]) if v.get('value')),'') or entry.get('summary','')
+            if not isinstance(content,str) or len(content)>250000:counts['invalid']+=1;continue
+            doc=lx.fragment_fromstring(content,create_parent='div')
+            for el in doc.xpath('.//script|.//style|.//iframe|.//object|.//form'):el.drop_tree()
+            body=[]
+            for el in doc.xpath('.//p|.//h2|.//h3|.//h4|.//li|.//blockquote'):
+                line=clean(el.text_content())
+                if line and line not in body:body.append(('## ' if el.tag in ('h2','h3','h4') else '')+line)
+            if not body:body=[clean(doc.text_content())]
+            words=sum(len(p.split()) for p in body)
+            if words<70:counts['short']+=1;continue
+            # Only the authenticated publisher feed's explicit article media is eligible.
+            candidates=[]
+            for m in entry.get('media_content',[])+entry.get('enclosures',[])+entry.get('media_thumbnail',[]):
+                typ=m.get('type','')
+                if not typ or typ.startswith('image/'):candidates.append(m.get('url') or m.get('href') or '')
+            candidates+=doc.xpath('.//img/@src')
+            image=''
+            for candidate in candidates:
+                if not isinstance(candidate,str) or not candidate:continue
+                host=urlsplit(urljoin('https://panel.piha.com.tr/',candidate)).hostname or ''
+                if re.fullmatch(r'[a-zA-Z0-9.-]{1,150}',host):
+                    counts['image_hosts'][host]=counts['image_hosts'].get(host,0)+1
+                u=safe_url(candidate)
+                if u and not re.search(r'logo|avatar|favicon|placeholder|banner|default|no.?image',urlsplit(u).path,re.I):
+                    image=u;break
+            if not image:counts['no_photo']+=1;continue
+            # Reject any record which would persist its private subscription credential.
+            if secret and secret in json.dumps([title,body,tags,entry.get('author','')],ensure_ascii=False):counts['invalid']+=1;continue
+            r=record({'name':'PİHA','category':cat,'host':'piha.com.tr'},title,link or PIHA_POLICY,date)
+            if not r:counts['invalid']+=1;continue
+            guid=str(entry.get('id') or link or title)
+            if secret and secret in guid:guid=title
+            provider_id='piha:'+hashlib.sha256(guid.encode()).hexdigest()[:24]
+            r.update(id=provider_id.replace(':','-'),provider_id=provider_id,kind='release',source='PİHA',author='PİHA',content_type='Ajans haberi',reuse_policy=PIHA_POLICY,body=body,spot=body[0].removeprefix('## '),word_count=words,image_url=image,image_host=urlsplit(image).hostname,image_source=link or PIHA_POLICY,image_rights_confirmed=True,image_policy=PIHA_POLICY,image_alt=title,image_credit='PİHA / Abone haber akışı')
+            rows.append(r);counts['accepted']+=1
+        except Exception:
+            counts['invalid']+=1
+    return rows,counts
+
+def piha_feed(src):
+    secret=os.environ.get('PIHA_API_TOKEN','').strip()
+    if not secret:return []
+    state=load('piha-state.json',{}) or {}
+    retry=when(state.get('retry_after'))
+    if retry and NOW<retry:return []
+    categories=['gundem','ekonomi','dunya','siyaset','spor','saglik','teknoloji','kultur-sanat','magazin','yasam','egitim','kamu']
+    cursor=int(state.get('cursor',0))%len(categories)
+    selected=['']+[categories[(cursor+i)%len(categories)] for i in range(3)]
+    report={}
+    rows={}
+    class NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,headers,newurl):
+            raise ValueError('PIHA redirect refused')
+    for cat in selected:
+        params={'token':secret}
+        if cat:params['category']=cat
+        try:
+            req=Request('https://panel.piha.com.tr/api?'+urlencode(params),headers={'User-Agent':'KAFHaberSourceReader/1.0','Accept':'application/rss+xml, application/xml, text/xml'})
+            with build_opener(NoRedirect()).open(req,timeout=15) as response:
+                raw=response.read(6_000_001)
+            if len(raw)>6_000_000:raise ValueError('PIHA response too large')
+            items,counts=piha_parse(raw,cat,secret)
+            report[cat or 'latest']=counts
+            for item in items:
+                if item['id'] not in rows or cat:rows[item['id']]=item
+        except HTTPError as exc:
+            report[cat or 'latest']={'http_status':exc.code}
+            if exc.code in (401,403,429,503):
+                value=exc.headers.get('Retry-After','') if exc.headers else ''
+                until=NOW+dt.timedelta(seconds=max(900,int(value))) if value.isdigit() else (when(value) or NOW+dt.timedelta(hours=2))
+                state['retry_after']=max(until,NOW+dt.timedelta(minutes=15)).isoformat()
+                break
+        except Exception:
+            # Never print the request URL or exceptions which might contain the token.
+            report[cat or 'latest']={'error':'RSS fetch or parse failed'}
+    state['cursor']=(cursor+3)%len(categories)
+    save('piha-state.json',state)
+    save('piha-diagnostic.json',{'checked':NOW.isoformat(),'feeds':report,'unique_accepted':len(rows)})
+    return list(rows.values())
+
 def collect():
     old=load('feed.json',[]) or []
     seed=load('seed.json',[]) or []
     known={x['id']:x for x in old}
     health={}
     with cf.ThreadPoolExecutor(max_workers=4) as pool:
-        tasks={pool.submit(pha_api if src['type']=='pha_api' else press_feed if src['type']=='press_json' else release_rss if src['type']=='release_rss' else rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
+        tasks={pool.submit(piha_feed if src['type']=='piha_feed' else pha_api if src['type']=='pha_api' else press_feed if src['type']=='press_json' else release_rss if src['type']=='release_rss' else rss if src['type']=='rss' else discover,src):src for src in load('sources.json',[])}
         for job in cf.as_completed(tasks):
             src=tasks[job]
             try:
@@ -531,12 +640,15 @@ def photos(rows):
         name=hashlib.sha256(url.encode()).hexdigest()+'.webp'
         return (not (directory/(name[:20]+'.webp')).exists(),counts.get(row['category'],0),row.get('kind')=='link',-((when(row['date']) or NOW).timestamp()))
     new_requests=0
+    piha_requests=0
     old_health=load('media-health.json',{}) or {}
     for x in sorted(rows,key=priority):
         x.pop('image',None)
         if not (x.get('image_rights_confirmed') is True and x.get('image_credit') and x.get('image_policy') and x.get('image_alt')):continue
         url=x.get('image_url','');host=x.get('image_host','assets.science.nasa.gov')
-        if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr','basinbultenleri.com') or not allowed(url,host):continue
+        if not allowed(url,host):continue
+        is_piha=allowed(url,'piha.com.tr') and x.get('kind')=='release' and x.get('source')=='PİHA' and x.get('reuse_policy')==PIHA_POLICY and x.get('image_policy')==PIHA_POLICY
+        if host not in ('assets.science.nasa.gov','upload.wikimedia.org','press.org.tr','basinbultenleri.com') and not is_piha:continue
         if host=='upload.wikimedia.org' and not (x.get('image_archive') and x.get('image_source','').startswith('https://commons.wikimedia.org/wiki/File:') and x.get('image_policy') in ('https://creativecommons.org/licenses/by/4.0/','https://creativecommons.org/licenses/by-sa/4.0/','https://creativecommons.org/licenses/by/3.0/','https://creativecommons.org/licenses/by-sa/3.0/','https://creativecommons.org/publicdomain/zero/1.0/','https://commons.wikimedia.org/wiki/Template:PD-self','https://creativecommons.org/publicdomain/mark/1.0/')):continue
         if host=='press.org.tr' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://www.press.org.tr/ajans/entegrasyon' and urlsplit(url).path.startswith('/gorsel/')):continue
         if host=='basinbultenleri.com' and not (x.get('kind')=='release' and x.get('reuse_policy')=='https://basinbultenleri.com/ozellikler/yayincilar'):continue
@@ -557,6 +669,11 @@ def photos(rows):
                         health[x['id']]={'status':'queued_for_next_run'}
                         continue
                     new_requests+=1
+                if is_piha:
+                    if piha_requests>=30:
+                        health[x['id']]={'status':'queued_for_next_run'}
+                        continue
+                    piha_requests+=1
                 raw=fetch(url,host,10_000_000)
                 with Image.open(io.BytesIO(raw)) as im:
                     if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<320:raise ValueError('Invalid or tiny source image')
