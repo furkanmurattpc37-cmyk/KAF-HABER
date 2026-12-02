@@ -71,6 +71,10 @@
     "ok": true,
     "count": 0
   },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
+  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
@@ -93,11 +97,7 @@
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 89
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
+    "count": 86
   },
   "Ticaret Bakanlığı": {
     "ok": true,

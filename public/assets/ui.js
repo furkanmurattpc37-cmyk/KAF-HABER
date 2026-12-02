@@ -38,11 +38,39 @@ q('g6',slots(by('Teknoloji'),12)||empty('Fotoğraflı teknoloji haberleri hazır
 q('magazin-grid',slots(by('Magazin'),12)||empty('Fotoğraflı magazin haberleri hazırlanıyor.'));
 const diverseFlow=rows=>{const ordered=editorial(rows),result=[];for(const tier of [true,false]){const groups=new Map();for(const x of ordered.filter(y=>isFresh(y)===tier)){if(!groups.has(x.category))groups.set(x.category,[]);groups.get(x.category).push(x);}while([...groups.values()].some(g=>g.length)){for(const group of groups.values()){if(group.length)result.push(group.shift());}}}return result;};
 const photoFlow=diverseFlow(P.filter(x=>x.image));let shownPhotos=0;
-function balancePhotoGrid(el){const cards=Array.from(el.children).filter(x=>x.classList.contains('c'));for(const card of cards)card.classList.remove('tail-two','tail-three','tail-one');const n=cards.length,rem=n%4;if(!rem)return;if(rem===1&&n>=5){cards.slice(-5,-3).forEach(x=>x.classList.add('tail-two'));cards.slice(-3).forEach(x=>x.classList.add('tail-three'));}else if(rem===1){cards.at(-1).classList.add('tail-one');}else{cards.slice(-rem).forEach(x=>x.classList.add(rem===2?'tail-two':'tail-three'));}}
 
-function appendPhotoNews(){const count=shownPhotos===0?24:16;const batch=photoFlow.slice(shownPhotos,shownPhotos+count);if(batch.length){document.getElementById('more-news').insertAdjacentHTML('beforeend',slots(batch,count));shownPhotos+=batch.length;}balancePhotoGrid(document.getElementById('more-news'));const btn=document.getElementById('load-more-news');btn.disabled=shownPhotos>=photoFlow.length;q('flow-count',shownPhotos+' / '+photoFlow.length+' fotoğraflı haber');}
+function flowEdition(batch,index){
+    const full=batch.length===8;
+    const reverse=index%2===1;
+    const cards=batch.map((x,i)=>{
+        const lead=full&&(reverse?(i===4||i===5):i<2);
+        const brief=full&&i>=6;
+        return c(x,lead?'flow-lead':brief?'flow-brief':'flow-standard',i+1);
+    }).join('');
+    const allFresh=batch.every(isFresh),allArchive=batch.every(x=>!isFresh(x));
+    const label=allFresh?'Güncel haberler':allArchive?'Haber arşivi':'Güncel ve arşiv';
+    return `<div class="flow-edition"><div class="flow-edition-head"><b>${label}</b><span>${batch.length} haber</span></div><div class="flow-layout${full?'':' flow-partial'}">${cards}</div></div>`;
+}
+let flowEditionIndex=0;
+function appendPhotoNews(){
+    const count=shownPhotos===0?24:16;
+    const batch=photoFlow.slice(shownPhotos,shownPhotos+count);
+    if(batch.length){
+        let markup='';
+        for(let i=0;i<batch.length;i+=8)markup+=flowEdition(batch.slice(i,i+8),flowEditionIndex++);
+        document.getElementById('more-news').insertAdjacentHTML('beforeend',markup);
+        shownPhotos+=batch.length;
+    }
+    const btn=document.getElementById('load-more-news');
+    btn.disabled=shownPhotos>=photoFlow.length;
+    q('flow-count',shownPhotos+' / '+photoFlow.length+' fotoğraflı haber');
+}
 document.getElementById('load-more-news').onclick=appendPhotoNews;appendPhotoNews();
-if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>{if(entries.some(v=>v.isIntersecting)&&shownPhotos<photoFlow.length)appendPhotoNews();if(shownPhotos>=photoFlow.length)io.disconnect();},{rootMargin:'400px'});io.observe(document.getElementById('load-more-news'));}
+// One automatic continuation, then reader-controlled loading so the footer remains reachable.
+if('IntersectionObserver'in window&&shownPhotos<photoFlow.length){
+    const io=new IntersectionObserver(entries=>{if(entries.some(v=>v.isIntersecting)){io.disconnect();if(shownPhotos<photoFlow.length)appendPhotoNews();}},{rootMargin:'250px'});
+    io.observe(document.getElementById('load-more-news'));
+}
 
 const file=editorial(P.filter(x=>x.special===true||complete(x))).slice(0,5);q('dos',`${img(file[0],3,50)}<div class="tx"><span class="k">Özel dosya</span><h3>${e(file[0]?.title||missing)}</h3>${file.map(x=>`<a href="${e(link(x))}" style="display:block;border-top:1px solid;padding:10px 0">${e(x.title)}</a>`).join('')||empty('Özel dosya yayına hazırlandığında burada yer alacak.')}</div>`);
 const tabs=[...document.querySelectorAll('#tabs button')];function pop(t){tabs.forEach((x,i)=>x.toggleAttribute('aria-current',i===t));q('pop',t===2?ranked(P.slice(0,5)):empty('Gerçek ziyaretçi verisi henüz bağlı değil.'))}tabs.forEach((b,i)=>b.onclick=()=>pop(i));pop(2);
