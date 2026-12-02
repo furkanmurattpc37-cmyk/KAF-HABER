@@ -50,4 +50,32 @@ class SourceTests(unittest.TestCase):
             self.assertNotIn("x.kind==='link'?x.url",ui)
             self.assertIn("const link=x=>online?'/haber/'",ui)
             self.assertIn('RSS alıntısı',ui)
+    def test_rates(self):
+        date=u.NOW.strftime('%d.%m.%Y')
+        raw=('<Tarih_Date Tarih="'+date+'"><Currency CurrencyCode="USD"><Unit>1</Unit><ForexSelling>40.1</ForexSelling></Currency><Currency CurrencyCode="EUR"><Unit>1</Unit><ForexSelling>45.2</ForexSelling></Currency></Tarih_Date>').encode()
+        result=u.parse_rates(raw)
+        self.assertEqual(result['rates']['USD'],40.1)
+        self.assertEqual(result['rates']['EUR'],45.2)
+    def test_metadata_and_sitemap(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        row={'id':'test-release','title':'Test bülteni','date':u.NOW.isoformat(),'source':'Test kurum','category':'Gündem','kind':'release','url':'https://example.org/news','body':['Test metni']}
+        with TemporaryDirectory() as tmp, patch.object(u,'PUBLIC',Path(tmp)), patch.dict('os.environ',{'KAF_SITE_URL':'https://example.org'}):
+            u.render([row])
+            page=(Path(tmp)/'haber/test-release/index.html').read_text(encoding='utf-8')
+            self.assertIn('application/ld+json',page)
+            self.assertIn('https://example.org/haber/test-release/',page)
+            self.assertIn('test-release',(Path(tmp)/'news-sitemap.xml').read_text(encoding='utf-8'))
+    def test_release_rss(self):
+        from unittest.mock import patch
+        from email.utils import format_datetime
+        date=format_datetime(u.NOW)
+        text=' '.join(['Bülten']*90)
+        src={'host':'press.org.tr','name':'PHA RSS','category':'Gündem','url':'https://www.press.org.tr/ajans/rss.xml'}
+        raw=('<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Test</title><item><title>Test bülteni</title><link>https://www.press.org.tr/test</link><pubDate>'+date+'</pubDate><content:encoded><![CDATA[<p>'+text+'</p>]]></content:encoded><enclosure url="https://www.press.org.tr/gorsel/test/buyuk" type="image/jpeg" length="1000"/></item></channel></rss>').encode()
+        with patch.object(u,'fetch',return_value=raw):
+            result=u.release_rss(src)
+        self.assertEqual(len(result),1)
+        self.assertEqual(result[0]['kind'],'release')
+        self.assertTrue(result[0]['image_rights_confirmed'])
 if __name__=='__main__':unittest.main()
