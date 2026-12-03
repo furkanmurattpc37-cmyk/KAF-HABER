@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-02T23:51:33+00:00",
-  "total": 570,
+  "generated_at": "2026-12-03T15:01:37+00:00",
+  "total": 697,
   "categories": {
-    "Gündem": {
-      "total": 134,
-      "fresh_48h": 111,
-      "complete": 47,
-      "original": 0,
-      "with_photo": 46,
-      "long_400_words": 5,
-      "short_source_record": 85
-    },
     "Dünya": {
-      "total": 64,
-      "fresh_48h": 47,
-      "complete": 18,
+      "total": 95,
+      "fresh_48h": 77,
+      "complete": 19,
       "original": 0,
-      "with_photo": 19,
-      "long_400_words": 2,
-      "short_source_record": 44
+      "with_photo": 20,
+      "long_400_words": 3,
+      "short_source_record": 74
     },
-    "Ekonomi": {
-      "total": 88,
-      "fresh_48h": 39,
-      "complete": 51,
+    "Gündem": {
+      "total": 190,
+      "fresh_48h": 144,
+      "complete": 68,
       "original": 1,
-      "with_photo": 54,
-      "long_400_words": 6,
-      "short_source_record": 33
-    },
-    "Spor": {
-      "total": 64,
-      "fresh_48h": 13,
-      "complete": 49,
-      "original": 1,
-      "with_photo": 50,
-      "long_400_words": 2,
-      "short_source_record": 15
+      "with_photo": 66,
+      "long_400_words": 7,
+      "short_source_record": 120
     },
     "Magazin": {
-      "total": 49,
-      "fresh_48h": 31,
+      "total": 64,
+      "fresh_48h": 36,
       "complete": 19,
       "original": 0,
       "with_photo": 20,
       "long_400_words": 1,
-      "short_source_record": 30
+      "short_source_record": 45
+    },
+    "Ekonomi": {
+      "total": 105,
+      "fresh_48h": 41,
+      "complete": 55,
+      "original": 2,
+      "with_photo": 58,
+      "long_400_words": 7,
+      "short_source_record": 46
     },
     "Yaşam": {
-      "total": 26,
-      "fresh_48h": 11,
-      "complete": 15,
+      "total": 29,
+      "fresh_48h": 10,
+      "complete": 18,
       "original": 0,
-      "with_photo": 17,
+      "with_photo": 20,
       "long_400_words": 1,
       "short_source_record": 8
     },
-    "Teknoloji": {
-      "total": 33,
+    "Politika": {
+      "total": 51,
       "fresh_48h": 4,
+      "complete": 49,
+      "original": 0,
+      "with_photo": 50,
+      "long_400_words": 12,
+      "short_source_record": 1
+    },
+    "Spor": {
+      "total": 67,
+      "fresh_48h": 10,
+      "complete": 51,
+      "original": 1,
+      "with_photo": 52,
+      "long_400_words": 2,
+      "short_source_record": 16
+    },
+    "Teknoloji": {
+      "total": 34,
+      "fresh_48h": 3,
       "complete": 21,
       "original": 0,
       "with_photo": 21,
       "long_400_words": 5,
-      "short_source_record": 11
-    },
-    "Politika": {
-      "total": 50,
-      "fresh_48h": 6,
-      "complete": 48,
-      "original": 0,
-      "with_photo": 49,
-      "long_400_words": 12,
-      "short_source_record": 1
+      "short_source_record": 12
     },
     "Kültür Sanat": {
       "total": 35,
-      "fresh_48h": 7,
+      "fresh_48h": 2,
       "complete": 23,
       "original": 0,
       "with_photo": 24,
@@ -85,7 +85,7 @@
     },
     "Sağlık": {
       "total": 27,
-      "fresh_48h": 8,
+      "fresh_48h": 2,
       "complete": 16,
       "original": 0,
       "with_photo": 15,
@@ -93,27 +93,27 @@
       "short_source_record": 10
     }
   },
-  "fresh_48h": 277,
-  "complete": 307,
-  "original": 2,
-  "with_photo": 315,
-  "long_400_words": 35,
-  "short_source_record": 247,
-  "published": 315,
-  "pending_photo": 255,
+  "fresh_48h": 329,
+  "complete": 339,
+  "original": 4,
+  "with_photo": 346,
+  "long_400_words": 39,
+  "short_source_record": 342,
+  "published": 346,
+  "pending_photo": 351,
   "public_photo_coverage": 100,
   "published_categories": {
-    "Gündem": 46,
-    "Ekonomi": 54,
-    "Dünya": 19,
-    "Politika": 49,
-    "Spor": 50,
+    "Gündem": 66,
+    "Ekonomi": 58,
+    "Dünya": 20,
+    "Politika": 50,
+    "Spor": 52,
     "Teknoloji": 21,
     "Sağlık": 15,
-    "Yaşam": 17,
+    "Yaşam": 20,
     "Kültür Sanat": 24,
     "Magazin": 20,
     "Video": 0
   },
-  "published_full_text": 300
+  "published_full_text": 331
 }

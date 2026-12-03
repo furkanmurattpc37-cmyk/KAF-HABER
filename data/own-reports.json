@@ -1,5 +1,26 @@
 [
   {
+    "id": "usgs-668b94a38e7eacc74e06",
+    "kind": "original",
+    "title": "USGS deprem kaydı: 5,4 büyüklüğünde deprem (40,91°, 34,26°)",
+    "date": "2026-12-03T12:01:41+00:00",
+    "source": "USGS",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap",
+    "spot": "ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle 03.12.2026 15:01 itibarıyla 5,4 büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları 40,915° enlem, 34,259° boylam olarak bildirildi.",
+    "body": [
+      "## Depremin ölçüm bilgileri",
+      "USGS kataloğunda hesaplanan odak derinliği 10,0 kilometre. Olayın büyüklüğü 5,4 olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.",
+      "## Kaydın kapsamı",
+      "Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.",
+      "## Resmî kaynaklar",
+      "USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 124
+  },
+  {
     "id": "rg-b133b1b484e1e7017481",
     "kind": "official",
     "title": "–– Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
@@ -121,6 +142,33 @@
     ],
     "content_type": "Resmî mevzuat metni",
     "word_count": 2102
+  },
+  {
+    "id": "tcmb-kur-2026-12-03",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 03.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-03",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/03122026.xml",
+    "spot": "TCMB tarafından 03.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 50,8851 TL, euro 55,0916 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 50,8851 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.088,51 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 55,0916 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.509,16 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 66,1309 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.613,09 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-02 tarihli 50,8592 TL seviyesinden 50,8851 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,05 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-02 tarihli 55,2432 TL seviyesinden 55,0916 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,27 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-02 tarihli 66,3277 TL seviyesinden 66,1309 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,30 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
   },
   {
     "id": "tff-puan-f7cc41014d49a7e6aeb3",
