@@ -251,6 +251,13 @@ class SourceTests(unittest.TestCase):
         self.assertIn('colspan="2"',out)
         self.assertNotIn('onclick',out)
         self.assertIn('Son paragraf.',out)
+    def test_column_ignores_invisible_blogger_comments(self):
+        node=u.lx.fragment_fromstring('<div><p>'+'Özgün metin. '*120+'<!-- Word formatting --> Son cümle.</p></div>')
+        before=u.column_text(node)
+        out=u.column_body(node)
+        self.assertEqual(u.column_text(u.lx.fromstring(out)),before)
+        self.assertIn('Son cümle.',out)
+        self.assertNotIn('Word formatting',out)
     def test_column_rejects_missing_or_unlicensed_content(self):
         for markup in ['<p>Kısa özet</p>','<div><p>'+'Özgün metin. '*120+'</p><img src="https://example.org/image.jpg"></div>','<div><p>'+'Özgün metin. '*120+'</p><a href="javascript:alert(1)">Bağlantı</a></div>']:
             with self.assertRaises(ValueError):
