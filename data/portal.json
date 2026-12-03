@@ -168,6 +168,59 @@
     ]
   },
   "horoscope": {
-    "attempt": "2026-12-03T15:01:37.372160+00:00"
+    "date": "2026-12-03",
+    "items": [
+      {
+        "name": "Koç",
+        "text": "Koç, bugün sabah biraz dağınık başlıyor ama öğleden sonra toparlanıyor. Günün ağırlığı akşama doğru kayıyor, en önemli konuşma ya da karar muhtemelen gün bitmeden değil, gün bittiğinde geliyor. Sabah telaşına kapılıp…"
+      },
+      {
+        "name": "Boğa",
+        "text": "Bugün Boğa için sakin başlıyor ama gün ilerledikçe omuzlarına bir ağırlık biniyor. Sabah saatleri ferah, kafanın açık olduğu, işleri toparlayabildiğin bir pencere. Öğleden sonra ise insanlar senden bir şey beklemeye…"
+      },
+      {
+        "name": "İkizler",
+        "text": "Bugün zihnin biraz dağınık açılıyor ama bu kötü bir şey değil. Sabah saatlerinde art arda akan düşünceler var, hepsini aynı anda yakalamaya çalışma. Günün ağırlığı öğleden sonraya kayıyor, orada biri senden net bir…"
+      },
+      {
+        "name": "Yengeç",
+        "text": "Sabah erken açılıyor ama hız senden yana değil. Biri bir şey söylüyor, sen hemen üç farklı anlam çıkarıyorsun, hiçbiri doğru değil. Günün ağırlığı öğleden sonraya kayıyor: orada bir konuşma, bir telefon ya da bir karar…"
+      },
+      {
+        "name": "Aslan",
+        "text": "Sabah elini uzatmadan önce biri senden bir şey bekliyor olabilir, ama bugün herkesin gözü sende değil, bu seni rahatlatmalı. Gün sakin başlıyor, ortasında biraz yoğunlaşıyor, akşama doğru tekrar açılıyor. Ağırlık öğlen…"
+      },
+      {
+        "name": "Başak",
+        "text": "Sabah masanın üstündeki dağınıklık gözüne batıyor olabilir ama asıl ağırlık öğleden sonra geliyor. Birileri senden bir karar bekleyecek, sen de aslında hazırsın, sadece henüz söylemedin. Gün erken saatlerde dağınık…"
+      },
+      {
+        "name": "Terazi",
+        "text": "Bir denge kurmaya çalışıyorsun bugün, farkındasın değil mi? Sabah biraz dağınık başlıyor, kafanda iki ayrı yön var ve ikisini de aynı anda seçmek istiyorsun. Olmaz böyle bir şey. Günün ağırlığı öğleden sonraya kayıyor,…"
+      },
+      {
+        "name": "Akrep",
+        "text": "Bir şey bugün seni bekletiyor. Sabahın ilk saatleri biraz sessiz başlıyor, konuşulmayan bir şey havada asılı kalmış gibi. Panik yapma, bu sessizlik bir şeyin bozulduğu anlamına gelmiyor. Gün ilerledikçe ağırlık öğleden…"
+      },
+      {
+        "name": "Yay",
+        "text": "Yay, sabah erkenden bir telefon ya da mesaj seni gündemin dışına çekebilir. Kendi planın vardı, biliyorum. Ama bugün gündem sana soruyor, sen gündeme değil. Öğleye doğru iş hafifliyor, orası rahat. Asıl ağırlık akşama…"
+      },
+      {
+        "name": "Oğlak",
+        "text": "Bugün gün sakin başlıyor ama yük öğleye doğru biniyor. Sabah saatleri aldatıcı derecede rahat geçebilir, sanki her şey kontrolün altında gibi görünür. Asıl ağırlık öğleden sonra geliyor: üç farklı yerden seni çeken üç…"
+      },
+      {
+        "name": "Kova",
+        "text": "Bugün gün sakin başlıyor ama öğleden sonra ağırlık birikiyor. Sabah saatleri açık ve ferah, kafanda bir şeyleri toparlayabiliyorsun. Ama gün ilerledikçe insanlar senden bir karar bekliyor gibi hissediyorsun, oysa henüz…"
+      },
+      {
+        "name": "Balık",
+        "text": "Bugün masanın altında bir yerde kaybolan bir şey var ve onu bulmak için önce durman gerekiyor. Sabah hızlı başlasa da, gün ilerledikçe ağırlık dışarıdan içeri kayıyor. Konuşmalar, görüşmeler, kalabalık değil; bir köşede…"
+      }
+    ],
+    "source": "Sigastra",
+    "attempt": "2026-12-03T15:13:09.240068+00:00",
+    "provider_version": 2
   }
 }

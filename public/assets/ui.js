@@ -87,8 +87,28 @@ const symTR=s=>s?.includes('thunder')?'Gök gürültülü yağış':s?.includes(
 function tools(){const w=portal.weather?.[city],p=portal.prayer?.[city],validW=w&&Math.abs(Date.now()-Date.parse(w.time))<6*3600000,validP=p?.date===todayTR;
 q('tools',`<div class="tl"><h4>Hava durumu<select id="cs" aria-label="Şehir">${cities.map(x=>`<option${x===city?' selected':''}>${e(x)}</option>`).join('')}</select></h4><div style="display:flex;align-items:baseline;gap:10px;margin-top:6px"><b style="font-size:34px;font-weight:800">${validW?e(w.temp)+'°':'—'}</b><span class="m">${validW?e(symTR(w.symbol)):'Tahmin alınamadı'}</span></div><span class="portal-note">Tahmin: <a href="https://api.met.no/" target="_blank" rel="noopener">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Türkçeleştirildi</span></div><div class="tl"><h4>Namaz vakitleri<span class="m">${e(city)}</span></h4><div class="nm">${V.map(v=>`<span>${v}<b>${validP?e(p.times?.[v]||'—'):'—'}</b></span>`).join('')}</div><span class="portal-note">AlAdhan · hesaplanan vakitler. <a href="https://namazvakitleri.diyanet.gov.tr/" target="_blank" rel="noopener">Resmî vakitler</a></span></div><div class="tl"><h4>Döviz ve altın<span class="m">${market.date?e('TCMB satış · '+market.date):'Veri bekleniyor'}</span></h4><div class="mk" style="padding:6px 0 0;font-size:14px;grid-template-columns:1fr auto 1fr auto">${[['Dolar','USD'],['Euro','EUR'],['Altın',''],['BIST','']].map(([v,k])=>`<span>${v}</span><span>${k?fx(k):'—'}</span>`).join('')}</div></div>`);document.getElementById('cs').onchange=ev=>{city=ev.target.value;tools()}}tools();
 document.querySelectorAll('aside .mk span:nth-child(even)').forEach(x=>{const k=x.previousElementSibling?.textContent.toLocaleLowerCase('tr');x.textContent=k?.includes('dolar')||k?.includes('usd')?fx('USD'):k?.includes('euro')||k?.includes('eur')?fx('EUR'):'—';x.className='';x.title=market.date?'TCMB gösterge satış kuru · '+market.date:'Veri bekleniyor'});
+
 const zodiacNames=['Koç','Boğa','İkizler','Yengeç','Aslan','Başak','Terazi','Akrep','Yay','Oğlak','Kova','Balık'];
-function zodiacMarkup(){const h=portal.horoscope||{},valid=h.date===todayTR,items=valid?h.items||[]:[];return `<div class="zodiac-grid">${zodiacNames.map(name=>{const row=items.find(x=>x.name===name);return `<details class="zodiac-item"><summary>${e(name)}</summary><p>${row?e(row.text):'Bugünün yorumu henüz alınamadı.'}</p></details>`}).join('')}</div><p class="portal-note">${valid?'Günlük yorumlar · '+e(h.date):'Güncel kaynak verisi bekleniyor.'} · Astroloji bilimsel bir öngörü yöntemi değildir. Kaynak: <a href="https://sigastra.com/" target="_blank" rel="noopener">Sigastra</a>.</p>`}
+const zodiacDates=['21 Mar – 19 Nis','20 Nis – 20 May','21 May – 20 Haz','21 Haz – 22 Tem','23 Tem – 22 Ağu','23 Ağu – 22 Eyl','23 Eyl – 22 Eki','23 Eki – 21 Kas','22 Kas – 21 Ara','22 Ara – 19 Oca','20 Oca – 18 Şub','19 Şub – 20 Mar'];
+const zodiacPaths=[
+'M12 22V10C12 3 4 2 4 8c0 3 2 4 4 4M12 10c0-7 8-8 8-2 0 3-2 4-4 4',
+'M5 2c0 5 3 6 7 6s7-1 7-6M12 8a7 7 0 1 1 0 14 7 7 0 0 1 0-14',
+'M4 3c5 3 11 3 16 0M4 21c5-3 11-3 16 0M8 5v14M16 5v14',
+'M4 8a4 4 0 1 0 8 0 4 4 0 0 0-8 0M12 8c3-2 6-2 9 0M20 16a4 4 0 1 0-8 0 4 4 0 0 0 8 0M12 16c-3 2-6 2-9 0',
+'M5 17a4 4 0 1 1 4-4C5 4 14 1 18 5c4 4-3 10-2 14 1 3 5 2 6-1',
+'M3 5c4-1 4 3 4 6v7M7 7c3-4 5-2 5 3v8M12 7c3-4 6-2 6 3v5c0 4-4 7-7 7M18 12c6-3 5 6-1 6',
+'M3 20h18M3 15h5a5 5 0 1 1 8 0h5',
+'M3 5c4-1 4 3 4 6v7M7 7c3-4 5-2 5 3v8M12 7c3-4 6-2 6 3v7c0 3 2 4 4 2M19 16l3 3-1 3',
+'M4 20 20 4M12 4h8v8M5 11l8 8',
+'M3 5c5-1 5 7 6 12M7 7c4-4 7-1 7 3v7c0 5 7 6 7 0 0-5-7-4-11 1',
+'M2 9l5-4 5 4 5-4 5 4M2 17l5-4 5 4 5-4 5 4',
+'M5 3c9 5 9 13 0 18M19 3c-9 5-9 13 0 18M3 12h18'
+];
+function zodiacIcon(i){return `<svg class="zodiac-emblem" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${zodiacPaths[i]}"/></svg>`}
+function zodiacMarkup(){
+ const h=portal.horoscope||{},valid=h.date===todayTR&&Array.isArray(h.items)&&h.items.length===12,items=valid?h.items:[];
+ return `<div class="zodiac-grid">${zodiacNames.map((name,i)=>{const row=items.find(x=>x.name===name);return `<details class="zodiac-item"><summary>${zodiacIcon(i)}<span>${e(name)}<small class="zodiac-date">${zodiacDates[i]}</small></span></summary><p>${row?e(row.text):'Bugünün yorumu kaynaktan henüz alınamadı.'}</p></details>`}).join('')}</div><p class="zodiac-notice">${valid?'Günlük yorumlar · '+e(h.date):'Güncel yorumlar kaynak bağlantısı doğrulandıktan sonra gösterilecek.'} · <a href="https://sigastra.tr/gunluk-burc" rel="noopener">Günlük yorumları kaynağında oku</a></p><p class="portal-note zodiac-credit">Astroloji bilimsel bir öngörü yöntemi değildir. Kaynak: <a href="https://sigastra.tr/">Sigastra</a>.</p>`
+}
 q('zodiac-home',zodiacMarkup());
 const table=portal.sport?.standings||[];
 q('tb',`<h2>Süper Lig</h2><table class="tb"><tr><th>#</th><th>Takım</th><th>O</th><th>P</th></tr>${table.map(row=>`<tr><td>${e(row[0])}</td><td>${e(row[1])}</td><td>${e(row[2])}</td><td>${e(row[3])}</td></tr>`).join('')}</table>${table.length?'':empty('Puan tablosu henüz alınamadı.')}<p class="portal-note"><a href="https://www.tff.org/?pageID=198" target="_blank" rel="noopener">TFF resmî puan cetveli</a>${portal.sport?.checked?' · '+e(portal.sport.checked.slice(0,10)):''}</p>`);
