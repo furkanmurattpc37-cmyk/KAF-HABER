@@ -1357,6 +1357,13 @@ def static_columns(columns):
         cards.append('<article class="writer-card"><span class="k">Dış kaynak · '+esc(x['topic'])+'</span><b>'+esc(x['author'])+'</b><h2><a href="'+esc(x['url'])+'" rel="noopener noreferrer">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['date'])+' · '+esc(x['source'])+'</p><a class="writer-license" href="'+esc(x['url'])+'" rel="noopener noreferrer">Kaynağında oku</a></article>')
     return '<h1 class="ch">Yazarlar ve analiz</h1><p class="m">Türkiye basınından seçilen yazılar. KAF Haber kadrosu değildir; tam metinler kaynak sitelerinde okunur.</p><div class="writer-grid">'+''.join(cards)+'</div>'
 
+def publication_status(rows):
+    """Track successful builds separately from the dates of the published articles."""
+    today=(NOW+dt.timedelta(hours=3)).date()
+    dates=[d for x in rows if (d:=when(x.get('date'))) and d<=NOW+dt.timedelta(minutes=5)]
+    today_rows=[x for x in rows if (d:=when(x.get('date'))) and d<=NOW+dt.timedelta(minutes=5) and (d+dt.timedelta(hours=3)).date()==today]
+    return {'checked':NOW.isoformat(timespec='seconds'),'latest_article':max(dates).isoformat(timespec='seconds') if dates else None,'today_published':len(today_rows),'today_full_text':sum(x.get('kind')!='link' and sum(len(p.split()) for p in x.get('body',[]) if isinstance(p,str))>=70 for x in today_rows),'published':len(rows)}
+
 def render(rows):
     shell=(ROOT/'src'/'shell.html').read_text(encoding='utf-8')
     if shell.count('__KAF_NEWS__')!=1:raise ValueError('Template marker mismatch')
@@ -1365,8 +1372,19 @@ def render(rows):
     market=load('market.json',{}) or {}
     portal=load('portal.json',{}) or {}
     columns=column_catalog()
+    status=publication_status(rows)
+    (PUBLIC/'publication-status.json').write_text(js(status),encoding='utf-8')
     # Same original CSS, logo and UI; only data and route change.
-    script=ui.rsplit('</script>',1)[0]
+    script=ui.rsplit('</script>',1)[0]+'''
+;(()=>{const el=document.getElementById('publication-status');if(!el)return;
+const fmt=d=>new Date(d).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+function show(s){const age=Date.now()-Date.parse(s.checked),latest=Date.parse(s.latest_article);
+const stale=!Number.isFinite(age)||age>90*60000||age< -300000;
+el.textContent='Son yayın kontrolü: '+fmt(s.checked)+' · Son haber: '+(Number.isFinite(latest)?fmt(s.latest_article):'Henüz yok')+(stale?' · Yayın akışı gecikmiş olabilir':'');
+el.style.borderLeftColor=stale?'#b45309':'#1b2548';}
+fetch('/publication-status.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('status');return r.json()}).then(show).catch(()=>{el.textContent+=' · Güncel durum doğrulanamadı';});
+})();
+'''
     assets=PUBLIC/'assets';assets.mkdir(parents=True,exist_ok=True)
     (assets/'ui.js').write_text(script,encoding='utf-8')
     news_script='const KAF_ROWS='+js(rows)+';'
@@ -1397,6 +1415,10 @@ def render(rows):
             head=head.replace('<main class="w" id="pg" hidden></main>','<main class="w" id="pg">'+initial+'</main>',1)
         elif not route:
             head=head.replace('<div class="g5" id="ed"></div>','<div class="g5" id="ed">'+static_news_links(rows,30)+'</div>',1)
+            if path=='index.html':
+                checked=(NOW+dt.timedelta(hours=3)).strftime('%d.%m.%Y %H:%M')
+                bar='<div id="publication-status" role="status" style="margin:12px 0;padding:8px 12px;background:#f5f6f8;border-left:3px solid #1b2548;color:#465066;font-size:12px">Son yayın kontrolü: '+checked+'</div>'
+                head=head.replace('<div id="home"><main class="w">','<div id="home"><main class="w">'+bar,1)
         if not article and base and path!='404.html':
             url=base+'/'+path.removesuffix('index.html')
             description='KAF Haber – '+title+'. Güncel haberler ve fotoğraflı haber arşivi.'
