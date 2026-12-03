@@ -1391,7 +1391,7 @@ def mahfi_archive_photo():
     return {'portrait':'/assets/writers/mahfi-egilmez-etkinlik.webp','portrait_credit':'Bjelica / Wikimedia Commons, CC BY-SA 4.0 · 11.10.2023 etkinlik arşivi · boyut/format değiştirildi','portrait_source':MAHFI_PHOTO_SOURCE,'portrait_license':'https://creativecommons.org/licenses/by-sa/4.0/','photo_alt':'11 Ekim 2023 Altınbaş Üniversitesi ekonomi söyleşisi arşiv fotoğrafı'}
 
 def mahfi_article(url,title,date,feed_body=None):
-    doc=lx.fromstring(fetch(url,'www.mahfiegilmez.com'))
+    doc=lx.fromstring(fetch(url,'www.mahfiegilmez.com'),parser=lx.HTMLParser(encoding='utf-8'))
     nodes=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," post-body ")]')
     titles=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," post-title ")]')
     if len(nodes)!=1 or not any(column_text(t)==title for t in titles):raise ValueError('Article title/body not verified')
@@ -1409,7 +1409,7 @@ def column_catalog():
     cache=load('columns-full.json',{}) or {}
     cached={x['url']:x for x in cache.get('items',[]) if isinstance(x,dict) and column_url(x.get('url')) and x.get('mode')=='licensed' and x.get('body_html')}
     try:
-        policy=column_text(lx.fromstring(fetch(MAHFI_POLICY,'www.mahfiegilmez.com')))
+        policy=column_text(lx.fromstring(fetch(MAHFI_POLICY,'www.mahfiegilmez.com'),parser=lx.HTMLParser(encoding='utf-8')))
         if 'başlığı ve içeriği hiç değiştirilmeden yayınlanabilir' not in policy or 'yazar adı belirtilerek' not in policy or 'bu bloga link' not in policy:
             raise ValueError('Current permission could not be confirmed')
         diagnostics['policy_verified']=True
