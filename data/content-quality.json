@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03T15:26:02+00:00",
-  "total": 699,
+  "generated_at": "2026-12-03T15:55:10+00:00",
+  "total": 700,
   "categories": {
     "Dünya": {
-      "total": 96,
-      "fresh_48h": 78,
+      "total": 97,
+      "fresh_48h": 79,
       "complete": 19,
       "original": 0,
       "with_photo": 20,
       "long_400_words": 3,
-      "short_source_record": 75
+      "short_source_record": 76
     },
     "Gündem": {
       "total": 191,
-      "fresh_48h": 145,
+      "fresh_48h": 144,
       "complete": 68,
       "original": 1,
       "with_photo": 66,
@@ -22,7 +22,7 @@
     },
     "Magazin": {
       "total": 64,
-      "fresh_48h": 36,
+      "fresh_48h": 35,
       "complete": 19,
       "original": 0,
       "with_photo": 20,
@@ -31,7 +31,7 @@
     },
     "Ekonomi": {
       "total": 105,
-      "fresh_48h": 41,
+      "fresh_48h": 40,
       "complete": 55,
       "original": 2,
       "with_photo": 58,
@@ -93,14 +93,14 @@
       "short_source_record": 10
     }
   },
-  "fresh_48h": 331,
+  "fresh_48h": 329,
   "complete": 339,
   "original": 4,
   "with_photo": 346,
   "long_400_words": 39,
-  "short_source_record": 344,
+  "short_source_record": 345,
   "published": 346,
-  "pending_photo": 353,
+  "pending_photo": 354,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 66,

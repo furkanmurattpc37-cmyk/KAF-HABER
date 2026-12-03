@@ -7,13 +7,13 @@
     "ok": true,
     "count": 0
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -67,9 +67,9 @@
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -95,12 +95,12 @@
     "ok": true,
     "count": 0
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 92
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
+    "count": 90
   }
 }
