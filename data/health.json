@@ -67,11 +67,11 @@
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
-  "Press Haber Ajansı – Ücretsiz API": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
@@ -83,24 +83,24 @@
     "ok": true,
     "count": 30
   },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Dosya Haber": {
     "ok": true,
     "count": 8
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
-  },
-  "MEB": {
+  "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 92
+    "count": 90
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   }
 }
