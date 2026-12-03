@@ -693,6 +693,13 @@
     "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/04171d009a91df0eb5ad12b8a4e0de49.jpg"
   },
   {
+    "id": "2d5bdf1a2f982526cd21",
+    "title": "T.C. Ticaret Bakanlığı",
+    "source": "Ticaret Bakanlığı",
+    "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolattan-izmirdeki-fuarlara-destek-aciklamasi",
+    "candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
     "id": "rg-b133b1b484e1e7017481",
     "title": "–– Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -1650,13 +1657,6 @@
     "source": "TFF",
     "url": "https://www.tff.org/default.aspx?pageID=600&ftxtID=2966",
     "candidate": ""
-  },
-  {
-    "id": "eef9bec48ff4db1545c4",
-    "title": "T.C. Ticaret Bakanlığı",
-    "source": "Ticaret Bakanlığı",
-    "url": "https://ticaret.gov.tr/haberler/taksitle-alisveriste-tuketicilerimizin-haklari-guvence-altinda-ticaret-bakanligindan-onemli-uyarilar",
-    "candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
     "id": "rg-1c0680f9e29bdecec558",

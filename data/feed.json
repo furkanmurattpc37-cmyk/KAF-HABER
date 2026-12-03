@@ -11236,6 +11236,16 @@
     "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/04171d009a91df0eb5ad12b8a4e0de49.jpg"
   },
   {
+    "id": "2d5bdf1a2f982526cd21",
+    "kind": "link",
+    "title": "T.C. Ticaret Bakanlığı",
+    "date": "2026-12-03",
+    "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolattan-izmirdeki-fuarlara-destek-aciklamasi",
+    "source": "Ticaret Bakanlığı",
+    "category": "Ekonomi",
+    "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
     "id": "4942cc84ba4884d129bf",
     "kind": "link",
     "title": "Husilerin bir eve düzenlediği İHA saldırısında 4 çocuk öldü",
@@ -12618,16 +12628,6 @@
     "url": "https://www.tff.org/default.aspx?pageID=600&ftxtID=2966",
     "source": "TFF",
     "category": "Spor"
-  },
-  {
-    "id": "eef9bec48ff4db1545c4",
-    "kind": "link",
-    "title": "T.C. Ticaret Bakanlığı",
-    "date": "2026-12-02",
-    "url": "https://ticaret.gov.tr/haberler/taksitle-alisveriste-tuketicilerimizin-haklari-guvence-altinda-ticaret-bakanligindan-onemli-uyarilar",
-    "source": "Ticaret Bakanlığı",
-    "category": "Ekonomi",
-    "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
     "id": "ca383ddf426db1d41961",
