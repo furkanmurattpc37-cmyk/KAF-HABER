@@ -1177,10 +1177,10 @@ def horoscope_data(state,today):
     cached=state.get('horoscope',{})
     if cached.get('date')==today and len(cached.get('items',[]))==12:return
     attempt=when(cached.get('attempt'))
-    if attempt and NOW-attempt<dt.timedelta(hours=2):return
+    if attempt and cached.get('provider_version')==2 and NOW-attempt<dt.timedelta(minutes=30):return
     try:
         # Sigastra's documented teaser syndication, with visible credit; no full-text copying.
-        request=Request('https://sigastra.com/api/v1/daily?lang=tr',headers={'User-Agent':'KAFHaber/1.0','Accept':'application/json','Referer':site_base()+'/'})
+        request=Request('https://sigastra.tr/api/v1/daily?lang=tr',headers={'User-Agent':'KAFHaber/1.0','Accept':'application/json','Referer':site_base()+'/burclar/'})
         class NoRedirect(HTTPRedirectHandler):
             def redirect_request(self,req,fp,code,msg,headers,newurl):
                 raise ValueError('Horoscope redirect refused')
@@ -1191,7 +1191,7 @@ def horoscope_data(state,today):
         items=payload.get('items',[])
         if not isinstance(items,list) or len(items)!=12:raise ValueError('Expected twelve signs')
         declared=payload.get('date') or payload.get('periodKey')
-        if isinstance(declared,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',declared) and declared!=today:raise ValueError('Horoscope date mismatch')
+        if not isinstance(declared,str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',declared) or declared!=today:raise ValueError('Horoscope date missing or mismatch')
         out=[]
         for i,item in enumerate(items):
             if not isinstance(item,dict):raise ValueError('Horoscope item')
@@ -1208,10 +1208,11 @@ def horoscope_data(state,today):
             if not name or len(value)<25 or len(value)>1800:raise ValueError('Invalid sign or text')
             out.append({'name':name,'text':value})
         if len({x['name'] for x in out})!=12:raise ValueError('Duplicate zodiac signs')
-        state['horoscope']={'date':today,'items':out,'source':'Sigastra','attempt':NOW.isoformat()}
+        state['horoscope']={'date':today,'items':out,'source':'Sigastra','attempt':NOW.isoformat(),'provider_version':2}
     except Exception as exc:
-        print('HOROSCOPE',str(exc)[:120])
-        state['horoscope']=dict(cached,attempt=NOW.isoformat())
+        reason='HTTP '+str(exc.code) if isinstance(exc,HTTPError) else (str(exc)[:120] if isinstance(exc,ValueError) else type(exc).__name__)
+        print('HOROSCOPE',reason)
+        state['horoscope']=dict(cached,attempt=NOW.isoformat(),provider_version=2,error=reason)
 
 def portal_data():
     """Cache public service data; no API keys or paid fallback."""
