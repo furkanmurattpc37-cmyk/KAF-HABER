@@ -1348,15 +1348,82 @@ COLUMN_SEED=[
     ('Vahap Coşkun','2026-11-04','Zaman yönetimi','https://serbestiyet.com/gunun-yazilari/zaman-yonetimi-252844/','Serbestiyet','Yorum'),
     ('Ali Fikri Işık','2026-11-04','Galatasaray skoru aldı, peki ya oyun?','https://serbestiyet.com/gunun-yazilari/galatasaray-skoru-aldi-peki-ya-oyun-252815/','Serbestiyet','Spor'),
 ]
+COLUMN_SUMMARIES={
+    'Leman Atalay':'Atalay, John Steinbeck’in 1936 tarihli romanını işçi hakları, örgütlenme ve dayanışma açısından inceliyor. Meyve bahçelerindeki grev üzerinden ortak çıkarların tek başına ortak hareketi garanti etmediğini, güvenin ve mücadele yöntemlerinin de önem taşıdığını tartışıyor.',
+    'Mehmet Öğütçü':'Öğütçü, Bağdat’ın merkezi otoritesini güçlendirmesi ve Irak Kürt siyasetindeki rekabetin Ankara açısından sonuçlarını değerlendiriyor. Petrol politikası ve bölgesel güç dengeleri üzerinden Türkiye’nin Irak ile ilişkilerinde ortaya çıkan seçeneklere odaklanıyor.',
+    'Utku Perktaş':'Perktaş, Antalya’daki COP31 görüşmelerinde fosil yakıtlardan uzaklaşma konusunda uzlaşı sağlanamamasını ele alıyor. İklim diplomasisindeki taahhütlerin ekonomik çıkarlarla çatışmasını ve konferansların başarısının somut sonuçlarla değerlendirilmesi gerektiğini savunuyor.',
+    'Murat Yetkin':'Yetkin, ortak basın toplantısında fon krizine ilişkin yapılan açıklamaları ve medyanın bunları aktarma biçimini inceliyor. Soruşturmanın devam ettiği bir durumda kamuoyuna hangi soruların yanıtlandığı ve hangilerinin yanıtsız kaldığı üzerinde duruyor.',
+    'Yalım Eralp':'Eralp, ABD’de Demokratların muhafazakâr bölgelerdeki seçim başarılarını yorumluyor. Trump yönetiminin dış politika tercihlerinin de seçmen davranışlarını etkileyebileceğini ileri sürerek Amerikan siyasetindeki yön değişimini tartışıyor.',
+    'Vahap Coşkun':'Coşkun, siyasi çözüm süreçlerinde zamanlamanın önemini tartışıyor. Gecikmenin toplumsal yorgunluk yaratabileceğini, bölgesel gelişmelerin süreci zorlaştırabileceğini ve normalleşme adımlarının zamanında atılması gerektiğini savunuyor.',
+    'Ali Fikri Işık':'Işık, Galatasaray’ın Stuttgart karşısındaki oyununu skorun ötesinde değerlendiriyor. Hücum organizasyonları, orta saha geçişleri ve rakibin boş alanları kullanma biçimi üzerinden takımın taktik performansını eleştiriyor.',
+}
+MAHFI_URL='https://www.mahfiegilmez.com/2026/12/dusuk-buyume-dusuk-pmi-yuksek-issizlik.html'
+MAHFI_TITLE='Düşük Büyüme, Düşük PMI, Yüksek İşsizlik ve Yüksek Enflasyon'
+MAHFI_POLICY='https://www.mahfiegilmez.com/p/uyar.html'
 def column_catalog():
-    return [{'id':hashlib.sha256(url.encode()).hexdigest()[:16],'author':author,'date':date,'title':title,'url':url,'source':source,'topic':topic,'mode':'link'} for author,date,title,url,source,topic in COLUMN_SEED]
+    columns=[{'id':hashlib.sha256(url.encode()).hexdigest()[:16],'author':author,'date':date,'title':title,'url':url,'source':source,'topic':topic,'mode':'summary','summary':COLUMN_SUMMARIES[author]} for author,date,title,url,source,topic in COLUMN_SEED]
+    # Independently licensed portrait, kept separate from article permissions.
+    portrait=PUBLIC/'assets'/'writers'/'murat-yetkin.jpg'
+    try:
+        if not portrait.exists():
+            raw=fetch('https://upload.wikimedia.org/wikipedia/commons/7/71/Murat_Yetkin.jpg','upload.wikimedia.org',500000)
+            if hashlib.sha1(raw).hexdigest()!='06812043d4701c058d0bf3d51093cd2bbe238847':raise ValueError('Portrait checksum mismatch')
+            with Image.open(io.BytesIO(raw)) as im:im.verify()
+            portrait.parent.mkdir(parents=True,exist_ok=True)
+            portrait.write_bytes(raw)
+        if hashlib.sha1(portrait.read_bytes()).hexdigest()=='06812043d4701c058d0bf3d51093cd2bbe238847':
+            for x in columns:
+                if x['author']=='Murat Yetkin':x.update(portrait='/assets/writers/murat-yetkin.jpg',portrait_credit='t24comtr / Wikimedia Commons, CC BY-SA 4.0',portrait_source='https://commons.wikimedia.org/wiki/File:Murat_Yetkin.jpg',portrait_license='https://creativecommons.org/licenses/by-sa/4.0/')
+    except Exception as exc:print('COLUMN PORTRAIT',type(exc).__name__)
+    # One reviewed, expressly permitted, text-only external analysis. Never place
+    # Mahfi Eğilmez in the staff/author roster; preserve title and entire body.
+    cache=load('column-licensed.json',{}) or {}
+    try:
+        if cache.get('url')!=MAHFI_URL or not cache.get('body_html'):
+            doc=lx.fromstring(fetch(MAHFI_URL,'www.mahfiegilmez.com'))
+            nodes=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," post-body ")]')
+            if len(nodes)!=1:raise ValueError('Article body not unique')
+            node=nodes[0]
+            if node.xpath('.//img|.//iframe|.//video|.//audio|.//table|.//script|.//style|.//object|.//embed|.//svg'):raise ValueError('Additional media or markup needs review')
+            titles=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," post-title ")]')
+            if not any(' '.join(t.text_content().split())==MAHFI_TITLE for t in titles):raise ValueError('Article title mismatch')
+            if len(node.text_content().split())<300:raise ValueError('Incomplete article')
+            # Preserve all source text, formatting and safe links; strip active attributes.
+            tags={'div','p','span','br','b','strong','i','em','u','sup','sub','hr','a','h2','h3','h4','ul','ol','li','blockquote','font','o:p'}
+            for el in list(node.iter()):
+                if not isinstance(el.tag,str):raise ValueError('Unexpected markup')
+                if el.tag.lower() not in tags:raise ValueError('Unexpected markup '+el.tag[:30])
+                href=el.get('href','') if el.tag.lower()=='a' else ''
+                el.attrib.clear()
+                if href:
+                    if href.startswith('#'):el.set('href',href)
+                    elif urlsplit(href).scheme in ('https','http'):el.set('href',href)
+                    else:raise ValueError('Unreviewed link')
+            body=lx.tostring(node,encoding='unicode',method='html')
+            cache={'url':MAHFI_URL,'body_html':body}
+            save('column-licensed.json',cache)
+        columns.append({'id':hashlib.sha256(MAHFI_URL.encode()).hexdigest()[:16],'author':'Mahfi Eğilmez','date':'2026-12-02','title':MAHFI_TITLE,'url':MAHFI_URL,'source':'Kendime Yazılar','topic':'Ekonomi','mode':'licensed','policy':MAHFI_POLICY,'body_html':cache['body_html']})
+    except Exception as exc:print('LICENSED COLUMN',str(exc)[:100])
+    return columns
+
+def column_card(x):
+    def esc(v):return html.escape(str(v),quote=True)
+    path='/yazi/'+x['id']+'/'
+    pic=('<img class="writer-portrait" src="'+esc(x['portrait'])+'" alt="'+esc(x['author'])+'" loading="lazy"><small class="m"><a href="'+esc(x['portrait_source'])+'">'+esc(x['portrait_credit'])+'</a></small>') if x.get('portrait') else ''
+    return '<article class="writer-card"><span class="k">'+('İzinli dış analiz' if x['mode']=='licensed' else 'Editoryal özet')+' · '+esc(x['topic'])+'</span>'+pic+'<b>'+esc(x['author'])+'</b><h2><a href="'+path+'">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['date'])+' · '+esc(x['source'])+'</p><a class="writer-license" href="'+path+'">KAF Haber’de oku</a></article>'
 
 def static_columns(columns):
+    regular=[x for x in columns if x['mode']!='licensed']
+    licensed=[x for x in columns if x['mode']=='licensed']
+    return '<h1 class="ch">Yazarlar ve analiz</h1><p class="m">Türkiye basınından editoryal özetler; isimler KAF Haber kadrosunda değildir.</p><div class="writer-grid">'+''.join(map(column_card,regular))+'</div>'+('<h2>İzinli dış analizler</h2><div class="writer-grid">'+''.join(map(column_card,licensed))+'</div>' if licensed else '')
+
+def static_column_detail(x):
     def esc(v):return html.escape(str(v),quote=True)
-    cards=[]
-    for x in columns:
-        cards.append('<article class="writer-card"><span class="k">Dış kaynak · '+esc(x['topic'])+'</span><b>'+esc(x['author'])+'</b><h2><a href="'+esc(x['url'])+'" rel="noopener noreferrer">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['date'])+' · '+esc(x['source'])+'</p><a class="writer-license" href="'+esc(x['url'])+'" rel="noopener noreferrer">Kaynağında oku</a></article>')
-    return '<h1 class="ch">Yazarlar ve analiz</h1><p class="m">Türkiye basınından seçilen yazılar. KAF Haber kadrosu değildir; tam metinler kaynak sitelerinde okunur.</p><div class="writer-grid">'+''.join(cards)+'</div>'
+    licensed=x['mode']=='licensed'
+    pic=('<figure class="column-photo"><img class="writer-portrait" src="'+esc(x['portrait'])+'" alt="'+esc(x['author'])+'"><figcaption class="m"><a href="'+esc(x['portrait_source'])+'">'+esc(x['portrait_credit'])+'</a> · <a href="'+esc(x['portrait_license'])+'">Lisans</a></figcaption></figure>') if x.get('portrait') else ''
+    body=x['body_html'] if licensed else '<p>'+esc(x['summary'])+'</p>'
+    note='Yazarın açık yayın izni kapsamında başlık ve metin değiştirilmeden aktarılmıştır; KAF Haber kadrosuna ait değildir.' if licensed else 'Bu metin KAF Haber editoryal özetidir; yazarın özgün yazısının tam metni değildir.'
+    return '<article class="art column-detail"><div class="bc"><a href="/">Ana Sayfa</a> › <a href="/yazarlar/">Yazarlar ve analiz</a></div><span class="k">'+('İzinli dış analiz' if licensed else 'Editoryal özet')+' · '+esc(x['topic'])+'</span><h1>'+esc(x['title'])+'</h1>'+pic+'<div class="meta">'+esc(x['author'])+' · '+esc(x['source'])+' · '+esc(x['date'])+'</div><p class="column-disclosure">'+note+'</p><div class="txt">'+body+'</div><p><a class="writer-license" href="'+esc(x['url'])+'" rel="noopener noreferrer">Özgün yazı ve kaynak</a></p>'+('<p><a href="'+esc(x['policy'])+'">Yeniden yayın koşulları</a></p>' if licensed else '')+'</article>'
 
 def publication_status(rows):
     """Track successful builds separately from the dates of the published articles."""
@@ -1394,7 +1461,7 @@ fetch('/publication-status.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Err
     news_version=hashlib.sha256(news_script.encode()).hexdigest()[:12]
     # First script tag already belongs to the original shell.
     prefix=shared_shell_assets(prefix.rsplit('<script>',1)[0],assets)
-    def emit(path,route,title,article=None):
+    def emit(path,route,title,article=None,column=None):
         head=re.sub(r'<title>.*?</title>',lambda _: '<title>'+html.escape(title)+'</title>',prefix,count=1,flags=re.S)
         if article:
             desc=clean(article.get('spot') or article.get('excerpt') or (article.get('body') or [article['title']])[0])[:160]
@@ -1404,8 +1471,11 @@ fetch('/publication-status.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Err
             head=re.sub(r'<meta name="description"[^>]*>',lambda _: '<meta name="description" content="'+html.escape(desc,quote=True)+'">',head,count=1)
         nav='<a href="/">Ana Sayfa</a>'+''.join('<a href="/kategori/'+slug+'/">'+html.escape(label)+'</a>' for label,slug in CATS.items() if slug!='video')+'<a href="/yazarlar/">Yazarlar</a><a href="/burclar/">Burçlar</a>'
         head=head.replace('<div class="w" id="nv"></div>','<div class="w" id="nv">'+nav+'</div>',1)
-        if article or route.startswith('kategori-') or route=='yazarlar':
-            if route=='yazarlar':
+        if article or column or route.startswith('kategori-') or route=='yazarlar':
+            if column:
+                initial=static_column_detail(column)
+                head=head.replace('</head>','<meta name="robots" content="noindex,follow"></head>',1)
+            elif route=='yazarlar':
                 initial=static_columns(columns)
             elif article:
                 initial=static_article(article)
@@ -1425,7 +1495,7 @@ fetch('/publication-status.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Err
             description='KAF Haber – '+title+'. Güncel haberler ve fotoğraflı haber arşivi.'
             head=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="'+html.escape(description,quote=True)+'">',head,count=1)
             head=head.replace('</head>','<link rel="canonical" href="'+html.escape(url,quote=True)+'"></head>',1)
-        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',portal:'+js(portal)+',columns:'+js(columns)+',online:true,route:'+js(route)+'};'
+        data='const NEWS={rows:KAF_ROWS,market:'+js(market)+',portal:'+js(portal)+',columns:'+js([{k:v for k,v in x.items() if k!='body_html'} for x in columns])+',online:true,route:'+js(route)+'};'
         p=PUBLIC/path;p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(head+'<script src="/assets/news.js?v='+news_version+'"></script><script>'+data+'</script><script src="/assets/ui.js?v='+ui_version+'"></script></body></html>',encoding='utf-8')
     emit('index.html','','KAF Haber')
@@ -1433,6 +1503,7 @@ fetch('/publication-status.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Err
     for x in rows:
         if re.fullmatch(r'[a-z0-9-]{1,100}',x['id']):emit('haber/'+x['id']+'/index.html','haber-'+x['id'],x['title']+' | KAF Haber',x)
     emit('yazarlar/index.html','yazarlar','Yazarlar ve analiz | KAF Haber')
+    for column in columns:emit('yazi/'+column['id']+'/index.html','yazi-'+column['id'],column['title']+' | KAF Haber',column=column)
     emit('burclar/index.html','burclar','Günlük burç yorumları | KAF Haber')
     emit('404.html','','KAF Haber')
     write_sitemaps(rows,base)
