@@ -1360,6 +1360,10 @@ def column_body(node):
     if node.xpath('.//img|.//picture|.//iframe|.//video|.//audio|.//script|.//style|.//object|.//embed|.//svg|.//form'):raise ValueError('Embedded media or unsafe markup requires review')
     before=column_text(node)
     if len(before.split())<100:raise ValueError('Article too short or incomplete')
+    # Blogger embeds invisible HTML comments (including Word formatting markers).
+    # Remove comments only, preserving their trailing visible text.
+    for comment in node.xpath('.//comment()'):
+        comment.drop_tree()
     for el in list(node.iter()):
         if not isinstance(el.tag,str):raise ValueError('Unexpected markup')
         if el.tag.lower() not in COLUMN_ALLOWED_TAGS:raise ValueError('Unsupported markup: '+el.tag[:30])
@@ -1421,6 +1425,7 @@ def column_catalog():
     candidates=[]
     try:
         feed=feedparser.parse(fetch(MAHFI_HOME+'feeds/posts/default?alt=atom&max-results=15','www.mahfiegilmez.com'))
+        diagnostics['feed_entries']=len(feed.entries)
         for x in feed.entries:
             url=column_url(x.get('link'))
             date=when(x.get('published'))
@@ -1428,7 +1433,11 @@ def column_catalog():
             author=str(x.get('author','')).strip()
             content=x.get('content') or []
             body=content[0].get('value','') if content else ''
-            if not url or not date or not title or author.casefold()!='mahfi eğilmez'.casefold() or not body:continue
+            if not url:reject('feed_url');continue
+            if not date:reject('feed_date');continue
+            if not title:reject('feed_title');continue
+            if author.casefold()!='mahfi eğilmez'.casefold():reject('feed_author');continue
+            if not body:reject('feed_body');continue
             if not NOW-dt.timedelta(days=90)<=date<=NOW+dt.timedelta(minutes=5):continue
             candidates.append((url,title,date.isoformat(timespec='seconds'),body))
         diagnostics['feed_candidates']=len(candidates)
