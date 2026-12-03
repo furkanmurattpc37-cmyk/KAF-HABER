@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-03T15:55:10+00:00",
-  "total": 700,
+  "generated_at": "2026-12-03T17:56:53+00:00",
+  "total": 710,
   "categories": {
-    "Dünya": {
-      "total": 97,
-      "fresh_48h": 79,
-      "complete": 19,
-      "original": 0,
-      "with_photo": 20,
-      "long_400_words": 3,
-      "short_source_record": 76
-    },
-    "Gündem": {
-      "total": 191,
-      "fresh_48h": 144,
-      "complete": 68,
-      "original": 1,
-      "with_photo": 66,
-      "long_400_words": 7,
-      "short_source_record": 121
-    },
-    "Magazin": {
-      "total": 64,
-      "fresh_48h": 35,
-      "complete": 19,
-      "original": 0,
-      "with_photo": 20,
-      "long_400_words": 1,
-      "short_source_record": 45
-    },
     "Ekonomi": {
-      "total": 105,
+      "total": 106,
       "fresh_48h": 40,
       "complete": 55,
       "original": 2,
       "with_photo": 58,
       "long_400_words": 7,
-      "short_source_record": 46
+      "short_source_record": 47
+    },
+    "Gündem": {
+      "total": 194,
+      "fresh_48h": 145,
+      "complete": 68,
+      "original": 1,
+      "with_photo": 66,
+      "long_400_words": 7,
+      "short_source_record": 124
+    },
+    "Dünya": {
+      "total": 99,
+      "fresh_48h": 81,
+      "complete": 19,
+      "original": 0,
+      "with_photo": 20,
+      "long_400_words": 3,
+      "short_source_record": 78
+    },
+    "Magazin": {
+      "total": 66,
+      "fresh_48h": 37,
+      "complete": 19,
+      "original": 0,
+      "with_photo": 20,
+      "long_400_words": 1,
+      "short_source_record": 47
     },
     "Yaşam": {
       "total": 29,
@@ -57,13 +57,13 @@
       "short_source_record": 1
     },
     "Spor": {
-      "total": 67,
-      "fresh_48h": 10,
+      "total": 69,
+      "fresh_48h": 13,
       "complete": 51,
       "original": 1,
       "with_photo": 52,
       "long_400_words": 2,
-      "short_source_record": 16
+      "short_source_record": 18
     },
     "Teknoloji": {
       "total": 34,
@@ -93,14 +93,14 @@
       "short_source_record": 10
     }
   },
-  "fresh_48h": 329,
+  "fresh_48h": 337,
   "complete": 339,
   "original": 4,
   "with_photo": 346,
   "long_400_words": 39,
-  "short_source_record": 345,
+  "short_source_record": 355,
   "published": 346,
-  "pending_photo": 354,
+  "pending_photo": 364,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 66,

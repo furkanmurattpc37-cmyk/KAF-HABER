@@ -1,5 +1,54 @@
 [
   {
+    "id": "4f28dbe5bafa447aa396",
+    "title": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
+    "candidate": ""
+  },
+  {
+    "id": "5fea2853d674549b55ea",
+    "title": "Bakan Çiftçi 116 kaymakamla Terörsüz Türkiye gündemiyle buluşacak",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-116-kaymakamla-terorsuz-turkiye-gundemiyle-bulusacak-965370.html",
+    "candidate": ""
+  },
+  {
+    "id": "3bfb5547944b0b82b9e4",
+    "title": "Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi ve metro istasyonu tahliye edildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/brukselde-bomba-ihbari-nedeniyle-alisveris-merkezi-ve-metro-istasyonu-tahliye-edildi-965369.html",
+    "candidate": ""
+  },
+  {
+    "id": "7e01f96be024096c1166",
+    "title": "\"İyi ki senin babanım\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/emrah-iyi-ki-senin-babanim-3932180",
+    "candidate": "https://im.haberturk.com/l/2026/12/03/ver1796316863/3932180/jpg/200x113"
+  },
+  {
+    "id": "039a459d398340fb9b5b",
+    "title": "Türkiye kazada ölen Suriyeli askeri personel için başsağlığı diledi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/turkiye-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi-965368.html",
+    "candidate": ""
+  },
+  {
+    "id": "00a2a2942e591e2fd171",
+    "title": "Suriye Savunma Bakanı, Suriye Deniz Kuvvetleri Komutanı dahil 4 subayın Suudi Arabistan'da öldüğünü doğruladı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/suriye-savunma-bakani-suriye-deniz-kuvvetleri-komutani-dahil-4-subayin-suudi-arabistanda-oldugunu-dogruladi-965367.html",
+    "candidate": ""
+  },
+  {
+    "id": "99515707a830e729a9ac",
+    "title": "\"Fiziksel zorbalıklar hayatımda var\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/derya-sensoy-fiziksel-zorbaliklar-hayatimda-var-3932170",
+    "candidate": "https://im.haberturk.com/l/2026/12/03/ver1796312951/3932170/jpg/200x113"
+  },
+  {
     "id": "abb81830c1e3d6beaefa",
     "title": "Gazprom: Almanya ve Hollanda'nın gaz stokları tarihin en düşük seviyesinde",
     "source": "TRT Haber – Dünya",
@@ -60,6 +109,13 @@
     "title": "Sarıyer'de karaya oturan gemideki 5 kişi kurtarıldı",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemideki-5-kisi-kurtarildi-965359.html",
+    "candidate": ""
+  },
+  {
+    "id": "c70009b9c20df1200574",
+    "title": "Sarıyer'de karaya oturan gemideki mürettebat kurtarıldı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemideki-murettebat-kurtarildi-965359.html",
     "candidate": ""
   },
   {
@@ -719,6 +775,27 @@
     "source": "Ticaret Bakanlığı",
     "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolattan-izmirdeki-fuarlara-destek-aciklamasi",
     "candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
+    "id": "975bafdf8b8ea0c91439",
+    "title": "Kad�n A Mill� Tak�m�m�z, Kamerun Ma�� Haz�rl�klar�m� Tamamlad�",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52096",
+    "candidate": ""
+  },
+  {
+    "id": "63170f00a1c94f16f702",
+    "title": "PFDK Kararlar� TFF",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=246&ftxtID=52089",
+    "candidate": ""
+  },
+  {
+    "id": "109e16f3873b19d80501",
+    "title": "Hukuk M��avirli�i -Sevkler- Detay TFF",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=1294&ftxtID=52095",
+    "candidate": ""
   },
   {
     "id": "rg-b133b1b484e1e7017481",
@@ -2034,13 +2111,6 @@
     "title": "Tahkim Kurulu Kararlar� TFF",
     "source": "TFF",
     "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52085",
-    "candidate": ""
-  },
-  {
-    "id": "ca0c6ed9a00d03edaab3",
-    "title": "Hukuk M��avirli�i -Sevkler- Detay TFF",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=1294&ftxtID=52083",
     "candidate": ""
   },
   {

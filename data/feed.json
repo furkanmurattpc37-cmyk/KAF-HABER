@@ -10266,6 +10266,77 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "4f28dbe5bafa447aa396",
+    "kind": "link",
+    "title": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
+    "date": "2026-12-03T17:35:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı."
+  },
+  {
+    "id": "5fea2853d674549b55ea",
+    "kind": "link",
+    "title": "Bakan Çiftçi 116 kaymakamla Terörsüz Türkiye gündemiyle buluşacak",
+    "date": "2026-12-03T17:32:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-116-kaymakamla-terorsuz-turkiye-gundemiyle-bulusacak-965370.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "İçişleri Bakanı Mustafa Çiftçi, \"Terörsüz Türkiye\" süreci kapsamında yarın Diyarbakır'da 28 ilden 116 kaymakamla bir araya gelecek."
+  },
+  {
+    "id": "3bfb5547944b0b82b9e4",
+    "kind": "link",
+    "title": "Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi ve metro istasyonu tahliye edildi",
+    "date": "2026-12-03T17:15:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/brukselde-bomba-ihbari-nedeniyle-alisveris-merkezi-ve-metro-istasyonu-tahliye-edildi-965369.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Belçika'nın başkenti Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi ve metro istasyonunun da aralarında bulunduğu çok sayıda yer tahliye edildi."
+  },
+  {
+    "id": "7e01f96be024096c1166",
+    "kind": "link",
+    "title": "\"İyi ki senin babanım\"",
+    "date": "2026-12-03T17:05:42+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/emrah-iyi-ki-senin-babanim-3932180",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/03/ver1796316863/3932180/jpg/200x113",
+    "excerpt": "Emrah, oğlu Elyasa'nın 12'nci yaş gününü sosyal medya hesabından yaptığı duygusal paylaşımla kutladı."
+  },
+  {
+    "id": "039a459d398340fb9b5b",
+    "kind": "link",
+    "title": "Türkiye kazada ölen Suriyeli askeri personel için başsağlığı diledi",
+    "date": "2026-12-03T16:23:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/turkiye-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi-965368.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Dışişleri Bakanlığı, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle Suriye halkına başsağlığı diledi."
+  },
+  {
+    "id": "00a2a2942e591e2fd171",
+    "kind": "link",
+    "title": "Suriye Savunma Bakanı, Suriye Deniz Kuvvetleri Komutanı dahil 4 subayın Suudi Arabistan'da öldüğünü doğruladı",
+    "date": "2026-12-03T15:56:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/suriye-savunma-bakani-suriye-deniz-kuvvetleri-komutani-dahil-4-subayin-suudi-arabistanda-oldugunu-dogruladi-965367.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
+    "id": "99515707a830e729a9ac",
+    "kind": "link",
+    "title": "\"Fiziksel zorbalıklar hayatımda var\"",
+    "date": "2026-12-03T15:52:00+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/derya-sensoy-fiziksel-zorbaliklar-hayatimda-var-3932170",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/03/ver1796312951/3932170/jpg/200x113",
+    "excerpt": "Oyuncu Derya Şensoy, geçirdiği bir rahatsızlık nedeniyle aldığı kilolar ve sosyal medyada fiziksel görünümüne yönelik yapılan yorumlar hakkında konuştu."
+  },
+  {
     "id": "abb81830c1e3d6beaefa",
     "kind": "link",
     "title": "Gazprom: Almanya ve Hollanda'nın gaz stokları tarihin en düşük seviyesinde",
@@ -10351,6 +10422,16 @@
     "url": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemideki-5-kisi-kurtarildi-965359.html",
     "source": "TRT Haber – Türkiye",
     "category": "Gündem"
+  },
+  {
+    "id": "c70009b9c20df1200574",
+    "kind": "link",
+    "title": "Sarıyer'de karaya oturan gemideki mürettebat kurtarıldı",
+    "date": "2026-12-03T14:24:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemideki-murettebat-kurtarildi-965359.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Sarıyer'de olumsuz hava koşulları nedeniyle karaya oturan \"ALYA BEREN\" isimli kuru yük gemisindeki 10 kişilik mürettebat halat yardımıyla gemiden alındı."
   },
   {
     "id": "8694b1089a5fba1ad651",
@@ -11273,6 +11354,33 @@
     "source": "Ticaret Bakanlığı",
     "category": "Ekonomi",
     "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
+    "id": "975bafdf8b8ea0c91439",
+    "kind": "link",
+    "title": "Kad�n A Mill� Tak�m�m�z, Kamerun Ma�� Haz�rl�klar�m� Tamamlad�",
+    "date": "2026-12-03",
+    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52096",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
+    "id": "63170f00a1c94f16f702",
+    "kind": "link",
+    "title": "PFDK Kararlar� TFF",
+    "date": "2026-12-03",
+    "url": "https://www.tff.org/default.aspx?pageID=246&ftxtID=52089",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
+    "id": "109e16f3873b19d80501",
+    "kind": "link",
+    "title": "Hukuk M��avirli�i -Sevkler- Detay TFF",
+    "date": "2026-12-03",
+    "url": "https://www.tff.org/default.aspx?pageID=1294&ftxtID=52095",
+    "source": "TFF",
+    "category": "Spor"
   },
   {
     "id": "4942cc84ba4884d129bf",
@@ -13146,15 +13254,6 @@
     "title": "Tahkim Kurulu Kararlar� TFF",
     "date": "2026-12-01",
     "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52085",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
-    "id": "ca0c6ed9a00d03edaab3",
-    "kind": "link",
-    "title": "Hukuk M��avirli�i -Sevkler- Detay TFF",
-    "date": "2026-12-01",
-    "url": "https://www.tff.org/default.aspx?pageID=1294&ftxtID=52083",
     "source": "TFF",
     "category": "Spor"
   },

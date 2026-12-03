@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 8,
+      "temp": 7,
       "symbol": "cloudy",
-      "time": "2026-12-03T14:00:00Z",
-      "expires": "2026-12-03T16:01:37.372160+00:00"
+      "time": "2026-12-03T17:00:00Z",
+      "expires": "2026-12-03T18:56:53.841363+00:00"
     },
     "Ankara": {
       "temp": 3,
-      "symbol": "fog",
-      "time": "2026-12-03T15:00:00Z",
-      "expires": "2026-12-03T16:01:37.372160+00:00"
+      "symbol": "lightrain",
+      "time": "2026-12-03T17:00:00Z",
+      "expires": "2026-12-03T18:56:53.841363+00:00"
     },
     "İzmir": {
-      "temp": 10,
-      "symbol": "partlycloudy_day",
-      "time": "2026-12-03T14:00:00Z",
-      "expires": "2026-12-03T16:01:37.372160+00:00"
+      "temp": 9,
+      "symbol": "partlycloudy_night",
+      "time": "2026-12-03T17:00:00Z",
+      "expires": "2026-12-03T18:56:53.841363+00:00"
     }
   },
   "prayer": {
