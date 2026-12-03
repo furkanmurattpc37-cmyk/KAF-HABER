@@ -67,11 +67,11 @@
     "ok": true,
     "count": 0
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
   },
@@ -83,24 +83,24 @@
     "ok": true,
     "count": 30
   },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": true,
-    "count": 0
-  },
   "TRT Haber – Dosya Haber": {
     "ok": true,
     "count": 8
   },
-  "Ticaret Bakanlığı": {
+  "MEB": {
     "ok": true,
     "count": 6
-  },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 90
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 92
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   }
 }
