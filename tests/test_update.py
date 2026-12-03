@@ -40,7 +40,7 @@ class SourceTests(unittest.TestCase):
         row={'id':'test-link-123','title':'Test haber','date':u.NOW.isoformat(),'source':'Test kaynak','category':'Gündem','kind':'link','url':'https://example.org/news','excerpt':'Kaynağın kısa haber özeti burada.'}
         with TemporaryDirectory() as tmp:
             root=Path(tmp)
-            with patch.object(u,'PUBLIC',root):
+            with patch.object(u,'PUBLIC',root), patch.object(u,'column_catalog',return_value=[]):
                 u.render([row])
             article=root/'haber'/'test-link-123'/'index.html'
             self.assertTrue(article.is_file())
@@ -60,7 +60,7 @@ class SourceTests(unittest.TestCase):
         from tempfile import TemporaryDirectory
         from unittest.mock import patch
         row={'id':'test-release','title':'Test bülteni','date':u.NOW.isoformat(),'source':'Test kurum','category':'Gündem','kind':'release','url':'https://example.org/news','body':['Test metni']}
-        with TemporaryDirectory() as tmp, patch.object(u,'PUBLIC',Path(tmp)), patch.dict('os.environ',{'KAF_SITE_URL':'https://example.org'}):
+        with TemporaryDirectory() as tmp, patch.object(u,'PUBLIC',Path(tmp)), patch.dict('os.environ',{'KAF_SITE_URL':'https://example.org'}), patch.object(u,'column_catalog',return_value=[]):
             u.render([row])
             page=(Path(tmp)/'haber/test-release/index.html').read_text(encoding='utf-8')
             self.assertIn('application/ld+json',page)
@@ -239,4 +239,43 @@ class SourceTests(unittest.TestCase):
         rows,diag=u.piha_parse(fixture('https://panel.piha.com.tr/default/news/no-image.png'),'teknoloji',secret,{})
         self.assertEqual(rows,[])
         self.assertGreaterEqual(diag['image_rejections']['non_article_filename'],1)
+    def test_column_url_allowlist(self):
+        self.assertEqual(u.column_url('https://www.mahfiegilmez.com/2026/12/ornek.html?m=1'), 'https://www.mahfiegilmez.com/2026/12/ornek.html')
+        for value in ['https://www.mahfiegilmez.com.evil.example/2026/12/ornek.html','https://www.mahfiegilmez.com@evil.example/2026/12/ornek.html','http://www.mahfiegilmez.com/2026/12/ornek.html','https://www.mahfiegilmez.com/p/uyar.html']:
+            self.assertIsNone(u.column_url(value))
+    def test_column_body_preserves_text_and_tables(self):
+        node=u.lx.fragment_fromstring('<div onclick="alert(1)"><p>'+'Özgün metin. '*120+'</p><table><tr><td colspan="2">Veri</td></tr></table><p>Son paragraf.</p></div>')
+        before=u.column_text(node)
+        out=u.column_body(node)
+        self.assertEqual(u.column_text(u.lx.fromstring(out)),before)
+        self.assertIn('colspan="2"',out)
+        self.assertNotIn('onclick',out)
+        self.assertIn('Son paragraf.',out)
+    def test_column_rejects_missing_or_unlicensed_content(self):
+        for markup in ['<p>Kısa özet</p>','<div><p>'+'Özgün metin. '*120+'</p><img src="https://example.org/image.jpg"></div>','<div><p>'+'Özgün metin. '*120+'</p><a href="javascript:alert(1)">Bağlantı</a></div>']:
+            with self.assertRaises(ValueError):
+                u.column_body(u.lx.fragment_fromstring(markup))
+    def test_column_rejects_incomplete_feed(self):
+        from unittest.mock import patch
+        title='Özgün başlık'
+        full='Özgün yazı. '*120
+        raw=('<h3 class="post-title">'+title+'</h3><div class="post-body"><p>'+full+'</p></div>').encode()
+        with patch.object(u,'fetch',return_value=raw):
+            with self.assertRaises(ValueError):
+                u.mahfi_article('https://www.mahfiegilmez.com/2026/12/ornek.html',title,'2026-12-02','<p>Eksik metin</p>')
+            row=u.mahfi_article('https://www.mahfiegilmez.com/2026/12/ornek.html',title,'2026-12-02','<p>'+full+'</p>')
+        self.assertEqual(row['mode'],'licensed')
+        self.assertEqual(row['title'],title)
+        self.assertEqual(u.column_text(u.lx.fromstring(row['body_html'])),full.strip())
+    def test_old_summary_pages_removed(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            old=root/'yazi'/'0123456789abcdef'/'index.html'
+            old.parent.mkdir(parents=True)
+            old.write_text('Eski özet')
+            with patch.object(u,'PUBLIC',root):
+                u.prune_column_pages([])
+            self.assertFalse(old.exists())
 if __name__=='__main__':unittest.main()
