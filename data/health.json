@@ -25,7 +25,7 @@
   },
   "NASA Earth Observatory": {
     "ok": true,
-    "count": 3
+    "count": 2
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -38,10 +38,6 @@
   "TRT Haber – Ekonomi": {
     "ok": true,
     "count": 30
-  },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "TRT Haber – Spor": {
     "ok": true,
@@ -61,7 +57,7 @@
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 10
+    "count": 9
   },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
@@ -70,6 +66,10 @@
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -83,23 +83,23 @@
     "ok": true,
     "count": 30
   },
-  "MEB": {
+  "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "TRT Haber – Dosya Haber": {
+    "ok": true,
+    "count": 9
+  },
+  "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
-  "TRT Haber – Dosya Haber": {
-    "ok": true,
-    "count": 8
-  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 92
+    "count": 90
   },
-  "Basın Bültenleri": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   }
