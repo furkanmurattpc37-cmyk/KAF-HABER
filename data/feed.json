@@ -11199,6 +11199,184 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "f23e371ec2ed5087cd86",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-05",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "b17082707d3f50acb468",
+    "kind": "link",
+    "title": "Hürmüz Boğazı yakınlarında ABD'ye ait F16 düştü",
+    "date": "2026-12-04T23:18:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "ABD'ye ait F-16 savaş uçağının Hürmüz Boğazı yakınlarında düştüğü ve pilotun insansız deniz aracıyla kurtarıldığı iddia edildi."
+  },
+  {
+    "id": "ada0bde6c185a7c8e836",
+    "kind": "link",
+    "title": "Riyad'da saldırı uyarısının ardından şiddetli patlama sesi duyuldu",
+    "date": "2026-12-04T23:06:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/riyadda-saldiri-uyarisinin-ardindan-siddetli-patlama-sesi-duyuldu-965504.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı uyarısı yapılmasının ardından şiddetli bir patlama sesi duyuldu."
+  },
+  {
+    "id": "967b0464b0bb619be4f0",
+    "kind": "link",
+    "title": "Bursa'da dairede patlama: 1 kişi ağır yaralandı",
+    "date": "2026-12-04T22:10:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/bursada-dairede-patlama-1-kisi-agir-yaralandi-965503.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Bursa'nın Gürsu ilçesinde, bir binada meydana gelen patlamada 1 kişi ağır yaralandı."
+  },
+  {
+    "id": "cea0bad91fc31ed50b8c",
+    "kind": "link",
+    "title": "Türkiye ile Kosova arasında sosyal güvenlik anlaşması imzalandı",
+    "date": "2026-12-04T21:32:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/turkiye-ile-kosova-arasinda-sosyal-guvenlik-anlasmasi-imzalandi-965501.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "ebeb4116199ea58f23d1",
+    "kind": "link",
+    "title": "Eyüpsultan Belediyesi Başkan Vekilliği seçiminde yürütmeyi durdurma kararı",
+    "date": "2026-12-04T21:01:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/eyupsultan-belediyesi-baskan-vekilligi-seciminde-yurutmeyi-durdurma-karari-965500.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem"
+  },
+  {
+    "id": "4c55e67efe2d14e8b192",
+    "kind": "link",
+    "title": "Rusya: ABD'nin uzay alanındaki yıkıcı adımları dünyayı tehlikeli noktaya sürüklüyor",
+    "date": "2026-12-04T20:27:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/rusya-abdnin-uzay-alanindaki-yikici-adimlari-dunyayi-tehlikeli-noktaya-surukluyor-965498.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Rusya Dışişleri Bakanlığı Sözcüsü Mariya Zaharova, ABD'nin uzay alanında yıkıcı adımlar attığını ve bunların dünyayı tehlikeli noktaya sürüklediğini belirtti."
+  },
+  {
+    "id": "0950bf40bbe8a278d953",
+    "kind": "link",
+    "title": "Cevdet Yılmaz: Hürmüz ve Babulmendeb boğazlarında serbest geçişlerin yeniden sağlanması önemli",
+    "date": "2026-12-04T20:17:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/cevdet-yilmaz-hurmuz-ve-babulmendeb-bogazlarinda-serbest-gecislerin-yeniden-saglanmasi-onemli-965499.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "07b370d2d98efe45a489",
+    "kind": "link",
+    "title": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
+    "date": "2026-12-04T20:13:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi."
+  },
+  {
+    "id": "9295120ab108acda9886",
+    "kind": "link",
+    "title": "Bakan Memişoğlu: Son bir yılda 11 yeni uygulama merkezini sağlık sistemimize kazandırdık",
+    "date": "2026-12-04T20:02:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-memisoglu-son-bir-yilda-11-yeni-uygulama-merkezini-saglik-sistemimize-kazandirdik-965496.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Sağlık Bakanı Kemal Memişoğlu, \"Son bir yılda 11 yeni uygulama merkezi ve 57 yeni uygulama ünitesini sağlık sistemimize kazandırdık."
+  },
+  {
+    "id": "3da92b041147eac7fa22",
+    "kind": "link",
+    "title": "Kızını görmek için Londra'ya gitti",
+    "date": "2026-12-04T19:41:08+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/yagmur-atacan-kizini-gormek-icin-londra-ya-gitti-3932475",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/04/ver1796413268/3932475/jpg/200x113",
+    "excerpt": "Yağmur Atacan, Londra'da oyunculuk eğitimi gören kızı Su Atacan'ı ziyaret etti."
+  },
+  {
+    "id": "99b6f2709729b520c4e4",
+    "kind": "link",
+    "title": "Bakan Bolat: TDT üyeleriyle dış ticaret hacmimiz yaklaşık 25 kat arttı",
+    "date": "2026-12-04T19:33:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-tdt-uyeleriyle-dis-ticaret-hacmimiz-yaklasik-25-kat-artti-965495.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Ticaret Bakanı Ömer Bolat, \"Türkiye olarak, Türk Dünyası ile ticari ilişkilerimiz son yirmi yılda çok güçlü bir ivme kazanmıştır."
+  },
+  {
+    "id": "f83e9ed5275153128198",
+    "kind": "link",
+    "title": "Antalya Büyükşehir Belediyesine yönelik davada esasa ilişkin mütalaa sunuldu",
+    "date": "2026-12-04T19:16:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/antalya-buyuksehir-belediyesine-yonelik-davada-esasa-iliskin-mutalaa-sunuldu-965494.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "9a4d79c4d9b248de1540",
+    "kind": "link",
+    "title": "Emine Erdoğan: Hedefimiz, ülkemizi tıp alanında referans merkezi haline getirmek",
+    "date": "2026-12-04T18:36:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/emine-erdogan-hedefimiz-ulkemizi-tip-alaninda-referans-merkezi-haline-getirmek-965493.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "c079f28469bcc0d583f1",
+    "kind": "link",
+    "title": "İrem Derici hastaneye kaldırıldı",
+    "date": "2026-12-04T18:32:13+00:00",
+    "url": "https://www.haberturk.com/magazin/irem-derici-hastaneye-kaldirildi-3932300",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/04/ver1796388175/3932300/jpg/200x113",
+    "excerpt": "Ünlü şarkıcı İrem Derici'nin, Kuzey Kıbrıs Türk Cumhuriyeti'nde epilepsi nöbeti geçirerek entübe edildiği iddia edildi."
+  },
+  {
+    "id": "0a4705944fa59d1664b3",
+    "kind": "link",
+    "title": "Tarımsal destek ödemesi bugün yapılacak",
+    "date": "2026-12-04T18:18:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemesi-bugun-yapilacak-965491.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon liralık tarımsal destek ödemesinin bugün yapılacağını açıkladı."
+  },
+  {
+    "id": "6f45012e5ac5c689674b",
+    "kind": "link",
+    "title": "2011 yılında işlenen cinayetin firari şüphelisi Bursa'da yakalandı",
+    "date": "2026-12-04T17:56:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/2011-yilinda-islenen-cinayetin-firari-suphelisi-bursada-yakalandi-965490.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İçişleri Bakanlığı, Diyarbakır'da 2011 yılında iki kişinin öldürülmesine ilişkin aranan firari şüpheli Onur Karaarslan'ın Bursa'da yakalandığını açıkladı."
+  },
+  {
+    "id": "239fb1909031eb3ac769",
+    "kind": "link",
+    "title": "ABD'de camileri hedef alan nefret eylemleri geçen yıla kıyasla yüzde 112 arttı",
+    "date": "2026-12-04T17:52:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/abdde-camileri-hedef-alan-nefret-eylemleri-gecen-yila-kiyasla-yuzde-112-artti-965489.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Amerikan-İslam İlişkileri Konseyi (CAIR), ABD genelinde camileri hedef alan nefret vakalarının bu yıl 2025'e kıyasla yüzde 112 arttığını bildirdi."
+  },
+  {
     "id": "dd3d9df5960777dcf99c",
     "kind": "link",
     "title": "İletişim Başkanı Duran'dan İzleme Komisyonu'na ilişkin açıklama",
@@ -11206,6 +11384,16 @@
     "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-izleme-komisyonuna-iliskin-aciklama-965488.html",
     "source": "TRT Haber – Gündem",
     "category": "Gündem"
+  },
+  {
+    "id": "c913af2b770535ee81e0",
+    "kind": "link",
+    "title": "9 ilde yeni nesil suç örgütü operasyonu: 75 şüpheli yakalandı",
+    "date": "2026-12-04T17:21:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/9-ilde-yeni-nesil-suc-orgutu-operasyonu-75-supheli-yakalandi-965487.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Antalya merkezli 9 ilde \"yeni nesil suç örgütüne\" yönelik eş zamanlı düzenlenen operasyonlarda 75 şüpheli yakalandı."
   },
   {
     "id": "098f69fb82b7fa75db80",
@@ -11378,17 +11566,6 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 72 bin liraya geriledi."
-  },
-  {
-    "id": "c079f28469bcc0d583f1",
-    "kind": "link",
-    "title": "İrem Derici hastaneye kaldırıldı",
-    "date": "2026-12-04T13:41:17+00:00",
-    "url": "https://www.haberturk.com/magazin/irem-derici-hastaneye-kaldirildi-3932300",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/04/ver1796388175/3932300/jpg/200x113",
-    "excerpt": "Ünlü şarkıcı İrem Derici'nin, Kuzey Kıbrıs Türk Cumhuriyeti'nde epilepsi nöbeti geçirerek entübe edildiği iddia edildi."
   },
   {
     "id": "1e16f4ab0a2e52b0568a",
@@ -12357,17 +12534,6 @@
     "excerpt": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın Sulayyil kentinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı belirtildi."
   },
   {
-    "id": "65522ffa8c9b574e9328",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-04",
-    "url": "https://www.ankara.bel.tr/haberler/baskent-te-toplu-ulasimda-engeller-kalkiyor-18602",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
-  },
-  {
     "id": "d4952d5989dc7f114761",
     "kind": "link",
     "title": "Haftan�n Program�",
@@ -12449,6 +12615,65 @@
     "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52103",
     "source": "TFF",
     "category": "Spor"
+  },
+  {
+    "id": "c39de881393d608fb109",
+    "kind": "link",
+    "title": "Tahkim Kurulu Kararlar� TFF",
+    "date": "2026-12-04",
+    "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52107",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
+    "id": "c2e4b4254dd806f7a8b4",
+    "kind": "link",
+    "title": "BAKAN TEKİN, MUĞLA'DA \"MAARİF'İN İZİNDE EĞİTİMDE İYİ ÖRNEKLER\" ÖDÜL TÖRENİNE KATILDI",
+    "date": "2026-12-04",
+    "url": "https://www.meb.gov.tr/bakan-tekin-mugla039da-quotmaarif039in-izinde-egitimde-iyi-orneklerquot-odul-torenine-katildi/haber/42772/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/b7354dffb827cd08eb96abcbe637eab4.jpg"
+  },
+  {
+    "id": "31d3e3c6001b304c68c3",
+    "kind": "link",
+    "title": "BAKAN TEKİN, MUĞLA'DA ÖĞRENCİ VE ÖĞRETMENLERLE BULUŞTU",
+    "date": "2026-12-04",
+    "url": "https://www.meb.gov.tr/bakan-tekin-mugla039da-ogrenci-ve-ogretmenlerle-bulustu/haber/42765/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/46c72d1e8e20379a8682b62043b4b7e8.jpg"
+  },
+  {
+    "id": "888edf1f46915d16ec29",
+    "kind": "link",
+    "title": "BAKAN TEKİN, 5. ANTALYA EĞİTİM SEMPOZYUMU'NA KATILDI",
+    "date": "2026-12-04",
+    "url": "https://www.meb.gov.tr/bakan-tekin-5-antalya-egitim-sempozyumu039na-katildi/haber/42762/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/da07fe715a8791540a60dd1c4044fd9b.jpg"
+  },
+  {
+    "id": "d2bfb1e01d3a62882fd1",
+    "kind": "link",
+    "title": "AVRUPA KONSEYİ EĞİTİM BAKANLARI DAİMİ KONFERANSI'NIN KAPANIŞ PROGRAMI YAPILDI",
+    "date": "2026-12-04",
+    "url": "https://www.meb.gov.tr/avrupa-konseyi-egitim-bakanlari-daimi-konferansi039nin-kapanis-programi-yapildi/haber/42766/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/94642c7823793ab001ef6a560f5f87f5.jpg"
+  },
+  {
+    "id": "0608ff9896a41af2fc1c",
+    "kind": "link",
+    "title": "GENÇTEK'E, \"TİSK ORTAK YARINLAR 2026\" ÖDÜLÜ",
+    "date": "2026-12-04",
+    "url": "https://www.meb.gov.tr/genctek039e-quottisk-ortak-yarinlar-2026quot-odulu/haber/42763/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/0a93f25b2e719264da1852d789845489.jpg"
   },
   {
     "id": "fafb93aad31cbb70dc67",
@@ -13497,7 +13722,7 @@
     "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
     "source": "NASA Earth Observatory",
     "category": "Teknoloji",
-    "image_candidate": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+    "image_candidate": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&h=480&fit=clip"
   },
   {
     "id": "3b188c962be4db31b209",
@@ -15460,15 +15685,6 @@
     "title": "Kad�n A Mill� Tak�m�m�z, Kamerun'a 1-0 Ma�lup Oldu",
     "date": "2026-12-01",
     "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52081",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
-    "id": "e844f824f8811d0d725f",
-    "kind": "link",
-    "title": "Tahkim Kurulu Kararlar� TFF",
-    "date": "2026-12-01",
-    "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52085",
     "source": "TFF",
     "category": "Spor"
   },
