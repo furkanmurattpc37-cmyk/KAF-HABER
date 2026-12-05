@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 6,
-      "symbol": "cloudy",
-      "time": "2026-12-05T08:00:00Z",
-      "expires": "2026-12-05T09:54:57.754598+00:00"
+      "temp": 5,
+      "symbol": "lightrain",
+      "time": "2026-12-05T17:00:00Z",
+      "expires": "2026-12-05T18:52:17.117264+00:00"
     },
     "Ankara": {
-      "temp": 3,
-      "symbol": "partlycloudy_day",
-      "time": "2026-12-05T08:00:00Z",
-      "expires": "2026-12-05T09:54:57.754598+00:00"
+      "temp": 2,
+      "symbol": "cloudy",
+      "time": "2026-12-05T17:00:00Z",
+      "expires": "2026-12-05T18:52:17.117264+00:00"
     },
     "İzmir": {
       "temp": 8,
-      "symbol": "fair_day",
-      "time": "2026-12-05T08:00:00Z",
-      "expires": "2026-12-05T09:54:57.754598+00:00"
+      "symbol": "partlycloudy_night",
+      "time": "2026-12-05T17:00:00Z",
+      "expires": "2026-12-05T18:52:17.117264+00:00"
     }
   },
   "prayer": {
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-05T08:54:57.754598+00:00",
+    "checked": "2026-12-05T17:52:17.117264+00:00",
     "standings": [
       [
         1,
@@ -71,13 +71,13 @@
       ],
       [
         3,
-        "BEŞİKTAŞ A.Ş.",
-        13,
-        26
+        "AMED SPORTİF FAALİYETLER",
+        14,
+        27
       ],
       [
         4,
-        "AMED SPORTİF FAALİYETLER",
+        "BEŞİKTAŞ A.Ş.",
         13,
         26
       ],
@@ -125,27 +125,27 @@
       ],
       [
         12,
+        "TÜMOSAN KONYASPOR",
+        14,
+        14
+      ],
+      [
+        13,
         "GENÇLERBİRLİĞİ",
         13,
         14
       ],
       [
-        13,
+        14,
         "ERZURUMSPOR FK",
         13,
         14
       ],
       [
-        14,
-        "CORENDON ALANYASPOR",
-        13,
-        12
-      ],
-      [
         15,
-        "TÜMOSAN KONYASPOR",
-        13,
-        11
+        "CORENDON ALANYASPOR",
+        14,
+        13
       ],
       [
         16,
@@ -156,7 +156,7 @@
       [
         17,
         "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-        13,
+        14,
         8
       ],
       [
