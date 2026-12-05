@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T17:52:17.117264+00:00",
+  "checked": "2026-12-05T23:57:15.408964+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -36,21 +36,21 @@
       "max_body_words": 628,
       "latest_overlap_percent": 100
     },
-    "magazin": {
+    "teknoloji": {
       "received": 50,
-      "accepted": 16,
-      "short": 10,
+      "accepted": 19,
+      "short": 0,
       "no_photo": 0,
-      "invalid": 24,
+      "invalid": 31,
       "image_hosts": {
-        "panel.piha.com.tr": 40
+        "panel.piha.com.tr": 50
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 24
+        "date_outside_window": 31
       },
       "category_labels": {
-        "MAGAZİN": 100
+        "TEKNOLOJİ": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -60,45 +60,45 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 49,
-        "detail": 809,
+        "description": 54,
+        "detail": 879,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 784,
+      "max_body_words": 876,
       "latest_overlap_percent": 0
     },
-    "dunya": {
+    "kultur-sanat": {
       "received": 50,
-      "accepted": 16,
-      "short": 5,
+      "accepted": 12,
+      "short": 1,
       "no_photo": 0,
-      "invalid": 29,
+      "invalid": 37,
       "image_hosts": {
-        "panel.piha.com.tr": 45
+        "panel.piha.com.tr": 49
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 29
+        "date_outside_window": 37
       },
       "category_labels": {
-        "DÜNYA": 100
+        "KÜLTÜR - SANAT": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 13,
-        "category": 1,
+        "title": 11,
+        "category": 3,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 60,
-        "detail": 799,
+        "description": 52,
+        "detail": 650,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 793,
-      "latest_overlap_percent": 6
+      "max_body_words": 650,
+      "latest_overlap_percent": 0
     },
     "saglik": {
       "received": 50,
