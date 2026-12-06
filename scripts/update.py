@@ -1314,9 +1314,19 @@ def static_article(article):
             '<h1>'+title+'</h1><p class="spot">'+spot+'</p><div class="meta"><b>'+esc(article.get('author') or article.get('source'))+'</b><time datetime="'+esc(article['date'])+'">'+esc(article['date'])+'</time></div>'+
             picture+'<div class="txt">'+''.join(paragraphs)+'<p><a href="'+esc(article.get('url'))+'" rel="noopener noreferrer">Kaynak: '+esc(article.get('source'))+'</a></p></div></article>')
 
+def distinct_headlines(rows):
+    seen=set()
+    result=[]
+    for x in rows:
+        key=' '.join(x['title'].casefold().split())
+        if key in seen:continue
+        seen.add(key)
+        result.append(x)
+    return result
+
 def static_news_links(rows,limit=30):
     out=[]
-    for x in rows[:limit]:
+    for x in distinct_headlines(rows)[:limit]:
         if not re.fullmatch(r'[a-z0-9-]{1,100}',x.get('id','')):continue
         out.append('<li><a href="/haber/'+x['id']+'/">'+html.escape(x['title'])+'</a></li>')
     return '<ul>'+''.join(out)+'</ul>'
@@ -1364,6 +1374,7 @@ def column_body(node):
     # Remove comments only, preserving their trailing visible text.
     for comment in node.xpath('.//comment()'):
         comment.drop_tree()
+    anchors={v for el in node.iter() if isinstance(el.tag,str) for v in (el.get('id'),el.get('name')) if v and re.fullmatch(r'[\w.-]{1,100}',v)}
     for el in list(node.iter()):
         if not isinstance(el.tag,str):raise ValueError('Unexpected markup')
         if el.tag.lower() not in COLUMN_ALLOWED_TAGS:raise ValueError('Unsupported markup: '+el.tag[:30])
@@ -1374,8 +1385,13 @@ def column_body(node):
         if anchor and re.fullmatch(r'[\w.-]{1,100}',anchor):el.set('id',anchor)
         for k,v in spans.items():el.set(k,v)
         if href:
+            target=urlsplit(href)
             if href.startswith('#'):el.set('href',href)
-            elif urlsplit(href).scheme in ('https','http'):el.set('href',href)
+            elif target.scheme in ('https','http') and target.hostname and not target.username and not target.password:el.set('href',href)
+            elif target.scheme=='file' and re.fullmatch(r'_(?:ftn|edn)(?:ref)?\d+',target.fragment or ''):
+                # Word's local file reference is not usable online. Retain the
+                # original note text; connect only to an existing in-page anchor.
+                if target.fragment in anchors:el.set('href','#'+target.fragment)
             else:raise ValueError('Unreviewed link')
     if column_text(node)!=before:raise ValueError('Article text changed')
     return lx.tostring(node,encoding='unicode',method='html')
@@ -1424,13 +1440,14 @@ def column_catalog():
     # Fetch each newly published post from the author's own full Atom feed.
     candidates=[]
     try:
-        feed=feedparser.parse(fetch(MAHFI_HOME+'feeds/posts/default?alt=atom&max-results=15','www.mahfiegilmez.com'))
+        feed=feedparser.parse(fetch(MAHFI_HOME+'feeds/posts/default?alt=atom&max-results=15','www.mahfiegilmez.com'),sanitize_html=False,resolve_relative_uris=False)
         diagnostics['feed_entries']=len(feed.entries)
         for x in feed.entries:
             url=column_url(x.get('link'))
             date=when(x.get('published'))
             title=str(x.get('title','')).strip()
-            author=str(x.get('author','')).strip()
+            detail=x.get('author_detail') or {}
+            author=str(detail.get('name') or x.get('author','')).strip()
             content=x.get('content') or []
             body=content[0].get('value','') if content else ''
             if not url:reject('feed_url');continue
