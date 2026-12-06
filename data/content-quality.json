@@ -1,15 +1,60 @@
 {
-  "generated_at": "2026-12-06T06:59:35+00:00",
-  "total": 990,
+  "generated_at": "2026-12-06T14:46:09+00:00",
+  "total": 1039,
   "categories": {
+    "Spor": {
+      "total": 83,
+      "fresh_48h": 7,
+      "complete": 59,
+      "original": 5,
+      "with_photo": 60,
+      "long_400_words": 2,
+      "short_source_record": 24
+    },
     "Gündem": {
-      "total": 334,
-      "fresh_48h": 108,
+      "total": 355,
+      "fresh_48h": 88,
       "complete": 99,
       "original": 1,
       "with_photo": 90,
       "long_400_words": 16,
-      "short_source_record": 233
+      "short_source_record": 254
+    },
+    "Dünya": {
+      "total": 179,
+      "fresh_48h": 36,
+      "complete": 19,
+      "original": 0,
+      "with_photo": 20,
+      "long_400_words": 3,
+      "short_source_record": 158
+    },
+    "Magazin": {
+      "total": 99,
+      "fresh_48h": 23,
+      "complete": 19,
+      "original": 0,
+      "with_photo": 20,
+      "long_400_words": 1,
+      "short_source_record": 80
+    },
+    "Ekonomi": {
+      "total": 137,
+      "fresh_48h": 18,
+      "complete": 56,
+      "original": 3,
+      "with_photo": 60,
+      "long_400_words": 7,
+      "short_source_record": 77
+    },
+    "Sağlık": {
+      "total": 31,
+      "fresh_48h": 3,
+      "complete": 16,
+      "original": 0,
+      "with_photo": 15,
+      "long_400_words": 0,
+      "short_source_record": 14
     },
     "Kültür Sanat": {
       "total": 39,
@@ -20,59 +65,14 @@
       "long_400_words": 1,
       "short_source_record": 14
     },
-    "Dünya": {
-      "total": 166,
-      "fresh_48h": 43,
-      "complete": 19,
-      "original": 0,
-      "with_photo": 20,
-      "long_400_words": 3,
-      "short_source_record": 145
-    },
     "Yaşam": {
       "total": 30,
-      "fresh_48h": 2,
+      "fresh_48h": 1,
       "complete": 19,
       "original": 0,
       "with_photo": 21,
       "long_400_words": 1,
       "short_source_record": 8
-    },
-    "Spor": {
-      "total": 82,
-      "fresh_48h": 9,
-      "complete": 58,
-      "original": 4,
-      "with_photo": 59,
-      "long_400_words": 2,
-      "short_source_record": 24
-    },
-    "Magazin": {
-      "total": 90,
-      "fresh_48h": 20,
-      "complete": 19,
-      "original": 0,
-      "with_photo": 20,
-      "long_400_words": 1,
-      "short_source_record": 71
-    },
-    "Ekonomi": {
-      "total": 134,
-      "fresh_48h": 24,
-      "complete": 56,
-      "original": 3,
-      "with_photo": 60,
-      "long_400_words": 7,
-      "short_source_record": 74
-    },
-    "Sağlık": {
-      "total": 29,
-      "fresh_48h": 2,
-      "complete": 16,
-      "original": 0,
-      "with_photo": 15,
-      "long_400_words": 0,
-      "short_source_record": 12
     },
     "Teknoloji": {
       "total": 35,
@@ -93,21 +93,21 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 212,
-  "complete": 379,
-  "original": 8,
-  "with_photo": 380,
+  "fresh_48h": 180,
+  "complete": 380,
+  "original": 9,
+  "with_photo": 381,
   "long_400_words": 48,
-  "short_source_record": 595,
-  "published": 380,
-  "pending_photo": 610,
+  "short_source_record": 643,
+  "published": 381,
+  "pending_photo": 658,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 90,
     "Ekonomi": 60,
     "Dünya": 20,
     "Politika": 50,
-    "Spor": 59,
+    "Spor": 60,
     "Teknoloji": 21,
     "Sağlık": 15,
     "Yaşam": 21,
@@ -115,5 +115,5 @@
     "Magazin": 20,
     "Video": 0
   },
-  "published_full_text": 364
+  "published_full_text": 365
 }

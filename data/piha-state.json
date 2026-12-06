@@ -1,14 +1,14 @@
 {
-  "cursor": 10,
-  "sequence": 28,
+  "cursor": 0,
+  "sequence": 29,
   "last_polled": {
-    "kultur-sanat": 27,
+    "kultur-sanat": 29,
     "magazin": 28,
     "spor": 1,
-    "saglik": 28,
+    "saglik": 29,
     "yasam": 2,
     "dunya": 28,
-    "teknoloji": 27,
+    "teknoloji": 29,
     "ekonomi": 3
   }
 }

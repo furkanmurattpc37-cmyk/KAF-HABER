@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 3,
-      "symbol": "heavyrainshowers_day",
-      "time": "2026-12-06T06:00:00Z",
-      "expires": "2026-12-06T07:59:35.393341+00:00"
+      "temp": 4,
+      "symbol": "lightrainshowers_day",
+      "time": "2026-12-06T14:00:00Z",
+      "expires": "2026-12-06T15:46:09.315373+00:00"
     },
     "Ankara": {
-      "temp": 0,
-      "symbol": "lightsnow",
-      "time": "2026-12-06T06:00:00Z",
-      "expires": "2026-12-06T07:59:35.393341+00:00"
+      "temp": 1,
+      "symbol": "cloudy",
+      "time": "2026-12-06T14:00:00Z",
+      "expires": "2026-12-06T15:46:09.315373+00:00"
     },
     "İzmir": {
-      "temp": 6,
+      "temp": 8,
       "symbol": "partlycloudy_day",
-      "time": "2026-12-06T06:00:00Z",
-      "expires": "2026-12-06T07:59:35.393341+00:00"
+      "time": "2026-12-06T14:00:00Z",
+      "expires": "2026-12-06T15:46:09.315373+00:00"
     }
   },
   "prayer": {
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-06T06:59:35.393341+00:00",
+    "checked": "2026-12-06T14:46:09.315373+00:00",
     "standings": [
       [
         1,
@@ -95,13 +95,13 @@
       ],
       [
         7,
-        "KASIMPAŞA A.Ş.",
-        13,
-        23
+        "KOCAELİSPOR",
+        14,
+        24
       ],
       [
         8,
-        "KOCAELİSPOR",
+        "KASIMPAŞA A.Ş.",
         13,
         23
       ],
@@ -125,19 +125,19 @@
       ],
       [
         12,
+        "ERZURUMSPOR FK",
+        14,
+        15
+      ],
+      [
+        13,
         "TÜMOSAN KONYASPOR",
         14,
         14
       ],
       [
-        13,
-        "GENÇLERBİRLİĞİ",
-        13,
-        14
-      ],
-      [
         14,
-        "ERZURUMSPOR FK",
+        "GENÇLERBİRLİĞİ",
         13,
         14
       ],

@@ -1,13 +1,12 @@
 {
-  "checked": "2026-12-06T06:59:35.393341+00:00",
-  "accepted": 0,
+  "checked": "2026-12-06T14:46:09.315373+00:00",
+  "accepted": 4,
   "rejected": {
-    "feed_author": 15,
-    "Unreviewed link": 1
+    "Embedded media or unsafe markup requires review": 1
   },
   "source": "Kendime Yazılar",
   "policy_verified": true,
   "feed_entries": 15,
-  "feed_candidates": 0,
+  "feed_candidates": 15,
   "photo_verified": true
 }
