@@ -1483,14 +1483,25 @@ def column_catalog():
     save('columns-diagnostic.json',diagnostics)
     return items
 
-def column_card(x):
+def group_columns(columns):
+    groups={}
+    for x in sorted(columns,key=lambda r:r['date'],reverse=True):
+        key=x['author'].strip().casefold()
+        group=groups.setdefault(key,[])
+        if not any(r['id']==x['id'] for r in group):group.append(x)
+    return list(groups.values())
+
+def column_profile(group,limit=None):
     def esc(v):return html.escape(str(v),quote=True)
-    path='/yazi/'+x['id']+'/'
-    pic='<img class="writer-portrait" src="'+esc(x['portrait'])+'" alt="'+esc(x['photo_alt'])+'" loading="lazy"><small class="m"><a href="'+esc(x['portrait_source'])+'">'+esc(x['portrait_credit'])+'</a> · <a href="'+esc(x['portrait_license'])+'">Lisans</a></small>'
-    return '<article class="writer-card"><span class="k">İzinli dış analiz · '+esc(x['topic'])+'</span>'+pic+'<h2><a href="'+path+'">'+esc(x['title'])+'</a></h2><p class="m">'+esc(x['author'])+' · '+esc(x['date'])+' · '+esc(x['source'])+'</p><a class="writer-license" href="'+path+'">Tam metni oku</a></article>'
+    x=group[0]
+    pic='<img class="writer-portrait" src="'+esc(x['portrait'])+'" alt="'+esc(x['photo_alt'])+'" loading="lazy"><small class="portrait-credit"><a href="'+esc(x['portrait_source'])+'">'+esc(x['portrait_credit'])+'</a> · <a href="'+esc(x['portrait_license'])+'">Lisans</a></small>'
+    links=[]
+    for row in group[:limit]:
+        links.append('<li><a href="/yazi/'+esc(row['id'])+'/"><strong>'+esc(row['title'])+'</strong></a><span class="m">'+esc(row['date'][:10])+' · Tam metin</span></li>')
+    return '<article class="writer-card writer-profile"><div class="writer-profile-head"><div class="writer-photo">'+pic+'</div><div><span class="k">İzinli dış analiz</span><h2>'+esc(x['author'])+'</h2><p class="m">'+esc(x['source'])+' · '+str(len(group))+' yazı</p></div></div><ul class="writer-articles">'+''.join(links)+'</ul></article>'
 
 def static_columns(columns):
-    return '<h1 class="ch">Yazarlar ve dış analizler</h1><p class="m">Yalnızca tam metin yeniden yayın izni bulunan yazılar. Dış analizler KAF Haber yazar kadrosuna ait değildir.</p><div class="writer-grid">'+''.join(map(column_card,columns))+'</div>'+('' if columns else '<p>İzin ve görsel kontrolünden geçen yazılar burada yayımlanacaktır.</p>')
+    return '<h1 class="ch">Yazarlar ve dış analizler</h1><p class="m">Yalnızca tam metin yeniden yayın izni bulunan yazılar. Dış analizler KAF Haber yazar kadrosuna ait değildir.</p><div class="writer-grid">'+''.join(column_profile(g) for g in group_columns(columns))+'</div>'+('' if columns else '<p>İzin ve görsel kontrolünden geçen yazılar burada yayımlanacaktır.</p>')
 
 def static_column_detail(x):
     def esc(v):return html.escape(str(v),quote=True)
