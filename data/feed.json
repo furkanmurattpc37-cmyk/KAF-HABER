@@ -11199,6 +11199,75 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "5caf96ddaf05537e07dc",
+    "kind": "link",
+    "title": "KKTC'de oy kullanma işlemleri tamamlandı",
+    "date": "2026-12-06T16:11:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/kktcde-oy-kullanma-islemleri-tamamlandi-965629.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC), Cumhuriyet Meclisinde görev yapacak milletvekilleri ile yerel yöneticileri belirlemek üzere yapılan seçimde oy kullanma işlemleri tamamlandı."
+  },
+  {
+    "id": "43bce0d74c426a99e6e6",
+    "kind": "link",
+    "title": "Sakarya ve Kocaeli'ye yeni yatırımla ilave içme suyu sağlanacak",
+    "date": "2026-12-06T16:02:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/sakarya-ve-kocaeliye-yeni-yatirimla-ilave-icme-suyu-saglanacak-965628.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Bakan Yumaklı, Ballıkaya Barajı'ndan Sakarya ve Kocaeli'ye içme suyu ulaştırılması amacıyla 8 milyar lirayı aşan yatırım yapılacağını söyledi."
+  },
+  {
+    "id": "0cde031c23d7edd64da7",
+    "kind": "link",
+    "title": "Beşiktaş'tan 6 gollü galibiyet",
+    "date": "2026-12-06T15:44:00+00:00",
+    "url": "https://www.trthaber.com/haber/spor/besiktastan-6-gollu-galibiyet-965627.html",
+    "source": "TRT Haber – Spor",
+    "category": "Spor"
+  },
+  {
+    "id": "79752c766caddba1c684",
+    "kind": "link",
+    "title": "Hayatını kaybetti",
+    "date": "2026-12-06T15:03:14+00:00",
+    "url": "https://www.haberturk.com/magazin/etek-sari-turkusuyle-hafizalara-kazinan-sanatci-hasan-durak-hayatini-kaybetti-3932759",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/06/ver1796568555/3932759/jpg/200x113",
+    "excerpt": "'Etek Sarı', 'Kayanın Dibinde', 'Bir Ay Doğar' ve 'Leylo Leylo' gibi türküleriyle hafızalara kazınan, Türk halk müziğinin sevilen ismi Hasan Durak yaşamını yitirdi"
+  },
+  {
+    "id": "b648509f501ac9fd8763",
+    "kind": "link",
+    "title": "Kocaeli'nde eğitime kar molası",
+    "date": "2026-12-06T14:44:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kocaelinde-egitime-kar-molasi-965626.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kocaeli'nde kent genelinde beklenen kar yağışı nedeniyle eğitime bir gün ara verildi."
+  },
+  {
+    "id": "604863a68d1d3fbd76be",
+    "kind": "link",
+    "title": "İran'da kadınların hakimlik yapabilmesi için çalışma başlatılması talimatı verildi",
+    "date": "2026-12-06T14:43:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/iranda-kadinlarin-hakimlik-yapabilmesi-icin-calisma-baslatilmasi-talimati-verildi-965625.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
+    "id": "2ae2724b5bfefc33bc8a",
+    "kind": "link",
+    "title": "Hamas, Kassam komutanlarından Subeyh'in İsrail saldırısında öldüğü haberini doğruladı",
+    "date": "2026-12-06T14:38:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/hamas-kassam-komutanlarindan-subeyhin-israil-saldirisinda-oldugu-haberini-dogruladi-965624.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Hamas Siyasi Büro Üyesi Basim Naim, hareketin askeri kanadı İzzeddin el-Kassam Tugayları komutanlarından \"Ebu Celal\" lakaplı Nafiz Subeyh'in İsrail saldırısında hayatını kaybettiği haberini doğruladı."
+  },
+  {
     "id": "5f81e34f5b99e4a7cf63",
     "kind": "link",
     "title": "Türkiye'den Pakistan'a taziye mesajı",

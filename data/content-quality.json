@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-06T14:46:09+00:00",
-  "total": 1039,
+  "generated_at": "2026-12-06T16:18:41+00:00",
+  "total": 1046,
   "categories": {
-    "Spor": {
-      "total": 83,
-      "fresh_48h": 7,
-      "complete": 59,
-      "original": 5,
-      "with_photo": 60,
-      "long_400_words": 2,
-      "short_source_record": 24
-    },
-    "Gündem": {
-      "total": 355,
-      "fresh_48h": 88,
-      "complete": 99,
-      "original": 1,
-      "with_photo": 90,
-      "long_400_words": 16,
-      "short_source_record": 254
-    },
     "Dünya": {
-      "total": 179,
-      "fresh_48h": 36,
+      "total": 182,
+      "fresh_48h": 37,
       "complete": 19,
       "original": 0,
       "with_photo": 20,
       "long_400_words": 3,
-      "short_source_record": 158
-    },
-    "Magazin": {
-      "total": 99,
-      "fresh_48h": 23,
-      "complete": 19,
-      "original": 0,
-      "with_photo": 20,
-      "long_400_words": 1,
-      "short_source_record": 80
+      "short_source_record": 161
     },
     "Ekonomi": {
-      "total": 137,
+      "total": 138,
       "fresh_48h": 18,
       "complete": 56,
       "original": 3,
       "with_photo": 60,
       "long_400_words": 7,
-      "short_source_record": 77
+      "short_source_record": 78
+    },
+    "Spor": {
+      "total": 84,
+      "fresh_48h": 8,
+      "complete": 59,
+      "original": 5,
+      "with_photo": 60,
+      "long_400_words": 2,
+      "short_source_record": 25
+    },
+    "Magazin": {
+      "total": 100,
+      "fresh_48h": 23,
+      "complete": 19,
+      "original": 0,
+      "with_photo": 20,
+      "long_400_words": 1,
+      "short_source_record": 81
+    },
+    "Gündem": {
+      "total": 356,
+      "fresh_48h": 85,
+      "complete": 99,
+      "original": 1,
+      "with_photo": 90,
+      "long_400_words": 16,
+      "short_source_record": 255
     },
     "Sağlık": {
       "total": 31,
@@ -93,14 +93,14 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 180,
+  "fresh_48h": 179,
   "complete": 380,
   "original": 9,
   "with_photo": 381,
   "long_400_words": 48,
-  "short_source_record": 643,
+  "short_source_record": 650,
   "published": 381,
-  "pending_photo": 658,
+  "pending_photo": 665,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 90,
