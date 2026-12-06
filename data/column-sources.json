@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "rule": "Yalnızca tam metin ve fotoğraf izni doğrulanan, aktarım adaptörü test edilmiş kaynaklar etkinleştirilir. Adaylar KAF Haber kadrosu değildir ve kamuya açık yazar kartlarında gösterilmez.",
+  "sources": [
+    {
+      "id": "mahfi-egilmez",
+      "name": "Mahfi Eğilmez",
+      "topic": "Ekonomi",
+      "source": "Kendime Yazılar",
+      "home": "https://www.mahfiegilmez.com/",
+      "feed": "https://www.mahfiegilmez.com/feeds/posts/default?alt=atom&max-results=15",
+      "text_rights": "verified",
+      "photo_rights": "verified_archive",
+      "policy": "https://www.mahfiegilmez.com/p/uyar.html",
+      "adapter": "mahfi",
+      "enabled": true
+    },
+    {
+      "id": "omer-seyfullah-hasiripi",
+      "name": "Ömer Seyfullah Hasıripi",
+      "topic": "Sağlık",
+      "source": "Kişisel uzmanlık blogu",
+      "home": "https://omerhasiripi.com/blog/",
+      "text_rights": "verified",
+      "policy": "https://omerhasiripi.com/icerik-kullanimi/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "adem-yuksel",
+      "name": "Adem Yüksel",
+      "topic": "Teknoloji ve bilim",
+      "source": "Kişisel makaleler",
+      "home": "https://ademyuksel.com/makaleler/",
+      "text_rights": "article_specific",
+      "policy": "https://ademyuksel.com/makaleler/sablon-makale/",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "murat-yetkin",
+      "name": "Murat Yetkin",
+      "topic": "Siyaset",
+      "source": "YetkinReport",
+      "home": "https://yetkinreport.com/",
+      "text_rights": "pending",
+      "photo_rights": "verified_license_candidate",
+      "enabled": false
+    },
+    {
+      "id": "mehmet-ogutcu",
+      "name": "Mehmet Öğütçü",
+      "topic": "Dış politika",
+      "source": "YetkinReport",
+      "home": "https://yetkinreport.com/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "utku-perktas",
+      "name": "Utku Perktaş",
+      "topic": "Çevre",
+      "source": "YetkinReport",
+      "home": "https://yetkinreport.com/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "yalim-eralp",
+      "name": "Yalım Eralp",
+      "topic": "Dış politika",
+      "source": "Serbestiyet",
+      "home": "https://serbestiyet.com/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "vahap-coskun",
+      "name": "Vahap Coşkun",
+      "topic": "Hukuk ve siyaset",
+      "source": "Serbestiyet",
+      "home": "https://serbestiyet.com/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "ali-fikri-isik",
+      "name": "Ali Fikri Işık",
+      "topic": "Spor",
+      "source": "Serbestiyet",
+      "home": "https://serbestiyet.com/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "leman-atalay",
+      "name": "Leman Atalay",
+      "topic": "Kültür ve sanat",
+      "source": "Bilim ve Gelecek",
+      "home": "https://bilimvegelecek.com.tr/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    },
+    {
+      "id": "neslihan-turan",
+      "name": "Neslihan Turan",
+      "topic": "Teknoloji ve çevre",
+      "source": "Özgür Yazılım Derneği",
+      "home": "https://www.oyd.org.tr/yazilar/",
+      "text_rights": "pending",
+      "photo_rights": "pending",
+      "enabled": false
+    }
+  ]
+}
