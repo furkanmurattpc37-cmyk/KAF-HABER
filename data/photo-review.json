@@ -1,5 +1,75 @@
 [
   {
+    "id": "5c174aad4f51900d7bec",
+    "title": "Kontrolden çıkan taksi direğe çarptı, motoru yola savruldu",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kontrolden-cikan-taksi-direge-carpti-motoru-yola-savruldu-965583.html",
+    "candidate": ""
+  },
+  {
+    "id": "33598cd77e13808ee897",
+    "title": "Bir düşünce insanı: Teoman Duralı",
+    "source": "TRT Haber – Kültür Sanat",
+    "url": "https://www.trthaber.com/haber/kultur-sanat/bir-dusunce-insani-teoman-durali-965584.html",
+    "candidate": ""
+  },
+  {
+    "id": "ba9f62684df4f4309a28",
+    "title": "Husilerin Riyad'ı hedef alan 2 İHA saldırısı engellendi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/husilerin-riyadi-hedef-alan-2-iha-saldirisi-engellendi-965582.html",
+    "candidate": ""
+  },
+  {
+    "id": "935031856b6a45e10375",
+    "title": "KKTC sandık başında",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/kktc-sandik-basinda-965581.html",
+    "candidate": ""
+  },
+  {
+    "id": "e71004aff1e02afaba99",
+    "title": "Yemen ordusu Husilere hava saldırıları düzenledi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/yemen-ordusu-husilere-hava-saldirilari-duzenledi-965580.html",
+    "candidate": ""
+  },
+  {
+    "id": "37c0c5f459c3ca25b482",
+    "title": "Kayseri'de çıkan yangında iş yeri küle döndü",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kayseride-cikan-yanginda-is-yeri-kule-dondu-965579.html",
+    "candidate": ""
+  },
+  {
+    "id": "82a0c5638b1fb563df47",
+    "title": "İstanbul'da karla karışık yağmur etkili oldu",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-karla-karisik-yagmur-etkili-oldu-965578.html",
+    "candidate": ""
+  },
+  {
+    "id": "f23e371ec2ed5087cd86",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "d47bb03b98b24dd60b50",
+    "title": "EURO 2028 Elemeleri Kura �ekimi Bug�n Belfast'ta Ger�ekle�tirilecek",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=202&ftxtID=52109",
+    "candidate": ""
+  },
+  {
+    "id": "d4952d5989dc7f114761",
+    "title": "Haftan�n Program�",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=600&ftxtID=2966",
+    "candidate": ""
+  },
+  {
     "id": "rg-e24387679b298070b682",
     "title": "–– Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
     "source": "Resmî Gazete",
@@ -196,18 +266,18 @@
     "candidate": ""
   },
   {
-    "id": "0dd83b7b7d3d37be15b7",
-    "title": "Hamas: Yakıt girişinin engellenmesi Gazzede sağlık sistemini çöküşe sürüklüyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/hamas-yakit-girisinin-engellenmesi-gazzede-saglik-sistemini-cokuse-surukluyor-965550.html",
-    "candidate": ""
-  },
-  {
     "id": "4fe16220b7ae546f60b6",
     "title": "\"Psikolojisini bozup delirteceğim\"",
     "source": "Habertürk – Magazin",
     "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-in-yeni-bolum-tanitimi-3932574",
     "candidate": "https://im.haberturk.com/l/2026/12/05/ver1796468958/3932574/jpg/200x113"
+  },
+  {
+    "id": "0dd83b7b7d3d37be15b7",
+    "title": "Hamas: Yakıt girişinin engellenmesi Gazzede sağlık sistemini çöküşe sürüklüyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/hamas-yakit-girisinin-engellenmesi-gazzede-saglik-sistemini-cokuse-surukluyor-965550.html",
+    "candidate": ""
   },
   {
     "id": "9d21bc85887daa37c4fe",
@@ -558,13 +628,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/gazzede-12-cadir-kampi-sular-altinda-kaldi-965506.html",
     "candidate": ""
-  },
-  {
-    "id": "f23e371ec2ed5087cd86",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "b315f12d9159ca80821c",
@@ -3763,20 +3826,6 @@
     "title": "İzmir’in erişilebilirlik projelerine kongrede iki ödül",
     "source": "İzmir Büyükşehir Belediyesi",
     "url": "https://izmir.bel.tr/tr/Haberler/uluslararasi-kongrede-izmir-e-iki-odul/59925/156",
-    "candidate": ""
-  },
-  {
-    "id": "d47bb03b98b24dd60b50",
-    "title": "EURO 2028 Elemeleri Kura �ekimi Bug�n Belfast'ta Ger�ekle�tirilecek",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=202&ftxtID=52109",
-    "candidate": ""
-  },
-  {
-    "id": "d4952d5989dc7f114761",
-    "title": "Haftan�n Program�",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=600&ftxtID=2966",
     "candidate": ""
   },
   {
