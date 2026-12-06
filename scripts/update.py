@@ -1470,7 +1470,8 @@ def column_catalog():
     # New/unpublished entries take priority; keep retrying older eligible articles
     # in rotation rather than fetching the same five items on every build.
     tried=cache.get('attempted',{}) or {}
-    candidates.sort(key=lambda x:(x[0] in cached,tried.get(x[0],''),x[2]),reverse=False)
+    candidates.sort(key=lambda x:x[2],reverse=True)
+    candidates.sort(key=lambda x:(x[0] in cached,tried.get(x[0],'')))
     for url,title,date,body in candidates[:5]:
         tried[url]=NOW.isoformat()
         try:
