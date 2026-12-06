@@ -258,6 +258,16 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(u.column_text(u.lx.fromstring(out)),before)
         self.assertIn('Son cümle.',out)
         self.assertNotIn('Word formatting',out)
+    def test_column_word_footnotes_preserve_text(self):
+        node=u.lx.fragment_fromstring('<div><p>'+'Özgün metin. '*120+'<a name="_ednref1" href="file:///C:/draft.docx#_edn1">[1]</a></p><p><a name="_edn1" href="file:///C:/draft.docx#_ednref1">[1]</a> Dipnot.</p></div>')
+        before=u.column_text(node)
+        out=u.column_body(node)
+        self.assertEqual(u.column_text(u.lx.fromstring(out)),before)
+        self.assertIn('href="#_edn1"',out)
+        self.assertNotIn('file:',out)
+    def test_distinct_headlines_preserves_first_record(self):
+        rows=[{'id':'new','title':'Süper Lig puan durumu'},{'id':'old','title':'Süper Lig puan durumu'},{'id':'different','title':'Yeni haber'}]
+        self.assertEqual([x['id'] for x in u.distinct_headlines(rows)],['new','different'])
     def test_column_rejects_missing_or_unlicensed_content(self):
         for markup in ['<p>Kısa özet</p>','<div><p>'+'Özgün metin. '*120+'</p><img src="https://example.org/image.jpg"></div>','<div><p>'+'Özgün metin. '*120+'</p><a href="javascript:alert(1)">Bağlantı</a></div>']:
             with self.assertRaises(ValueError):
