@@ -1,11 +1,75 @@
 {
-  "checked": "2026-12-06T16:18:41.492795+00:00",
-  "accepted": 3,
+  "checked": "2026-12-06T18:13:06.761247+00:00",
+  "accepted": 5,
   "rejected": {
-    "Embedded media or unsafe markup requires review": 2
+    "Embedded media or unsafe markup requires review": 3
   },
   "source": "Kendime Yazılar",
   "policy_verified": true,
+  "registered_writers": 11,
+  "enabled_writers": 1,
+  "pending_writers": [
+    {
+      "id": "omer-seyfullah-hasiripi",
+      "name": "Ömer Seyfullah Hasıripi",
+      "text_rights": "verified",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "adem-yuksel",
+      "name": "Adem Yüksel",
+      "text_rights": "article_specific",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "murat-yetkin",
+      "name": "Murat Yetkin",
+      "text_rights": "pending",
+      "photo_rights": "verified_license_candidate"
+    },
+    {
+      "id": "mehmet-ogutcu",
+      "name": "Mehmet Öğütçü",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "utku-perktas",
+      "name": "Utku Perktaş",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "yalim-eralp",
+      "name": "Yalım Eralp",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "vahap-coskun",
+      "name": "Vahap Coşkun",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "ali-fikri-isik",
+      "name": "Ali Fikri Işık",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "leman-atalay",
+      "name": "Leman Atalay",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    },
+    {
+      "id": "neslihan-turan",
+      "name": "Neslihan Turan",
+      "text_rights": "pending",
+      "photo_rights": "pending"
+    }
+  ],
   "feed_entries": 15,
   "feed_candidates": 15,
   "photo_verified": true

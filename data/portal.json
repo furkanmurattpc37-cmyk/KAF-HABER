@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 4,
-      "symbol": "lightrainshowers_night",
-      "time": "2026-12-06T16:00:00Z",
-      "expires": "2026-12-06T17:18:41.492795+00:00"
+      "temp": 3,
+      "symbol": "lightsleetshowers_night",
+      "time": "2026-12-06T17:00:00Z",
+      "expires": "2026-12-06T19:13:06.761247+00:00"
     },
     "Ankara": {
-      "temp": 0,
+      "temp": -1,
       "symbol": "cloudy",
-      "time": "2026-12-06T15:00:00Z",
-      "expires": "2026-12-06T17:18:41.492795+00:00"
+      "time": "2026-12-06T18:00:00Z",
+      "expires": "2026-12-06T19:13:06.761247+00:00"
     },
     "İzmir": {
-      "temp": 7,
+      "temp": 6,
       "symbol": "partlycloudy_night",
-      "time": "2026-12-06T15:00:00Z",
-      "expires": "2026-12-06T17:18:41.492795+00:00"
+      "time": "2026-12-06T18:00:00Z",
+      "expires": "2026-12-06T19:13:06.761247+00:00"
     }
   },
   "prayer": {
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-06T14:46:09.315373+00:00",
+    "checked": "2026-12-06T18:13:06.761247+00:00",
     "standings": [
       [
         1,
@@ -66,20 +66,20 @@
       [
         2,
         "TRABZONSPOR A.Ş.",
-        13,
-        31
+        14,
+        34
       ],
       [
         3,
-        "AMED SPORTİF FAALİYETLER",
+        "BEŞİKTAŞ A.Ş.",
         14,
-        27
+        29
       ],
       [
         4,
-        "BEŞİKTAŞ A.Ş.",
-        13,
-        26
+        "AMED SPORTİF FAALİYETLER",
+        14,
+        27
       ],
       [
         5,
@@ -120,25 +120,25 @@
       [
         11,
         "ARCA ÇORUM FK",
-        13,
+        14,
         16
       ],
       [
         12,
-        "ERZURUMSPOR FK",
+        "GENÇLERBİRLİĞİ",
         14,
         15
       ],
       [
         13,
-        "TÜMOSAN KONYASPOR",
+        "ERZURUMSPOR FK",
         14,
-        14
+        15
       ],
       [
         14,
-        "GENÇLERBİRLİĞİ",
-        13,
+        "TÜMOSAN KONYASPOR",
+        14,
         14
       ],
       [
@@ -150,7 +150,7 @@
       [
         16,
         "SAMSUNSPOR A.Ş.",
-        13,
+        14,
         10
       ],
       [
@@ -162,8 +162,8 @@
       [
         18,
         "EYÜPSPOR",
-        13,
-        3
+        14,
+        4
       ]
     ]
   },

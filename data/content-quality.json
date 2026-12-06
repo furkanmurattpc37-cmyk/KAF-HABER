@@ -1,15 +1,33 @@
 {
-  "generated_at": "2026-12-06T16:18:41+00:00",
-  "total": 1046,
+  "generated_at": "2026-12-06T18:13:06+00:00",
+  "total": 1054,
   "categories": {
+    "Spor": {
+      "total": 86,
+      "fresh_48h": 10,
+      "complete": 60,
+      "original": 6,
+      "with_photo": 61,
+      "long_400_words": 2,
+      "short_source_record": 26
+    },
+    "Gündem": {
+      "total": 361,
+      "fresh_48h": 85,
+      "complete": 99,
+      "original": 1,
+      "with_photo": 90,
+      "long_400_words": 16,
+      "short_source_record": 260
+    },
     "Dünya": {
-      "total": 182,
-      "fresh_48h": 37,
+      "total": 183,
+      "fresh_48h": 36,
       "complete": 19,
       "original": 0,
       "with_photo": 20,
       "long_400_words": 3,
-      "short_source_record": 161
+      "short_source_record": 162
     },
     "Ekonomi": {
       "total": 138,
@@ -20,15 +38,6 @@
       "long_400_words": 7,
       "short_source_record": 78
     },
-    "Spor": {
-      "total": 84,
-      "fresh_48h": 8,
-      "complete": 59,
-      "original": 5,
-      "with_photo": 60,
-      "long_400_words": 2,
-      "short_source_record": 25
-    },
     "Magazin": {
       "total": 100,
       "fresh_48h": 23,
@@ -37,15 +46,6 @@
       "with_photo": 20,
       "long_400_words": 1,
       "short_source_record": 81
-    },
-    "Gündem": {
-      "total": 356,
-      "fresh_48h": 85,
-      "complete": 99,
-      "original": 1,
-      "with_photo": 90,
-      "long_400_words": 16,
-      "short_source_record": 255
     },
     "Sağlık": {
       "total": 31,
@@ -93,21 +93,21 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 179,
-  "complete": 380,
-  "original": 9,
-  "with_photo": 381,
+  "fresh_48h": 180,
+  "complete": 381,
+  "original": 10,
+  "with_photo": 382,
   "long_400_words": 48,
-  "short_source_record": 650,
-  "published": 381,
-  "pending_photo": 665,
+  "short_source_record": 657,
+  "published": 382,
+  "pending_photo": 672,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 90,
     "Ekonomi": 60,
     "Dünya": 20,
     "Politika": 50,
-    "Spor": 60,
+    "Spor": 61,
     "Teknoloji": 21,
     "Sağlık": 15,
     "Yaşam": 21,
@@ -115,5 +115,5 @@
     "Magazin": 20,
     "Video": 0
   },
-  "published_full_text": 365
+  "published_full_text": 366
 }

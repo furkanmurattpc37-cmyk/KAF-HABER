@@ -277,3 +277,17 @@ footer img{background:none;border:0;padding:0;height:56px}
 .column-detail .txt div{margin-bottom:12px}
 .column-detail .writer-license{color:var(--red);font-weight:700}
 @media(max-width:520px){.column-detail .column-photo{float:none;width:145px;margin:10px 0}}
+
+/* One compact profile per author; individual texts keep their own permanent URL. */
+.writer-grid,#au.writer-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.writer-grid>.writer-profile:only-child{grid-column:1/-1;max-width:920px;width:100%}
+.writer-profile .writer-profile-head{display:grid;grid-template-columns:116px minmax(0,1fr);gap:16px;align-items:start}
+.writer-profile .writer-photo{min-width:0}
+.writer-profile .writer-portrait{width:116px;height:87px;aspect-ratio:4/3;object-fit:contain;margin:0 0 5px}
+.writer-profile h2{font-size:24px;margin:7px 0;color:var(--navy)}
+.writer-profile .portrait-credit{font-size:9px;overflow-wrap:anywhere}
+.writer-articles{margin:14px 0 0;padding:0;list-style:none}
+.writer-articles li{border-top:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column;gap:5px}
+.writer-articles li a{font-size:17px;line-height:1.35}
+.writer-articles li a:hover{color:var(--red)}
+@media(max-width:720px){.writer-grid,#au.writer-grid{grid-template-columns:1fr}.writer-profile .writer-profile-head{grid-template-columns:100px minmax(0,1fr)}.writer-profile .writer-portrait{width:100px;height:75px}.writer-profile h2{font-size:21px}}
