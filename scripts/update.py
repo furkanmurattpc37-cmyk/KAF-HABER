@@ -1423,7 +1423,12 @@ def mahfi_article(url,title,date,feed_body=None):
     return {'id':hashlib.sha256(url.encode()).hexdigest()[:16],'author':'Mahfi Eğilmez','date':date,'title':title,'url':url,'source':'Kendime Yazılar','topic':'Ekonomi','mode':'licensed','policy':MAHFI_POLICY,'body_html':column_body(nodes[0])}
 
 def column_catalog():
-    diagnostics={'checked':NOW.isoformat(),'accepted':0,'rejected':{},'source':'Kendime Yazılar','policy_verified':False}
+    registry=load('column-sources.json',{}) or {}
+    profiles=[x for x in registry.get('sources',[]) if isinstance(x,dict) and x.get('id')]
+    diagnostics={'checked':NOW.isoformat(),'accepted':0,'rejected':{},'source':'Kendime Yazılar','policy_verified':False,
+                 'registered_writers':len(profiles),
+                 'enabled_writers':sum(x.get('enabled') is True and x.get('adapter')=='mahfi' and x.get('text_rights')=='verified' and x.get('photo_rights') in ('verified','verified_archive') for x in profiles),
+                 'pending_writers':[{'id':x['id'],'name':x.get('name'),'text_rights':x.get('text_rights'),'photo_rights':x.get('photo_rights')} for x in profiles if x.get('enabled') is not True]}
     def reject(reason):
         diagnostics['rejected'][reason]=diagnostics['rejected'].get(reason,0)+1
     cache=load('columns-full.json',{}) or {}
@@ -1462,7 +1467,12 @@ def column_catalog():
     # This one article was independently reviewed; fallback if feed is unavailable.
     if not any(x[0]==MAHFI_SEED for x in candidates):
         candidates.append((MAHFI_SEED,'Düşük Büyüme, Düşük PMI, Yüksek İşsizlik ve Yüksek Enflasyon','2026-12-02',None))
+    # New/unpublished entries take priority; keep retrying older eligible articles
+    # in rotation rather than fetching the same five items on every build.
+    tried=cache.get('attempted',{}) or {}
+    candidates.sort(key=lambda x:(x[0] in cached,tried.get(x[0],''),x[2]),reverse=False)
     for url,title,date,body in candidates[:5]:
+        tried[url]=NOW.isoformat()
         try:
             cached[url]=mahfi_article(url,title,date,body)
         except Exception as exc:
@@ -1470,7 +1480,7 @@ def column_catalog():
             # A changed or unverifiable source article cannot silently become a summary.
             if isinstance(exc,ValueError):cached.pop(url,None)
     items=sorted(cached.values(),key=lambda x:x['date'],reverse=True)[:80]
-    save('columns-full.json',{'items':items})
+    save('columns-full.json',{'items':items,'attempted':{k:v for k,v in tried.items() if column_url(k) and isinstance(v,str) and (when(v) or NOW)>=NOW-dt.timedelta(days=100)}})
     try:
         photo=mahfi_archive_photo()
         for x in items:x.update(photo)
