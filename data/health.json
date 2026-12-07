@@ -3,17 +3,17 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+  "Ankara Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "TCMB": {
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -34,10 +34,6 @@
   "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
-  },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "TRT Haber – Ekonomi": {
     "ok": true,
@@ -71,6 +67,10 @@
     "ok": true,
     "count": 0
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
@@ -87,13 +87,9 @@
     "ok": true,
     "count": 8
   },
-  "MEB": {
-    "ok": true,
-    "count": 5
-  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 89
+    "count": 88
   },
   "Basın Bültenleri": {
     "ok": true,
@@ -102,5 +98,9 @@
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   }
 }

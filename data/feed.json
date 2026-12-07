@@ -11199,6 +11199,76 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "63a48c0f3bd234748e98",
+    "kind": "link",
+    "title": "Kabine yoğun gündemle Beştepe'de toplanacak",
+    "date": "2026-12-07T02:02:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/kabine-yogun-gundemle-bestepede-toplanacak-965656.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Kabine, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında Beştepe'de toplanacak."
+  },
+  {
+    "id": "ad409d6ff0a286a36c88",
+    "kind": "link",
+    "title": "Sarıyer'de gemi karaya oturdu",
+    "date": "2026-12-07T01:07:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/sariyerde-gemi-karaya-oturdu-965655.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle sürüklenen Komorlar bayraklı kuru yük gemisi karaya oturdu."
+  },
+  {
+    "id": "a7fc042607dabd08285f",
+    "kind": "link",
+    "title": "KKTC'de genel seçimin resmi olmayan sonuçlarına göre CTP birinci parti oldu",
+    "date": "2026-12-07T01:03:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/kktcde-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-oldu-965654.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
+    "id": "17993ab6222c9e18e199",
+    "kind": "link",
+    "title": "İstanbul'un bazı ilçelerinde eğitime ara verildi",
+    "date": "2026-12-07T00:57:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulun-bazi-ilcelerinde-egitime-ara-verildi-965653.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Valisi Davut Gül, olumsuz hava koşulları nedeniyle Çatalca ve Silivri'de eğitim ve öğretime 1 gün ara verildiğini duyurdu"
+  },
+  {
+    "id": "ffe282e2d5c96e23c044",
+    "kind": "link",
+    "title": "Bakan Çiftçi eğitime ara verilen il ve ilçeleri açıkladı",
+    "date": "2026-12-07T00:52:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-egitime-ara-verilen-il-ve-ilceleri-acikladi-965652.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "İçişleri Bakanı Mustafa Çiftçi, olumsuz hava koşulları nedeniyle 11 ilin tamamında, 19 ilin çeşitli ilçelerinde eğitime 1 gün ara verildiğini belirtti."
+  },
+  {
+    "id": "231a3e71324d7b7e3285",
+    "kind": "link",
+    "title": "Kahramanmaraş'ta kaybolan kişi aranıyor",
+    "date": "2026-12-07T00:35:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-kaybolan-kisi-araniyor-965651.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kahramanmaraş'ın Göksun ilçesinde avlanmak için gittiği dağlık alanda kaybolan 55 yaşındaki kişinin bulunması için arama çalışması başlatıldı."
+  },
+  {
+    "id": "f23e371ec2ed5087cd86",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-07",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "ca1dfa4d10d1aa8aca38",
     "kind": "link",
     "title": "GöksunKayseri kara yolu tır ve çekiciler için ulaşıma kapandı",
@@ -12031,17 +12101,6 @@
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
     "excerpt": "İstanbul Sarıyer'de karla karışık yağmur ve dolu etkili oldu."
-  },
-  {
-    "id": "f23e371ec2ed5087cd86",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-06",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "d47bb03b98b24dd60b50",
