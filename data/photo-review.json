@@ -1,9 +1,653 @@
 [
   {
+    "id": "1c5e6b6c573d0784d2af",
+    "title": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan petrol tankeri alev aldı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi-965736.html",
+    "candidate": ""
+  },
+  {
+    "id": "7ec6855e6a5aa369b25c",
+    "title": "Türk müziğinin acı günü",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/erol-sayan-hayatini-kaybetti-3933014",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796649586/3933014/jpg/200x113"
+  },
+  {
+    "id": "b7d0d4c35c4162eec979",
+    "title": "Gazze'deki Sivil Savunma: Çadırlardaki yüz binlerce kişinin hayatı tehlike altında",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/gazzedeki-sivil-savunma-cadirlardaki-yuz-binlerce-kisinin-hayati-tehlike-altinda-965735.html",
+    "candidate": ""
+  },
+  {
+    "id": "854af49940601f722634",
+    "title": "İngiltere'de çocukların sosyal medya hesapları, diğer kullanıcıların arkadaş listelerinde görünmeyecek",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ingilterede-cocuklarin-sosyal-medya-hesaplari-diger-kullanicilarin-arkadas-listelerinde-gorunmeyecek-965733.html",
+    "candidate": ""
+  },
+  {
+    "id": "1ffd5cf56ea9eab08b7b",
+    "title": "Batman'in motoruna rekor fiyat",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/batman-in-kara-sovalye-filmindeki-motosikleti-567-bin-sterline-satildi-3932682",
+    "candidate": "https://im.haberturk.com/l/2026/12/06/ver1796651638/3932682/jpg/200x113"
+  },
+  {
+    "id": "cc7b311542664a1001a6",
+    "title": "Yeniden İstanbul'da",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/piyanist-ve-besteci-tony-ann-yeniden-istanbul-da-3933042",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796651380/3933042/jpg/200x113"
+  },
+  {
+    "id": "7669523e8ce38895637d",
+    "title": "Sıla'dan 'kıskançlık' açıklaması",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/ilker-kaleli-ile-yollari-ayrilan-sila-dan-kiskanclik-aciklamasi-3932920",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796637130/3932920/jpg/200x113"
+  },
+  {
+    "id": "745409f0a994292a3990",
+    "title": "Gizemli sevgilisiyle aşka geldi",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/emma-watson-gizemli-sevgilisiyle-opusurken-goruntulendi-3932974",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796640192/3932974/jpg/200x113"
+  },
+  {
+    "id": "61e07d3eb6ea9e17facf",
+    "title": "Filistin'den Gazze'de kış şartlarının ağırlaşması uyarısı ve konteyner ev talebi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/filistinden-gazzede-kis-sartlarinin-agirlasmasi-uyarisi-ve-konteyner-ev-talebi-965730.html",
+    "candidate": ""
+  },
+  {
+    "id": "deaedb8b92ab054cbb1c",
+    "title": "Türk pilotun ilk Eurofighter uçuşu",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/turk-pilotun-ilk-eurofighter-ucusu-965729.html",
+    "candidate": ""
+  },
+  {
+    "id": "78bc9d20b6a6b929e618",
+    "title": "Üçüncü çocuğuyla görüntülendi",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/karlie-kloss-ucuncu-cocuguyla-yuruyuste-3933038",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796650014/3933038/jpg/200x113"
+  },
+  {
+    "id": "d3caf8e0d4559344ad67",
+    "title": "Polatlı'da 53 bin 400 sentetik uyuşturucu ele geçirildi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/polatlida-53-bin-400-sentetik-uyusturucu-ele-gecirildi-965728.html",
+    "candidate": ""
+  },
+  {
+    "id": "bd9fa7b34329c1942074",
+    "title": "A Milli Futbol Takımı'nın EURO 2028 Elemeleri fikstürü belli oldu",
+    "source": "TRT Haber – Spor",
+    "url": "https://www.trthaber.com/haber/spor/a-milli-futbol-takiminin-euro-2028-elemeleri-fiksturu-belli-oldu-965727.html",
+    "candidate": ""
+  },
+  {
+    "id": "ab163301f35246aa4be8",
+    "title": "Ukrayna Devlet Başkanı Zelenski: Amerika bu savaşı bitirebilir",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/ukrayna-devlet-baskani-zelenski-amerika-bu-savasi-bitirebilir-965726.html",
+    "candidate": ""
+  },
+  {
+    "id": "50457ce2b538cc0fd9e4",
+    "title": "Tesla ve SpaceX birleşme görüşmelerini sonlandırdı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/tesla-ve-spacex-birlesme-gorusmelerini-sonlandirdi-965725.html",
+    "candidate": ""
+  },
+  {
+    "id": "36eb9fa14096cd238b1a",
+    "title": "Yapay zeka yaşlanma karşıtı ilacın geliştirilmesini hızlandırdı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/yapay-zeka-yaslanma-karsiti-ilacin-gelistirilmesini-hizlandirdi-965724.html",
+    "candidate": ""
+  },
+  {
+    "id": "18370d8583776a56a4e5",
+    "title": "Soykırımcı İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda son 24 saatte 6 Filistinli hayatını kaybetti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/soykirimci-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-6-filistinli-hayatini-kaybetti-965722.html",
+    "candidate": ""
+  },
+  {
+    "id": "b62d68502709c1fcce8a",
+    "title": "Şebi Arus haftasında dev adım: Mevlana'nın yazılı mirası dünyayla buluştu",
+    "source": "TRT Haber – Kültür Sanat",
+    "url": "https://www.trthaber.com/haber/kultur-sanat/seb-i-arus-haftasinda-dev-adim-mevlananin-yazili-mirasi-dunyayla-bulustu-965723.html",
+    "candidate": ""
+  },
+  {
+    "id": "bacc31d957f62ab7655a",
+    "title": "Kara yollarında 14 bin 303 personelle kış nöbeti",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kara-yollarinda-14-bin-303-personelle-kis-nobeti-965721.html",
+    "candidate": ""
+  },
+  {
+    "id": "fd62b4dda1d8a422df94",
+    "title": "Anthropic, toplu telif davası kapsamında Harry Potter yayıncısı Bloomsburyye ilk ödemesini yaptı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/anthropic-toplu-telif-davasi-kapsaminda-harry-potter-yayincisi-bloomsburyye-ilk-odemesini-yapti-965720.html",
+    "candidate": ""
+  },
+  {
+    "id": "9e6c62c5fa7b5d34ffae",
+    "title": "TürkRus Şehircilik Çalışma Grubu toplantısında Asrın İnşa Seferberliği anlatıldı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/turk-rus-sehircilik-calisma-grubu-toplantisinda-asrin-insa-seferberligi-anlatildi-965719.html",
+    "candidate": ""
+  },
+  {
+    "id": "2755c631b8926a2cbabc",
+    "title": "Bakan Bolat, Toyota Motor Avrupa Başkanı Yoshihiro Nakata ile görüştü",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-toyota-motor-avrupa-baskani-yoshihiro-nakata-ile-gorustu-965718.html",
+    "candidate": ""
+  },
+  {
+    "id": "51b53ad6086e6e36cb89",
+    "title": "Geçici Koruyucu Aile Modeli 81 ilin tamamına yaygınlaştırılıyor",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/gecici-koruyucu-aile-modeli-81-ilin-tamamina-yayginlastiriliyor-965717.html",
+    "candidate": ""
+  },
+  {
+    "id": "ae631651f16c13c73c68",
+    "title": "KKTC'de yerel seçimlere ilişkin kesin olmayan sonuçlar açıklandı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/kktcde-yerel-secimlere-iliskin-kesin-olmayan-sonuclar-aciklandi-965716.html",
+    "candidate": ""
+  },
+  {
+    "id": "9e1e0ee1fc8c2c9a6517",
+    "title": "Mülki idare amirlerine karşılama ve uğurlama genelgesi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/mulki-idare-amirlerine-karsilama-ve-ugurlama-genelgesi-965715.html",
+    "candidate": ""
+  },
+  {
+    "id": "fcb920c0acdc00538ccb",
+    "title": "Kızını evlendirdi",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/vahe-kilicarslan-in-kizi-audrean-melisa-kilicarslan-evlendi-3932982",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796641570/3932982/jpg/200x113"
+  },
+  {
+    "id": "d0b55722735e9fd8271f",
+    "title": "18 ilde operasyon: Yaklaşık 39 milyon liralık kaçak alkol ele geçirildi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/18-ilde-operasyon-yaklasik-39-milyon-liralik-kacak-alkol-ele-gecirildi-965714.html",
+    "candidate": ""
+  },
+  {
+    "id": "3bc108e859fafa8b86c1",
+    "title": "Gazze'de şiddetli yağış ve fırtına, 2 Aralık'tan bu yana 144 bin Filistinlinin hayatını olumsuz etkiledi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/gazzede-siddetli-yagis-ve-firtina-2-araliktan-bu-yana-144-bin-filistinlinin-hayatini-olumsuz-etkiledi-965712.html",
+    "candidate": ""
+  },
+  {
+    "id": "355d65f2773b28615b43",
+    "title": "Burdur'da evde sağlık hizmeti hastaların ayağına gidiyor",
+    "source": "TRT Haber – Sağlık",
+    "url": "https://www.trthaber.com/haber/saglik/burdurda-evde-saglik-hizmeti-hastalarin-ayagina-gidiyor-965713.html",
+    "candidate": ""
+  },
+  {
+    "id": "17f913306e5a76db10be",
+    "title": "\"Artık susmayacağım\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/berfin-ozturk-oyuncu-erdal-ayna-cinsel-saldiridan-1-yil-8-ay-hapis-cezasi-aldi-3932943",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796634594/3932943/jpg/200x113"
+  },
+  {
+    "id": "748226fea705da536bb5",
+    "title": "Telefon çalıp 442 bin liralık işlem yapan 2 şüpheli tutuklandı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/telefon-calip-442-bin-liralik-islem-yapan-2-supheli-tutuklandi-965711.html",
+    "candidate": ""
+  },
+  {
+    "id": "4fa28019ded1026f6f12",
+    "title": "Katil Netanyahu, Gazze'deki soykırım ve yolsuzluk davalarının gölgesinde iktidardan düşüyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/katil-netanyahu-gazzedeki-soykirim-ve-yolsuzluk-davalarinin-golgesinde-iktidardan-dusuyor-965709.html",
+    "candidate": ""
+  },
+  {
+    "id": "88888e2c270639cb5ef8",
+    "title": "Bakan Şimşek: Harcama disiplinini devam ettireceğiz",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-harcama-disiplinini-devam-ettirecegiz-965710.html",
+    "candidate": ""
+  },
+  {
+    "id": "1aa1faa448b2a977d3f8",
+    "title": "Hindistan'ın Telangana eyaletinde Nipah virüsü şüphesi üzerine alarma geçildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/hindistanin-telangana-eyaletinde-nipah-virusu-suphesi-uzerine-alarma-gecildi-965707.html",
+    "candidate": ""
+  },
+  {
+    "id": "248c6a55c277addf7128",
+    "title": "OpenAI CEO'su Altman, insanlığın teknolojik tekillik döneminin eşiğinde olduğunu söyledi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/openai-ceosu-altman-insanligin-teknolojik-tekillik-doneminin-esiginde-oldugunu-soyledi-965705.html",
+    "candidate": ""
+  },
+  {
+    "id": "92a34600b9c90633a216",
+    "title": "Türkiye çimento ihracatında dünya ikincisi",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/turkiye-cimento-ihracatinda-dunya-ikincisi-965706.html",
+    "candidate": ""
+  },
+  {
+    "id": "a75c091d2aee9499ebc8",
+    "title": "The Guardian: Dijital müzik platformlarında yapay zekayla üretilen şarkıların etiketlenmediği belirlendi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/the-guardian-dijital-muzik-platformlarinda-yapay-zekayla-uretilen-sarkilarin-etiketlenmedigi-belirlendi-965704.html",
+    "candidate": ""
+  },
+  {
+    "id": "8e1ce93eb4709fbc4ada",
+    "title": "\"Dualarınızı eksik etmeyin\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/kurtlar-vadisi-nin-omer-baba-si-emin-olcay-in-saglik-durumu-3932953",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796636241/3932953/jpg/200x113"
+  },
+  {
+    "id": "0f3c7a27fe3ef55f1e3d",
+    "title": "Mevlana'nın 753. vuslat yıl dönümü etkinlikleri başladı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/mevlananin-753-vuslat-yil-donumu-etkinlikleri-basladi-965708.html",
+    "candidate": ""
+  },
+  {
+    "id": "9ef329e88eb9264214d8",
+    "title": "Yasağa rağmen Belçika hava sahasından İsrail'e 67 askeri sevkiyatın geçtiği öne sürüldü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/yasaga-ragmen-belcika-hava-sahasindan-israile-67-askeri-sevkiyatin-gectigi-one-suruldu-965703.html",
+    "candidate": ""
+  },
+  {
+    "id": "efc41f1c5bba9c880ba4",
+    "title": "İsrail Savunma Bakanı, Eisenkot'un İran'a olası saldırıları önlemek için yeni hükümeti duyurduğunu öne sürdü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-eisenkotun-irana-olasi-saldirilari-onlemek-icin-yeni-hukumeti-duyurdugunu-one-surdu-965702.html",
+    "candidate": ""
+  },
+  {
+    "id": "767f8844619fc7cb78d0",
+    "title": "Yunanistan'da siber saldırı nedeniyle vatandaşlara şifre değiştirme tavsiyesi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/yunanistanda-siber-saldiri-nedeniyle-vatandaslara-sifre-degistirme-tavsiyesi-965701.html",
+    "candidate": ""
+  },
+  {
+    "id": "e6f7d85b4db1ee36e0db",
+    "title": "ASELSAN, 100 ülkede Türk mühendisliğinin imzasını taşıyor",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/aselsan-100-ulkede-turk-muhendisliginin-imzasini-tasiyor-965700.html",
+    "candidate": ""
+  },
+  {
+    "id": "276c301603141c6e9de4",
+    "title": "\"Çaresiz hissettiğimiz anlar olur\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/prenses-kate-middleton-dan-duygusal-noel-mesaji-caresiz-hissettigimiz-anlar-olur-3932952",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796635554/3932952/jpg/200x113"
+  },
+  {
+    "id": "9a23b88db54a4df6d1cc",
+    "title": "Numan Kurtulmuş: Kıbrıs ve Türkiye birbirinin ayrılmaz iki parçadır",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/numan-kurtulmus-kibris-ve-turkiye-birbirinin-ayrilmaz-iki-parcadir-965698.html",
+    "candidate": ""
+  },
+  {
+    "id": "01dadb639f755ca278f5",
+    "title": "Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki alan sayısı 22'ye çıktı",
+    "source": "TRT Haber – Kültür Sanat",
+    "url": "https://www.trthaber.com/haber/kultur-sanat/turkiyenin-unesco-dunya-mirasi-listesindeki-alan-sayisi-22ye-cikti-965697.html",
+    "candidate": ""
+  },
+  {
+    "id": "6457ac49c4b8fbe9c0de",
+    "title": "Eşini ve taksi sürücüsünü yaralayan sanığa 21 yıl hapis",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/esini-ve-taksi-surucusunu-yaralayan-saniga-21-yil-hapis-965696.html",
+    "candidate": ""
+  },
+  {
+    "id": "aa1858df63cc2f13fca3",
+    "title": "İsrail'de Eisenkot liderliğindeki hükümet en erken perşembe günü yemin edecek",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israilde-eisenkot-liderligindeki-hukumet-en-erken-persembe-gunu-yemin-edecek-965695.html",
+    "candidate": ""
+  },
+  {
+    "id": "39670d1486d30c575315",
+    "title": "Cevdet Yılmaz: Türkiye daha güçlü ve müreffeh bir geleceğe ilerleyecek",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/cevdet-yilmaz-turkiye-daha-guclu-ve-mureffeh-bir-gelecege-ilerleyecek-965694.html",
+    "candidate": ""
+  },
+  {
+    "id": "ce7bca315259085fffc8",
+    "title": "Özel bakım merkezinde çocuğun hayatını kaybetmesine ilişkin 7 gözaltı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/ozel-bakim-merkezinde-cocugun-hayatini-kaybetmesine-iliskin-7-gozalti-965691.html",
+    "candidate": ""
+  },
+  {
+    "id": "30e9745bd967335199ce",
+    "title": "Üniversitelerde biyometrik yoklama dönemi bitiyor",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/universitelerde-biyometrik-yoklama-donemi-bitiyor-965692.html",
+    "candidate": ""
+  },
+  {
+    "id": "f553224d5ee21987cbe4",
+    "title": "Sanayide çalışan kişi başına üretim endeksi arttı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/sanayide-calisan-kisi-basina-uretim-endeksi-artti-965690.html",
+    "candidate": ""
+  },
+  {
+    "id": "9ecad501669771714872",
+    "title": "\"Kesinlikle hamile\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/taylor-swift-in-buyuyen-karni-hamilelik-soylentilerini-alevlendirdi-3932922",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796631433/3932922/jpg/200x113"
+  },
+  {
+    "id": "7a970ea03039881385dd",
+    "title": "Rusya dost olmayan ülkeler için para transferi kısıtlamalarını uzattı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/rusya-dost-olmayan-ulkeler-icin-para-transferi-kisitlamalarini-uzatti-965688.html",
+    "candidate": ""
+  },
+  {
+    "id": "59bd4bbe612267f73e92",
+    "title": "10 ayda 480 bin geleneksel ve tamamlayıcı tıp uygulaması yapıldı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/10-ayda-480-bin-geleneksel-ve-tamamlayici-tip-uygulamasi-yapildi-965689.html",
+    "candidate": ""
+  },
+  {
+    "id": "ef0c7f50039b3368fe97",
+    "title": "Bakan Uraloğlu: Havacılıkta uçuş haklarımızı ve bağlantı kapasitemizi güçlendiriyoruz",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-uraloglu-havacilikta-ucus-haklarimizi-ve-baglanti-kapasitemizi-guclendiriyoruz-965687.html",
+    "candidate": ""
+  },
+  {
+    "id": "dc2b97fe9e2c8f0fc86a",
+    "title": "OpenAI, matematiğin önemli problemlerinden dört boyutlu Poincare varsayımını çürüttüğünü öne sürdü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/openai-matematigin-onemli-problemlerinden-dort-boyutlu-poincare-varsayimini-curuttugunu-one-surdu-965686.html",
+    "candidate": ""
+  },
+  {
+    "id": "315bb4e13c51a2249a48",
+    "title": "2026da 126 kültür varlığı Türkiyeye geri getirildi",
+    "source": "TRT Haber – Dosya Haber",
+    "url": "https://www.trthaber.com/haber/kultur-sanat/2026da-126-kultur-varligi-turkiyeye-geri-getirildi-965693.html",
+    "candidate": ""
+  },
+  {
+    "id": "c15523e3233a16cc9f27",
+    "title": "17 il merkezli siber suç operasyonlarında 221 şüpheli yakalandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/17-il-merkezli-siber-suc-operasyonlarinda-221-supheli-yakalandi-965685.html",
+    "candidate": ""
+  },
+  {
+    "id": "c37720f43c0ed4bf63fd",
+    "title": "Bütçe maratonu başladı: Kesintisiz 14 gün sürecek",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/butce-maratonu-basladi-kesintisiz-14-gun-surecek-965684.html",
+    "candidate": ""
+  },
+  {
+    "id": "294bcecbbbe54dba183e",
+    "title": "\"Babamı gururlandırabilmek istiyorum\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/ray-nicholson-dan-jack-nicholson-yorumu-babami-gururlandirabilmek-istiyorum-3932901",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796628598/3932901/jpg/200x113"
+  },
+  {
+    "id": "7c897baedd88cc955e9c",
+    "title": "Yeni bölüm tanıtımı yayınlandı",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/muhtemel-ask-in-yeni-bolum-tanitimi-yayinlandi-3932846",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796617974/3932846/jpg/200x113"
+  },
+  {
+    "id": "f6bb73cc2e8ca3daf6cd",
+    "title": "Bakan Fidan Irak'a gidiyor",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-iraka-gidiyor-965683.html",
+    "candidate": ""
+  },
+  {
+    "id": "b3703a6e94a86f9a4adc",
+    "title": "Ekrem İmamoğlu'nun diplomasına ilişkin 3 kişinin beyanı alınacak",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/ekrem-imamoglunun-diplomasina-iliskin-3-kisinin-beyani-alinacak-965681.html",
+    "candidate": ""
+  },
+  {
+    "id": "c60a4f3bfa2b9015b330",
+    "title": "Türkiye, kimlik kartı ve pasaport çiplerini yerli imkanlarla üretecek",
+    "source": "TRT Haber – Teknoloji",
+    "url": "https://www.trthaber.com/haber/bilim-teknoloji/turkiye-kimlik-karti-ve-pasaport-ciplerini-yerli-imkanlarla-uretecek-965682.html",
+    "candidate": ""
+  },
+  {
+    "id": "f0c5d7abc2dfbebfe2bd",
+    "title": "Malezya, 12 yıldır kayıp olan MH370 uçağını arama çalışmalarını yeniden başlattı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/malezya-12-yildir-kayip-olan-mh370-ucagini-arama-calismalarini-yeniden-baslatti-965680.html",
+    "candidate": ""
+  },
+  {
+    "id": "f5dae1f34bb5e1f94cdd",
+    "title": "Bitcoin, yapay zeka ve kuantum endişesiyle sarsılmasının ardından toparlanma arayışında",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/bitcoin-yapay-zeka-ve-kuantum-endisesiyle-sarsilmasinin-ardindan-toparlanma-arayisinda-965678.html",
+    "candidate": ""
+  },
+  {
+    "id": "d5d92b0063c577f5c312",
+    "title": "Asgari ücrette gözler çarşamba gününe çevrildi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/asgari-ucrette-gozler-carsamba-gunune-cevrildi-965677.html",
+    "candidate": ""
+  },
+  {
+    "id": "03e1a66644fc119bf997",
+    "title": "'Cevher' setinde Ertan Saban'a siyah-beyaz sürpriz!",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/cevher-setinde-ertan-saban-a-siyah-beyaz-surpriz-3932884",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796626495/3932884/jpg/200x113"
+  },
+  {
+    "id": "5b6c70902ad17afa9683",
+    "title": "Eski eşi anne oldu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/serdar-ortac-in-eski-esi-chloe-loughnan-anne-oldu-3932881",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796626561/3932881/jpg/200x113"
+  },
+  {
+    "id": "f159725e9d7db92e8dbc",
+    "title": "Gıda işletmelerine kasımda 125 bin 301 denetim yapıldı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/gida-isletmelerine-kasimda-125-bin-301-denetim-yapildi-965675.html",
+    "candidate": ""
+  },
+  {
+    "id": "35970af1394bf9199ecb",
+    "title": "Küresel piyasalar haftaya satış baskısıyla başladı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-satis-baskisiyla-basladi-965674.html",
+    "candidate": ""
+  },
+  {
+    "id": "32d7eec08a1e207ac3f0",
+    "title": "Kilyos'ta karaya oturan gemideki mürettebatın tamamı kurtarıldı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kilyosta-karaya-oturan-gemideki-murettebatin-tamami-kurtarildi-965673.html",
+    "candidate": ""
+  },
+  {
+    "id": "6c01edd39fb024b5245b",
+    "title": "Araç kiralamada yeni dönem 1 Ocak 2027'de başlayacak",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/arac-kiralamada-yeni-donem-1-ocak-2027de-baslayacak-965672.html",
+    "candidate": ""
+  },
+  {
+    "id": "75a4611783a4731df6e3",
+    "title": "'Menekşe' bugün başlıyor",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/menekse-bugun-basliyor-3930355",
+    "candidate": "https://im.haberturk.com/l/2026/11/26/ver1796624793/3930355/jpg/200x113"
+  },
+  {
+    "id": "f601d0f3e862c21ab27d",
+    "title": "Brent petrolün varili 93,03 dolardan işlem görüyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9303-dolardan-islem-goruyor-965670.html",
+    "candidate": ""
+  },
+  {
+    "id": "f03b21b4b50ee1e98a7f",
+    "title": "SPK'dan yeni adımlar: Sermaye piyasalarında şeffaflık ve denetim artırılıyor",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/spkdan-yeni-adimlar-sermaye-piyasalarinda-seffaflik-ve-denetim-artiriliyor-965669.html",
+    "candidate": ""
+  },
+  {
+    "id": "098ed5c25dcb006469e0",
+    "title": "46 il için turuncu ve sarı uyarı: Kar ve fırtınaya dikkat",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/46-il-icin-turuncu-ve-sari-uyari-kar-ve-firtinaya-dikkat-965671.html",
+    "candidate": ""
+  },
+  {
+    "id": "6ae4fab0ee696a27a130",
+    "title": "ABD Adalet Bakanı Blanche, Nvidia CEO'sunun suç işlediğine ilişkin kanıt bulunmadığını söyledi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abd-adalet-bakani-blanche-nvidia-ceosunun-suc-isledigine-iliskin-kanit-bulunmadigini-soyledi-965668.html",
+    "candidate": ""
+  },
+  {
+    "id": "91eb9802bea466bdbfdb",
+    "title": "Piknik için çıktıkları yaylada tipiye yakalandılar",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/piknik-icin-ciktiklari-yaylada-tipiye-yakalandilar-965667.html",
+    "candidate": ""
+  },
+  {
+    "id": "42417f5bbc2e9283f515",
+    "title": "Güney Koreli LG Energy Solution, siber saldırı nedeniyle dünya genelindeki üretimini durdurdu",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/guney-koreli-lg-energy-solution-siber-saldiri-nedeniyle-dunya-genelindeki-uretimini-durdurdu-965666.html",
+    "candidate": ""
+  },
+  {
+    "id": "47cd630924c3e914bdc4",
+    "title": "\"En iyi doğum günü hediyesi\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/mehmet-ali-erbil-den-kizi-yasmin-e-luks-dogum-gunu-hediyesi-3932862",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796622897/3932862/jpg/200x113"
+  },
+  {
+    "id": "695480b40123fe93cb1b",
+    "title": "Bakan Kurum'dan Güngören'deki Yarısı Bizden kampanyasına ilişkin paylaşım",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-kurumdan-gungorendeki-yarisi-bizden-kampanyasina-iliskin-paylasim-965665.html",
+    "candidate": ""
+  },
+  {
+    "id": "27edf9cf9fc6d800dbdb",
+    "title": "SpaceX'in uzaya bir milyon uydu veri merkezi yerleştirme planı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/spacexin-uzaya-bir-milyon-uydu-veri-merkezi-yerlestirme-plani-965664.html",
+    "candidate": ""
+  },
+  {
+    "id": "75114f4d4182c8ed40e9",
+    "title": "\"Her gününe şükrettiğim 15 yıl!\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/taner-rumeli-den-romantik-paylasim-her-gunune-sukrettigim-15-guzel-yil-3932861-magazin",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796622215/3932861/jpg/200x113"
+  },
+  {
+    "id": "abbe3ea12a14a23002ac",
+    "title": "Uzay aynalarıyla geceyi aydınlatma planı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/uzay-aynalariyla-geceyi-aydinlatma-plani-965663.html",
+    "candidate": ""
+  },
+  {
+    "id": "4e0916481fdfe6d2b086",
+    "title": "\"Oğlum hobi olarak oyunculuk yapıyor\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/mehmet-gunsur-un-oglu-ali-gunsur-babasinin-izinde-hobi-olarak-oyunculuk-yapiyor-3932852-magazin",
+    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796620234/3932852/jpg/200x113"
+  },
+  {
+    "id": "4c0ce7806086ee642ab3",
+    "title": "Rus şirket güvercinleri drona dönüştürdüğünü iddia etti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/rus-sirket-guvercinleri-drona-donusturdugunu-iddia-etti-965662.html",
+    "candidate": ""
+  },
+  {
+    "id": "3e01d0d1d72865bd6e6e",
+    "title": "İngiltere'de Polis, Filistin yanlısı bir protestocuya pankarta nokta eklemesini tavsiye etti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ingilterede-polis-filistin-yanlisi-bir-protestocuya-pankarta-nokta-eklemesini-tavsiye-etti-965661.html",
+    "candidate": ""
+  },
+  {
+    "id": "d65ab49c6c237fe93920",
+    "title": "BM ve ortakları, 2027'de 148 milyon kişi için 37 milyar dolarlık yardım çağrısı başlattı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/bm-ve-ortaklari-2027de-148-milyon-kisi-icin-37-milyar-dolarlik-yardim-cagrisi-baslatti-965660.html",
+    "candidate": ""
+  },
+  {
+    "id": "4f9422a07ae9bc44077d",
+    "title": "A Greener Anatahan - NASA Science",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+    "candidate": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip"
+  },
+  {
     "id": "63a48c0f3bd234748e98",
     "title": "Kabine yoğun gündemle Beştepe'de toplanacak",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/kabine-yogun-gundemle-bestepede-toplanacak-965656.html",
+    "candidate": ""
+  },
+  {
+    "id": "84fade01f4663b2b7e7c",
+    "title": "Kabine yoğun gündemle toplandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/kabine-yogun-gundemle-toplandi-965656.html",
     "candidate": ""
   },
   {
@@ -47,6 +691,41 @@
     "source": "Ankara Büyükşehir Belediyesi",
     "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
     "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "857a131f3b51c5044fbd",
+    "title": "A Mill� Tak�m�m�z�n EURO 2028 Elemeleri Fikst�r� Belli Oldu",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=202&ftxtID=52119",
+    "candidate": ""
+  },
+  {
+    "id": "c01e79207c1168a0839a",
+    "title": "Turkcell S�per Kupa 2026 Yar� Final Kuras� Riva'da �ekildi",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52116",
+    "candidate": ""
+  },
+  {
+    "id": "385782eaa1367fd73f47",
+    "title": "Tuncay Karart�'n�n Ac� G�n�",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52120",
+    "candidate": ""
+  },
+  {
+    "id": "9f8435caf2dccf02092d",
+    "title": "Pro Lisans Mazeret Semineri Eri�ime A��ld�",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=228&ftxtID=52117",
+    "candidate": ""
+  },
+  {
+    "id": "bcb88ca16e917114c86a",
+    "title": "BAKANLIK HEYETİ, ÖZBEKİSTAN'DA MÜZİK EĞİTİMİ UYGULAMALARINI İNCELEDİ",
+    "source": "MEB",
+    "url": "https://www.meb.gov.tr/bakanlik-heyeti-ozbekistan039da-muzik-egitimi-uygulamalarini-inceledi/haber/42788/tr",
+    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/c371f802832e4d36dc44792fe9ef6199.jpg"
   },
   {
     "id": "rg-5cab79c0d28f90be359f",
@@ -95,6 +774,13 @@
     "title": "SivasMalatya kara yolu araç trafiğine kapatıldı",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/sivas-malatya-kara-yolu-arac-trafigine-kapatildi-965646.html",
+    "candidate": ""
+  },
+  {
+    "id": "ca2fd51ae488b0a0d5e2",
+    "title": "Birçok ilde eğitime kar engeli",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
     "candidate": ""
   },
   {
@@ -242,13 +928,6 @@
     "title": "Kocaeli'nde eğitime kar molası",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/kocaelinde-egitime-kar-molasi-965626.html",
-    "candidate": ""
-  },
-  {
-    "id": "ca2fd51ae488b0a0d5e2",
-    "title": "Birçok ilde eğitime kar engeli",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
     "candidate": ""
   },
   {
@@ -565,13 +1244,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/7-metre-yuvarlanan-otomobil-ters-dondu-4-kisi-ekiplerce-kurtarildi-965587.html",
     "candidate": ""
-  },
-  {
-    "id": "1ffd5cf56ea9eab08b7b",
-    "title": "Batman'in motoruna rekor fiyat",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/batman-in-kara-sovalye-filmindeki-motosikleti-567-bin-sterline-satildi-3932682",
-    "candidate": "https://im.haberturk.com/l/2026/12/06/ver1796540767/3932682/jpg/200x113"
   },
   {
     "id": "089204024824db43eba1",
@@ -1964,13 +2636,6 @@
     "title": "CNN: Nvidia CEO'su Huang'a 2019'dan 2026 başlarına kadar üst düzey güvenlik yetkisi verildi",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/cnn-nvidia-ceosu-huanga-2019dan-2026-baslarina-kadar-ust-duzey-guvenlik-yetkisi-verildi-965415.html",
-    "candidate": ""
-  },
-  {
-    "id": "ccbddd587078e9153319",
-    "title": "Brent petrolün varili 92,47 dolardan işlem görüyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9247-dolardan-islem-goruyor-965413.html",
     "candidate": ""
   },
   {
@@ -3946,13 +4611,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/istanbul-icin-soguk-hava-ve-poyraz-uyarisi-965145.html",
     "candidate": ""
-  },
-  {
-    "id": "58ec3031e6e1ce0d980a",
-    "title": "Yeni bölüm tanıtımı yayınlandı",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/guldur-guldur-show-un-yeni-bolum-tanitimi-yayinlandi-3931710",
-    "candidate": "https://im.haberturk.com/l/2026/12/02/ver1796195853/3931710/jpg/200x113"
   },
   {
     "id": "58f47dc99184b9894006",

@@ -3,21 +3,21 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Ankara Büyükşehir Belediyesi": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "TCMB": {
     "ok": true,
     "count": 0
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+  "Ankara Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "TFF": {
     "ok": true,
-    "count": 6
+    "count": 5
   },
   "TBMM": {
     "ok": true,
@@ -41,7 +41,7 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 10
+    "count": 11
   },
   "TRT Haber – Yaşam": {
     "ok": true,
@@ -49,15 +49,19 @@
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 14
+    "count": 15
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 16
+    "count": 18
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 8
+    "count": 9
+  },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
@@ -66,10 +70,6 @@
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -87,20 +87,20 @@
     "ok": true,
     "count": 8
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 88
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
+    "count": 89
   },
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "Basın Bültenleri": {
     "ok": true,
-    "count": 6
+    "count": 0
   }
 }

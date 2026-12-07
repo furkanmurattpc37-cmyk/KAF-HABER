@@ -854,6 +854,11 @@
     "bytes": 37358,
     "phash": "ba83a5719964971d"
   },
+  "tcmb-kur-2026-12-07": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
+  },
   "tcmb-kur-2026-12-04": {
     "status": "cached",
     "bytes": 126676,
@@ -1913,42 +1918,189 @@
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "checked": "2026-12-07T15:29:59.647063+00:00"
   },
   "piha-175d2727dc6ca2a6d848d67a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-denizlide-amator-sporculara-ucretsiz-fizyoterapist-destegi-519005.webp",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "checked": "2026-12-07T15:29:59.647063+00:00"
+  },
+  "piha-daf71e8de141ba6c1c165b30": {
+    "status": "cached",
+    "bytes": 101908,
+    "phash": "94a36918d027775f"
   },
   "ec3925222f1299e7b6c2": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "checked": "2026-12-07T15:29:59.647063+00:00"
+  },
+  "piha-132fb6444abfb4f20b6cc67a": {
+    "status": "cached",
+    "bytes": 91402,
+    "phash": "9f40af8460e696db"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "checked": "2026-12-07T15:29:59.647063+00:00"
   },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "checked": "2026-12-07T15:29:59.647063+00:00"
+  },
+  "piha-528f098126471c337ee71f5a": {
+    "status": "cached",
+    "bytes": 39294,
+    "phash": "fb8c43752c1389e3"
+  },
+  "piha-c193216309e08d5ff9701a31": {
+    "status": "cached",
+    "bytes": 49606,
+    "phash": "efe2cc11b2711dc1"
   },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "checked": "2026-12-07T15:29:59.647063+00:00"
+  },
+  "d3427c38d3b65cb72ec0": {
+    "status": "cached",
+    "bytes": 316164,
+    "phash": "a1173d25d6dc01f3"
+  },
+  "piha-dba0c8e9fd1a07744ecac712": {
+    "status": "cached",
+    "bytes": 198318,
+    "phash": "851ab23a2b11bbbb"
+  },
+  "piha-a164fdb3398cc7c9e5868181": {
+    "status": "cached",
+    "bytes": 85712,
+    "phash": "8519f69711f25acc"
+  },
+  "piha-a01a6278b741e7e1a4186157": {
+    "status": "cached",
+    "bytes": 150246,
+    "phash": "b4fec3044214df7c"
+  },
+  "piha-f71554f6a92dba62a0861148": {
+    "status": "cached",
+    "bytes": 108228,
+    "phash": "e7a3880c72f62d2d"
+  },
+  "piha-c85865d06773b67ef4337869": {
+    "status": "cached",
+    "bytes": 21626,
+    "phash": "c8c8373a2c373727"
+  },
+  "piha-18ef2c60fb00575b830fc948": {
+    "status": "cached",
+    "bytes": 28108,
+    "phash": "ece6a6b2238356a6"
+  },
+  "piha-c9fb6e76a0215c956d643e47": {
+    "status": "cached",
+    "bytes": 151416,
+    "phash": "d295f9c401d536cb"
+  },
+  "piha-70d093519d9cff15ea7b0c99": {
+    "status": "cached",
+    "bytes": 73168,
+    "phash": "f8a09fed059ea8c1"
+  },
+  "piha-970f0ecfa9e0486d71bf3712": {
+    "status": "cached",
+    "bytes": 83542,
+    "phash": "ff7ce6c6cc080323"
+  },
+  "piha-f356e442f3e1d76ef862792c": {
+    "status": "cached",
+    "bytes": 140202,
+    "phash": "ce977c81536cd12a"
+  },
+  "piha-569812240678f26dfe186a83": {
+    "status": "cached",
+    "bytes": 142158,
+    "phash": "ee682a81556d2cbe"
+  },
+  "piha-f26e003d637b12628e87942c": {
+    "status": "cached",
+    "bytes": 122378,
+    "phash": "f2fca1470f709c0b"
+  },
+  "piha-0643c89be5143cfab9cba984": {
+    "status": "cached",
+    "bytes": 86872,
+    "phash": "9c648c91667e619f"
+  },
+  "piha-4d04c1a1359db206466e6ff6": {
+    "status": "cached",
+    "bytes": 163002,
+    "phash": "90bf2a6a29c75cd2"
+  },
+  "piha-831f0a71e53c713f74ca270f": {
+    "status": "cached",
+    "bytes": 145146,
+    "phash": "91c5feb4c7682331"
+  },
+  "piha-f1b760329f989c86872f9ab7": {
+    "status": "cached",
+    "bytes": 83116,
+    "phash": "db9a9332647cd80d"
+  },
+  "piha-b8ead640c577130827592de5": {
+    "status": "cached",
+    "bytes": 100170,
+    "phash": "eb99953262ed191a"
+  },
+  "piha-de281bb1ad6926767edf6834": {
+    "status": "cached",
+    "bytes": 71908,
+    "phash": "9d889944e74be699"
+  },
+  "piha-2070ec3c577cac730fbcd394": {
+    "status": "cached",
+    "bytes": 61714,
+    "phash": "d9d7b5af8c24011d"
+  },
+  "piha-be3ac86da8ba4f4f914e7571": {
+    "status": "cached",
+    "bytes": 179654,
+    "phash": "90184787b77858df"
+  },
+  "piha-f507cb6ee88b914aee639248": {
+    "status": "cached",
+    "bytes": 237524,
+    "phash": "9bd4677309608bcd"
+  },
+  "piha-b7c59a73e66ef427bee59fa4": {
+    "status": "cached",
+    "bytes": 123512,
+    "phash": "816a297f95cad5c2"
+  },
+  "piha-7bc6e4360c7dd64e574034ce": {
+    "status": "cached",
+    "bytes": 199558,
+    "phash": "8f70e70f8f406719"
+  },
+  "piha-a4229ca5b5c9cb5a76b60b53": {
+    "status": "cached",
+    "bytes": 45312,
+    "phash": "8f9bb42407ab9d68"
+  },
+  "piha-ddf88e24fa76454dcaaebe70": {
+    "status": "cached",
+    "bytes": 39014,
+    "phash": "b296ad49993b209f"
   },
   "908e7bc472d5b89bb765": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
-    "checked": "2026-12-06T22:53:29.379488+00:00"
+    "status": "queued_for_next_run"
   }
 }
