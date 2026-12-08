@@ -1,78 +1,87 @@
 {
-  "generated_at": "2026-12-08T04:35:48+00:00",
-  "total": 1239,
+  "generated_at": "2026-12-08T15:59:39+00:00",
+  "total": 1386,
   "categories": {
-    "Spor": {
-      "total": 97,
-      "fresh_48h": 14,
-      "complete": 65,
-      "original": 7,
-      "with_photo": 66,
-      "long_400_words": 2,
-      "short_source_record": 32
+    "Magazin": {
+      "total": 143,
+      "fresh_48h": 45,
+      "complete": 21,
+      "original": 0,
+      "with_photo": 22,
+      "long_400_words": 1,
+      "short_source_record": 122
     },
     "Gündem": {
-      "total": 444,
-      "fresh_48h": 110,
-      "complete": 123,
+      "total": 515,
+      "fresh_48h": 159,
+      "complete": 145,
       "original": 1,
-      "with_photo": 111,
-      "long_400_words": 18,
-      "short_source_record": 319
-    },
-    "Magazin": {
-      "total": 127,
-      "fresh_48h": 39,
-      "complete": 20,
-      "original": 0,
-      "with_photo": 21,
-      "long_400_words": 1,
-      "short_source_record": 107
+      "with_photo": 133,
+      "long_400_words": 20,
+      "short_source_record": 368
     },
     "Dünya": {
-      "total": 225,
-      "fresh_48h": 61,
+      "total": 255,
+      "fresh_48h": 75,
       "complete": 19,
       "original": 0,
       "with_photo": 20,
       "long_400_words": 3,
-      "short_source_record": 204
+      "short_source_record": 234
     },
     "Ekonomi": {
-      "total": 152,
-      "fresh_48h": 19,
-      "complete": 59,
-      "original": 4,
-      "with_photo": 64,
+      "total": 166,
+      "fresh_48h": 30,
+      "complete": 62,
+      "original": 5,
+      "with_photo": 70,
       "long_400_words": 7,
-      "short_source_record": 89
-    },
-    "Yaşam": {
-      "total": 32,
-      "fresh_48h": 3,
-      "complete": 19,
-      "original": 0,
-      "with_photo": 21,
-      "long_400_words": 1,
-      "short_source_record": 10
-    },
-    "Kültür Sanat": {
-      "total": 42,
-      "fresh_48h": 4,
-      "complete": 24,
-      "original": 0,
-      "with_photo": 25,
-      "long_400_words": 1,
-      "short_source_record": 16
+      "short_source_record": 100
     },
     "Sağlık": {
-      "total": 32,
-      "fresh_48h": 3,
+      "total": 36,
+      "fresh_48h": 5,
       "complete": 16,
       "original": 0,
       "with_photo": 15,
       "long_400_words": 0,
-      "short_source_record": 15
+      "short_source_record": 19
+    },
+    "Kültür Sanat": {
+      "total": 45,
+      "fresh_48h": 6,
+      "complete": 25,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 1,
+      "short_source_record": 18
+    },
+    "Spor": {
+      "total": 104,
+      "fresh_48h": 19,
+      "complete": 67,
+      "original": 7,
+      "with_photo": 68,
+      "long_400_words": 2,
+      "short_source_record": 37
+    },
+    "Yaşam": {
+      "total": 33,
+      "fresh_48h": 4,
+      "complete": 19,
+      "original": 0,
+      "with_photo": 21,
+      "long_400_words": 1,
+      "short_source_record": 11
+    },
+    "Politika": {
+      "total": 52,
+      "fresh_48h": 1,
+      "complete": 50,
+      "original": 0,
+      "with_photo": 51,
+      "long_400_words": 12,
+      "short_source_record": 1
     },
     "Teknoloji": {
       "total": 37,
@@ -82,38 +91,29 @@
       "with_photo": 21,
       "long_400_words": 5,
       "short_source_record": 15
-    },
-    "Politika": {
-      "total": 51,
-      "fresh_48h": 0,
-      "complete": 49,
-      "original": 0,
-      "with_photo": 50,
-      "long_400_words": 12,
-      "short_source_record": 1
     }
   },
-  "fresh_48h": 255,
-  "complete": 415,
-  "original": 12,
-  "with_photo": 414,
-  "long_400_words": 50,
-  "short_source_record": 808,
-  "published": 414,
-  "pending_photo": 825,
+  "fresh_48h": 346,
+  "complete": 445,
+  "original": 13,
+  "with_photo": 447,
+  "long_400_words": 52,
+  "short_source_record": 925,
+  "published": 447,
+  "pending_photo": 939,
   "public_photo_coverage": 100,
   "published_categories": {
-    "Gündem": 111,
-    "Ekonomi": 64,
+    "Gündem": 133,
+    "Ekonomi": 70,
     "Dünya": 20,
-    "Politika": 50,
-    "Spor": 66,
+    "Politika": 51,
+    "Spor": 68,
     "Teknoloji": 21,
     "Sağlık": 15,
     "Yaşam": 21,
-    "Kültür Sanat": 25,
-    "Magazin": 21,
+    "Kültür Sanat": 26,
+    "Magazin": 22,
     "Video": 0
   },
-  "published_full_text": 397
+  "published_full_text": 427
 }

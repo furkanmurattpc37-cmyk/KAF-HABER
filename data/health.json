@@ -17,7 +17,7 @@
   },
   "TFF": {
     "ok": true,
-    "count": 5
+    "count": 6
   },
   "TBMM": {
     "ok": true,
@@ -41,23 +41,23 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 11
+    "count": 12
   },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 8
+    "count": 9
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 15
+    "count": 18
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 18
+    "count": 19
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 9
+    "count": 8
   },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
@@ -67,7 +67,7 @@
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "MEB": {
     "ok": true,
     "count": 6
   },
@@ -83,23 +83,23 @@
     "ok": true,
     "count": 30
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "TRT Haber – Dosya Haber": {
+    "ok": true,
+    "count": 10
+  },
+  "Basın Bültenleri": {
     "ok": true,
     "count": 0
   },
-  "TRT Haber – Dosya Haber": {
-    "ok": true,
-    "count": 8
-  },
-  "MEB": {
+  "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 88
+    "count": 90
   },
-  "Basın Bültenleri": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   }

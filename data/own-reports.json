@@ -61,6 +61,33 @@
     "word_count": 224
   },
   {
+    "id": "tcmb-kur-2026-12-08",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 08.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-08",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/08122026.xml",
+    "spot": "TCMB tarafından 08.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,0468 TL, euro 55,4147 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,0468 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.104,68 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 55,4147 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.541,47 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 66,4420 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.644,20 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-07 tarihli 51,0205 TL seviyesinden 51,0468 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,05 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-07 tarihli 55,3512 TL seviyesinden 55,4147 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,11 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-07 tarihli 66,4320 TL seviyesinden 66,4420 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,02 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
+  },
+  {
     "id": "rg-5cab79c0d28f90be359f",
     "kind": "official",
     "title": "–– Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",

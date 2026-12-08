@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-08T04:35:48.523012+00:00",
+  "checked": "2026-12-08T15:59:39.142594+00:00",
   "target": 300,
-  "photo_articles": 414,
-  "full_text_articles": 397,
-  "balanced_full_text_articles": 237,
-  "remaining_full_text": 63,
+  "photo_articles": 447,
+  "full_text_articles": 427,
+  "balanced_full_text_articles": 239,
+  "remaining_full_text": 61,
   "categories": {
     "Gündem": {
-      "photo_articles": 111,
-      "full_text_articles": 109,
+      "photo_articles": 133,
+      "full_text_articles": 131,
       "target": 30,
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 64,
-      "full_text_articles": 58,
+      "photo_articles": 70,
+      "full_text_articles": 61,
       "target": 30,
       "missing_full_text": 0
     },
@@ -25,14 +25,14 @@
       "missing_full_text": 11
     },
     "Politika": {
-      "photo_articles": 50,
-      "full_text_articles": 48,
+      "photo_articles": 51,
+      "full_text_articles": 49,
       "target": 30,
       "missing_full_text": 0
     },
     "Spor": {
-      "photo_articles": 66,
-      "full_text_articles": 65,
+      "photo_articles": 68,
+      "full_text_articles": 67,
       "target": 30,
       "missing_full_text": 0
     },
@@ -55,16 +55,16 @@
       "missing_full_text": 11
     },
     "Kültür Sanat": {
-      "photo_articles": 25,
-      "full_text_articles": 24,
+      "photo_articles": 26,
+      "full_text_articles": 25,
       "target": 30,
-      "missing_full_text": 6
+      "missing_full_text": 5
     },
     "Magazin": {
-      "photo_articles": 21,
-      "full_text_articles": 20,
+      "photo_articles": 22,
+      "full_text_articles": 21,
       "target": 30,
-      "missing_full_text": 10
+      "missing_full_text": 9
     }
   }
 }
