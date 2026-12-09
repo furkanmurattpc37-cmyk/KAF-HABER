@@ -93,6 +93,33 @@
     "word_count": 1066
   },
   {
+    "id": "tcmb-kur-2026-12-09",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 09.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-09",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+    "spot": "TCMB tarafından 09.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,0695 TL, euro 55,4861 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,0695 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.106,95 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 55,4861 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.548,61 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 66,6203 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.662,03 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-08 tarihli 51,0468 TL seviyesinden 51,0695 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,04 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-08 tarihli 55,4147 TL seviyesinden 55,4861 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,13 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-08 tarihli 66,4420 TL seviyesinden 66,6203 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,27 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
+  },
+  {
     "id": "tff-puan-1165b3f1ce04c8ccc43f",
     "kind": "original",
     "title": "Süper Lig puan durumu: GALATASARAY A.Ş. 35 puanla ilk sırada",

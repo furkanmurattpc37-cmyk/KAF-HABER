@@ -7,17 +7,17 @@
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
   "TCMB": {
     "ok": true,
     "count": 0
   },
-  "TFF": {
+  "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "TFF": {
+    "ok": true,
+    "count": 5
   },
   "TBMM": {
     "ok": true,
@@ -35,17 +35,21 @@
     "ok": true,
     "count": 30
   },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "TRT Haber – Spor": {
+    "ok": true,
+    "count": 13
+  },
   "TRT Haber – Ekonomi": {
     "ok": true,
     "count": 30
   },
-  "TRT Haber – Spor": {
-    "ok": true,
-    "count": 11
-  },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 9
+    "count": 11
   },
   "TRT Haber – Sağlık": {
     "ok": true,
@@ -53,21 +57,17 @@
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 19
+    "count": 18
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 8
+    "count": 10
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
-  "Press Haber Ajansı – RSS": {
+  "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 0
   },
-  "Press Haber Ajansı (PHA)": {
+  "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
   },
@@ -87,9 +87,13 @@
     "ok": true,
     "count": 10
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 85
+    "count": 88
   },
   "Basın Bültenleri": {
     "ok": true,
@@ -98,9 +102,5 @@
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
   }
 }
