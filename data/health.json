@@ -7,13 +7,13 @@
     "ok": true,
     "count": 0
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -41,7 +41,7 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 12
+    "count": 11
   },
   "TRT Haber – Yaşam": {
     "ok": true,
@@ -59,17 +59,17 @@
     "ok": true,
     "count": 8
   },
-  "Press Haber Ajansı (PHA)": {
+  "MEB": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
   },
-  "MEB": {
+  "Press Haber Ajansı (PHA)": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -87,20 +87,20 @@
     "ok": true,
     "count": 10
   },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 85
+  },
   "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
+  },
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
   "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
-  },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 90
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
   }
 }

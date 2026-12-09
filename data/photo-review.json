@@ -1,5 +1,250 @@
 [
   {
+    "id": "944462fb5ff2ee98159f",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/akk-genel-kurul-bulteni-hazirlandi-18615",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "99d2ca68c30ec1b3f7bc",
+    "title": "UEFA'dan Can Emre Tu�al'a G�rev",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=285&ftxtID=52135",
+    "candidate": ""
+  },
+  {
+    "id": "rg-fc21f6ef4f3e606cc38d",
+    "title": "–– İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "450c0d6d8e6859e23ce4",
+    "title": "Birçok ilde eğitime kar engeli",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965889.html",
+    "candidate": ""
+  },
+  {
+    "id": "bce4b8e4fc7cbe2d803a",
+    "title": "Galatasaray AEK deplasmanında galibiyeti son dakika kaçırdı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/galatasaray-aek-deplasmaninda-galibiyeti-son-dakika-kacirdi-965888.html",
+    "candidate": ""
+  },
+  {
+    "id": "c864ff376c756f7b2f3e",
+    "title": "December 2026 Satellite Puzzler - NASA Science",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+    "candidate": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=982&h=1024&fit=clip"
+  },
+  {
+    "id": "c84047e03560fef5ef55",
+    "title": "Necati Akpınar hayatını kaybetti",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-3933134",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796730692/3933134/jpg/200x113"
+  },
+  {
+    "id": "2c1d8059e1cfdd75e947",
+    "title": "Vefatı sanat dünyasını yasa boğdu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/necati-akpinar-in-vefati-sanat-dunyasini-yasa-bogdu-3933223",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796719171/3933223/jpg/200x113"
+  },
+  {
+    "id": "90be600440200d690804",
+    "title": "\"Yeni hayatına alışsan iyi edersin!\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-2-nci-on-izleme-3933383",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796757274/3933383/jpg/200x113"
+  },
+  {
+    "id": "817e8db3df3122a005ee",
+    "title": "Dışişleri'nden Husilerin Suudi Arabistana yönelik saldırılarına kınama",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/disislerinden-husilerin-suudi-arabistana-yonelik-saldirilarina-kinama-965887.html",
+    "candidate": ""
+  },
+  {
+    "id": "4244f22c3b5e0426edb1",
+    "title": "Eğlence hız kesmiyor",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/guldur-guldur-show-da-eglence-hiz-kesmiyor-3933396",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796761343/3933396/jpg/200x113"
+  },
+  {
+    "id": "ea1ee600c1f315b7af35",
+    "title": "\"Yapay zekâyı bırakmayın\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/mahsun-kirmizigul-yapay-zekyi-birakmayin-3933392",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796760661/3933392/jpg/200x113"
+  },
+  {
+    "id": "e2fac86dbcc12e61c1e9",
+    "title": "WSJ: İsrailABD işbirliğine ilişkin maddelerin Pentagon bütçe taslağından çıkarılması bekleniyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/wsj-israil-abd-isbirligine-iliskin-maddelerin-pentagon-butce-taslagindan-cikarilmasi-bekleniyor-965886.html",
+    "candidate": ""
+  },
+  {
+    "id": "47b1e24f80ea334680ac",
+    "title": "\"Kim bu adam Kadir?\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/muhtemel-ask-in-yeni-bolumunden-bir-tanitim-daha-3933389",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796759059/3933389/jpg/200x113"
+  },
+  {
+    "id": "5794bc883fd09e3e577e",
+    "title": "Microsoft'tan yapay zeka uyarısı: İnsanların anlamadığı bir dil konuşuyorlar",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/microsofttan-yapay-zeka-uyarisi-insanlarin-anlamadigi-bir-dil-konusuyorlar-965885.html",
+    "candidate": ""
+  },
+  {
+    "id": "0c8eeee0fa713d2084e0",
+    "title": "Türkiye'de kullanıma sunulan doğal gazın kalitesinin düşürüldüğü iddiasına yalanlama",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddiasina-yalanlama-965884.html",
+    "candidate": ""
+  },
+  {
+    "id": "809e4064499b77b3dcb4",
+    "title": "Anthropic, Claude'un kriptografik sistemleri kırmaya yönelik kullanımını yasakladı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/anthropic-claudeun-kriptografik-sistemleri-kirmaya-yonelik-kullanimini-yasakladi-965883.html",
+    "candidate": ""
+  },
+  {
+    "id": "956c6b48d91a7328d453",
+    "title": "İletişim Başkanlığınca hazırlanan 'CİMER Bülten'in ekim sayısı yayımlandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/iletisim-baskanliginca-hazirlanan-cimer-bultenin-ekim-sayisi-yayimlandi-965882.html",
+    "candidate": ""
+  },
+  {
+    "id": "6ea6f4a811ef1b3fcde9",
+    "title": "BM'den Gazze'de selden etkilenen yerlerdeki koşulların daha da kötüleştiği uyarısı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/bmden-gazzede-selden-etkilenen-yerlerdeki-kosullarin-daha-da-kotulestigi-uyarisi-965881.html",
+    "candidate": ""
+  },
+  {
+    "id": "8326c7701dada10795fd",
+    "title": "\"Hayatımızda hiçbir şey değişmedi\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/zeynep-bastik-hayatimizda-hicbir-sey-degismedi-3933380",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796755471/3933380/jpg/200x113"
+  },
+  {
+    "id": "bb9938e90b06c54abb0f",
+    "title": "Birçok ilde eğitime kar molası",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965880.html",
+    "candidate": ""
+  },
+  {
+    "id": "93644c7195a594c62ffc",
+    "title": "Taziye ziyareti",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/necati-akpinarin-vefatinin-ardindan-yilmaz-erdogana-taziye-ziyareti-3933358",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796752621/3933358/jpg/200x113"
+  },
+  {
+    "id": "7d580899f53e1eed323c",
+    "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-965878.html",
+    "candidate": ""
+  },
+  {
+    "id": "89e127d6127bf2a58cd4",
+    "title": "Bakan Güler: ABD ile görüşmede F35 programına dönüş konusunda olumlu yanıt aldık",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html",
+    "candidate": ""
+  },
+  {
+    "id": "824fb52b1523bae91791",
+    "title": "19 ilde dolandırıcılık operasyonu: 33 gözaltı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/19-ilde-dolandiricilik-operasyonu-33-gozalti-965877.html",
+    "candidate": ""
+  },
+  {
+    "id": "2eadeb06cc1e7395f64d",
+    "title": "THY'nin taşıdığı yolcu sayısı 11 ayda 88 milyona ulaştı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-milyona-ulasti-965876.html",
+    "candidate": ""
+  },
+  {
+    "id": "9a4246cd4647155fc664",
+    "title": "İŞKUR, 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık etti",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/iskur-11-ayda-14-milyona-yakin-ise-yerlestirmeye-aracilik-etti-965875.html",
+    "candidate": ""
+  },
+  {
+    "id": "9b9f46669bb7b917dd69",
+    "title": "\"9 canım vardı, kaldı 7\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/irem-derici-9-canim-vardi-kaldi-7-3933351",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796749131/3933351/jpg/200x113"
+  },
+  {
+    "id": "6e6f1b12c7db2166a43c",
+    "title": "İran Devrim Muhafızları Ordusu: Bugüne kadar ABD'ye ait 91 İHA düşürüldü veya ele geçirildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-ordusu-bugune-kadar-abdye-ait-91-iha-dusuruldu-veya-ele-gecirildi-965874.html",
+    "candidate": ""
+  },
+  {
+    "id": "1a2516bdbb8c27c7579d",
+    "title": "Zirve tırmanışından dönen dağcı rahatsızlanarak hayatını kaybetti",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/zirve-tirmanisindan-donen-dagci-rahatsizlanarak-hayatini-kaybetti-965873.html",
+    "candidate": ""
+  },
+  {
+    "id": "240a29195246b6de351c",
+    "title": "Bakan Fidan, Rubio ile görüştü",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-rubio-ile-gorustu-965872.html",
+    "candidate": ""
+  },
+  {
+    "id": "56b93acea0a5c32eecd4",
+    "title": "TFF'nin Riva'daki tesislerine zorla giren 58 kişi gözaltına alındı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-965871.html",
+    "candidate": ""
+  },
+  {
+    "id": "347511e3b19309fa2128",
+    "title": "\"Menekşe karanlıkta kalmayacak!\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/menekse-den-yeni-tanitim-3933345",
+    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796745967/3933345/jpg/200x113"
+  },
+  {
+    "id": "c2e4eda57251f8083d28",
+    "title": "Bitlis'te otobüs devrildi: 1 ölü",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bitliste-otobus-devrildi-1-olu-965870.html",
+    "candidate": ""
+  },
+  {
+    "id": "cede6165ada76ffa5140",
+    "title": "Microsoft yöneticisinden yapay zekanın kontrolden çıktığı uyarısı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/microsoft-yoneticisinden-yapay-zekanin-kontrolden-ciktigi-uyarisi-965869.html",
+    "candidate": ""
+  },
+  {
     "id": "c4af845268e043e67d90",
     "title": "73'üncü yaşını kutladı",
     "source": "Habertürk – Magazin",
@@ -152,20 +397,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/istanbulda-cagri-merkezli-dolandiriciliga-operasyon-16-gozalti-965853.html",
     "candidate": ""
-  },
-  {
-    "id": "c84047e03560fef5ef55",
-    "title": "Necati Akpınar hayatını kaybetti",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-3933134",
-    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796730692/3933134/jpg/200x113"
-  },
-  {
-    "id": "2c1d8059e1cfdd75e947",
-    "title": "Vefatı sanat dünyasını yasa boğdu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/necati-akpinar-in-vefati-sanat-dunyasini-yasa-bogdu-3933223",
-    "candidate": "https://im.haberturk.com/l/2026/12/08/ver1796719171/3933223/jpg/200x113"
   },
   {
     "id": "73d7ff9756b936f2ddbd",
@@ -791,6 +1022,13 @@
     "candidate": ""
   },
   {
+    "id": "407e0ceded24b96c99d9",
+    "title": "Flooding Along the Saint Johns River - NASA Science",
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+    "candidate": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip"
+  },
+  {
     "id": "9e730f8186cc6c81e1dc",
     "title": "COVID19'un yeni varyantı Perijove 24 ülkeye yayıldı",
     "source": "TRT Haber – Dünya",
@@ -868,13 +1106,6 @@
     "candidate": ""
   },
   {
-    "id": "f23e371ec2ed5087cd86",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-belediyesi-ne-kuresel-iklim-basarisi-cdp-18608",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
-  },
-  {
     "id": "d4952d5989dc7f114761",
     "title": "Haftan�n Program�",
     "source": "TFF",
@@ -908,6 +1139,20 @@
     "source": "MEB",
     "url": "https://www.meb.gov.tr/2026-yili-tasra-teskilati-sube-mudurlugu-icin-gorevde-yukselme-sozlu-sinavi039na-iliskin-duyuru-yayimlandi/haber/42800/tr",
     "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2024_12/16160655_MEB_Kapak_Logo.jpg"
+  },
+  {
+    "id": "935483b72cd9478c7f51",
+    "title": "Hukuk M��avirli�i -Sevkler- Detay TFF",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=1294&ftxtID=52134",
+    "candidate": ""
+  },
+  {
+    "id": "8a85a5d1a74fff850339",
+    "title": "Galatasaray, AEK Kar��s�nda",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52122",
+    "candidate": ""
   },
   {
     "id": "rg-a2fbafcf3c22c9986eac",
@@ -949,13 +1194,6 @@
     "title": "Karakeçili Belediye Başkanı görevden uzaklaştırıldı",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/karakecili-belediye-baskani-gorevden-uzaklastirildi-965752.html",
-    "candidate": ""
-  },
-  {
-    "id": "6c923b8ef9297a2abf1f",
-    "title": "Birçok ilde eğitime kar molası",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965754.html",
     "candidate": ""
   },
   {
@@ -1831,13 +2069,6 @@
     "title": "SivasMalatya kara yolu araç trafiğine kapatıldı",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/sivas-malatya-kara-yolu-arac-trafigine-kapatildi-965646.html",
-    "candidate": ""
-  },
-  {
-    "id": "ca2fd51ae488b0a0d5e2",
-    "title": "Birçok ilde eğitime kar engeli",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
     "candidate": ""
   },
   {
@@ -3927,13 +4158,6 @@
     "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/5134935fabf64d595ebd74d5b2536d8b.jpg"
   },
   {
-    "id": "7826779adbafc83ad652",
-    "title": "Hukuk M��avirli�i -Sevkler- Detay TFF",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=1294&ftxtID=52102",
-    "candidate": ""
-  },
-  {
     "id": "ae85e9846bdb5328b4db",
     "title": "Tebrik",
     "source": "TFF",
@@ -5829,13 +6053,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-965089.html",
     "candidate": ""
-  },
-  {
-    "id": "241e9486051053eaaee7",
-    "title": "Eğlence hız kesmiyor",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/guldur-guldur-show-da-eglence-hiz-kesmiyor-3931630",
-    "candidate": "https://im.haberturk.com/l/2026/12/01/ver1796156699/3931630/jpg/200x113"
   },
   {
     "id": "6156e6b49dc2c2343120",
