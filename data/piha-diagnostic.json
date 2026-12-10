@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T13:45:30.396716+00:00",
+  "checked": "2026-12-10T04:42:43.070190+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -36,53 +36,21 @@
       "max_body_words": 524,
       "latest_overlap_percent": 100
     },
-    "dunya": {
+    "teknoloji": {
       "received": 50,
-      "accepted": 16,
-      "short": 6,
+      "accepted": 18,
+      "short": 0,
       "no_photo": 0,
-      "invalid": 28,
+      "invalid": 32,
       "image_hosts": {
-        "panel.piha.com.tr": 44
+        "panel.piha.com.tr": 50
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 28
+        "date_outside_window": 32
       },
       "category_labels": {
-        "DÜNYA": 100
-      },
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 13,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 60,
-        "detail": 799,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 793,
-      "latest_overlap_percent": 0
-    },
-    "magazin": {
-      "received": 50,
-      "accepted": 17,
-      "short": 10,
-      "no_photo": 0,
-      "invalid": 23,
-      "image_hosts": {
-        "panel.piha.com.tr": 40
-      },
-      "image_rejections": {},
-      "invalid_reasons": {
-        "date_outside_window": 23
-      },
-      "category_labels": {
-        "MAGAZİN": 100
+        "TEKNOLOJİ": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -92,12 +60,44 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 49,
-        "detail": 809,
+        "description": 54,
+        "detail": 879,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 784,
+      "max_body_words": 876,
+      "latest_overlap_percent": 0
+    },
+    "kultur-sanat": {
+      "received": 50,
+      "accepted": 9,
+      "short": 1,
+      "no_photo": 0,
+      "invalid": 40,
+      "image_hosts": {
+        "panel.piha.com.tr": 49
+      },
+      "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 40
+      },
+      "category_labels": {
+        "KÜLTÜR - SANAT": 100
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 11,
+        "category": 3,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 52,
+        "detail": 650,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 650,
       "latest_overlap_percent": 0
     },
     "saglik": {
@@ -133,7 +133,7 @@
       "latest_overlap_percent": 0
     }
   },
-  "unique_accepted": 88,
+  "unique_accepted": 82,
   "private_media": {
     "cached": 0,
     "downloaded": 0,

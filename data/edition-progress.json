@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-09T13:45:30.396716+00:00",
+  "checked": "2026-12-10T04:42:43.070190+00:00",
   "target": 300,
-  "photo_articles": 474,
+  "photo_articles": 475,
   "full_text_articles": 454,
   "balanced_full_text_articles": 240,
   "remaining_full_text": 60,
@@ -13,7 +13,7 @@
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 74,
+      "photo_articles": 75,
       "full_text_articles": 65,
       "target": 30,
       "missing_full_text": 0
