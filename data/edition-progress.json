@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-10T04:42:43.070190+00:00",
+  "checked": "2026-12-10T20:19:24.463121+00:00",
   "target": 300,
-  "photo_articles": 475,
-  "full_text_articles": 454,
-  "balanced_full_text_articles": 240,
-  "remaining_full_text": 60,
+  "photo_articles": 503,
+  "full_text_articles": 481,
+  "balanced_full_text_articles": 247,
+  "remaining_full_text": 53,
   "categories": {
     "Gündem": {
-      "photo_articles": 155,
-      "full_text_articles": 153,
+      "photo_articles": 165,
+      "full_text_articles": 163,
       "target": 30,
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 75,
-      "full_text_articles": 65,
+      "photo_articles": 83,
+      "full_text_articles": 72,
       "target": 30,
       "missing_full_text": 0
     },
@@ -31,40 +31,40 @@
       "missing_full_text": 0
     },
     "Spor": {
-      "photo_articles": 68,
-      "full_text_articles": 67,
+      "photo_articles": 71,
+      "full_text_articles": 70,
       "target": 30,
       "missing_full_text": 0
     },
     "Teknoloji": {
-      "photo_articles": 21,
-      "full_text_articles": 21,
+      "photo_articles": 22,
+      "full_text_articles": 22,
       "target": 30,
-      "missing_full_text": 9
+      "missing_full_text": 8
     },
     "Sağlık": {
-      "photo_articles": 15,
-      "full_text_articles": 14,
+      "photo_articles": 16,
+      "full_text_articles": 15,
       "target": 30,
-      "missing_full_text": 16
+      "missing_full_text": 15
     },
     "Yaşam": {
-      "photo_articles": 21,
-      "full_text_articles": 19,
+      "photo_articles": 22,
+      "full_text_articles": 20,
       "target": 30,
-      "missing_full_text": 11
+      "missing_full_text": 10
     },
     "Kültür Sanat": {
-      "photo_articles": 27,
-      "full_text_articles": 26,
+      "photo_articles": 30,
+      "full_text_articles": 29,
       "target": 30,
-      "missing_full_text": 4
+      "missing_full_text": 1
     },
     "Magazin": {
-      "photo_articles": 22,
-      "full_text_articles": 21,
+      "photo_articles": 23,
+      "full_text_articles": 22,
       "target": 30,
-      "missing_full_text": 9
+      "missing_full_text": 8
     }
   }
 }

@@ -884,6 +884,11 @@
     "bytes": 37358,
     "phash": "ba83a5719964971d"
   },
+  "tcmb-kur-2026-12-10": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
+  },
   "piha-6b91981f9a443f370f56cb1e": {
     "status": "cached",
     "bytes": 42198,
@@ -1213,6 +1218,11 @@
     "status": "cached",
     "bytes": 32696,
     "phash": "caca37ab146913b5"
+  },
+  "3e727221be460d7a3827": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
   },
   "9a505cc4169eacbd5b07": {
     "status": "cached",
@@ -2374,46 +2384,176 @@
     "bytes": 216674,
     "phash": "8f8ec259a4c6d339"
   },
+  "piha-ccf917cc44437823830450f2": {
+    "status": "cached",
+    "bytes": 50308,
+    "phash": "b736c8ab38c9651c"
+  },
   "0f17abd4c9c0f0ba69c3": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
   },
   "piha-175d2727dc6ca2a6d848d67a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-denizlide-amator-sporculara-ucretsiz-fizyoterapist-destegi-519005.webp",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
+  },
+  "piha-0de26cc4b07bd38d791998bc": {
+    "status": "cached",
+    "bytes": 61586,
+    "phash": "a19aaf0b77a8803f"
   },
   "ec3925222f1299e7b6c2": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
+  },
+  "piha-a2122cda1862d212ece4a720": {
+    "status": "cached",
+    "bytes": 36618,
+    "phash": "c0623c4f2fd87cd8"
+  },
+  "piha-9a927a57a37a091e7e012f4a": {
+    "status": "cached",
+    "bytes": 63600,
+    "phash": "9e669ed923d821f0"
+  },
+  "piha-374f31be63a21421a34e4592": {
+    "status": "cached",
+    "bytes": 70706,
+    "phash": "c1343e6bc94fc81e"
+  },
+  "piha-faf18abcf9bf33262352b04c": {
+    "status": "cached",
+    "bytes": 128754,
+    "phash": "85a24f17ce69309f"
+  },
+  "piha-9b9d85a962105e10cf8bdcdc": {
+    "status": "cached",
+    "bytes": 96732,
+    "phash": "8be09cff01a21ed9"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
   },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
+  },
+  "piha-f9e6a3ce3370b42657a097f1": {
+    "status": "cached",
+    "bytes": 25460,
+    "phash": "9cb363ec969b6103"
+  },
+  "piha-3bae0787b75cc7928f7252fe": {
+    "status": "cached",
+    "bytes": 334086,
+    "phash": "9dc2bd0ee19b068d"
+  },
+  "piha-d85f16b69ee0a6fce3fb156c": {
+    "status": "cached",
+    "bytes": 39650,
+    "phash": "d3c9a96654031ede"
+  },
+  "piha-c770bcdfee9ede2d983e0a40": {
+    "status": "cached",
+    "bytes": 166808,
+    "phash": "9f78db274d46c013"
+  },
+  "piha-21ee3180edb8f5e90b9cfedb": {
+    "status": "cached",
+    "bytes": 90712,
+    "phash": "8becfc6ba2571490"
+  },
+  "piha-eb7114d3ccecb48f9f3b17a3": {
+    "status": "cached",
+    "bytes": 33012,
+    "phash": "95d41e812c1ebb37"
   },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
+  },
+  "piha-bb2f407d06273d0d48add95c": {
+    "status": "cached",
+    "bytes": 270906,
+    "phash": "ff40d08a26f56972"
+  },
+  "piha-1ee05f1f18e613e3462cc763": {
+    "status": "cached",
+    "bytes": 173928,
+    "phash": "d9e7de5565188198"
+  },
+  "piha-cc73c58d7c1d1ca27587c1e4": {
+    "status": "cached",
+    "bytes": 110916,
+    "phash": "cc71368cb36ad326"
+  },
+  "piha-c97e1a67701a8e06d0939e9f": {
+    "status": "cached",
+    "bytes": 87242,
+    "phash": "d8a6b699888ca78f"
+  },
+  "piha-43375b18faf5b8548d0cad52": {
+    "status": "cached",
+    "bytes": 13084,
+    "phash": "a9d60e690996dee1"
+  },
+  "piha-57e199aeba31c460e1516ff2": {
+    "status": "cached",
+    "bytes": 218944,
+    "phash": "c1ce9c2352b9e95a"
+  },
+  "piha-0be890e4ae2f96c692318a2f": {
+    "status": "cached",
+    "bytes": 175902,
+    "phash": "d046c3e1d0c99f3b"
+  },
+  "piha-1e6c4b6a5bf38ba5840a887b": {
+    "status": "cached",
+    "bytes": 63422,
+    "phash": "d3ac87ed79712c04"
+  },
+  "piha-aebb27e061f68e313944a465": {
+    "status": "cached",
+    "bytes": 92250,
+    "phash": "9cea239195bc6a74"
+  },
+  "piha-fdc6b0022ebca0054f51ab42": {
+    "status": "cached",
+    "bytes": 20432,
+    "phash": "b3f187cc2d5cc28c"
+  },
+  "piha-2f3599131f701a5354da4422": {
+    "status": "cached",
+    "bytes": 64760,
+    "phash": "a3705f12a7c9f906"
+  },
+  "piha-2f38895ba73fc89ab8efff54": {
+    "status": "cached",
+    "bytes": 69500,
+    "phash": "842d2bba3bc7914d"
+  },
+  "piha-ff03f943c40adad7f2841f4a": {
+    "status": "cached",
+    "bytes": 137254,
+    "phash": "a1c08bd63d625afa"
   },
   "908e7bc472d5b89bb765": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
-    "checked": "2026-12-10T04:42:43.070190+00:00"
+    "checked": "2026-12-10T20:19:24.463121+00:00"
   }
 }

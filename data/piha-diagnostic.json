@@ -1,56 +1,91 @@
 {
-  "checked": "2026-12-10T04:42:43.070190+00:00",
+  "checked": "2026-12-10T20:19:24.463121+00:00",
   "feeds": {
     "latest": {
       "received": 50,
-      "accepted": 46,
-      "short": 4,
+      "accepted": 44,
+      "short": 6,
       "no_photo": 0,
       "invalid": 0,
       "image_hosts": {
-        "panel.piha.com.tr": 46
+        "panel.piha.com.tr": 44
       },
       "image_rejections": {},
       "invalid_reasons": {},
       "category_labels": {
-        "GÜNCEL": 72,
-        "EKONOMİ": 10,
-        "DÜNYA": 2,
-        "EĞİTİM": 10,
-        "SPOR": 4,
-        "SİYASET": 2
+        "GÜNCEL": 58,
+        "SPOR": 2,
+        "EKONOMİ": 18,
+        "TEKNOLOJİ": 2,
+        "EĞİTİM": 8,
+        "MAGAZİN": 4,
+        "DÜNYA": 4,
+        "SAĞLIK": 2,
+        "BASKETBOL": 2
       },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 14,
+        "title": 11,
         "category": 1,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
         "description": 69,
-        "detail": 524,
+        "detail": 565,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 524,
+      "max_body_words": 778,
       "latest_overlap_percent": 100
     },
-    "teknoloji": {
+    "dunya": {
       "received": 50,
-      "accepted": 18,
-      "short": 0,
+      "accepted": 16,
+      "short": 7,
       "no_photo": 0,
-      "invalid": 32,
+      "invalid": 27,
       "image_hosts": {
-        "panel.piha.com.tr": 50
+        "panel.piha.com.tr": 43
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 32
+        "date_outside_window": 27
       },
       "category_labels": {
-        "TEKNOLOJİ": 100
+        "DÜNYA": 100
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 13,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 60,
+        "detail": 799,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 793,
+      "latest_overlap_percent": 0
+    },
+    "magazin": {
+      "received": 50,
+      "accepted": 18,
+      "short": 10,
+      "no_photo": 0,
+      "invalid": 22,
+      "image_hosts": {
+        "panel.piha.com.tr": 40
+      },
+      "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 22
+      },
+      "category_labels": {
+        "MAGAZİN": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -60,58 +95,26 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 54,
-        "detail": 879,
+        "description": 49,
+        "detail": 809,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 876,
-      "latest_overlap_percent": 0
-    },
-    "kultur-sanat": {
-      "received": 50,
-      "accepted": 9,
-      "short": 1,
-      "no_photo": 0,
-      "invalid": 40,
-      "image_hosts": {
-        "panel.piha.com.tr": 49
-      },
-      "image_rejections": {},
-      "invalid_reasons": {
-        "date_outside_window": 40
-      },
-      "category_labels": {
-        "KÜLTÜR - SANAT": 100
-      },
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 11,
-        "category": 3,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 52,
-        "detail": 650,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 650,
-      "latest_overlap_percent": 0
+      "max_body_words": 784,
+      "latest_overlap_percent": 6
     },
     "saglik": {
       "received": 50,
-      "accepted": 9,
+      "accepted": 10,
       "short": 3,
       "no_photo": 0,
-      "invalid": 38,
+      "invalid": 37,
       "image_hosts": {
         "panel.piha.com.tr": 47
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 38
+        "date_outside_window": 37
       },
       "category_labels": {
         "SAĞLIK": 100
@@ -130,10 +133,10 @@
         "enclosure": 0
       },
       "max_body_words": 464,
-      "latest_overlap_percent": 0
+      "latest_overlap_percent": 10
     }
   },
-  "unique_accepted": 82,
+  "unique_accepted": 86,
   "private_media": {
     "cached": 0,
     "downloaded": 0,
