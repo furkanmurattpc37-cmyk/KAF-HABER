@@ -1,27 +1,23 @@
 {
-  "checked": "2026-12-10T20:19:24.463121+00:00",
+  "checked": "2026-12-11T10:35:04.574318+00:00",
   "feeds": {
     "latest": {
       "received": 50,
-      "accepted": 44,
-      "short": 6,
+      "accepted": 47,
+      "short": 3,
       "no_photo": 0,
       "invalid": 0,
       "image_hosts": {
-        "panel.piha.com.tr": 44
+        "panel.piha.com.tr": 47
       },
       "image_rejections": {},
       "invalid_reasons": {},
       "category_labels": {
-        "GÜNCEL": 58,
-        "SPOR": 2,
-        "EKONOMİ": 18,
-        "TEKNOLOJİ": 2,
-        "EĞİTİM": 8,
-        "MAGAZİN": 4,
-        "DÜNYA": 4,
-        "SAĞLIK": 2,
-        "BASKETBOL": 2
+        "TEKNOLOJİ": 4,
+        "GÜNCEL": 76,
+        "SPOR": 4,
+        "EKONOMİ": 14,
+        "EĞİTİM": 2
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -31,7 +27,7 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 69,
+        "description": 61,
         "detail": 565,
         "pubdate": 2,
         "enclosure": 0
@@ -39,53 +35,21 @@
       "max_body_words": 778,
       "latest_overlap_percent": 100
     },
-    "dunya": {
+    "teknoloji": {
       "received": 50,
-      "accepted": 16,
-      "short": 7,
+      "accepted": 19,
+      "short": 1,
       "no_photo": 0,
-      "invalid": 27,
+      "invalid": 30,
       "image_hosts": {
-        "panel.piha.com.tr": 43
+        "panel.piha.com.tr": 49
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 27
+        "date_outside_window": 30
       },
       "category_labels": {
-        "DÜNYA": 100
-      },
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 13,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 60,
-        "detail": 799,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 793,
-      "latest_overlap_percent": 0
-    },
-    "magazin": {
-      "received": 50,
-      "accepted": 18,
-      "short": 10,
-      "no_photo": 0,
-      "invalid": 22,
-      "image_hosts": {
-        "panel.piha.com.tr": 40
-      },
-      "image_rejections": {},
-      "invalid_reasons": {
-        "date_outside_window": 22
-      },
-      "category_labels": {
-        "MAGAZİN": 100
+        "TEKNOLOJİ": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -95,13 +59,45 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 49,
-        "detail": 809,
+        "description": 54,
+        "detail": 879,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 784,
-      "latest_overlap_percent": 6
+      "max_body_words": 876,
+      "latest_overlap_percent": 5
+    },
+    "kultur-sanat": {
+      "received": 50,
+      "accepted": 9,
+      "short": 1,
+      "no_photo": 0,
+      "invalid": 40,
+      "image_hosts": {
+        "panel.piha.com.tr": 49
+      },
+      "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 40
+      },
+      "category_labels": {
+        "KÜLTÜR - SANAT": 100
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 11,
+        "category": 3,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 52,
+        "detail": 650,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 650,
+      "latest_overlap_percent": 0
     },
     "saglik": {
       "received": 50,
@@ -133,10 +129,10 @@
         "enclosure": 0
       },
       "max_body_words": 464,
-      "latest_overlap_percent": 10
+      "latest_overlap_percent": 0
     }
   },
-  "unique_accepted": 86,
+  "unique_accepted": 84,
   "private_media": {
     "cached": 0,
     "downloaded": 0,
