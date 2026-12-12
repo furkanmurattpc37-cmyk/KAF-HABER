@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 9,
-      "symbol": "rainshowers_night",
-      "time": "2026-12-12T03:00:00Z",
-      "expires": "2026-12-12T04:47:13.375007+00:00"
+      "temp": 5,
+      "symbol": "heavyrain",
+      "time": "2026-12-12T18:00:00Z",
+      "expires": "2026-12-12T20:00:00.010891+00:00"
     },
     "Ankara": {
-      "temp": 3,
-      "symbol": "cloudy",
-      "time": "2026-12-12T03:00:00Z",
-      "expires": "2026-12-12T04:47:13.375007+00:00"
+      "temp": 6,
+      "symbol": "lightrainshowers_night",
+      "time": "2026-12-12T18:00:00Z",
+      "expires": "2026-12-12T20:00:00.010891+00:00"
     },
     "İzmir": {
-      "temp": 10,
+      "temp": 12,
       "symbol": "heavyrain",
-      "time": "2026-12-12T03:00:00Z",
-      "expires": "2026-12-12T04:47:13.375007+00:00"
+      "time": "2026-12-12T18:00:00Z",
+      "expires": "2026-12-12T20:00:00.010891+00:00"
     }
   },
   "prayer": {
@@ -55,13 +55,13 @@
     }
   },
   "sport": {
-    "checked": "2026-12-12T03:47:13.375007+00:00",
+    "checked": "2026-12-12T19:00:00.010891+00:00",
     "standings": [
       [
         1,
         "GALATASARAY A.Ş.",
-        14,
-        35
+        15,
+        38
       ],
       [
         2,
@@ -83,19 +83,19 @@
       ],
       [
         5,
+        "KASIMPAŞA A.Ş.",
+        15,
+        27
+      ],
+      [
+        6,
         "FENERBAHÇE A.Ş.",
         14,
         24
       ],
       [
-        6,
-        "İSTANBUL BAŞAKŞEHİR FK",
-        14,
-        24
-      ],
-      [
         7,
-        "KASIMPAŞA A.Ş.",
+        "İSTANBUL BAŞAKŞEHİR FK",
         14,
         24
       ],
@@ -132,7 +132,7 @@
       [
         13,
         "ERZURUMSPOR FK",
-        14,
+        15,
         15
       ],
       [
@@ -144,14 +144,14 @@
       [
         15,
         "CORENDON ALANYASPOR",
-        14,
+        15,
         13
       ],
       [
         16,
         "SAMSUNSPOR A.Ş.",
-        14,
-        10
+        15,
+        13
       ],
       [
         17,
@@ -162,7 +162,7 @@
       [
         18,
         "EYÜPSPOR",
-        14,
+        15,
         4
       ]
     ]
