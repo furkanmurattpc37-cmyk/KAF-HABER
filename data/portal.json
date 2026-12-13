@@ -1,41 +1,41 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 6,
-      "symbol": "cloudy",
-      "time": "2026-12-13T07:00:00Z",
-      "expires": "2026-12-13T08:56:45.984785+00:00"
+      "temp": 3,
+      "symbol": "clearsky_night",
+      "time": "2026-12-13T23:00:00Z",
+      "expires": "2026-12-14T00:40:24.790118+00:00"
     },
     "Ankara": {
-      "temp": 5,
-      "symbol": "heavyrain",
-      "time": "2026-12-13T07:00:00Z",
-      "expires": "2026-12-13T08:56:45.984785+00:00"
+      "temp": -2,
+      "symbol": "fair_night",
+      "time": "2026-12-13T23:00:00Z",
+      "expires": "2026-12-14T00:40:24.790118+00:00"
     },
     "İzmir": {
-      "temp": 7,
-      "symbol": "partlycloudy_day",
-      "time": "2026-12-13T07:00:00Z",
-      "expires": "2026-12-13T08:56:45.984785+00:00"
+      "temp": 5,
+      "symbol": "clearsky_night",
+      "time": "2026-12-13T23:00:00Z",
+      "expires": "2026-12-14T00:40:24.790118+00:00"
     }
   },
   "prayer": {
     "İstanbul": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "times": {
-        "İmsak": "06:41",
-        "Güneş": "08:13",
-        "Öğle": "13:03",
-        "İkindi": "15:59",
+        "İmsak": "06:42",
+        "Güneş": "08:14",
+        "Öğle": "13:04",
+        "İkindi": "16:00",
         "Akşam": "17:43",
         "Yatsı": "19:10"
       }
     },
     "Ankara": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "times": {
-        "İmsak": "06:24",
-        "Güneş": "07:54",
+        "İmsak": "06:25",
+        "Güneş": "07:55",
         "Öğle": "12:48",
         "İkindi": "15:48",
         "Akşam": "17:31",
@@ -43,10 +43,10 @@
       }
     },
     "İzmir": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "times": {
         "İmsak": "06:45",
-        "Güneş": "08:13",
+        "Güneş": "08:14",
         "Öğle": "13:11",
         "İkindi": "16:16",
         "Akşam": "17:58",
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-13T07:56:45.984785+00:00",
+    "checked": "2026-12-13T23:40:24.790118+00:00",
     "standings": [
       [
         1,
@@ -66,7 +66,7 @@
       [
         2,
         "TRABZONSPOR A.Ş.",
-        14,
+        15,
         34
       ],
       [
@@ -83,39 +83,39 @@
       ],
       [
         5,
-        "KASIMPAŞA A.Ş.",
+        "FENERBAHÇE A.Ş.",
         15,
         27
       ],
       [
         6,
-        "FENERBAHÇE A.Ş.",
-        14,
-        24
+        "KASIMPAŞA A.Ş.",
+        15,
+        27
       ],
       [
         7,
-        "İSTANBUL BAŞAKŞEHİR FK",
-        14,
-        24
+        "KOCAELİSPOR",
+        15,
+        27
       ],
       [
         8,
-        "KOCAELİSPOR",
-        14,
+        "İSTANBUL BAŞAKŞEHİR FK",
+        15,
         24
       ],
       [
         9,
         "ÇAYKUR RİZESPOR A.Ş.",
-        14,
-        20
+        15,
+        23
       ],
       [
         10,
         "GÖZTEPE A.Ş.",
-        14,
-        19
+        15,
+        22
       ],
       [
         11,
@@ -126,7 +126,7 @@
       [
         12,
         "GENÇLERBİRLİĞİ",
-        14,
+        15,
         15
       ],
       [
@@ -138,7 +138,7 @@
       [
         14,
         "TÜMOSAN KONYASPOR",
-        14,
+        15,
         14
       ],
       [
@@ -168,59 +168,59 @@
     ]
   },
   "horoscope": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "items": [
       {
         "name": "Koç",
-        "text": "Önce şunu söyleyeyim: bugün acele etmek sana zarar verir. Gün ağır başlıyor, ilk saatlerde her şey biraz yavaş akıyor gibi hissettirecek. Sen hıza alışkınsın, durmak sana ters gelir, biliyorum. Ama bugün yük öğleden…"
+        "text": "Koç, bugün gündüzün ortasında bir şey değişiyor. Sabah hızlı başlıyorsun ama öğleye doğru bir yavaşlama geliyor, sanki birisi düğmeye bastı. Panik yapma. Bu yavaşlama senin suçun değil, gün böyle kurulmuş. Asıl ağırlık…"
       },
       {
         "name": "Boğa",
-        "text": "Masaya oturur oturmaz hemen anlıyorsun: bugün acele yok. Gün yavaş açılıyor, ilk saatler biraz donuk geçiyor ama öğleden sonra her şey yerine oturuyor. Ağırlık günün ikinci yarısında, özellikle bir karar ya da bir…"
+        "text": "Bugün Boğa için ağırdan alan bir gün. Sabah erken açılmıyor, kendi hızında açılıyor. Önemli şeyler öğleden sonraya doğru yerine oturuyor, sabah telaşlanmaya değmez. Bir şeyin eksik olduğunu hissedebilirsin, aslında…"
       },
       {
         "name": "İkizler",
-        "text": "İkizler, bu gün senden sabır istiyor, oysa sen hız alışkanlığındasın. Sabah kafanda beş iş birden dönüyor olabilir, hepsini aynı anda çözmeye kalkma. Gün ortaya doğru kendiliğinden açılıyor, özellikle öğleden sonra bir…"
+        "text": "Zihnin bugün biraz kalabalık. Normal, çünkü etrafta konuşulacak çok şey var ve sen hepsine aynı anda cevap yetiştirmek istiyorsun. Yapma. Günün ağırlığı öğleden sonraya doğru kayıyor, sabah planladığın şey muhtemelen…"
       },
       {
         "name": "Yengeç",
-        "text": "Gün önce senin içinde başlıyor, dışarıda değil. Daha kahveni bitirmeden içinde bir şeyler tartışıyor olabilir: kalmalı mı, uzaklaşmalı mı, konuşmalı mı, susmalı mı. Bu kararsızlık seni yormasın. Ağırlık öğleye doğru…"
+        "text": "Sabah erkenden bir telaş var içinde, nereden geldiğini kendin de tam çözemiyorsun. Aslında ortada acil bir mesele yok, sadece zihnin önden koşmaya başlamış. Günün ağırlığı öğleden sonraya doğru kayıyor, orada biri…"
       },
       {
         "name": "Aslan",
-        "text": "Sabahın ilk yarısı dikkat ister, çünkü etrafında herkes senden bir karar bekliyormuş gibi davranacak. Oysa değil. Günün ağırlığı öğleden sonraya kayıyor, orada asıl mesele çıkıyor ortaya. Sakin başla. Elindeki işi…"
+        "text": "Bugün masada iki farklı istek var: biri dinlenmek, öbürü göz önünde olmak. İkisini aynı anda yapamazsın, bunu kabul et. Günün ağırlığı öğleden sonraya kayıyor, sabah daha hafif, daha dağınık geçebilir. Erken saatte…"
       },
       {
         "name": "Başak",
-        "text": "Masanı toplamadan hiçbir şeye başlayamıyorsun bugün, biliyorum. Önce düzen istiyorsun, sonra iş. Günün ağırlığı sabahın ilk saatlerinde değil, öğleden sonraya doğru birikiyor. Küçük bir aksaklık, bir plan değişikliği…"
+        "text": "Günün ritmi bugün senden yana değil, biraz aksak başlıyor. İlk saatler dağınık geçebilir, elindeki iş listesi uzun görünür ve nereden tutacağını bilemeyebilirsin. Ama öğleye doğru bir toparlanma var. Asıl ağırlık günün…"
       },
       {
         "name": "Terazi",
-        "text": "Gözlerini açar açmaz bir karar vermen gerekmiyor, bu rahatlatıcı olmalı. Gün yavaş başlıyor, öğleye doğru yoğunlaşıyor ve asıl ağırlık akşamüstü bir konuşmada kendini gösteriyor. Sabah saatlerini boşa harcadığını…"
+        "text": "Gün senden sakin bir başlangıç istiyor, ama ortasında bir yoğunluk var. Sabah erken saatler açık ve ferah geçiyor, kafan net. Öğleden sonraya doğru iş birikiyor, insanlar senden bir şey bekliyor, telefon durmadan…"
       },
       {
         "name": "Akrep",
-        "text": "Bugün masaya önce ağırlık oturuyor, sonra netlik geliyor. Sabah biraz yavaş açılıyorsun, zihnin dağınık, kafanda yarım kalmış işler dönüp duruyor. Ama öğleye doğru bir şey yerine oturuyor, tam olarak ne istediğini daha…"
+        "text": "Bugün kapıyı kendin açmıyorsun, biri sana doğru geliyor. Belki bir haber, belki bir soru. Sabahın ilk saatleri biraz dağınık geçebilir ama öğleye doğru iş netleşiyor. Asıl ağırlık günün ikinci yarısında: birisiyle…"
       },
       {
         "name": "Yay",
-        "text": "Sabah erken uyanabilirsin, içinde bir yere varma isteği var ama nereye gideceğini tam bilmiyorsun. Gün boyu dikkatin dağınık olacak, biri konuşurken aklın başka bir yerde dolaşacak. Bu dağınıklık kötü değil, kafanda çok…"
+        "text": "Sabah seni bir yere yetiştirmeye çalışıyor gibi hissettiriyor, oysa aslında kimse seni bekleyecek değil. Gün ortasında işler yoluna giriyor, kafan açılıyor, konuşmaların tonu değişiyor. Asıl ağırlık öğleden sonra…"
       },
       {
         "name": "Oğlak",
-        "text": "Masada biriken işlerin hepsini bugün bitirmek zorunda değilsin. Sabah erken uyanıyorsun, kafan açık ama gün yavaş açılıyor: önce sırayı kur, sonra başla. Ağırlık öğleden sonraya kayıyor, özellikle birinin senden hızlı…"
+        "text": "Oğlak, bugün herkes senden bir şey bekleyecek gibi hissedebilirsin. Oysa aslında kimse senden mucize istemiyor, sadece bir adım istiyor. Günün ilk yarısı biraz dağınık başlıyor, kafanda beş farklı liste dönüyor…"
       },
       {
         "name": "Kova",
-        "text": "Kova, telefonun bugün olduğundan çok daha fazla çalıyormuş gibi hissedebilirsin. Kafanın içinde bir sürü pencere açık ve hepsi aynı anda konuşuyor. Sabah erken kalksan da geç kalksan da fark etmez, zihin zaten…"
+        "text": "Bugün kafanda bir sürü ses olacak. Herkes bir şey bekliyor gibi hissedebilirsin, oysa aslında kimse senden acele bir şey istemiyor. Gün erken saatlerde biraz dağınık başlıyor, zihnin bir konudan ötekine atlıyor. Asıl…"
       },
       {
         "name": "Balık",
-        "text": "Balık, önce şunu söyleyeyim: bugün hız senin değil. Gün yavaş açılıyor, insanlar geç cevap veriyor, işler planladığın sırayla ilerlemiyor. İçinden erken itiraz etmek geçebilir, dur. Günün ağırlığı öğleden sonraya…"
+        "text": "Balık, bugün biraz dağınık başlıyorsun ve bu normal. Kafanda aynı anda beş şey dönüyor, hepsi de acil görünüyor. Aslında acil olan tek bir şey yok. Günün ağırlığı öğleden sonraya doğru kayıyor, sabah saatlerinde kendini…"
       }
     ],
     "source": "Sigastra",
-    "attempt": "2026-12-13T07:56:45.984785+00:00",
+    "attempt": "2026-12-13T23:40:24.790118+00:00",
     "provider_version": 2
   }
 }

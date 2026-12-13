@@ -1,8 +1,9 @@
 {
-  "checked": "2026-12-13T07:56:45.984785+00:00",
+  "checked": "2026-12-13T23:40:24.790118+00:00",
   "accepted": 13,
   "rejected": {
-    "Embedded media or unsafe markup requires review": 4
+    "Embedded media or unsafe markup requires review": 2,
+    "Redirect outside source domain": 3
   },
   "source": "Kendime Yazılar",
   "policy_verified": true,
