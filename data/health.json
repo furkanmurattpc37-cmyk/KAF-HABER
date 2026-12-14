@@ -3,29 +3,29 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
   },
   "TFF": {
     "ok": true,
     "count": 6
   },
-  "TCMB": {
-    "ok": false,
-    "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  "MEB": {
-    "ok": false,
-    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-  },
-  "Ticaret Bakanlığı": {
+  "TBMM": {
     "ok": true,
-    "count": 6
+    "count": 0
+  },
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 3
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -34,10 +34,6 @@
   "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
-  },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 2
   },
   "TRT Haber – Ekonomi": {
     "ok": true,
@@ -49,7 +45,7 @@
   },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 15
+    "count": 13
   },
   "TRT Haber – Sağlık": {
     "ok": true,
@@ -57,15 +53,11 @@
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 19
-  },
-  "TBMM": {
-    "ok": false,
-    "error": "<urlopen error timed out>"
+    "count": 18
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 15
+    "count": 16
   },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
@@ -75,9 +67,9 @@
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "MEB": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -95,11 +87,19 @@
     "ok": true,
     "count": 11
   },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 88
+    "count": 86
   },
-  "Basın Bültenleri": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   }
