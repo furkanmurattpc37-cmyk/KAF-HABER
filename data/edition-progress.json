@@ -1,25 +1,25 @@
 {
-  "checked": "2026-12-14T11:00:39.448158+00:00",
+  "checked": "2026-12-15T08:32:27.270649+00:00",
   "target": 300,
-  "photo_articles": 558,
-  "full_text_articles": 536,
+  "photo_articles": 566,
+  "full_text_articles": 543,
   "balanced_full_text_articles": 252,
   "remaining_full_text": 48,
   "categories": {
     "Gündem": {
-      "photo_articles": 202,
-      "full_text_articles": 200,
+      "photo_articles": 207,
+      "full_text_articles": 205,
       "target": 30,
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 88,
-      "full_text_articles": 77,
+      "photo_articles": 89,
+      "full_text_articles": 78,
       "target": 30,
       "missing_full_text": 0
     },
     "Dünya": {
-      "photo_articles": 21,
+      "photo_articles": 22,
       "full_text_articles": 20,
       "target": 30,
       "missing_full_text": 10
@@ -31,8 +31,8 @@
       "missing_full_text": 0
     },
     "Spor": {
-      "photo_articles": 78,
-      "full_text_articles": 77,
+      "photo_articles": 79,
+      "full_text_articles": 78,
       "target": 30,
       "missing_full_text": 0
     },
