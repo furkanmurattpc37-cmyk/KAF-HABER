@@ -1,5 +1,26 @@
 [
   {
+    "id": "usgs-724f27c45d416b5c5cbf",
+    "kind": "original",
+    "title": "USGS deprem kaydı: 4,5 büyüklüğünde deprem (38,21°, 38,74°)",
+    "date": "2026-12-16T10:45:38+00:00",
+    "source": "USGS",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
+    "spot": "ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle 16.12.2026 13:45 itibarıyla 4,5 büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları 38,210° enlem, 38,737° boylam olarak bildirildi.",
+    "body": [
+      "## Depremin ölçüm bilgileri",
+      "USGS kataloğunda hesaplanan odak derinliği 10,0 kilometre. Olayın büyüklüğü 4,5 olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.",
+      "## Kaydın kapsamı",
+      "Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.",
+      "## Resmî kaynaklar",
+      "USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 124
+  },
+  {
     "id": "rg-f2ad8538e2f3f9dfa761",
     "kind": "official",
     "title": "–– 4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
@@ -165,6 +186,79 @@
     ],
     "content_type": "Resmî mevzuat metni",
     "word_count": 2719
+  },
+  {
+    "id": "tcmb-kur-2026-12-16",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 16.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-16",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/16122026.xml",
+    "spot": "TCMB tarafından 16.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,2805 TL, euro 54,9839 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,2805 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.128,05 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 54,9839 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.498,39 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 65,6337 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.563,37 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-15 tarihli 51,2554 TL seviyesinden 51,2805 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,05 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-15 tarihli 55,0290 TL seviyesinden 54,9839 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,08 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-15 tarihli 65,8847 TL seviyesinden 65,6337 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,38 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
+  },
+  {
+    "id": "rg-bbc065c05c33daa1581f",
+    "kind": "official",
+    "title": "–– Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "date": "2026-12-16",
+    "source": "Resmî Gazete",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-4.htm",
+    "spot": "–– Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik, 16.12.2026 tarihli Resmî Gazete’de yayımlandı. Düzenlemenin resmî metni ve kaynak bağlantısı aşağıda yer alıyor.",
+    "body": [
+      "## Resmî metin",
+      "MADDE 1- 2/8/2024 tarihli ve 32620 sayılı Resmî Gazete’de yayımlanan Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmeliğin 4 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "“z) Yonga: Odun hammaddesinin veya endüstriyel ahşap artıklarının mekanik araçlarla en fazla; 7,5 cm uzunluk, 4 cm genişlik ve 3 mm kalınlığında olacak şekilde belirli geometrik boyutlarda küçültülmesiyle elde edilen lifli veya parçacıklı ağaç bazlı ürünleri,”",
+      "MADDE 2- Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrasının (e) bendinde yer alan “yek” ibaresi “tek” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "“f) Yapacak odun vasfında olmayan; orta çapı 20 santimetre ve altında kalan, ster ölçü birimiyle üretilen ve yonga hâline getirilmek üzere fabrika veya tesislere nakledilecek olan orman emvalinde mamul damga uygulama zorunluluğu aranmaz. Bu kapsamda nakledilen orman emvali, tesislerde yongadan daha büyük ebatlarda işlenemez ve aynı tesiste endüstriyel bir ürüne dönüştürülmeden tesis dışına çıkarılamaz. Fabrika ve tesislere kabul edilen orman emvalinin giriş kayıtları düzenli olarak tutulur ve denetimlere hazır hâlde muhafaza edilir.”",
+      "MADDE 3- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+      "MADDE 4- Bu Yönetmelik hükümlerini Orman Genel Müdürü yürütür.",
+      "## Kaynak ve yayın bilgisi",
+      "Bu içerik Resmî Gazete’de yayımlanan düzenlemenin metninden otomatik hazırlanmıştır. KAF Haber tarafından yapılmış bir hukuk yorumu değildir. Yürürlük ve uygulama koşulları için düzenlemenin aslı ve varsa ekleri esas alınmalıdır."
+    ],
+    "content_type": "Resmî mevzuat metni",
+    "word_count": 245
+  },
+  {
+    "id": "rg-e3aec732943fa9c75b83",
+    "kind": "official",
+    "title": "–– Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+    "date": "2026-12-16",
+    "source": "Resmî Gazete",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
+    "spot": "–– Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600), 16.12.2026 tarihli Resmî Gazete’de yayımlandı. Düzenlemenin resmî metni ve kaynak bağlantısı aşağıda yer alıyor.",
+    "body": [
+      "## Resmî metin",
+      "MADDE 1- 3/4/2014 tarihli ve 28961 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nin “1. Yeni Nesil Ödeme Kaydedici Cihaz Fişleri” başlıklı bölümünün altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "“YN ÖKC’lerden düzenlenecek e-Belgelere ilişkin ödeme işleminin (ödeme türüne bakılmaksızın) e-Belge düzenleyebilen YN ÖKC’lerden yapılması durumunda, düzenlenen e-Belgenin, alıcısına verilmek üzere, ynokc.gib.gov.tr adresinde yayımlanacak ilgili teknik kılavuzlarda yer alan formata uygun olarak YN ÖKC’den kâğıt çıktısının alınması zorunludur.”",
+      "MADDE 2- Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+      "MADDE 3- Bu Tebliğ hükümlerini Hazine ve Maliye Bakanı yürütür.",
+      "## Kaynak ve yayın bilgisi",
+      "Bu içerik Resmî Gazete’de yayımlanan düzenlemenin metninden otomatik hazırlanmıştır. KAF Haber tarafından yapılmış bir hukuk yorumu değildir. Yürürlük ve uygulama koşulları için düzenlemenin aslı ve varsa ekleri esas alınmalıdır."
+    ],
+    "content_type": "Resmî mevzuat metni",
+    "word_count": 155
   },
   {
     "id": "tff-puan-6325df23f07b1b9f2d65",

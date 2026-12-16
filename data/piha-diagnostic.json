@@ -1,59 +1,25 @@
 {
-  "checked": "2026-12-16T03:55:18.743765+00:00",
+  "checked": "2026-12-16T15:14:53.734521+00:00",
   "feeds": {
     "latest": {
       "received": 50,
-      "accepted": 47,
-      "short": 3,
+      "accepted": 48,
+      "short": 2,
       "no_photo": 0,
       "invalid": 0,
       "image_hosts": {
-        "panel.piha.com.tr": 47
+        "panel.piha.com.tr": 48
       },
       "image_rejections": {},
       "invalid_reasons": {},
       "category_labels": {
-        "GÜNCEL": 60,
-        "SPOR": 6,
-        "EKONOMİ": 12,
-        "TEKNOLOJİ": 4,
-        "DÜNYA": 6,
-        "EĞİTİM": 4,
-        "MAGAZİN": 4,
+        "GÜNCEL": 68,
+        "SPOR": 10,
+        "EĞİTİM": 6,
+        "EKONOMİ": 10,
         "SİYASET": 2,
-        "BASKETBOL": 2
-      },
-      "https_upgrades": 0,
-      "xml_fields": {
-        "title": 10,
-        "category": 1,
-        "tags": 0,
-        "city": 1,
-        "guid": 1,
-        "image": 1,
-        "description": 52,
-        "detail": 551,
-        "pubdate": 2,
-        "enclosure": 0
-      },
-      "max_body_words": 550,
-      "latest_overlap_percent": 100
-    },
-    "magazin": {
-      "received": 50,
-      "accepted": 16,
-      "short": 10,
-      "no_photo": 0,
-      "invalid": 24,
-      "image_hosts": {
-        "panel.piha.com.tr": 40
-      },
-      "image_rejections": {},
-      "invalid_reasons": {
-        "date_outside_window": 24
-      },
-      "category_labels": {
-        "MAGAZİN": 100
+        "TEKNOLOJİ": 2,
+        "DÜNYA": 2
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -63,13 +29,45 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 52,
-        "detail": 809,
+        "description": 65,
+        "detail": 917,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 784,
-      "latest_overlap_percent": 12
+      "max_body_words": 862,
+      "latest_overlap_percent": 100
+    },
+    "teknoloji": {
+      "received": 50,
+      "accepted": 17,
+      "short": 2,
+      "no_photo": 0,
+      "invalid": 31,
+      "image_hosts": {
+        "panel.piha.com.tr": 48
+      },
+      "image_rejections": {},
+      "invalid_reasons": {
+        "date_outside_window": 31
+      },
+      "category_labels": {
+        "TEKNOLOJİ": 100
+      },
+      "https_upgrades": 0,
+      "xml_fields": {
+        "title": 11,
+        "category": 1,
+        "tags": 0,
+        "city": 1,
+        "guid": 1,
+        "image": 1,
+        "description": 54,
+        "detail": 879,
+        "pubdate": 2,
+        "enclosure": 0
+      },
+      "max_body_words": 876,
+      "latest_overlap_percent": 6
     },
     "saglik": {
       "received": 50,
@@ -133,10 +131,10 @@
         "enclosure": 0
       },
       "max_body_words": 793,
-      "latest_overlap_percent": 17
+      "latest_overlap_percent": 6
     }
   },
-  "unique_accepted": 84,
+  "unique_accepted": 89,
   "private_media": {
     "cached": 0,
     "downloaded": 0,
