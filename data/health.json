@@ -67,9 +67,9 @@
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "MEB": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -83,7 +83,7 @@
     "ok": true,
     "count": 30
   },
-  "Basın Bültenleri": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
@@ -91,9 +91,9 @@
     "ok": true,
     "count": 12
   },
-  "MEB": {
+  "Basın Bültenleri": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "PİHA – Abone RSS": {
     "ok": true,

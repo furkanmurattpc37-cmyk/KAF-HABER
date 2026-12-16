@@ -1,4 +1,9 @@
 {
+  "piha-2e2200f1df66d73803f87f1a": {
+    "status": "cached",
+    "bytes": 50502,
+    "phash": "fed5002a5d80e2df"
+  },
   "piha-ccf917cc44437823830450f2": {
     "status": "cached",
     "bytes": 50308,
@@ -78,121 +83,6 @@
     "status": "cached",
     "bytes": 41420,
     "phash": "bcb57326c332ca8c"
-  },
-  "piha-f55b9166157130a0d530ce8e": {
-    "status": "cached",
-    "bytes": 171520,
-    "phash": "a1ba5bd40d43cd66"
-  },
-  "piha-0de26cc4b07bd38d791998bc": {
-    "status": "cached",
-    "bytes": 61586,
-    "phash": "a19aaf0b77a8803f"
-  },
-  "piha-be88fccbbe1d27a42b20ce89": {
-    "status": "cached",
-    "bytes": 113278,
-    "phash": "d8d3873c310fd0ba"
-  },
-  "piha-a847a6d5ab2d349a230cf465": {
-    "status": "cached",
-    "bytes": 134066,
-    "phash": "9bc1f6d9e4c984a4"
-  },
-  "piha-d5879923d2213db6c6a3a54f": {
-    "status": "cached",
-    "bytes": 136944,
-    "phash": "f6b9d80d4b5b440b"
-  },
-  "piha-a6d77b942a6fecb697f0c46b": {
-    "status": "cached",
-    "bytes": 77144,
-    "phash": "c6b2f885057bb616"
-  },
-  "piha-d4baa5a5f0b0ff852b6a1f81": {
-    "status": "cached",
-    "bytes": 115204,
-    "phash": "de4c977e38068791"
-  },
-  "piha-06fe6e483c9690b1dfcec45e": {
-    "status": "cached",
-    "bytes": 278290,
-    "phash": "c0c9ed322f2539cb"
-  },
-  "piha-c648d457c4773edfaba34039": {
-    "status": "cached",
-    "bytes": 133562,
-    "phash": "ee1d62231eda41e6"
-  },
-  "piha-18c6ba972b687d7127a09cc3": {
-    "status": "cached",
-    "bytes": 108030,
-    "phash": "e26e2cc94c4a59f3"
-  },
-  "piha-3fe26e9da1080b520c714f3b": {
-    "status": "cached",
-    "bytes": 226820,
-    "phash": "bea0919edcccc8c9"
-  },
-  "piha-42be721704739d0c515c5f9d": {
-    "status": "cached",
-    "bytes": 212676,
-    "phash": "d1ae9ec0e13796c1"
-  },
-  "piha-a2ba6087a0e9336de16a562e": {
-    "status": "cached",
-    "bytes": 135094,
-    "phash": "8faa94d16d22627b"
-  },
-  "izmir-eshot-hatlari-20261201": {
-    "status": "cached",
-    "bytes": 224242,
-    "phash": "b5d7d5145064caba"
-  },
-  "piha-b9de3a028c3fd214c683833a": {
-    "status": "cached",
-    "bytes": 41286,
-    "phash": "abfb9784a0e49417"
-  },
-  "piha-47368dd12f2958fb517ea251": {
-    "status": "cached",
-    "bytes": 45528,
-    "phash": "fddac2a4d07aa2a1"
-  },
-  "piha-8a7326e97e1c1badd19f457a": {
-    "status": "cached",
-    "bytes": 104492,
-    "phash": "d2acad5bb80db50c"
-  },
-  "piha-dc26c5a51d65771537c378cf": {
-    "status": "cached",
-    "bytes": 306164,
-    "phash": "f8c68360f0d2d8fa"
-  },
-  "piha-cf8fece491c3e040c64c2554": {
-    "status": "cached",
-    "bytes": 147560,
-    "phash": "d487d41b7e302772"
-  },
-  "piha-873b2dfe8374cd03a7ded844": {
-    "status": "cached",
-    "bytes": 55398,
-    "phash": "8ae101bc96d69f4b"
-  },
-  "nasa-resolution-2026": {
-    "status": "cached",
-    "bytes": 434880,
-    "phash": "a3bcd398aa8a34b5"
-  },
-  "piha-bcb6742eb7b1560fafa71a08": {
-    "status": "cached",
-    "bytes": 40090,
-    "phash": "ce1e9f839167db00"
-  },
-  "piha-80c074001de1a499efd2fcb3": {
-    "status": "cached",
-    "bytes": 91372,
-    "phash": "d3f68939049bf780"
   },
   "piha-21dc30e449a365e4dc2949c9": {
     "status": "cached",
@@ -313,6 +203,131 @@
     "status": "cached",
     "bytes": 126676,
     "phash": "d3ccdb40ccd3e4c2"
+  },
+  "piha-b5f937d377fb2b7719270261": {
+    "status": "cached",
+    "bytes": 289192,
+    "phash": "d38be00e39239fe8"
+  },
+  "piha-da61a819bed9be13dc8ff8b6": {
+    "status": "cached",
+    "bytes": 67744,
+    "phash": "cbecb25eb5c26a04"
+  },
+  "piha-f55b9166157130a0d530ce8e": {
+    "status": "cached",
+    "bytes": 171520,
+    "phash": "a1ba5bd40d43cd66"
+  },
+  "piha-0de26cc4b07bd38d791998bc": {
+    "status": "cached",
+    "bytes": 61586,
+    "phash": "a19aaf0b77a8803f"
+  },
+  "piha-be88fccbbe1d27a42b20ce89": {
+    "status": "cached",
+    "bytes": 113278,
+    "phash": "d8d3873c310fd0ba"
+  },
+  "piha-a847a6d5ab2d349a230cf465": {
+    "status": "cached",
+    "bytes": 134066,
+    "phash": "9bc1f6d9e4c984a4"
+  },
+  "piha-d5879923d2213db6c6a3a54f": {
+    "status": "cached",
+    "bytes": 136944,
+    "phash": "f6b9d80d4b5b440b"
+  },
+  "piha-a6d77b942a6fecb697f0c46b": {
+    "status": "cached",
+    "bytes": 77144,
+    "phash": "c6b2f885057bb616"
+  },
+  "piha-d4baa5a5f0b0ff852b6a1f81": {
+    "status": "cached",
+    "bytes": 115204,
+    "phash": "de4c977e38068791"
+  },
+  "piha-06fe6e483c9690b1dfcec45e": {
+    "status": "cached",
+    "bytes": 278290,
+    "phash": "c0c9ed322f2539cb"
+  },
+  "piha-c648d457c4773edfaba34039": {
+    "status": "cached",
+    "bytes": 133562,
+    "phash": "ee1d62231eda41e6"
+  },
+  "piha-18c6ba972b687d7127a09cc3": {
+    "status": "cached",
+    "bytes": 108030,
+    "phash": "e26e2cc94c4a59f3"
+  },
+  "piha-3fe26e9da1080b520c714f3b": {
+    "status": "cached",
+    "bytes": 226820,
+    "phash": "bea0919edcccc8c9"
+  },
+  "piha-42be721704739d0c515c5f9d": {
+    "status": "cached",
+    "bytes": 212676,
+    "phash": "d1ae9ec0e13796c1"
+  },
+  "piha-a2ba6087a0e9336de16a562e": {
+    "status": "cached",
+    "bytes": 135094,
+    "phash": "8faa94d16d22627b"
+  },
+  "izmir-eshot-hatlari-20261201": {
+    "status": "cached",
+    "bytes": 224242,
+    "phash": "b5d7d5145064caba"
+  },
+  "piha-b9de3a028c3fd214c683833a": {
+    "status": "cached",
+    "bytes": 41286,
+    "phash": "abfb9784a0e49417"
+  },
+  "piha-47368dd12f2958fb517ea251": {
+    "status": "cached",
+    "bytes": 45528,
+    "phash": "fddac2a4d07aa2a1"
+  },
+  "piha-8a7326e97e1c1badd19f457a": {
+    "status": "cached",
+    "bytes": 104492,
+    "phash": "d2acad5bb80db50c"
+  },
+  "piha-dc26c5a51d65771537c378cf": {
+    "status": "cached",
+    "bytes": 306164,
+    "phash": "f8c68360f0d2d8fa"
+  },
+  "piha-cf8fece491c3e040c64c2554": {
+    "status": "cached",
+    "bytes": 147560,
+    "phash": "d487d41b7e302772"
+  },
+  "piha-873b2dfe8374cd03a7ded844": {
+    "status": "cached",
+    "bytes": 55398,
+    "phash": "8ae101bc96d69f4b"
+  },
+  "nasa-resolution-2026": {
+    "status": "cached",
+    "bytes": 434880,
+    "phash": "a3bcd398aa8a34b5"
+  },
+  "piha-bcb6742eb7b1560fafa71a08": {
+    "status": "cached",
+    "bytes": 40090,
+    "phash": "ce1e9f839167db00"
+  },
+  "piha-80c074001de1a499efd2fcb3": {
+    "status": "cached",
+    "bytes": 91372,
+    "phash": "d3f68939049bf780"
   },
   "piha-7b16807fab85835565fd0708": {
     "status": "cached",
@@ -559,6 +574,16 @@
     "bytes": 35180,
     "phash": "c7c31d49ed38143e"
   },
+  "piha-011464d22d8f60d56d11ec45": {
+    "status": "cached",
+    "bytes": 103440,
+    "phash": "c0373fc8403b3ef2"
+  },
+  "piha-678ea621b812a5f47f8d7971": {
+    "status": "cached",
+    "bytes": 167234,
+    "phash": "e20dbb66e82748f2"
+  },
   "piha-16c8bafc4c97a5ff7d8beb44": {
     "status": "cached",
     "bytes": 104888,
@@ -718,6 +743,11 @@
     "status": "cached",
     "bytes": 181274,
     "phash": "83385ff0b14db227"
+  },
+  "piha-2b8a6cbc17d46ef5513cd7a2": {
+    "status": "cached",
+    "bytes": 39064,
+    "phash": "bed1e04eb34bad02"
   },
   "piha-c04261ea858da434b568b99e": {
     "status": "cached",
@@ -978,6 +1008,21 @@
     "status": "cached",
     "bytes": 37358,
     "phash": "ba83a5719964971d"
+  },
+  "piha-8451887a95b2409edb67532f": {
+    "status": "cached",
+    "bytes": 148578,
+    "phash": "8ef7d56184659e90"
+  },
+  "piha-51257d3aeb75b71f0dc4224f": {
+    "status": "cached",
+    "bytes": 136392,
+    "phash": "dbb5c429536ca92c"
+  },
+  "piha-e0782b91436d9c086843cb5c": {
+    "status": "cached",
+    "bytes": 177404,
+    "phash": "93889d75bda5a425"
   },
   "piha-a49dce9ac6ab3e3013f7c2cc": {
     "status": "cached",
@@ -1388,6 +1433,16 @@
     "status": "cached",
     "bytes": 150116,
     "phash": "cea0b1ce6e221b3d"
+  },
+  "piha-29a32fdd37b166d7a8d8984a": {
+    "status": "cached",
+    "bytes": 35502,
+    "phash": "baeac54363027af2"
+  },
+  "piha-a5641cd4783b42c722f8f9c9": {
+    "status": "cached",
+    "bytes": 23524,
+    "phash": "f5ca403e40f7e349"
   },
   "tcmb-kur-2026-12-16": {
     "status": "cached",
@@ -1863,6 +1918,96 @@
     "status": "cached",
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
+  },
+  "piha-7d10434594ab776b256ea3b2": {
+    "status": "cached",
+    "bytes": 206298,
+    "phash": "d6c9d7d29810b5b1"
+  },
+  "piha-e192fb2c108452dee8d68271": {
+    "status": "cached",
+    "bytes": 164020,
+    "phash": "a3c3ac4e58a7f60a"
+  },
+  "piha-faeb47f4426d2c1defa1ae38": {
+    "status": "cached",
+    "bytes": 329700,
+    "phash": "eee539aec0c07a16"
+  },
+  "piha-27d92930cc83ad0ad13b5aa6": {
+    "status": "cached",
+    "bytes": 99974,
+    "phash": "bba0b4fe27096c1a"
+  },
+  "piha-cab99f5c40e401535e54e456": {
+    "status": "cached",
+    "bytes": 188110,
+    "phash": "cbbb99e9b080c696"
+  },
+  "piha-028b43e40350b9522de45daf": {
+    "status": "cached",
+    "bytes": 193826,
+    "phash": "9b5224c9ee2935d6"
+  },
+  "piha-367a8e28c4ebf90b7e111f69": {
+    "status": "cached",
+    "bytes": 90448,
+    "phash": "edd1b50e1834a7a9"
+  },
+  "piha-7d5499e00df24d2772d23f70": {
+    "status": "cached",
+    "bytes": 229960,
+    "phash": "92d1ad25c95da565"
+  },
+  "piha-289219a8efada548bca1f89a": {
+    "status": "cached",
+    "bytes": 102434,
+    "phash": "98d4e22325bfd49c"
+  },
+  "piha-95669eb547aeed2f72bc80fb": {
+    "status": "cached",
+    "bytes": 118212,
+    "phash": "9eb0d32f6c48d037"
+  },
+  "piha-581afb5940114ce88f6bf27f": {
+    "status": "cached",
+    "bytes": 92450,
+    "phash": "fd1642492a393d3d"
+  },
+  "piha-d51502b4cfb789b265fb632a": {
+    "status": "cached",
+    "bytes": 54174,
+    "phash": "ef85846b7a1ea198"
+  },
+  "piha-4e4392722c371a3d61eb804b": {
+    "status": "cached",
+    "bytes": 39340,
+    "phash": "d08ef887daf0255a"
+  },
+  "piha-205807efc661005816de86e3": {
+    "status": "cached",
+    "bytes": 82474,
+    "phash": "8a7dd03bd44f7182"
+  },
+  "piha-041c7a9c33d739996b2b63af": {
+    "status": "cached",
+    "bytes": 213948,
+    "phash": "f5908a2e54797fc0"
+  },
+  "piha-24d41a604243e7a437754c2d": {
+    "status": "cached",
+    "bytes": 225778,
+    "phash": "83b2b08f9ced5c51"
+  },
+  "piha-deba2406cae4a9374d61911b": {
+    "status": "cached",
+    "bytes": 225690,
+    "phash": "90f652f052dbcbc8"
+  },
+  "piha-2945cfc601a528ee5233b6ff": {
+    "status": "cached",
+    "bytes": 157812,
+    "phash": "fb95c4989d2178e2"
   },
   "piha-2b96406fa08227966fe9103c": {
     "status": "cached",
@@ -2984,198 +3129,53 @@
     "bytes": 216674,
     "phash": "8f8ec259a4c6d339"
   },
-  "piha-2e2200f1df66d73803f87f1a": {
-    "status": "cached",
-    "bytes": 50502,
-    "phash": "fed5002a5d80e2df"
-  },
   "0f17abd4c9c0f0ba69c3": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "piha-175d2727dc6ca2a6d848d67a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-denizlide-amator-sporculara-ucretsiz-fizyoterapist-destegi-519005.webp",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
-  },
-  "piha-b5f937d377fb2b7719270261": {
-    "status": "cached",
-    "bytes": 289192,
-    "phash": "d38be00e39239fe8"
-  },
-  "piha-da61a819bed9be13dc8ff8b6": {
-    "status": "cached",
-    "bytes": 67744,
-    "phash": "cbecb25eb5c26a04"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "5a460acca02551f39b1a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "ec3925222f1299e7b6c2": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
-  },
-  "piha-011464d22d8f60d56d11ec45": {
-    "status": "cached",
-    "bytes": 103440,
-    "phash": "c0373fc8403b3ef2"
-  },
-  "piha-678ea621b812a5f47f8d7971": {
-    "status": "cached",
-    "bytes": 167234,
-    "phash": "e20dbb66e82748f2"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
-  },
-  "piha-2b8a6cbc17d46ef5513cd7a2": {
-    "status": "cached",
-    "bytes": 39064,
-    "phash": "bed1e04eb34bad02"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
-  },
-  "piha-8451887a95b2409edb67532f": {
-    "status": "cached",
-    "bytes": 148578,
-    "phash": "8ef7d56184659e90"
-  },
-  "piha-51257d3aeb75b71f0dc4224f": {
-    "status": "cached",
-    "bytes": 136392,
-    "phash": "dbb5c429536ca92c"
-  },
-  "piha-e0782b91436d9c086843cb5c": {
-    "status": "cached",
-    "bytes": 177404,
-    "phash": "93889d75bda5a425"
-  },
-  "piha-29a32fdd37b166d7a8d8984a": {
-    "status": "cached",
-    "bytes": 35502,
-    "phash": "baeac54363027af2"
-  },
-  "piha-a5641cd4783b42c722f8f9c9": {
-    "status": "cached",
-    "bytes": 23524,
-    "phash": "f5ca403e40f7e349"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
-  },
-  "piha-7d10434594ab776b256ea3b2": {
-    "status": "cached",
-    "bytes": 206298,
-    "phash": "d6c9d7d29810b5b1"
-  },
-  "piha-e192fb2c108452dee8d68271": {
-    "status": "cached",
-    "bytes": 164020,
-    "phash": "a3c3ac4e58a7f60a"
-  },
-  "piha-faeb47f4426d2c1defa1ae38": {
-    "status": "cached",
-    "bytes": 329700,
-    "phash": "eee539aec0c07a16"
-  },
-  "piha-27d92930cc83ad0ad13b5aa6": {
-    "status": "cached",
-    "bytes": 99974,
-    "phash": "bba0b4fe27096c1a"
-  },
-  "piha-cab99f5c40e401535e54e456": {
-    "status": "cached",
-    "bytes": 188110,
-    "phash": "cbbb99e9b080c696"
-  },
-  "piha-028b43e40350b9522de45daf": {
-    "status": "cached",
-    "bytes": 193826,
-    "phash": "9b5224c9ee2935d6"
-  },
-  "piha-367a8e28c4ebf90b7e111f69": {
-    "status": "cached",
-    "bytes": 90448,
-    "phash": "edd1b50e1834a7a9"
-  },
-  "piha-7d5499e00df24d2772d23f70": {
-    "status": "cached",
-    "bytes": 229960,
-    "phash": "92d1ad25c95da565"
-  },
-  "piha-289219a8efada548bca1f89a": {
-    "status": "cached",
-    "bytes": 102434,
-    "phash": "98d4e22325bfd49c"
-  },
-  "piha-95669eb547aeed2f72bc80fb": {
-    "status": "cached",
-    "bytes": 118212,
-    "phash": "9eb0d32f6c48d037"
-  },
-  "piha-581afb5940114ce88f6bf27f": {
-    "status": "cached",
-    "bytes": 92450,
-    "phash": "fd1642492a393d3d"
-  },
-  "piha-d51502b4cfb789b265fb632a": {
-    "status": "cached",
-    "bytes": 54174,
-    "phash": "ef85846b7a1ea198"
-  },
-  "piha-4e4392722c371a3d61eb804b": {
-    "status": "cached",
-    "bytes": 39340,
-    "phash": "d08ef887daf0255a"
-  },
-  "piha-205807efc661005816de86e3": {
-    "status": "cached",
-    "bytes": 82474,
-    "phash": "8a7dd03bd44f7182"
-  },
-  "piha-041c7a9c33d739996b2b63af": {
-    "status": "cached",
-    "bytes": 213948,
-    "phash": "f5908a2e54797fc0"
-  },
-  "piha-24d41a604243e7a437754c2d": {
-    "status": "cached",
-    "bytes": 225778,
-    "phash": "83b2b08f9ced5c51"
-  },
-  "piha-deba2406cae4a9374d61911b": {
-    "status": "cached",
-    "bytes": 225690,
-    "phash": "90f652f052dbcbc8"
-  },
-  "piha-2945cfc601a528ee5233b6ff": {
-    "status": "cached",
-    "bytes": 157812,
-    "phash": "fb95c4989d2178e2"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "piha-261830b6cde1ca3c1a611d51": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261215-4-mevsim-ordu-fotograf-yarismasi-6nci-kez-duzenleniyor-523280.webp",
-    "checked": "2026-12-16T03:55:18.743765+00:00"
+    "checked": "2026-12-16T22:40:08.996472+00:00"
   },
   "908e7bc472d5b89bb765": {
     "status": "download_failed",
