@@ -959,6 +959,11 @@
     "bytes": 141072,
     "phash": "97fba062ce9c6243"
   },
+  "tcmb-kur-2026-12-15": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
+  },
   "piha-35dc153534477e4bf8740ae2": {
     "status": "cached",
     "bytes": 16574,
@@ -1793,6 +1798,31 @@
     "status": "cached",
     "bytes": 150116,
     "phash": "cea0b1ce6e221b3d"
+  },
+  "piha-44c4edd3ccdfe99d5b3f1a58": {
+    "status": "cached",
+    "bytes": 107234,
+    "phash": "d8e22d8d49dab64a"
+  },
+  "piha-a603911c2b2c19df3fc300aa": {
+    "status": "cached",
+    "bytes": 240236,
+    "phash": "c4e9cbc0cd9c843f"
+  },
+  "piha-0a145ba31142a8af6e77cfd1": {
+    "status": "cached",
+    "bytes": 282492,
+    "phash": "b52aca3f865a5c51"
+  },
+  "piha-7c4eca8dfbba061a40746d18": {
+    "status": "cached",
+    "bytes": 236076,
+    "phash": "c2d9fcd664089a1f"
+  },
+  "piha-b300a880aaac515580a4eb86": {
+    "status": "cached",
+    "bytes": 58786,
+    "phash": "857a85857a857ac7"
   },
   "piha-175bd046a262424f9ad554c8": {
     "status": "cached",
@@ -2808,68 +2838,189 @@
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
   },
   "piha-175d2727dc6ca2a6d848d67a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-denizlide-amator-sporculara-ucretsiz-fizyoterapist-destegi-519005.webp",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
+  },
+  "piha-21dc30e449a365e4dc2949c9": {
+    "status": "cached",
+    "bytes": 47300,
+    "phash": "85b595365e0c738d"
+  },
+  "piha-a045a80ea3dad4dbe82193b3": {
+    "status": "cached",
+    "bytes": 94736,
+    "phash": "bfc98036bbc8e832"
   },
   "5a460acca02551f39b1a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
   },
   "ec3925222f1299e7b6c2": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
+  },
+  "piha-7b16807fab85835565fd0708": {
+    "status": "cached",
+    "bytes": 99738,
+    "phash": "9e8c0e7c78e703e2"
+  },
+  "piha-62391ea5ca186eb3e6ed3421": {
+    "status": "cached",
+    "bytes": 92844,
+    "phash": "974b42b817e49e47"
+  },
+  "piha-16c8bafc4c97a5ff7d8beb44": {
+    "status": "cached",
+    "bytes": 104888,
+    "phash": "c0c3f6e82c27653d"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
   },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
+  },
+  "piha-a49dce9ac6ab3e3013f7c2cc": {
+    "status": "cached",
+    "bytes": 57720,
+    "phash": "e1a4d1d2cb1999d9"
+  },
+  "piha-04f0c3adfa852f6f5eae684e": {
+    "status": "cached",
+    "bytes": 81374,
+    "phash": "d6b09b686ed81c93"
+  },
+  "piha-10495b194de04d9f7a5c006e": {
+    "status": "cached",
+    "bytes": 20358,
+    "phash": "9d7042e343593b3b"
+  },
+  "piha-07ca9f4696cdb103815a596f": {
+    "status": "cached",
+    "bytes": 12502,
+    "phash": "b05fce6b4ad4250d"
+  },
+  "piha-964524477f39235eaeb1dca5": {
+    "status": "cached",
+    "bytes": 49304,
+    "phash": "b7e289837cdc8d82"
+  },
+  "piha-07c89642152f267e575f5c27": {
+    "status": "cached",
+    "bytes": 102954,
+    "phash": "bd52b862d4e59895"
   },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
-    "checked": "2026-12-15T08:32:27.270649+00:00"
+    "checked": "2026-12-16T03:55:18.743765+00:00"
   },
-  "piha-44c4edd3ccdfe99d5b3f1a58": {
+  "piha-2b96406fa08227966fe9103c": {
     "status": "cached",
-    "bytes": 107234,
-    "phash": "d8e22d8d49dab64a"
+    "bytes": 139392,
+    "phash": "bf2a4a1d92659a1e"
   },
-  "piha-a603911c2b2c19df3fc300aa": {
+  "piha-bc84033984d823a414c9859a": {
     "status": "cached",
-    "bytes": 240236,
-    "phash": "c4e9cbc0cd9c843f"
+    "bytes": 115144,
+    "phash": "e9c8963e71640fcc"
   },
-  "piha-0a145ba31142a8af6e77cfd1": {
+  "piha-f520d2ed4646cfe2c376b766": {
     "status": "cached",
-    "bytes": 282492,
-    "phash": "b52aca3f865a5c51"
+    "bytes": 74100,
+    "phash": "d49db658f801723b"
   },
-  "piha-7c4eca8dfbba061a40746d18": {
+  "piha-023096c11341a140d74cf51d": {
     "status": "cached",
-    "bytes": 236076,
-    "phash": "c2d9fcd664089a1f"
+    "bytes": 90446,
+    "phash": "d109f30ef22d866d"
   },
-  "piha-b300a880aaac515580a4eb86": {
+  "piha-539dbe798fcdce2dcbc6114b": {
     "status": "cached",
-    "bytes": 58786,
-    "phash": "857a85857a857ac7"
+    "bytes": 268672,
+    "phash": "8c8e9f77a03e4790"
+  },
+  "piha-84557e1080dafa89226cd76f": {
+    "status": "cached",
+    "bytes": 214210,
+    "phash": "d3386d8f10666fc1"
+  },
+  "piha-21a0c0f6c9ddd5cb88bcb1de": {
+    "status": "cached",
+    "bytes": 100692,
+    "phash": "ff306433916c6656"
+  },
+  "piha-6a5120dd5de4081391422225": {
+    "status": "cached",
+    "bytes": 95468,
+    "phash": "abb5d20ac125c8fe"
+  },
+  "piha-261830b6cde1ca3c1a611d51": {
+    "status": "download_failed",
+    "error": "Invalid or tiny source image",
+    "url": "https://panel.piha.com.tr/files/uploads/news/default/20261215-4-mevsim-ordu-fotograf-yarismasi-6nci-kez-duzenleniyor-523280.webp",
+    "checked": "2026-12-16T03:55:18.743765+00:00"
+  },
+  "piha-2a451676099f7c162998e07d": {
+    "status": "cached",
+    "bytes": 177666,
+    "phash": "83c7c2687d383bc9"
+  },
+  "piha-1b43b65eda0d048277bb17b3": {
+    "status": "cached",
+    "bytes": 108306,
+    "phash": "e93156bc03e31dc6"
+  },
+  "piha-769f0a60e0f63a2230370daf": {
+    "status": "cached",
+    "bytes": 128348,
+    "phash": "d7984c3a8516da6b"
+  },
+  "piha-c3fd0b04d59fc7b264047b0e": {
+    "status": "cached",
+    "bytes": 103234,
+    "phash": "d9e769ce062d2686"
+  },
+  "piha-9ba52fccdce0dfd94cbc4eca": {
+    "status": "cached",
+    "bytes": 62488,
+    "phash": "bbb4b797d040d9c0"
+  },
+  "piha-6c708f1cae88eddba6b3db62": {
+    "status": "cached",
+    "bytes": 224814,
+    "phash": "8998c6ccb98345fe"
+  },
+  "piha-cfbea8bce9c301b38b932ae7": {
+    "status": "cached",
+    "bytes": 99514,
+    "phash": "f59ba86a1788570e"
+  },
+  "piha-450a0d212a29c239f35a21a9": {
+    "status": "cached",
+    "bytes": 26558,
+    "phash": "d0769f6e09f143a4"
+  },
+  "piha-e4dc8223a714230967acf7c5": {
+    "status": "cached",
+    "bytes": 126424,
+    "phash": "fca98ff6a0468686"
   },
   "908e7bc472d5b89bb765": {
     "status": "queued_for_next_run"
