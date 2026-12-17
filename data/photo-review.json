@@ -1,9 +1,23 @@
 [
   {
+    "id": "90690012fb7dd1fca923",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-49f18bc6a6c32da86b05",
     "title": "–– Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32)",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "93b2669bf473bf63ba16",
+    "title": "BM Genel Kurulu, Filistin'in kendi kaderini tayin etme hakkını kabul etti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-kabul-etti-966850.html",
     "candidate": ""
   },
   {
@@ -1139,13 +1153,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-966694.html",
     "candidate": ""
-  },
-  {
-    "id": "90690012fb7dd1fca923",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "d4952d5989dc7f114761",
@@ -13752,13 +13759,6 @@
     "title": "Ayasofya'nın yaklaşık 420 metre tünel hattı temizlendi",
     "source": "TRT Haber – Kültür Sanat",
     "url": "https://www.trthaber.com/haber/kultur-sanat/ayasofyanin-yaklasik-420-metre-tunel-hatti-temizlendi-963977.html",
-    "candidate": ""
-  },
-  {
-    "id": "b9f13c9f53564878db2f",
-    "title": "Çocuklar internette en çok video izleyerek vakit geçiriyor",
-    "source": "TRT Haber – Teknoloji",
-    "url": "https://www.trthaber.com/haber/bilim-teknoloji/cocuklar-internette-en-cok-video-izleyerek-vakit-geciriyor-963933.html",
     "candidate": ""
   },
   {

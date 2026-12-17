@@ -3,17 +3,17 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+  "Ankara Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "TCMB": {
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "TFF": {
     "ok": true,
@@ -91,16 +91,16 @@
     "ok": true,
     "count": 12
   },
-  "Basın Bültenleri": {
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
     "count": 89
   },
-  "Ticaret Bakanlığı": {
+  "Basın Bültenleri": {
     "ok": true,
-    "count": 6
+    "count": 0
   }
 }
