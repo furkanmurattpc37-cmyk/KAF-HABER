@@ -1,5 +1,82 @@
 [
   {
+    "id": "rg-17cf0d2ec71d6ff4dd61",
+    "title": "–– Defterdarlıkların Kuruluş ve Görev Yönetmeliği",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-1.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-9a6dd4ac52d43b943ac9",
+    "title": "–– Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-6c6942991ce2caec5a02",
+    "title": "–– Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "3c895be09adde162e5b5",
+    "title": "Trabzonspor, UEFA Konferans Liginde son 16 turuna yükseldi",
+    "source": "TRT Haber – Spor",
+    "url": "https://www.trthaber.com/haber/spor/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi-967002.html",
+    "candidate": ""
+  },
+  {
+    "id": "b3ea35b9a4a9ea6c0c13",
+    "title": "İsrail'de soykırımcı Netanyahu yanlıları çeşitli kentlerde yolları trafiğe kapatıp Filistinlilere saldırdı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israilde-soykirimci-netanyahu-yanlilari-cesitli-kentlerde-yollari-trafige-kapatip-filistinlilere-saldirdi-967001.html",
+    "candidate": ""
+  },
+  {
+    "id": "2e4e5743ce199d30e66d",
+    "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
+    "candidate": ""
+  },
+  {
+    "id": "cd9dbae8b16b544eac9f",
+    "title": "Sönmüş bir yıldız ile yıldız olamamış bir cismin ortaklığı ilk kez görüldü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/sonmus-bir-yildiz-ile-yildiz-olamamis-bir-cismin-ortakligi-ilk-kez-goruldu-966998.html",
+    "candidate": ""
+  },
+  {
+    "id": "b7051c3cc2682bb6de5a",
+    "title": "Bakan Bayraktar: Türkiye'nin nükleer enerjiye sahip olması gerekiyor",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiyenin-nukleer-enerjiye-sahip-olmasi-gerekiyor-966999.html",
+    "candidate": ""
+  },
+  {
+    "id": "f8078398be5a7b978b42",
+    "title": "Ayın milyarlarca yıl önce içinin dışına çıktığı kanıtlandı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ayin-milyarlarca-yil-once-icinin-disina-ciktigi-kanitlandi-966997.html",
+    "candidate": ""
+  },
+  {
+    "id": "e76be1e83b9e429d76c4",
+    "title": "İran Devrim Muhafızları: Hürmüz Boğazında bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-sayisi-4e-cikti-966996.html",
+    "candidate": ""
+  },
+  {
+    "id": "b50c630e334febd72619",
+    "title": "İran Dışişleri Bakanı Arakçi: Düşman yaptırımları artırdığı ölçüde müzakere şartlarımız da ağırlaşacak",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-dusman-yaptirimlari-artirdigi-olcude-muzakere-sartlarimiz-da-agirlasacak-966995.html",
+    "candidate": ""
+  },
+  {
     "id": "e55afa582fa15a84fee2",
     "title": "Sivas'ın Karadeniz'e açılan kapısı trafiğe açılıyor",
     "source": "TRT Haber – Türkiye",
@@ -1096,6 +1173,13 @@
     "title": "Vefat ve Ba�sa�l���",
     "source": "TFF",
     "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52205",
+    "candidate": ""
+  },
+  {
+    "id": "03be50597838c7c0682a",
+    "title": "Trabzonspor, K�z�ly�ld�z Kar��s�nda",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52189",
     "candidate": ""
   },
   {
@@ -13444,69 +13528,6 @@
     "title": "Çinin yörüngede saldırı silahı denediği iddiası, uzayın askerileşmesinin hızlandığı sinyalini veriyor",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/cinin-yorungede-saldiri-silahi-denedigi-iddiasi-uzayin-askerilesmesinin-hizlandigi-sinyalini-veriyor-965216.html",
-    "candidate": ""
-  },
-  {
-    "id": "e00ba3349fd07c2b30f2",
-    "title": "Haaretz: İsrail, Lübnan'da BM'nin yerini özel şirketlere bırakmasını istiyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/haaretz-israil-lubnanda-bmnin-yerini-ozel-sirketlere-birakmasini-istiyor-965217.html",
-    "candidate": ""
-  },
-  {
-    "id": "abe3f3acd2c6749df0a5",
-    "title": "Şarkıcı Chameleone hayatını kaybetti",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/sarkici-jose-chameleone-hayatini-kaybetti-3931833",
-    "candidate": "https://im.haberturk.com/l/2026/12/02/ver1796214808/3931833/jpg/200x113"
-  },
-  {
-    "id": "4897c06df84a3e5524a4",
-    "title": "'Konuşamaz' denilen otizmli Tarhan, atletizmde iki kez Türkiye şampiyonu oldu",
-    "source": "TRT Haber – Yaşam",
-    "url": "https://www.trthaber.com/haber/yasam/konusamaz-denilen-otizmli-tarhan-atletizmde-iki-kez-turkiye-sampiyonu-oldu-965218.html",
-    "candidate": ""
-  },
-  {
-    "id": "b597c625d304ce524f41",
-    "title": "Cumhurbaşkanı Erdoğan, DEM heyetini kabul etti",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dem-heyetini-kabul-etti-965215.html",
-    "candidate": ""
-  },
-  {
-    "id": "363c0c76a01e53423702",
-    "title": "Malatya Çevre Yolu hizmete açıldı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/malatya-cevre-yolu-hizmete-acildi-965214.html",
-    "candidate": ""
-  },
-  {
-    "id": "0ff3b02e093831a16327",
-    "title": "Deprem konutlarında peşin ödeme indiriminin ayrıntıları belli oldu",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/deprem-konutlarinda-pesin-odeme-indiriminin-ayrintilari-belli-oldu-965212.html",
-    "candidate": ""
-  },
-  {
-    "id": "a3b8d93ab3bd05ef8abb",
-    "title": "Tartıştığı sürücüyü bıçakla tehdit eden sürücüye 420 bin lira ceza",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/tartistigi-surucuyu-bicakla-tehdit-eden-surucuye-420-bin-lira-ceza-965209.html",
-    "candidate": ""
-  },
-  {
-    "id": "b1ac6ec72f7d24cb8caa",
-    "title": "Gümüş çorba kasesine 15,9 milyon dolar",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/gumus-corba-kasesine-159-milyon-dolar-965210.html",
-    "candidate": ""
-  },
-  {
-    "id": "b4264a2721f9993e7090",
-    "title": "AB, işgalci İsraillilerin Filistinlilere yönelik şiddetini kınadı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/ab-isgalci-israillilerin-filistinlilere-yonelik-siddetini-kinadi-965211.html",
     "candidate": ""
   },
   {
