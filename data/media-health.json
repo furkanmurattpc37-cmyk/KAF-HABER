@@ -574,6 +574,11 @@
     "bytes": 35180,
     "phash": "c7c31d49ed38143e"
   },
+  "piha-8a3446ab853c309c029e3e8c": {
+    "status": "cached",
+    "bytes": 163176,
+    "phash": "ca457a39351d86ce"
+  },
   "piha-011464d22d8f60d56d11ec45": {
     "status": "cached",
     "bytes": 103440,
@@ -1434,6 +1439,11 @@
     "bytes": 150116,
     "phash": "cea0b1ce6e221b3d"
   },
+  "piha-5e643ab1175fdd73bea8d07c": {
+    "status": "cached",
+    "bytes": 29988,
+    "phash": "82bb3dc60e4d1967"
+  },
   "piha-087c37d4448b228256023832": {
     "status": "cached",
     "bytes": 13350,
@@ -1949,6 +1959,46 @@
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
   },
+  "piha-743e42da2d082f7948f9bd40": {
+    "status": "cached",
+    "bytes": 54992,
+    "phash": "e98c8bdec87429c9"
+  },
+  "piha-1df63a1c80998e3101126eb9": {
+    "status": "cached",
+    "bytes": 64394,
+    "phash": "d669a939f5054743"
+  },
+  "piha-b92d25ac314c463f3fc72e5c": {
+    "status": "cached",
+    "bytes": 42056,
+    "phash": "bbab8a9a9b4181d3"
+  },
+  "piha-7ed13197f8bd6f38d0b8994b": {
+    "status": "cached",
+    "bytes": 228980,
+    "phash": "cd36b319a01597c7"
+  },
+  "piha-d6bf827309f79392c0f0400b": {
+    "status": "cached",
+    "bytes": 49626,
+    "phash": "a19e8f7492cc9936"
+  },
+  "piha-fb778350f27461759a1044bb": {
+    "status": "cached",
+    "bytes": 39218,
+    "phash": "820f3f5ee8a19395"
+  },
+  "piha-9d5447b027868815764a5a8f": {
+    "status": "cached",
+    "bytes": 103474,
+    "phash": "f5c233d97041aca7"
+  },
+  "piha-fa2c40052b2cd7fdc630a22b": {
+    "status": "cached",
+    "bytes": 11510,
+    "phash": "8672799e8e22b8b9"
+  },
   "piha-a71ecf09a385b5cbee558e70": {
     "status": "cached",
     "bytes": 70386,
@@ -1994,10 +2044,40 @@
     "bytes": 53590,
     "phash": "a58d1aa2e9d55633"
   },
+  "piha-902e0544d849c49ff2793194": {
+    "status": "cached",
+    "bytes": 82944,
+    "phash": "959c58316d479af8"
+  },
+  "piha-9eb65d06af53b735822b5bfb": {
+    "status": "cached",
+    "bytes": 101600,
+    "phash": "cd93cc7c10ae72d1"
+  },
   "piha-78e081a486957249106e0d7d": {
     "status": "cached",
     "bytes": 269574,
     "phash": "cada17a3f0c4e893"
+  },
+  "piha-1bd9787cf44d01fa72a8a4cb": {
+    "status": "cached",
+    "bytes": 238646,
+    "phash": "b5b29ba8ba8fc160"
+  },
+  "piha-047c6d6029c7c5f7ec01418e": {
+    "status": "cached",
+    "bytes": 101166,
+    "phash": "d183ce6e68b079b8"
+  },
+  "piha-25b7b99c932e2a64d599e4d2": {
+    "status": "cached",
+    "bytes": 96982,
+    "phash": "94ff61c91f228395"
+  },
+  "piha-ca5d77604881fbb176c23816": {
+    "status": "cached",
+    "bytes": 121380,
+    "phash": "aba9d457846c35d4"
   },
   "piha-7d10434594ab776b256ea3b2": {
     "status": "cached",
@@ -3233,11 +3313,6 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-17T16:00:32.684658+00:00"
   },
-  "piha-8a3446ab853c309c029e3e8c": {
-    "status": "cached",
-    "bytes": 163176,
-    "phash": "ca457a39351d86ce"
-  },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
@@ -3250,92 +3325,17 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-17T16:00:32.684658+00:00"
   },
-  "piha-5e643ab1175fdd73bea8d07c": {
-    "status": "cached",
-    "bytes": 29988,
-    "phash": "82bb3dc60e4d1967"
-  },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
     "checked": "2026-12-17T16:00:32.684658+00:00"
   },
-  "piha-743e42da2d082f7948f9bd40": {
-    "status": "cached",
-    "bytes": 54992,
-    "phash": "e98c8bdec87429c9"
-  },
-  "piha-1df63a1c80998e3101126eb9": {
-    "status": "cached",
-    "bytes": 64394,
-    "phash": "d669a939f5054743"
-  },
-  "piha-b92d25ac314c463f3fc72e5c": {
-    "status": "cached",
-    "bytes": 42056,
-    "phash": "bbab8a9a9b4181d3"
-  },
-  "piha-7ed13197f8bd6f38d0b8994b": {
-    "status": "cached",
-    "bytes": 228980,
-    "phash": "cd36b319a01597c7"
-  },
-  "piha-d6bf827309f79392c0f0400b": {
-    "status": "cached",
-    "bytes": 49626,
-    "phash": "a19e8f7492cc9936"
-  },
-  "piha-fb778350f27461759a1044bb": {
-    "status": "cached",
-    "bytes": 39218,
-    "phash": "820f3f5ee8a19395"
-  },
-  "piha-9d5447b027868815764a5a8f": {
-    "status": "cached",
-    "bytes": 103474,
-    "phash": "f5c233d97041aca7"
-  },
-  "piha-fa2c40052b2cd7fdc630a22b": {
-    "status": "cached",
-    "bytes": 11510,
-    "phash": "8672799e8e22b8b9"
-  },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261217-denizli-buyuksehir-belediyesinden-colyak-hastalarina-ramazan-destegi-813159.webp",
     "checked": "2026-12-17T16:00:32.684658+00:00"
-  },
-  "piha-902e0544d849c49ff2793194": {
-    "status": "cached",
-    "bytes": 82944,
-    "phash": "959c58316d479af8"
-  },
-  "piha-9eb65d06af53b735822b5bfb": {
-    "status": "cached",
-    "bytes": 101600,
-    "phash": "cd93cc7c10ae72d1"
-  },
-  "piha-1bd9787cf44d01fa72a8a4cb": {
-    "status": "cached",
-    "bytes": 238646,
-    "phash": "b5b29ba8ba8fc160"
-  },
-  "piha-047c6d6029c7c5f7ec01418e": {
-    "status": "cached",
-    "bytes": 101166,
-    "phash": "d183ce6e68b079b8"
-  },
-  "piha-25b7b99c932e2a64d599e4d2": {
-    "status": "cached",
-    "bytes": 96982,
-    "phash": "94ff61c91f228395"
-  },
-  "piha-ca5d77604881fbb176c23816": {
-    "status": "cached",
-    "bytes": 121380,
-    "phash": "aba9d457846c35d4"
   },
   "piha-261830b6cde1ca3c1a611d51": {
     "status": "download_failed",
