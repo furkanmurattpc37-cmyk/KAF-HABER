@@ -3,25 +3,29 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
   },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
+  },
   "TFF": {
     "ok": true,
-    "count": 5
+    "count": 6
   },
-  "TBMM": {
+  "TCMB": {
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 0
+    "count": 6
+  },
+  "MEB": {
+    "ok": false,
+    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "NASA Earth Observatory": {
     "ok": true,
@@ -39,25 +43,33 @@
     "ok": true,
     "count": 30
   },
+  "TBMM": {
+    "ok": false,
+    "error": "<urlopen error timed out>"
+  },
   "TRT Haber – Spor": {
     "ok": true,
     "count": 14
   },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 13
+    "count": 14
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 18
+    "count": 20
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 16
+    "count": 17
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 16
+    "count": 18
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
   },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
@@ -67,37 +79,25 @@
     "ok": true,
     "count": 0
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
-  },
-  "Habertürk – Magazin": {
-    "ok": true,
-    "count": 30
   },
   "TRT Haber – Türkiye": {
     "ok": true,
     "count": 30
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "TRT Haber – Dosya Haber": {
     "ok": true,
-    "count": 12
+    "count": 11
   },
-  "Ticaret Bakanlığı": {
+  "Habertürk – Magazin": {
     "ok": true,
-    "count": 6
+    "count": 30
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 89
+    "count": 90
   },
   "Basın Bültenleri": {
     "ok": true,

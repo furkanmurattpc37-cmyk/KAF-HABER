@@ -3165,11 +3165,71 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-16T22:40:08.996472+00:00"
   },
+  "piha-087c37d4448b228256023832": {
+    "status": "cached",
+    "bytes": 13350,
+    "phash": "95daa5d552cb6524"
+  },
+  "piha-8f0aa7cff568b1ef5fd9747a": {
+    "status": "cached",
+    "bytes": 77612,
+    "phash": "aa97d528ee518356"
+  },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
     "checked": "2026-12-16T22:40:08.996472+00:00"
+  },
+  "piha-a71ecf09a385b5cbee558e70": {
+    "status": "cached",
+    "bytes": 70386,
+    "phash": "e795c8055d7a1761"
+  },
+  "piha-dd9f6c6966891189d144cf5e": {
+    "status": "cached",
+    "bytes": 120244,
+    "phash": "cc16b14c9b6d99a9"
+  },
+  "piha-a3785366e187e92af0c79946": {
+    "status": "cached",
+    "bytes": 192744,
+    "phash": "d6ee79c1088996d6"
+  },
+  "piha-0731bf4eb8d6c49ed0221ff8": {
+    "status": "cached",
+    "bytes": 113348,
+    "phash": "a09cb5e13ff099b0"
+  },
+  "piha-4c851882800c23185f6055ee": {
+    "status": "cached",
+    "bytes": 77110,
+    "phash": "f5f01a3b6467330a"
+  },
+  "piha-1585f2a51507cc67c1bb1b76": {
+    "status": "cached",
+    "bytes": 281948,
+    "phash": "c136dd4972705c5d"
+  },
+  "piha-454c260a0b17d6efe509d383": {
+    "status": "cached",
+    "bytes": 210658,
+    "phash": "a716c0e1bee1cc74"
+  },
+  "piha-44b9e83229bbcfcad2f20487": {
+    "status": "cached",
+    "bytes": 135188,
+    "phash": "c3c4a65d227acf8c"
+  },
+  "piha-1fca392342d185237ca20064": {
+    "status": "cached",
+    "bytes": 53590,
+    "phash": "a58d1aa2e9d55633"
+  },
+  "piha-78e081a486957249106e0d7d": {
+    "status": "cached",
+    "bytes": 269574,
+    "phash": "cada17a3f0c4e893"
   },
   "piha-261830b6cde1ca3c1a611d51": {
     "status": "download_failed",
@@ -3181,6 +3241,6 @@
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
-    "checked": "2026-12-16T15:14:53.734521+00:00"
+    "checked": "2026-12-17T09:31:09.045391+00:00"
   }
 }
