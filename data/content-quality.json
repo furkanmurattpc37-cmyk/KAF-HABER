@@ -1,78 +1,87 @@
 {
-  "generated_at": "2026-12-18T11:05:21+00:00",
-  "total": 2607,
+  "generated_at": "2026-12-18T16:49:19+00:00",
+  "total": 2609,
   "categories": {
-    "Gündem": {
-      "total": 1062,
-      "fresh_48h": 139,
-      "complete": 314,
-      "original": 2,
-      "with_photo": 277,
-      "long_400_words": 52,
-      "short_source_record": 746
-    },
     "Magazin": {
-      "total": 252,
-      "fresh_48h": 33,
-      "complete": 24,
+      "total": 250,
+      "fresh_48h": 36,
+      "complete": 25,
       "original": 0,
-      "with_photo": 25,
+      "with_photo": 26,
       "long_400_words": 1,
-      "short_source_record": 228
+      "short_source_record": 225
+    },
+    "Gündem": {
+      "total": 1073,
+      "fresh_48h": 156,
+      "complete": 324,
+      "original": 2,
+      "with_photo": 286,
+      "long_400_words": 53,
+      "short_source_record": 747
     },
     "Ekonomi": {
       "total": 305,
-      "fresh_48h": 46,
-      "complete": 93,
-      "original": 12,
-      "with_photo": 108,
+      "fresh_48h": 47,
+      "complete": 95,
+      "original": 13,
+      "with_photo": 110,
       "long_400_words": 9,
-      "short_source_record": 208
+      "short_source_record": 206
     },
     "Dünya": {
-      "total": 593,
-      "fresh_48h": 120,
-      "complete": 22,
+      "total": 580,
+      "fresh_48h": 116,
+      "complete": 23,
       "original": 0,
-      "with_photo": 25,
+      "with_photo": 26,
       "long_400_words": 3,
-      "short_source_record": 569
+      "short_source_record": 555
+    },
+    "Yaşam": {
+      "total": 44,
+      "fresh_48h": 6,
+      "complete": 24,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 1,
+      "short_source_record": 17
+    },
+    "Kültür Sanat": {
+      "total": 58,
+      "fresh_48h": 7,
+      "complete": 35,
+      "original": 0,
+      "with_photo": 36,
+      "long_400_words": 2,
+      "short_source_record": 21
+    },
+    "Politika": {
+      "total": 55,
+      "fresh_48h": 1,
+      "complete": 53,
+      "original": 0,
+      "with_photo": 54,
+      "long_400_words": 12,
+      "short_source_record": 1
     },
     "Teknoloji": {
       "total": 55,
-      "fresh_48h": 5,
+      "fresh_48h": 4,
       "complete": 24,
       "original": 0,
       "with_photo": 24,
       "long_400_words": 5,
       "short_source_record": 30
     },
-    "Yaşam": {
-      "total": 42,
-      "fresh_48h": 4,
-      "complete": 24,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 15
-    },
     "Spor": {
-      "total": 149,
-      "fresh_48h": 12,
+      "total": 151,
+      "fresh_48h": 16,
       "complete": 84,
       "original": 11,
       "with_photo": 85,
       "long_400_words": 2,
-      "short_source_record": 65
-    },
-    "Kültür Sanat": {
-      "total": 57,
-      "fresh_48h": 8,
-      "complete": 34,
-      "original": 0,
-      "with_photo": 35,
-      "long_400_words": 2,
-      "short_source_record": 21
+      "short_source_record": 67
     },
     "Sağlık": {
       "total": 38,
@@ -82,38 +91,29 @@
       "with_photo": 17,
       "long_400_words": 1,
       "short_source_record": 19
-    },
-    "Politika": {
-      "total": 54,
-      "fresh_48h": 0,
-      "complete": 52,
-      "original": 0,
-      "with_photo": 53,
-      "long_400_words": 12,
-      "short_source_record": 1
     }
   },
-  "fresh_48h": 369,
-  "complete": 689,
-  "original": 25,
-  "with_photo": 675,
-  "long_400_words": 88,
-  "short_source_record": 1902,
-  "published": 675,
-  "pending_photo": 1932,
+  "fresh_48h": 391,
+  "complete": 705,
+  "original": 26,
+  "with_photo": 690,
+  "long_400_words": 89,
+  "short_source_record": 1888,
+  "published": 690,
+  "pending_photo": 1919,
   "public_photo_coverage": 100,
   "published_categories": {
-    "Gündem": 277,
-    "Ekonomi": 108,
-    "Dünya": 25,
-    "Politika": 53,
+    "Gündem": 286,
+    "Ekonomi": 110,
+    "Dünya": 26,
+    "Politika": 54,
     "Spor": 85,
     "Teknoloji": 24,
     "Sağlık": 17,
     "Yaşam": 26,
-    "Kültür Sanat": 35,
-    "Magazin": 25,
+    "Kültür Sanat": 36,
+    "Magazin": 26,
     "Video": 0
   },
-  "published_full_text": 646
+  "published_full_text": 661
 }

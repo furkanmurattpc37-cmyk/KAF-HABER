@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T11:05:21.738293+00:00",
+  "checked": "2026-12-18T16:49:19.418160+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -13,14 +13,16 @@
       "image_rejections": {},
       "invalid_reasons": {},
       "category_labels": {
-        "GÜNCEL": 76,
+        "GÜNCEL": 74,
+        "DÜNYA": 4,
         "EKONOMİ": 12,
-        "EĞİTİM": 10,
-        "SPOR": 2
+        "SİYASET": 2,
+        "MAGAZİN": 2,
+        "EĞİTİM": 6
       },
       "https_upgrades": 0,
       "xml_fields": {
-        "title": 12,
+        "title": 14,
         "category": 1,
         "tags": 0,
         "city": 1,
@@ -34,21 +36,21 @@
       "max_body_words": 1077,
       "latest_overlap_percent": 100
     },
-    "teknoloji": {
+    "magazin": {
       "received": 50,
-      "accepted": 16,
-      "short": 2,
+      "accepted": 17,
+      "short": 10,
       "no_photo": 0,
-      "invalid": 32,
+      "invalid": 23,
       "image_hosts": {
-        "panel.piha.com.tr": 48
+        "panel.piha.com.tr": 40
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 32
+        "date_outside_window": 23
       },
       "category_labels": {
-        "TEKNOLOJİ": 100
+        "MAGAZİN": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -58,13 +60,13 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 54,
-        "detail": 879,
+        "description": 52,
+        "detail": 809,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 876,
-      "latest_overlap_percent": 0
+      "max_body_words": 784,
+      "latest_overlap_percent": 6
     },
     "saglik": {
       "received": 50,
@@ -100,16 +102,16 @@
     },
     "dunya": {
       "received": 50,
-      "accepted": 18,
-      "short": 7,
+      "accepted": 19,
+      "short": 8,
       "no_photo": 0,
-      "invalid": 25,
+      "invalid": 23,
       "image_hosts": {
-        "panel.piha.com.tr": 43
+        "panel.piha.com.tr": 42
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 25
+        "date_outside_window": 23
       },
       "category_labels": {
         "DÜNYA": 100
@@ -128,7 +130,7 @@
         "enclosure": 0
       },
       "max_body_words": 793,
-      "latest_overlap_percent": 0
+      "latest_overlap_percent": 5
     }
   },
   "unique_accepted": 91,
