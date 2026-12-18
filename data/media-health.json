@@ -1894,6 +1894,11 @@
     "bytes": 32696,
     "phash": "caca37ab146913b5"
   },
+  "64ce981192bbb1032bf1": {
+    "status": "cached",
+    "bytes": 316164,
+    "phash": "a1173d25d6dc01f3"
+  },
   "306b3a8a930f21ede97c": {
     "status": "cached",
     "bytes": 158040,
@@ -3312,6 +3317,11 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-18T04:55:07.375453+00:00"
   },
+  "piha-40d06ba1dca7df7a97a91c07": {
+    "status": "cached",
+    "bytes": 74784,
+    "phash": "ced318a67299d9d0"
+  },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
@@ -3324,11 +3334,81 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-18T04:55:07.375453+00:00"
   },
+  "piha-809e0b55eba1ddadd713b61b": {
+    "status": "cached",
+    "bytes": 10040,
+    "phash": "8dc4b43bd7346a0e"
+  },
+  "piha-6fc370e1a624023a4b9f9e2e": {
+    "status": "cached",
+    "bytes": 24550,
+    "phash": "85872a09057def97"
+  },
+  "piha-32ba99939f56c3b91e0cad87": {
+    "status": "cached",
+    "bytes": 85410,
+    "phash": "a57a3c51ac4ca37a"
+  },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
     "checked": "2026-12-18T04:55:07.375453+00:00"
+  },
+  "piha-d55d9efb7743cff23d57a06d": {
+    "status": "cached",
+    "bytes": 149808,
+    "phash": "b0875761a81e6de3"
+  },
+  "piha-cb4229892faeb1576e3efa52": {
+    "status": "cached",
+    "bytes": 176884,
+    "phash": "b43436ba43cd3ba1"
+  },
+  "piha-ed25eb30fb66e211b39ee386": {
+    "status": "cached",
+    "bytes": 104044,
+    "phash": "f9d057aa513c8a33"
+  },
+  "piha-95cf5302e6e501adffe9fb9c": {
+    "status": "cached",
+    "bytes": 230416,
+    "phash": "8dd28ef0e9d0d8a6"
+  },
+  "piha-a9c8a77cea12316277dcdd4f": {
+    "status": "cached",
+    "bytes": 70906,
+    "phash": "9fa8506789e95678"
+  },
+  "piha-b73f4315a30a287938b67df6": {
+    "status": "cached",
+    "bytes": 97180,
+    "phash": "b5a0de1a0c77e664"
+  },
+  "piha-cfb24c91a9b83d9967f5b6a1": {
+    "status": "cached",
+    "bytes": 81892,
+    "phash": "d0398f9218e86ff2"
+  },
+  "piha-e21fde779fd16d9f17030ad8": {
+    "status": "cached",
+    "bytes": 231598,
+    "phash": "a83e9a41bd728d0f"
+  },
+  "piha-58a712ba89f2da8955c3760d": {
+    "status": "cached",
+    "bytes": 110426,
+    "phash": "8ff4979241906b1f"
+  },
+  "piha-3a8a5089ba261018140de84f": {
+    "status": "cached",
+    "bytes": 133722,
+    "phash": "c4fc6e8f1c1d81aa"
+  },
+  "piha-45f703ad5b9d243bb1c4e8d3": {
+    "status": "cached",
+    "bytes": 116070,
+    "phash": "947897566ac5e8e1"
   },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",
@@ -3341,11 +3421,5 @@
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261215-4-mevsim-ordu-fotograf-yarismasi-6nci-kez-duzenleniyor-523280.webp",
     "checked": "2026-12-18T04:55:07.375453+00:00"
-  },
-  "908e7bc472d5b89bb765": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bogazi%C3%A7i_%C3%9Cniversitesi_-_Hisar_Kamp%C3%BCs%C3%BC.jpg",
-    "checked": "2026-12-17T23:49:13.971621+00:00"
   }
 }

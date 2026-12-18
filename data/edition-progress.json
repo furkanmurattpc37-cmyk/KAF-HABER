@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-18T04:55:07.375453+00:00",
+  "checked": "2026-12-18T11:05:21.738293+00:00",
   "target": 300,
-  "photo_articles": 659,
-  "full_text_articles": 631,
-  "balanced_full_text_articles": 259,
-  "remaining_full_text": 41,
+  "photo_articles": 675,
+  "full_text_articles": 646,
+  "balanced_full_text_articles": 260,
+  "remaining_full_text": 40,
   "categories": {
     "Gündem": {
-      "photo_articles": 266,
-      "full_text_articles": 264,
+      "photo_articles": 277,
+      "full_text_articles": 275,
       "target": 30,
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 104,
-      "full_text_articles": 89,
+      "photo_articles": 108,
+      "full_text_articles": 92,
       "target": 30,
       "missing_full_text": 0
     },
@@ -49,10 +49,10 @@
       "missing_full_text": 14
     },
     "Yaşam": {
-      "photo_articles": 25,
-      "full_text_articles": 23,
+      "photo_articles": 26,
+      "full_text_articles": 24,
       "target": 30,
-      "missing_full_text": 7
+      "missing_full_text": 6
     },
     "Kültür Sanat": {
       "photo_articles": 35,
