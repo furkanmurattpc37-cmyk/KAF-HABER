@@ -1,8 +1,8 @@
 {
-  "checked": "2026-12-18T16:49:19.418160+00:00",
+  "checked": "2026-12-18T21:01:11.766374+00:00",
   "target": 300,
-  "photo_articles": 690,
-  "full_text_articles": 661,
+  "photo_articles": 692,
+  "full_text_articles": 662,
   "balanced_full_text_articles": 262,
   "remaining_full_text": 38,
   "categories": {
@@ -13,7 +13,7 @@
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 110,
+      "photo_articles": 111,
       "full_text_articles": 94,
       "target": 30,
       "missing_full_text": 0
@@ -31,8 +31,8 @@
       "missing_full_text": 0
     },
     "Spor": {
-      "photo_articles": 85,
-      "full_text_articles": 84,
+      "photo_articles": 86,
+      "full_text_articles": 85,
       "target": 30,
       "missing_full_text": 0
     },
