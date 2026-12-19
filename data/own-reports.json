@@ -1,5 +1,26 @@
 [
   {
+    "id": "usgs-6b9306f6d72c2b61ff8f",
+    "kind": "original",
+    "title": "USGS deprem kaydı: 4,6 büyüklüğünde deprem (36,28°, 26,70°)",
+    "date": "2026-12-19T08:30:45+00:00",
+    "source": "USGS",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+    "spot": "ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle 19.12.2026 11:30 itibarıyla 4,6 büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları 36,276° enlem, 26,695° boylam olarak bildirildi.",
+    "body": [
+      "## Depremin ölçüm bilgileri",
+      "USGS kataloğunda hesaplanan odak derinliği 127,9 kilometre. Olayın büyüklüğü 4,6 olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.",
+      "## Kaydın kapsamı",
+      "Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.",
+      "## Resmî kaynaklar",
+      "USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 124
+  },
+  {
     "id": "rg-170b18ab914c30ee15ca",
     "kind": "official",
     "title": "–– Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
