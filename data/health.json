@@ -15,9 +15,9 @@
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno 104] Connection reset by peer>"
+  "TFF": {
+    "ok": true,
+    "count": 5
   },
   "TBMM": {
     "ok": true,
@@ -26,10 +26,6 @@
   "NASA Earth Observatory": {
     "ok": true,
     "count": 3
-  },
-  "TFF": {
-    "ok": true,
-    "count": 6
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -71,6 +67,10 @@
     "ok": true,
     "count": 0
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
@@ -87,14 +87,6 @@
     "ok": true,
     "count": 9
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 91
-  },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
@@ -102,5 +94,13 @@
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 91
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   }
 }

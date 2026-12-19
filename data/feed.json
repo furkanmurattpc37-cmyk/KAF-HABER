@@ -20396,6 +20396,64 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "728659bfdcc629701ac4",
+    "kind": "link",
+    "title": "İstanbul'da temel kazısı sırasında hasar gören bina tahliye edildi",
+    "date": "2026-12-19T04:13:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-temel-kazisi-sirasinda-hasar-goren-bina-tahliye-edildi-967137.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Sultangazi'de bir inşaatın temel kazısı sırasında hasar gören 5 katlı bina tedbir amaçlı tahliye edildi."
+  },
+  {
+    "id": "329e0b2f44bf4ab86654",
+    "kind": "link",
+    "title": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
+    "date": "2026-12-19T03:59:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi"
+  },
+  {
+    "id": "f5714586f2050b62ff13",
+    "kind": "link",
+    "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+    "date": "2026-12-19T03:14:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Claude yapay zeka modellerinin geliştiricisi Anthropic'in piyasa değeri, hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıktı."
+  },
+  {
+    "id": "1e42f2f93dbe977089d0",
+    "kind": "link",
+    "title": "İsrail'in yıktığı tarihi Kemaliye Medresesi'nin duvarı eğitim çadırlarının üzerine çöktü",
+    "date": "2026-12-19T03:07:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/israilin-yiktigi-tarihi-kemaliye-medresesinin-duvari-egitim-cadirlarinin-uzerine-coktu-967133.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
+    "id": "47aa2e6712d95dd1af94",
+    "kind": "link",
+    "title": "Çin, Yaogan sınıfı yer gözlem uydusunu fırlattı",
+    "date": "2026-12-19T03:04:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti-967132.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Çin, uzaktan algılama özellikli \"Yaogan\" sınıfı yer gözlem uydusunu uzaya gönderdi."
+  },
+  {
+    "id": "faaa9aa6ce8d67c0dd51",
+    "kind": "link",
+    "title": "Huzur İstanbul uygulamasında 1160 kişi yakalandı",
+    "date": "2026-12-19T01:01:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul'da düzenlenen \"Huzur İstanbul\" uygulamasında çeşitli suçlardan aranan 733 şüphelinin de aralarında bulunduğu 1160 kişi gözaltına alındı."
+  },
+  {
     "id": "90690012fb7dd1fca923",
     "kind": "link",
     "title": "Haberler",
@@ -20405,6 +20463,25 @@
     "category": "Yaşam",
     "city": "Ankara",
     "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "d4952d5989dc7f114761",
+    "kind": "link",
+    "title": "Haftan�n Program�",
+    "date": "2026-12-19",
+    "url": "https://www.tff.org/default.aspx?pageID=600&ftxtID=2966",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
+    "id": "f2ba635e7d8fdb47cab0",
+    "kind": "link",
+    "title": "T.C. Ticaret Bakanlığı",
+    "date": "2026-12-19",
+    "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-elektrik-ve-elektronik-ihracatcilari-birligi-ihracat-basari-odulleri-toreninde-konustu",
+    "source": "Ticaret Bakanlığı",
+    "category": "Ekonomi",
+    "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
     "id": "66d8ae9aac78caf34f62",
@@ -21786,15 +21863,6 @@
     "category": "Spor"
   },
   {
-    "id": "d4952d5989dc7f114761",
-    "kind": "link",
-    "title": "Haftan�n Program�",
-    "date": "2026-12-18",
-    "url": "https://www.tff.org/default.aspx?pageID=600&ftxtID=2966",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
     "id": "0944e6a4e56ff1295623",
     "kind": "link",
     "title": "Ziraat T�rkiye Kupas� Son 16 Turu Kura �ekimi 25 Aral�k'ta Yap�lacak",
@@ -21811,16 +21879,6 @@
     "url": "https://www.tff.org/default.aspx?pageID=341&ftxtID=52208",
     "source": "TFF",
     "category": "Spor"
-  },
-  {
-    "id": "8f67b81df5680a05ae36",
-    "kind": "link",
-    "title": "T.C. Ticaret Bakanlığı",
-    "date": "2026-12-18",
-    "url": "https://ticaret.gov.tr/haberler/avrupa-birliginin-made-in-eu-duzenlemesi-henuz-yasalasmadi",
-    "source": "Ticaret Bakanlığı",
-    "category": "Ekonomi",
-    "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
     "id": "48a759ed7b67216f9bd8",
@@ -38765,63 +38823,6 @@
     "title": "ABD Filistinlilere kış yardımı sağlamadan Gazze'ye 500 uluslararası asker göndermeyi planlıyor",
     "date": "2026-12-04T03:42:00+00:00",
     "url": "https://www.trthaber.com/haber/dunya/abd-filistinlilere-kis-yardimi-saglamadan-gazzeye-500-uluslararasi-asker-gondermeyi-planliyor-965395.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "7068930d7cface65fabe",
-    "kind": "link",
-    "title": "Tarihin en güçlü El Nino olayı küresel sıcaklıkları yeni bir rekora taşıdı",
-    "date": "2026-12-04T03:38:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/tarihin-en-guclu-el-nino-olayi-kuresel-sicakliklari-yeni-bir-rekora-tasidi-965394.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Kayıtlara geçen en güçlü El Nino, küresel sıcaklıkları ilk kez bir ay boyunca sanayi öncesi seviyelerin 2 santigrat dereceden fazla üzerine çıkardı."
-  },
-  {
-    "id": "751bd6d1fe5d1ac66464",
-    "kind": "link",
-    "title": "Avrupa Birliği, sınır geçişlerindeki bekleme süresini azaltacak yeni uygulama planlıyor",
-    "date": "2026-12-04T03:34:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/avrupa-birligi-sinir-gecislerindeki-bekleme-suresini-azaltacak-yeni-uygulama-planliyor-965393.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Avrupa Birliği (AB) seyahatlerini kolaylaştırmayı amaçlayan ve yolcuların sınıra ulaşmadan önce pasaportlarını kontrol için önceden sunmalarına olanak tanıyan yeni bir uygulama duyuruldu."
-  },
-  {
-    "id": "22b43a7dfb66ecc0903d",
-    "kind": "link",
-    "title": "Yozgat'ta eğitime 1 gün ara verildi",
-    "date": "2026-12-04T03:19:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/yozgatta-egitime-1-gun-ara-verildi-965391.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Yozgat'ta olumsuz hava koşulları nedeniyle il merkezinde eğitime bugün ara verildi."
-  },
-  {
-    "id": "79831106da72e87c32d1",
-    "kind": "link",
-    "title": "Vatikan Çocukları Koruma Komisyonu, Kilise'de istismarla mücadeledeki yetersizlikleri eleştirdi",
-    "date": "2026-12-04T03:18:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/vatikan-cocuklari-koruma-komisyonu-kilisede-istismarla-mucadeledeki-yetersizlikleri-elestirdi-965390.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "fcee1dc65293c7df66e7",
-    "kind": "link",
-    "title": "AB'de satılan elektrikli otomobillerin yüzde 71'i teşvik dışında kalabilir",
-    "date": "2026-12-04T03:17:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/abde-satilan-elektrikli-otomobillerin-yuzde-71i-tesvik-disinda-kalabilir-965389.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "99f5c8b04c0cbeb3cf88",
-    "kind": "link",
-    "title": "İsrail'de Netanyahu ile hükümet kurulmasını isteyen Bennett'e partisinden Bu adam delirmiş tepkisi",
-    "date": "2026-12-04T03:15:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-ile-hukumet-kurulmasini-isteyen-bennette-partisinden-bu-adam-delirmis-tepkisi-965388.html",
     "source": "TRT Haber – Dünya",
     "category": "Dünya"
   }

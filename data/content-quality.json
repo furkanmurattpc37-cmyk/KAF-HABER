@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-19T00:21:18+00:00",
+  "generated_at": "2026-12-19T05:39:33+00:00",
   "total": 2614,
   "categories": {
+    "Gündem": {
+      "total": 1074,
+      "fresh_48h": 146,
+      "complete": 328,
+      "original": 2,
+      "with_photo": 286,
+      "long_400_words": 55,
+      "short_source_record": 744
+    },
+    "Ekonomi": {
+      "total": 308,
+      "fresh_48h": 49,
+      "complete": 95,
+      "original": 13,
+      "with_photo": 111,
+      "long_400_words": 9,
+      "short_source_record": 209
+    },
+    "Dünya": {
+      "total": 581,
+      "fresh_48h": 99,
+      "complete": 23,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 3,
+      "short_source_record": 556
+    },
     "Yaşam": {
       "total": 44,
       "fresh_48h": 6,
@@ -11,42 +38,6 @@
       "long_400_words": 1,
       "short_source_record": 17
     },
-    "Gündem": {
-      "total": 1073,
-      "fresh_48h": 148,
-      "complete": 328,
-      "original": 2,
-      "with_photo": 286,
-      "long_400_words": 55,
-      "short_source_record": 743
-    },
-    "Magazin": {
-      "total": 252,
-      "fresh_48h": 36,
-      "complete": 25,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 227
-    },
-    "Dünya": {
-      "total": 583,
-      "fresh_48h": 109,
-      "complete": 23,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 3,
-      "short_source_record": 558
-    },
-    "Ekonomi": {
-      "total": 307,
-      "fresh_48h": 49,
-      "complete": 95,
-      "original": 13,
-      "with_photo": 111,
-      "long_400_words": 9,
-      "short_source_record": 208
-    },
     "Spor": {
       "total": 149,
       "fresh_48h": 11,
@@ -55,6 +46,15 @@
       "with_photo": 86,
       "long_400_words": 2,
       "short_source_record": 64
+    },
+    "Magazin": {
+      "total": 252,
+      "fresh_48h": 35,
+      "complete": 25,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 1,
+      "short_source_record": 227
     },
     "Kültür Sanat": {
       "total": 58,
@@ -76,7 +76,7 @@
     },
     "Teknoloji": {
       "total": 55,
-      "fresh_48h": 4,
+      "fresh_48h": 2,
       "complete": 24,
       "original": 0,
       "with_photo": 24,
@@ -93,7 +93,7 @@
       "short_source_record": 19
     }
   },
-  "fresh_48h": 373,
+  "fresh_48h": 358,
   "complete": 710,
   "original": 27,
   "with_photo": 692,
