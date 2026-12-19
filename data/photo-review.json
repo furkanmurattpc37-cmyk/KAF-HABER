@@ -1,9 +1,100 @@
 [
   {
+    "id": "rg-2eb52a16ac5b11b0e8d9",
+    "title": "–– Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-83196d549b2438d2d118",
+    "title": "–– Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "1d3b950b265c3f8731ef",
+    "title": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-bae-devlet-baskani-bin-zayid-ile-ikili-iliskileri-gorustu-967205.html",
+    "candidate": ""
+  },
+  {
+    "id": "e880470639a4297694e1",
+    "title": "Van'da 5,7 büyüklüğünde deprem",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+    "candidate": ""
+  },
+  {
+    "id": "b621545e4a5152a6eb31",
+    "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
+    "candidate": ""
+  },
+  {
+    "id": "usgs-43b8c5a9811687f0f009",
+    "title": "USGS deprem kaydı: 5,8 büyüklüğünde deprem (38,91°, 43,73°)",
+    "source": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+    "candidate": ""
+  },
+  {
+    "id": "7a3ead33a55cc4e09fc0",
+    "title": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
+    "candidate": ""
+  },
+  {
+    "id": "b8bbd9fae9cb1d51a143",
+    "title": "Anthropic'ten yapay zeka geliştirilmesine güvenlik freni",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/anthropicten-yapay-zeka-gelistirilmesine-guvenlik-freni-967201.html",
+    "candidate": ""
+  },
+  {
+    "id": "502e837367d8682bf04e",
+    "title": "Akdeniz'de 4 büyüklüğünde deprem",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
+    "candidate": ""
+  },
+  {
+    "id": "b17dd4517e3e23b4abc7",
+    "title": "Kaçak sigara balonları yolcu uçağına çarptı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
+    "candidate": ""
+  },
+  {
+    "id": "9d80701d8f3d6f449cfe",
+    "title": "Kırmızı bültenle aranan suç örgütü yöneticisi Lider Camgöz Türkiye'ye getirildi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getirildi-967197.html",
+    "candidate": ""
+  },
+  {
+    "id": "114b5bfeebc714ac5b84",
+    "title": "Evlilik yolunda ilk adım",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/duygu-sarisin-ve-mete-atature-nisanlandi-3936338",
+    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797709685/3936338/jpg/200x113"
+  },
+  {
     "id": "110c08675adf4e603e5c",
     "title": "Tarım işçilerini taşıyan minibüs devrildi: 1 ölü",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
+    "candidate": ""
+  },
+  {
+    "id": "6db98db42159ab0a099e",
+    "title": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html",
     "candidate": ""
   },
   {
@@ -13248,76 +13339,6 @@
     "title": "53 ilde düzenlenen operasyonlarda 280 aranan şahıs yakalandı",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/53-ilde-duzenlenen-operasyonlarda-280-aranan-sahis-yakalandi-965457.html",
-    "candidate": ""
-  },
-  {
-    "id": "e3a54130e62786b85c1a",
-    "title": "Rekabet Kurumu, VFS hakkında soruşturma başlattı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-vfs-hakkinda-sorusturma-baslatti-965456.html",
-    "candidate": ""
-  },
-  {
-    "id": "bd1ed31ea11872b57f13",
-    "title": "Bakan Kacır: TOGG yoluna daha güçlü devam edecek",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-togg-yoluna-daha-guclu-devam-edecek-965455.html",
-    "candidate": ""
-  },
-  {
-    "id": "fd6ed04d811ec4800c5c",
-    "title": "Bebeklerin ekran mesaisi 8 saate ulaştı",
-    "source": "TRT Haber – Dosya Haber",
-    "url": "https://www.trthaber.com/haber/cocuk/bebeklerin-ekran-mesaisi-8-saate-ulasti-965463.html",
-    "candidate": ""
-  },
-  {
-    "id": "e9f827397c0f1c29c77c",
-    "title": "Güngören'de devrilen vinç 4 araca zarar verdi",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/gungorende-devrilen-vinc-4-araca-zarar-verdi-965453.html",
-    "candidate": ""
-  },
-  {
-    "id": "36ae6434efb0a39b987c",
-    "title": "Samanyolu'nun yeni haritası, binlerce olası gezegeni ve 23 kara deliği ortaya çıkardı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/samanyolunun-yeni-haritasi-binlerce-olasi-gezegeni-ve-23-kara-deligi-ortaya-cikardi-965454.html",
-    "candidate": ""
-  },
-  {
-    "id": "995619892a382f64bd81",
-    "title": "İzleme Komisyonu ilk kez toplandı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/izleme-komisyonu-ilk-kez-toplandi-965452.html",
-    "candidate": ""
-  },
-  {
-    "id": "a64ea25963805bcbf5fa",
-    "title": "Afyonkarahisar'da yolcu treni tırın dorsesine çarptı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/afyonkarahisarda-yolcu-treni-tirin-dorsesine-carpti-965451.html",
-    "candidate": ""
-  },
-  {
-    "id": "eae4d70c1fd59a262029",
-    "title": "Gazze'de evinde ısınmak için kömür yakan Filistinli kadın zehirlenerek hayatını kaybetti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/gazzede-evinde-isinmak-icin-komur-yakan-filistinli-kadin-zehirlenerek-hayatini-kaybetti-965450.html",
-    "candidate": ""
-  },
-  {
-    "id": "cac1cbaa2e49bbacd754",
-    "title": "Bakanlık, 13 bin 373 hektar maden sahasını rehabilite etti",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/bakanlik-13-bin-373-hektar-maden-sahasini-rehabilite-etti-965449.html",
-    "candidate": ""
-  },
-  {
-    "id": "c739efc7e6de9bc85dd0",
-    "title": "İstanbul merkezli 3 ilde uyuşturucu operasyonu: 73 gözaltı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/istanbul-merkezli-3-ilde-uyusturucu-operasyonu-73-gozalti-965448.html",
     "candidate": ""
   },
   {
