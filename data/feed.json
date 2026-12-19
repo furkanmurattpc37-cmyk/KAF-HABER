@@ -20396,6 +20396,79 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "90690012fb7dd1fca923",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-19",
+    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "66d8ae9aac78caf34f62",
+    "kind": "link",
+    "title": "\"Seni seviyorum küçük Gamze\"",
+    "date": "2026-12-18T22:01:51+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/gamze-ozcelik-cocukluk-fotografini-paylasti-3936158",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797631305/3936158/jpg/200x113",
+    "excerpt": "Oyuncu Gamze Özçelik, çocukluk fotoğrafını sosyal medya hesabından yayımladı."
+  },
+  {
+    "id": "620190e8800fdcf0e735",
+    "kind": "link",
+    "title": "Bakan Fidan: Bölgesel krizler birbirini tetikliyor",
+    "date": "2026-12-18T21:48:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Bakan Fidan, R4 ve E4 dışişleri bakanları toplantılarında bölgesel krizlerin birbirini tetiklediğine dikkati çekti."
+  },
+  {
+    "id": "974f8cdbf9ebc3eaae91",
+    "kind": "link",
+    "title": "New York'ta sokak çöktü, binalar boşaltıldı",
+    "date": "2026-12-18T21:46:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/new-yorkta-sokak-coktu-binalar-bosaltildi-967129.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "ABD'nin New York kentine bağlı Brooklyn'deki 4."
+  },
+  {
+    "id": "15999eccf6451c8c3597",
+    "kind": "link",
+    "title": "Keith Richards'tan Irak Savaşı'na destek mektubu",
+    "date": "2026-12-18T21:31:06+00:00",
+    "url": "https://www.haberturk.com/magazin/keith-richards-blair-e-irak-isgalini-destekleyen-mektup-yazdi-3936114",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/18/ver1797614452/3936114/jpg/200x113",
+    "excerpt": "The Rolling Stones'un gitaristi Keith Richards'ın, Irak Savaşı öncesinde Tony Blair'e destek mektubu yazdığı ortaya çıktı."
+  },
+  {
+    "id": "51e0063c335f4269c102",
+    "kind": "link",
+    "title": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
+    "date": "2026-12-18T21:28:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Bakan Bolat, Avrupa Birliği'nin 'Made in EU' düzenlemesi eleştirdi."
+  },
+  {
+    "id": "5b185ddb505319284862",
+    "kind": "link",
+    "title": "Hamas: Eisenkot hükümeti Gazzelilere yönelik öldürme ve abluka politikasını sürdürüyor",
+    "date": "2026-12-18T21:18:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/hamas-eisenkot-hukumeti-gazzelilere-yonelik-oldurme-ve-abluka-politikasini-surduruyor-967126.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Hamas, Gadi Eisenkot hükümetinin, Gazze'deki Filistinlilere yönelik öldürme ve abluka politikasını sürdürdüğünü belirterek, Barış Kurulunu İsrail'in tarafgirliğini yapmayı bırakmaya çağırdı."
+  },
+  {
     "id": "afa50de5f9daafacddda",
     "kind": "link",
     "title": "Bakan Fidan: Türkiye olarak yapıcı ve öncü rolümüzü kararlılıkla sürdüreceğiz",
@@ -20404,6 +20477,16 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "Dışişleri Bakanı Fidan, Ankara'nın ortak sınamalar karşısında somut işbirliğinin geliştirilmesi için yapıcı ve öncü rolünü kararlılıkla sürdüreceğini söyledi."
+  },
+  {
+    "id": "bb736f0f1ecfaed43353",
+    "kind": "link",
+    "title": "Bakan Güler'den S400 açıklaması: Başka ihtiyaçlarla değiştirmek istiyoruz",
+    "date": "2026-12-18T19:59:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "S-400 hava savunma sistemleriyle ilgili açıklama yapan Bakan Güler, \"İhtiyacımız vardı, ülkemizin ihtiyacı olduğu zamanda alındı."
   },
   {
     "id": "da8cdc4652b3e12a92bc",
@@ -20473,17 +20556,6 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "Ukrayna Devlet Başkanı Volodimir Zelenski, ABD ve Rusya'yla üçlü müzakerelerin yeni turunun yılbaşı tatillerinden sonra düzenlenebileceğini bildirdi."
-  },
-  {
-    "id": "15999eccf6451c8c3597",
-    "kind": "link",
-    "title": "Keith Richards'tan Irak Savaşı'na destek mektubu",
-    "date": "2026-12-18T17:35:07+00:00",
-    "url": "https://www.haberturk.com/magazin/keith-richards-blair-e-irak-isgalini-destekleyen-mektup-yazdi-3936114",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/18/ver1797614452/3936114/jpg/200x113",
-    "excerpt": "The Rolling Stones'un gitaristi Keith Richards'ın, Irak Savaşı öncesinde Tony Blair'e destek mektubu yazdığı ortaya çıktı."
   },
   {
     "id": "2d7ffbb26040b72d810e",
@@ -21694,17 +21766,6 @@
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
     "excerpt": "Eskişehir'in Odunpazarı ilçesinde alkollü sürücünün kullandığı otomobil, park halindeki 4 araca çarptı."
-  },
-  {
-    "id": "90690012fb7dd1fca923",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-18",
-    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "03be50597838c7c0682a",
@@ -38763,62 +38824,5 @@
     "url": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-ile-hukumet-kurulmasini-isteyen-bennette-partisinden-bu-adam-delirmis-tepkisi-965388.html",
     "source": "TRT Haber – Dünya",
     "category": "Dünya"
-  },
-  {
-    "id": "f8b3b35df3659cf85936",
-    "kind": "link",
-    "title": "MSB, kazada hayatını kaybeden Suriyeli askeri personel için başsağlığı diledi",
-    "date": "2026-12-04T02:13:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/msb-kazada-hayatini-kaybeden-suriyeli-askeri-personel-icin-bassagligi-diledi-965387.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Milli Savunma Bakanlığı (MSB), Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada yaşamını yitiren Suriyeli askeri personel için başsağlığı mesajı paylaştı."
-  },
-  {
-    "id": "6ab064a2b6e699219ca7",
-    "kind": "link",
-    "title": "Suudi Arabistan'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
-    "date": "2026-12-04T00:01:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-965386.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın Sulayyil kentinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı belirtildi."
-  },
-  {
-    "id": "c9bf2b537d3bfe0a0055",
-    "kind": "link",
-    "title": "Kad�n A Millî Tak�m�m�z, Kamerun Kar��s�nda",
-    "date": "2026-12-04",
-    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52100",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
-    "id": "248bd46f78a5b448a8c1",
-    "kind": "link",
-    "title": "BAKAN TEKİN'DEN ANTALYA'DA ÖĞRENCİ VE ÖĞRETMENLERE SÜRPRİZ ZİYARET",
-    "date": "2026-12-04",
-    "url": "https://www.meb.gov.tr/bakan-tekin039den-antalya039da-ogrenci-ve-ogretmenlere-surpriz-ziyaret/haber/42761/tr",
-    "source": "MEB",
-    "category": "Gündem",
-    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/5134935fabf64d595ebd74d5b2536d8b.jpg"
-  },
-  {
-    "id": "ae85e9846bdb5328b4db",
-    "kind": "link",
-    "title": "Tebrik",
-    "date": "2026-12-04",
-    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52105",
-    "source": "TFF",
-    "category": "Spor"
-  },
-  {
-    "id": "e153fbbcf26f0181e1f0",
-    "kind": "link",
-    "title": "Fatma Özlem Tursun, UEFA Seminerine Kat�ld�",
-    "date": "2026-12-04",
-    "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52103",
-    "source": "TFF",
-    "category": "Spor"
   }
 ]

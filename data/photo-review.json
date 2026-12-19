@@ -1,5 +1,12 @@
 [
   {
+    "id": "90690012fb7dd1fca923",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-170b18ab914c30ee15ca",
     "title": "–– Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -14,10 +21,73 @@
     "candidate": ""
   },
   {
+    "id": "rg-bb54853c10c320b0d2ef",
+    "title": "–– Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-a9a243958f1a9e4ee8f6",
+    "title": "–– Resmî İlan ve Reklam Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm",
+    "candidate": ""
+  },
+  {
+    "id": "66d8ae9aac78caf34f62",
+    "title": "\"Seni seviyorum küçük Gamze\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/gamze-ozcelik-cocukluk-fotografini-paylasti-3936158",
+    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797631305/3936158/jpg/200x113"
+  },
+  {
+    "id": "620190e8800fdcf0e735",
+    "title": "Bakan Fidan: Bölgesel krizler birbirini tetikliyor",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html",
+    "candidate": ""
+  },
+  {
+    "id": "974f8cdbf9ebc3eaae91",
+    "title": "New York'ta sokak çöktü, binalar boşaltıldı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/new-yorkta-sokak-coktu-binalar-bosaltildi-967129.html",
+    "candidate": ""
+  },
+  {
+    "id": "15999eccf6451c8c3597",
+    "title": "Keith Richards'tan Irak Savaşı'na destek mektubu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/keith-richards-blair-e-irak-isgalini-destekleyen-mektup-yazdi-3936114",
+    "candidate": "https://im.haberturk.com/l/2026/12/18/ver1797614452/3936114/jpg/200x113"
+  },
+  {
+    "id": "51e0063c335f4269c102",
+    "title": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
+    "candidate": ""
+  },
+  {
+    "id": "5b185ddb505319284862",
+    "title": "Hamas: Eisenkot hükümeti Gazzelilere yönelik öldürme ve abluka politikasını sürdürüyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/hamas-eisenkot-hukumeti-gazzelilere-yonelik-oldurme-ve-abluka-politikasini-surduruyor-967126.html",
+    "candidate": ""
+  },
+  {
     "id": "afa50de5f9daafacddda",
     "title": "Bakan Fidan: Türkiye olarak yapıcı ve öncü rolümüzü kararlılıkla sürdüreceğiz",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-turkiye-olarak-yapici-ve-oncu-rolumuzu-kararlilikla-surdurecegiz-967125.html",
+    "candidate": ""
+  },
+  {
+    "id": "bb736f0f1ecfaed43353",
+    "title": "Bakan Güler'den S400 açıklaması: Başka ihtiyaçlarla değiştirmek istiyoruz",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
     "candidate": ""
   },
   {
@@ -61,13 +131,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/ukrayna-abd-ve-rusyayla-uclu-muzakereler-yilbasi-tatillerinden-sonra-devam-edebilir-967119.html",
     "candidate": ""
-  },
-  {
-    "id": "15999eccf6451c8c3597",
-    "title": "Keith Richards'tan Irak Savaşı'na destek mektubu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/keith-richards-blair-e-irak-isgalini-destekleyen-mektup-yazdi-3936114",
-    "candidate": "https://im.haberturk.com/l/2026/12/18/ver1797614452/3936114/jpg/200x113"
   },
   {
     "id": "2d7ffbb26040b72d810e",
@@ -915,13 +978,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/eskisehirde-alkollu-surucu-park-halindeki-4-araca-carpti-967003.html",
     "candidate": ""
-  },
-  {
-    "id": "90690012fb7dd1fca923",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "03be50597838c7c0682a",
@@ -13255,48 +13311,6 @@
     "title": "İsrail'de Netanyahu ile hükümet kurulmasını isteyen Bennett'e partisinden Bu adam delirmiş tepkisi",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-ile-hukumet-kurulmasini-isteyen-bennette-partisinden-bu-adam-delirmis-tepkisi-965388.html",
-    "candidate": ""
-  },
-  {
-    "id": "f8b3b35df3659cf85936",
-    "title": "MSB, kazada hayatını kaybeden Suriyeli askeri personel için başsağlığı diledi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/msb-kazada-hayatini-kaybeden-suriyeli-askeri-personel-icin-bassagligi-diledi-965387.html",
-    "candidate": ""
-  },
-  {
-    "id": "6ab064a2b6e699219ca7",
-    "title": "Suudi Arabistan'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-965386.html",
-    "candidate": ""
-  },
-  {
-    "id": "c9bf2b537d3bfe0a0055",
-    "title": "Kad�n A Millî Tak�m�m�z, Kamerun Kar��s�nda",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=283&ftxtID=52100",
-    "candidate": ""
-  },
-  {
-    "id": "248bd46f78a5b448a8c1",
-    "title": "BAKAN TEKİN'DEN ANTALYA'DA ÖĞRENCİ VE ÖĞRETMENLERE SÜRPRİZ ZİYARET",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/bakan-tekin039den-antalya039da-ogrenci-ve-ogretmenlere-surpriz-ziyaret/haber/42761/tr",
-    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/5134935fabf64d595ebd74d5b2536d8b.jpg"
-  },
-  {
-    "id": "ae85e9846bdb5328b4db",
-    "title": "Tebrik",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52105",
-    "candidate": ""
-  },
-  {
-    "id": "e153fbbcf26f0181e1f0",
-    "title": "Fatma Özlem Tursun, UEFA Seminerine Kat�ld�",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52103",
     "candidate": ""
   },
   {
