@@ -3,25 +3,25 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
-  },
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
   },
   "TFF": {
     "ok": true,
     "count": 5
   },
-  "TBMM": {
+  "TCMB": {
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 0
+    "count": 6
   },
   "NASA Earth Observatory": {
     "ok": true,
@@ -30,6 +30,10 @@
   "TRT Haber – Gündem": {
     "ok": true,
     "count": 30
+  },
+  "MEB": {
+    "ok": false,
+    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "TRT Haber – Dünya": {
     "ok": true,
@@ -41,7 +45,7 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 16
+    "count": 17
   },
   "TRT Haber – Yaşam": {
     "ok": true,
@@ -63,15 +67,11 @@
     "ok": true,
     "count": 0
   },
+  "TBMM": {
+    "ok": false,
+    "error": "<urlopen error timed out>"
+  },
   "Press Haber Ajansı – RSS": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
   },
@@ -79,28 +79,28 @@
     "ok": true,
     "count": 30
   },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Türkiye": {
     "ok": true,
     "count": 30
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
   },
   "TRT Haber – Dosya Haber": {
     "ok": true,
     "count": 9
   },
-  "Basın Bültenleri": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
   },
   "PİHA – Abone RSS": {
     "ok": true,
     "count": 90
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   }
 }
