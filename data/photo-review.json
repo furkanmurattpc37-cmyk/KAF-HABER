@@ -1,5 +1,131 @@
 [
   {
+    "id": "974f298e08c8e8536ecb",
+    "title": "İtalya'da göçmen botu kayalıklara çarptı: 19 kişi hayatını kaybetti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/italyada-gocmen-botu-kayaliklara-carpti-19-kisi-hayatini-kaybetti-967183.html",
+    "candidate": ""
+  },
+  {
+    "id": "ae963cbf4327698c38b0",
+    "title": "Ambulans helikopter 12 yaşındaki çocuk için havalandı",
+    "source": "TRT Haber – Sağlık",
+    "url": "https://www.trthaber.com/haber/saglik/ambulans-helikopter-12-yasindaki-cocuk-icin-havalandi-967182.html",
+    "candidate": ""
+  },
+  {
+    "id": "e6ffbdd44ba1fef2cc91",
+    "title": "'Al Yazmalım' kamyonuyla buluştu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/turkan-soray-al-yazmalim-kamyonuyla-bulustu-3936289",
+    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797693398/3936289/jpg/200x113"
+  },
+  {
+    "id": "e76b4a4c8897e7c24a3f",
+    "title": "Yıkanmak üzere firmaya gönderilen halının içinden altın çıktı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html",
+    "candidate": ""
+  },
+  {
+    "id": "23736d0a714ba5772928",
+    "title": "Hülya Avşar: 'Kanlı Nigar' müzikali durduruldu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
+    "candidate": "https://im.haberturk.com/l/2026/12/18/ver1797689798/3936083/jpg/200x113"
+  },
+  {
+    "id": "296b11e066b740916e6b",
+    "title": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html",
+    "candidate": ""
+  },
+  {
+    "id": "814ff9e3b34879c7f3af",
+    "title": "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı rekor seviyeye ulaştı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti-967177.html",
+    "candidate": ""
+  },
+  {
+    "id": "edb0f45013b98745e99f",
+    "title": "G20 Zirvesi sonrası CİMER'den Cumhurbaşkanı Erdoğan'a teşekkür mesajları",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/g20-zirvesi-sonrasi-cimerden-cumhurbaskani-erdogana-tesekkur-mesajlari-967178.html",
+    "candidate": ""
+  },
+  {
+    "id": "4cccceba660816784be0",
+    "title": "Bağcılar'da 3 katlı binanın çatısında yangın çıktı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bagcilarda-3-katli-binanin-catisinda-yangin-cikti-967176.html",
+    "candidate": ""
+  },
+  {
+    "id": "89c282cb37a2de088a06",
+    "title": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html",
+    "candidate": ""
+  },
+  {
+    "id": "02b6271aafb32b55d1de",
+    "title": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html",
+    "candidate": ""
+  },
+  {
+    "id": "f4810128cf6ea33b3e79",
+    "title": "Kasımda yağışlar geçen yıla göre yüzde 100'den fazla arttı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kasimda-yagislar-gecen-yila-gore-yuzde-100den-fazla-artti-967172.html",
+    "candidate": ""
+  },
+  {
+    "id": "dcc5a9c0914dd7e62cf3",
+    "title": "İran Genelkurmay Başkanından ABD halkına: Yeni çatışmada çocuklarınızın hayatı tehlikeye girecek",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-genelkurmay-baskanindan-abd-halkina-yeni-catismada-cocuklarinizin-hayati-tehlikeye-girecek-967170.html",
+    "candidate": ""
+  },
+  {
+    "id": "83525ef4ab9498581b43",
+    "title": "70 ilde dev yasa dışı bahis ve kumar operasyonu: 781 şüpheli tutuklandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/70-ilde-dev-yasa-disi-bahis-ve-kumar-operasyonu-781-supheli-tutuklandi-967171.html",
+    "candidate": ""
+  },
+  {
+    "id": "af693a4ed38aaa0a291f",
+    "title": "Dışişleri Bakanlığı'ndan Sadabad Paktı kitabı: 124 arşiv belgesi ilk kez yayımlandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-sadabad-pakti-kitabi-124-arsiv-belgesi-ilk-kez-yayimlandi-967169.html",
+    "candidate": ""
+  },
+  {
+    "id": "117a1908ebf4f2231955",
+    "title": "İran hava durumu nedeniyle Hürmüz Boğazını gemi trafiğine kapattı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazini-gemi-trafigine-kapatti-967168.html",
+    "candidate": ""
+  },
+  {
+    "id": "3960572997262cb24377",
+    "title": "23 yıldır aranan cinayet ve yağma zanlısı Şanlıurfa'da yakalandı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html",
+    "candidate": ""
+  },
+  {
+    "id": "3c719b637013b84c6bfa",
+    "title": "Beyin ölümü gerçekleşen hastanın organları 6 kişiye umut oldu",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/beyin-olumu-gerceklesen-hastanin-organlari-6-kisiye-umut-oldu-967166.html",
+    "candidate": ""
+  },
+  {
     "id": "3680e0624ebe98266b0c",
     "title": "EDoktor sistemiyle 48 bin 100 hükümlü ve tutuklu uzaktan muayene edildi",
     "source": "TRT Haber – Türkiye",
@@ -46,6 +172,13 @@
     "title": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
     "source": "TRT Haber – Ekonomi",
     "url": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html",
+    "candidate": ""
+  },
+  {
+    "id": "024d352547795ce2b2c9",
+    "title": "CART hücre tedavisi 15 kanser hastasına umut oldu",
+    "source": "TRT Haber – Sağlık",
+    "url": "https://www.trthaber.com/haber/saglik/car-t-hucre-tedavisi-15-kanser-hastasina-umut-oldu-967161.html",
     "candidate": ""
   },
   {
@@ -215,13 +348,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html",
     "candidate": ""
-  },
-  {
-    "id": "23736d0a714ba5772928",
-    "title": "Özür diledi: 'Kanlı Nigar' oyunu durduruldu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
-    "candidate": "https://im.haberturk.com/l/2026/12/18/ver1797604809/3936083/jpg/200x113"
   },
   {
     "id": "133e3834860babf9b9d1",
@@ -1349,6 +1475,13 @@
     "source": "MEB",
     "url": "https://www.meb.gov.tr/bakan-tekin-emlak-konut-cinarkoy-ilkokulunu-ziyaret-etti/haber/42904/tr",
     "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/d89143b337cc9046da5388f897822653.jpg"
+  },
+  {
+    "id": "6e02135bb1fe477c35a7",
+    "title": "Tahkim Kurulu Kararlar� TFF",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52215",
+    "candidate": ""
   },
   {
     "id": "rg-17cf0d2ec71d6ff4dd61",
@@ -2489,13 +2622,6 @@
     "title": "Vefat ve Ba�sa�l���",
     "source": "TFF",
     "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52205",
-    "candidate": ""
-  },
-  {
-    "id": "759ac1b00094372efc51",
-    "title": "Tahkim Kurulu Kararlar� TFF",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52204",
     "candidate": ""
   },
   {
@@ -13192,132 +13318,6 @@
     "title": "2026MEBAGS'nin yeniden değerlendirme sonuçları açıklandı",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/2026-meb-agsnin-yeniden-degerlendirme-sonuclari-aciklandi-965435.html",
-    "candidate": ""
-  },
-  {
-    "id": "907f3dd20bdb59a99fd8",
-    "title": "TBMM'de kadın milletvekili oranı Cumhuriyet tarihinin en yüksek seviyesinde",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/tbmmde-kadin-milletvekili-orani-cumhuriyet-tarihinin-en-yuksek-seviyesinde-965434.html",
-    "candidate": ""
-  },
-  {
-    "id": "b94e324f59b5d287933e",
-    "title": "Filistinli Hristiyanlar, İsraillilerin saldırılarına rağmen topraklarını terk etmeyeceklerini belirtiyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/filistinli-hristiyanlar-israillilerin-saldirilarina-ragmen-topraklarini-terk-etmeyeceklerini-belirtiyor-965437.html",
-    "candidate": ""
-  },
-  {
-    "id": "1d28db16b863f9a983d7",
-    "title": "'Kızılcık Şerbeti'nde yeni isim",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-ne-kimya-gokce-katildi-3932298",
-    "candidate": "https://im.haberturk.com/l/2026/12/04/ver1796372650/3932298/jpg/200x113"
-  },
-  {
-    "id": "75c5bd2f5029b82fdd6a",
-    "title": "Gazze'de yerinden edilenlerin bulunduğu sular altında kalan bölgeler afet bölgesi ilan edildi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/gazzede-yerinden-edilenlerin-bulundugu-sular-altinda-kalan-bolgeler-afet-bolgesi-ilan-edildi-965433.html",
-    "candidate": ""
-  },
-  {
-    "id": "fe9e48d44eba5fe9cde5",
-    "title": "\"Ailemizden farksızlar\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/beyza-sekerci-ailemizden-farksizlar-3932289",
-    "candidate": "https://im.haberturk.com/l/2026/12/04/ver1796371202/3932289/jpg/200x113"
-  },
-  {
-    "id": "819f35a2c7244c34bb00",
-    "title": "'Gaffur' yanıtı",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/gulse-birsel-den-peker-acikalin-in-sorusuna-yanit-3932265",
-    "candidate": "https://im.haberturk.com/l/2026/12/04/ver1796366417/3932265/jpg/200x113"
-  },
-  {
-    "id": "f3e84d011e38cfffd8a3",
-    "title": "İstanbul'da kiralık sosyal konut dönemi başlıyor: İşte başvuru şartları",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/istanbulda-kiralik-sosyal-konut-donemi-basliyor-iste-basvuru-sartlari-965432.html",
-    "candidate": ""
-  },
-  {
-    "id": "94a7a564d5cd601c160f",
-    "title": "Monitördeki parmak izi 13 yıllık cinayeti aydınlattı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/monitordeki-parmak-izi-13-yillik-cinayeti-aydinlatti-965431.html",
-    "candidate": ""
-  },
-  {
-    "id": "5ee74785ee92d7576265",
-    "title": "Emine Erdoğan: Suyu kaybettiğimizde, onun yeşerteceği hayatı da kaybederiz",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/emine-erdogan-suyu-kaybettigimizde-onun-yesertecegi-hayati-da-kaybederiz-965430.html",
-    "candidate": ""
-  },
-  {
-    "id": "2bfb30c7cae96fd548de",
-    "title": "Şehidimiz Jandarma Uzman Çavuş Ali Kandemir için Niğde'de tören düzenlendi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/sehidimiz-jandarma-uzman-cavus-ali-kandemir-icin-nigdede-toren-duzenlendi-965429.html",
-    "candidate": ""
-  },
-  {
-    "id": "99cc34a20e3727d91a8c",
-    "title": "Eski NASA çalışanı çaldığı Ay aracı tekerleğini Facebookta satmaya çalıştı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/eski-nasa-calisani-caldigi-ay-araci-tekerlegini-facebookta-satmaya-calisti-965427.html",
-    "candidate": ""
-  },
-  {
-    "id": "d848bba68b237cc2f031",
-    "title": "Sağlık görevlisi 66 yaşındaki hastayı ambulansa kadar sırtında taşıdı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/saglik-gorevlisi-66-yasindaki-hastayi-ambulansa-kadar-sirtinda-tasidi-965428.html",
-    "candidate": ""
-  },
-  {
-    "id": "5031d2dfc99663b759c9",
-    "title": "\"Barışma yok\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/kerem-bursin-ve-selin-yagcioglu-ndan-aciklama-barisma-yok-3932252",
-    "candidate": "https://im.haberturk.com/l/2026/12/04/ver1796364962/3932252/jpg/200x113"
-  },
-  {
-    "id": "fd5ee3a9f25b3e2ae62a",
-    "title": "ABD'nin Ohio eyaletinde devlet okullarında On Emir'in asılmasına izin veren tasarı meclisten geçti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/abdnin-ohio-eyaletinde-devlet-okullarinda-on-emirin-asilmasina-izin-veren-tasari-meclisten-gecti-965426.html",
-    "candidate": ""
-  },
-  {
-    "id": "b7b160560966a80dac1f",
-    "title": "Avustralya'da büyük perakende şirketine yönelik siber saldırıda 14 milyondan fazla kişinin verileri sızdırıldı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/avustralyada-buyuk-perakende-sirketine-yonelik-siber-saldirida-14-milyondan-fazla-kisinin-verileri-sizdirildi-965423.html",
-    "candidate": ""
-  },
-  {
-    "id": "2adc3eec78c75d2f5d5e",
-    "title": "Ayrılık sessizliği",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/sila-gencoglu-nun-ayrilik-sessizligi-3932272",
-    "candidate": "https://im.haberturk.com/l/2026/12/04/ver1796368598/3932272/jpg/200x113"
-  },
-  {
-    "id": "d5d9b28bb35a896fc2a7",
-    "title": "Rusya: Macron ve Burnham ile diyalog yürütmek mümkün olmayacak",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/rusya-macron-ve-burnham-ile-diyalog-yurutmek-mumkun-olmayacak-965422.html",
-    "candidate": ""
-  },
-  {
-    "id": "42d740f9e4d22662ac95",
-    "title": "7 il için sarı uyarı: Kar ve karla karışık yağmura dikkat",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/7-il-icin-sari-uyari-kar-ve-karla-karisik-yagmura-dikkat-965421.html",
     "candidate": ""
   },
   {
