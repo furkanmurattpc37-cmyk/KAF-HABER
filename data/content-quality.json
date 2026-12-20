@@ -1,10 +1,37 @@
 {
-  "generated_at": "2026-12-20T01:28:44+00:00",
+  "generated_at": "2026-12-20T06:59:55+00:00",
   "total": 2620,
   "categories": {
+    "Magazin": {
+      "total": 250,
+      "fresh_48h": 25,
+      "complete": 25,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 1,
+      "short_source_record": 225
+    },
+    "Dünya": {
+      "total": 574,
+      "fresh_48h": 58,
+      "complete": 23,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 3,
+      "short_source_record": 549
+    },
+    "Gündem": {
+      "total": 1079,
+      "fresh_48h": 82,
+      "complete": 332,
+      "original": 4,
+      "with_photo": 286,
+      "long_400_words": 56,
+      "short_source_record": 745
+    },
     "Yaşam": {
       "total": 44,
-      "fresh_48h": 4,
+      "fresh_48h": 3,
       "complete": 24,
       "original": 0,
       "with_photo": 26,
@@ -20,33 +47,6 @@
       "long_400_words": 2,
       "short_source_record": 67
     },
-    "Gündem": {
-      "total": 1077,
-      "fresh_48h": 94,
-      "complete": 332,
-      "original": 4,
-      "with_photo": 286,
-      "long_400_words": 56,
-      "short_source_record": 743
-    },
-    "Dünya": {
-      "total": 576,
-      "fresh_48h": 82,
-      "complete": 23,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 3,
-      "short_source_record": 551
-    },
-    "Magazin": {
-      "total": 250,
-      "fresh_48h": 32,
-      "complete": 25,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 225
-    },
     "Sağlık": {
       "total": 40,
       "fresh_48h": 2,
@@ -58,7 +58,7 @@
     },
     "Ekonomi": {
       "total": 311,
-      "fresh_48h": 39,
+      "fresh_48h": 34,
       "complete": 95,
       "original": 13,
       "with_photo": 111,
@@ -85,7 +85,7 @@
     },
     "Teknoloji": {
       "total": 54,
-      "fresh_48h": 1,
+      "fresh_48h": 0,
       "complete": 24,
       "original": 0,
       "with_photo": 24,
@@ -93,7 +93,7 @@
       "short_source_record": 29
     }
   },
-  "fresh_48h": 264,
+  "fresh_48h": 214,
   "complete": 716,
   "original": 31,
   "with_photo": 694,

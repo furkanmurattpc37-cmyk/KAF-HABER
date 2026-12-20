@@ -1,5 +1,54 @@
 [
   {
+    "id": "3f61b52194cb31f4511b",
+    "title": "Birbirlerini sildiler",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/helin-kandemir-ile-dorukhan-tokoz-birbirini-sildi-3936316",
+    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797699766/3936316/jpg/200x113"
+  },
+  {
+    "id": "b0aefc3e3f7a66ba61be",
+    "title": "Kanada'da siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html",
+    "candidate": ""
+  },
+  {
+    "id": "023d97651223eb9b1b68",
+    "title": "\"30 yıllık birikimimi sıfırladım\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-30-yillik-birikimimi-sifirladim-3936331",
+    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797748471/3936331/jpg/200x113"
+  },
+  {
+    "id": "fca31b1ad70d5fa7ce1e",
+    "title": "Kahramanmaraş'ta ev yangını: Anne ile 2 kızı yaşamını yitirdi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-ev-yangini-anne-ile-2-kizi-yasamini-yitirdi-967207.html",
+    "candidate": ""
+  },
+  {
+    "id": "23736d0a714ba5772928",
+    "title": "Hülya Avşar: 'Kanlı Nigar' müzikali durduruldu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
+    "candidate": "https://im.haberturk.com/l/2026/12/18/ver1797689798/3936083/jpg/200x113"
+  },
+  {
+    "id": "822c04028e31d65acd08",
+    "title": "\"Müzikte daha çok yolum var\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/berguzar-korel-konservatuvar-okumadan-da-oyuncu-olunabilir-3936304",
+    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797696564/3936304/jpg/200x113"
+  },
+  {
+    "id": "d0d4867b89d8b35ede3f",
+    "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
+    "candidate": ""
+  },
+  {
     "id": "e966e5139652be5e30c9",
     "title": "Haberler",
     "source": "Ankara Büyükşehir Belediyesi",
@@ -39,6 +88,13 @@
     "title": "Van'da 5,7 büyüklüğünde deprem",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+    "candidate": ""
+  },
+  {
+    "id": "39e2b48a03a6e5f02272",
+    "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
     "candidate": ""
   },
   {
@@ -126,13 +182,6 @@
     "candidate": ""
   },
   {
-    "id": "023d97651223eb9b1b68",
-    "title": "\"30 yıllık birikimimi sıfırladım\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-30-yillik-birikimimi-sifirladim-3936331",
-    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797706442/3936331/jpg/200x113"
-  },
-  {
     "id": "51930d3a1e0edbf7105e",
     "title": "Haydut İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
     "source": "TRT Haber – Dünya",
@@ -175,25 +224,11 @@
     "candidate": ""
   },
   {
-    "id": "3f61b52194cb31f4511b",
-    "title": "Birbirlerini sildiler",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/helin-kandemir-ile-dorukhan-tokoz-birbirini-sildi-3936316",
-    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797699766/3936316/jpg/200x113"
-  },
-  {
     "id": "03cbb2114338fd6875b4",
     "title": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
     "candidate": ""
-  },
-  {
-    "id": "822c04028e31d65acd08",
-    "title": "\"Konservatuvarsız da oyuncu olunur\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/berguzar-korel-konservatuvar-okumadan-da-oyuncu-olunabilir-3936304",
-    "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797696564/3936304/jpg/200x113"
   },
   {
     "id": "67f235d76f8a3a42d9d4",
@@ -243,13 +278,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html",
     "candidate": ""
-  },
-  {
-    "id": "23736d0a714ba5772928",
-    "title": "Hülya Avşar: 'Kanlı Nigar' müzikali durduruldu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
-    "candidate": "https://im.haberturk.com/l/2026/12/18/ver1797689798/3936083/jpg/200x113"
   },
   {
     "id": "296b11e066b740916e6b",
@@ -13311,34 +13339,6 @@
     "title": "AB'den Ukrayna'nın savunma ihtiyaçları için 1,79 milyar euroluk yeni ödeme",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/abden-ukraynanin-savunma-ihtiyaclari-icin-179-milyar-euroluk-yeni-odeme-965462.html",
-    "candidate": ""
-  },
-  {
-    "id": "7b8716b0799116da1aef",
-    "title": "İngiltere'de 10 sivil toplum kuruluşundan İsrailli askeri yetkililere yaptırım çağrısı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/ingilterede-10-sivil-toplum-kurulusundan-israilli-askeri-yetkililere-yaptirim-cagrisi-965461.html",
-    "candidate": ""
-  },
-  {
-    "id": "41cb84ccb3fca1098443",
-    "title": "Rosatom: Sarov'daki nükleer merkezde yaşanan olayın radyolojik etkisi yok",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/rosatom-sarovdaki-nukleer-merkezde-yasanan-olayin-radyolojik-etkisi-yok-965459.html",
-    "candidate": ""
-  },
-  {
-    "id": "6908f71c27d328cc75be",
-    "title": "Bakan Göktaş'tan kiralık konut projesi açıklaması",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-goktastan-kiralik-konut-projesi-aciklamasi-965460.html",
-    "candidate": ""
-  },
-  {
-    "id": "dae5dff10437bf185bb1",
-    "title": "Ukrayna: Rusya'nın Nijniy Novgorod ve Krasnodar bölgelerindeki önemli tesisler vuruldu",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-nijniy-novgorod-ve-krasnodar-bolgelerindeki-onemli-tesisler-vuruldu-965458.html",
     "candidate": ""
   },
   {

@@ -20396,6 +20396,80 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "3f61b52194cb31f4511b",
+    "kind": "link",
+    "title": "Birbirlerini sildiler",
+    "date": "2026-12-20T06:50:04+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/helin-kandemir-ile-dorukhan-tokoz-birbirini-sildi-3936316",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797699766/3936316/jpg/200x113",
+    "excerpt": "Oyuncu Helin Kandemir ile milli futbolcu Dorukhan Toköz'ün sosyal medyada birbirlerini takip etmeyi bırakması, ayrılık iddialarını gündeme getirdi"
+  },
+  {
+    "id": "b0aefc3e3f7a66ba61be",
+    "kind": "link",
+    "title": "Kanada'da siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
+    "date": "2026-12-20T06:45:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Kanada'nın Alberta eyaletinin hükümet sistemlerine yönelik siber saldırıdan yaklaşık 350 bin kişinin etkilenmiş olabileceği belirtildi."
+  },
+  {
+    "id": "023d97651223eb9b1b68",
+    "kind": "link",
+    "title": "\"30 yıllık birikimimi sıfırladım\"",
+    "date": "2026-12-20T06:34:39+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-30-yillik-birikimimi-sifirladim-3936331",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797748471/3936331/jpg/200x113",
+    "excerpt": "Ailesiyle yaşadığı sorunlar ve maddi kayıpları hakkında konuşan Özcan Deniz, son iki yıldır kaybettiklerini yeniden inşa etmeye çalıştığını belirterek, \"Her şeyimi kaybettim."
+  },
+  {
+    "id": "fca31b1ad70d5fa7ce1e",
+    "kind": "link",
+    "title": "Kahramanmaraş'ta ev yangını: Anne ile 2 kızı yaşamını yitirdi",
+    "date": "2026-12-20T06:24:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-ev-yangini-anne-ile-2-kizi-yasamini-yitirdi-967207.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kahramanmaraş'ın Onikişubat ilçesinde 3 katlı bir binada yangın çıktı."
+  },
+  {
+    "id": "23736d0a714ba5772928",
+    "kind": "link",
+    "title": "Hülya Avşar: 'Kanlı Nigar' müzikali durduruldu",
+    "date": "2026-12-20T06:04:53+00:00",
+    "url": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/18/ver1797689798/3936083/jpg/200x113",
+    "excerpt": "Hülya Avşar, bugün sahnelenmesi planlanan 'Kanlı Nigar' müzikalinin iptal edildiğini duyurdu."
+  },
+  {
+    "id": "822c04028e31d65acd08",
+    "kind": "link",
+    "title": "\"Müzikte daha çok yolum var\"",
+    "date": "2026-12-20T05:57:31+00:00",
+    "url": "https://www.haberturk.com/magazin/berguzar-korel-konservatuvar-okumadan-da-oyuncu-olunabilir-3936304",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797696564/3936304/jpg/200x113",
+    "excerpt": "Konservatuvar eğitimi almadan oyunculuk yapılıp yapılamayacağına ilişkin görüşlerini paylaşan Bergüzar Korel, \"Oyunculukla ünlü olmayı karıştırmamak gerekiyor; bence konservatuvar okumadan da oyuncu olunabilir\" dedi"
+  },
+  {
+    "id": "d0d4867b89d8b35ede3f",
+    "kind": "link",
+    "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
+    "date": "2026-12-20T04:16:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Milli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanarak hastaneye sevk edilen Piyade Er Mehmet Emin Topuz'un, tüm müdahalelere rağmen kurtarılamayarak şehit olduğunu bildirdi."
+  },
+  {
     "id": "e966e5139652be5e30c9",
     "kind": "link",
     "title": "Haberler",
@@ -20431,6 +20505,16 @@
     "title": "Van'da 5,7 büyüklüğünde deprem",
     "date": "2026-12-19T21:49:00+00:00",
     "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu."
+  },
+  {
+    "id": "39e2b48a03a6e5f02272",
+    "kind": "link",
+    "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
+    "date": "2026-12-19T21:49:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
     "excerpt": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu."
@@ -20544,17 +20628,6 @@
     "category": "Spor"
   },
   {
-    "id": "023d97651223eb9b1b68",
-    "kind": "link",
-    "title": "\"30 yıllık birikimimi sıfırladım\"",
-    "date": "2026-12-19T18:54:07+00:00",
-    "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-30-yillik-birikimimi-sifirladim-3936331",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797706442/3936331/jpg/200x113",
-    "excerpt": "Ailesiyle yaşadığı sorunlar ve maddi kayıpları hakkında konuşan Özcan Deniz, son iki yıldır kaybettiklerini yeniden inşa etmeye çalıştığını belirterek, \"Her şeyimi kaybettim."
-  },
-  {
     "id": "51930d3a1e0edbf7105e",
     "kind": "link",
     "title": "Haydut İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
@@ -20616,17 +20689,6 @@
     "excerpt": "İstanbul Valiliği, devam eden bir boşanma davasına ilişkin mahkemeye sahte evrak sunduğu tespit edilen 2 polis memurunun görevden uzaklaştırıldığını duyurdu."
   },
   {
-    "id": "3f61b52194cb31f4511b",
-    "kind": "link",
-    "title": "Birbirlerini sildiler",
-    "date": "2026-12-19T17:02:52+00:00",
-    "url": "https://www.haberturk.com/magazin/foto/helin-kandemir-ile-dorukhan-tokoz-birbirini-sildi-3936316",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797699766/3936316/jpg/200x113",
-    "excerpt": "Ünlü oyuncu Helin Kandemir ile milli futbolcu Dorukhan Toköz'ün sosyal medyada birbirlerini takip etmeyi bırakması, ayrılık iddialarını gündeme getirdi"
-  },
-  {
     "id": "03cbb2114338fd6875b4",
     "kind": "link",
     "title": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
@@ -20635,17 +20697,6 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu."
-  },
-  {
-    "id": "822c04028e31d65acd08",
-    "kind": "link",
-    "title": "\"Konservatuvarsız da oyuncu olunur\"",
-    "date": "2026-12-19T16:42:26+00:00",
-    "url": "https://www.haberturk.com/magazin/berguzar-korel-konservatuvar-okumadan-da-oyuncu-olunabilir-3936304",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797696564/3936304/jpg/200x113",
-    "excerpt": "Konservatuvar eğitimi almadan oyunculuk yapılıp yapılamayacağına ilişkin görüşlerini paylaşan Bergüzar Korel, \"Oyunculukla ünlü olmayı karıştırmamak gerekiyor; bence konservatuvar okumadan da oyuncu olunabilir\" dedi"
   },
   {
     "id": "67f235d76f8a3a42d9d4",
@@ -20717,17 +20768,6 @@
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
     "excerpt": "Diyarbakır'da yıkanmak üzere firmaya gönderilen halının içinde 330 gram altın bulundu."
-  },
-  {
-    "id": "23736d0a714ba5772928",
-    "kind": "link",
-    "title": "Hülya Avşar: 'Kanlı Nigar' müzikali durduruldu",
-    "date": "2026-12-19T14:44:35+00:00",
-    "url": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/18/ver1797689798/3936083/jpg/200x113",
-    "excerpt": "Hülya Avşar, yarın sahnelenmesi planlanan 'Kanlı Nigar' müzikalinin iptal edildiğini duyurdu."
   },
   {
     "id": "296b11e066b740916e6b",
@@ -38788,45 +38828,5 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "Avrupa Birliği (AB), Ukrayna'nın acil askeri ihtiyaçlarının karşılanması amacıyla ülkeye 1,79 milyar avroluk ilave kaynak aktardı."
-  },
-  {
-    "id": "7b8716b0799116da1aef",
-    "kind": "link",
-    "title": "İngiltere'de 10 sivil toplum kuruluşundan İsrailli askeri yetkililere yaptırım çağrısı",
-    "date": "2026-12-04T12:00:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/ingilterede-10-sivil-toplum-kurulusundan-israilli-askeri-yetkililere-yaptirim-cagrisi-965461.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "İngiltere'de 10 sivil toplum kuruluşu, İngiliz hükümetine \"Gazze'ye yönelik ablukanın uygulanmasında rol oynayan İsrailli askeri yetkililere yaptırım\" çağrısında bulundu."
-  },
-  {
-    "id": "41cb84ccb3fca1098443",
-    "kind": "link",
-    "title": "Rosatom: Sarov'daki nükleer merkezde yaşanan olayın radyolojik etkisi yok",
-    "date": "2026-12-04T11:54:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/rosatom-sarovdaki-nukleer-merkezde-yasanan-olayin-radyolojik-etkisi-yok-965459.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom, Rusya'nın Sarov kentindeki nükleer merkezde yaşanan olayın çevresel veya radyolojik etkisinin bulunmadığını bildirdi."
-  },
-  {
-    "id": "6908f71c27d328cc75be",
-    "kind": "link",
-    "title": "Bakan Göktaş'tan kiralık konut projesi açıklaması",
-    "date": "2026-12-04T11:53:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-goktastan-kiralik-konut-projesi-aciklamasi-965460.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, İstanbul’da başlatılan Kiralık Konut Projesi’nin hak sahiplerinin bu ay içinde belirleneceğini ve anahtar teslimlerinin yapılacağını bildirdi."
-  },
-  {
-    "id": "dae5dff10437bf185bb1",
-    "kind": "link",
-    "title": "Ukrayna: Rusya'nın Nijniy Novgorod ve Krasnodar bölgelerindeki önemli tesisler vuruldu",
-    "date": "2026-12-04T11:52:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-nijniy-novgorod-ve-krasnodar-bolgelerindeki-onemli-tesisler-vuruldu-965458.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya'nın Nijniy Novgorod ve Krasnodar bölgelerinde yer alan bazı tesislerin hedef alındığını bildirdi."
   }
 ]
