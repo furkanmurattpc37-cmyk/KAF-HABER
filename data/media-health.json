@@ -1044,6 +1044,11 @@
     "bytes": 37358,
     "phash": "ba83a5719964971d"
   },
+  "tff-puan-ebc9312f7827e5fb35c6": {
+    "status": "cached",
+    "bytes": 141072,
+    "phash": "97fba062ce9c6243"
+  },
   "tff-puan-b806c428b7b91b3a3ac1": {
     "status": "cached",
     "bytes": 141072,

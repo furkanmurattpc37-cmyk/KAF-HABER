@@ -1,8 +1,8 @@
 {
-  "checked": "2026-12-20T17:49:08.604184+00:00",
+  "checked": "2026-12-20T21:22:47.330587+00:00",
   "target": 300,
-  "photo_articles": 696,
-  "full_text_articles": 666,
+  "photo_articles": 697,
+  "full_text_articles": 667,
   "balanced_full_text_articles": 262,
   "remaining_full_text": 38,
   "categories": {
@@ -31,8 +31,8 @@
       "missing_full_text": 0
     },
     "Spor": {
-      "photo_articles": 90,
-      "full_text_articles": 89,
+      "photo_articles": 91,
+      "full_text_articles": 90,
       "target": 30,
       "missing_full_text": 0
     },
