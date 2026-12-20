@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-20T13:10:39+00:00",
-  "total": 2621,
+  "generated_at": "2026-12-20T17:49:08+00:00",
+  "total": 2622,
   "categories": {
     "Spor": {
       "total": 155,
-      "fresh_48h": 8,
-      "complete": 88,
-      "original": 15,
-      "with_photo": 89,
+      "fresh_48h": 9,
+      "complete": 89,
+      "original": 16,
+      "with_photo": 90,
       "long_400_words": 2,
-      "short_source_record": 67
+      "short_source_record": 66
+    },
+    "Dünya": {
+      "total": 569,
+      "fresh_48h": 41,
+      "complete": 23,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 3,
+      "short_source_record": 544
+    },
+    "Gündem": {
+      "total": 1087,
+      "fresh_48h": 74,
+      "complete": 332,
+      "original": 4,
+      "with_photo": 286,
+      "long_400_words": 56,
+      "short_source_record": 753
     },
     "Magazin": {
-      "total": 259,
+      "total": 254,
       "fresh_48h": 28,
       "complete": 25,
       "original": 0,
       "with_photo": 26,
       "long_400_words": 1,
-      "short_source_record": 234
-    },
-    "Gündem": {
-      "total": 1081,
-      "fresh_48h": 73,
-      "complete": 332,
-      "original": 4,
-      "with_photo": 286,
-      "long_400_words": 56,
-      "short_source_record": 747
-    },
-    "Dünya": {
-      "total": 567,
-      "fresh_48h": 43,
-      "complete": 23,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 3,
-      "short_source_record": 542
+      "short_source_record": 229
     },
     "Ekonomi": {
-      "total": 307,
-      "fresh_48h": 19,
+      "total": 305,
+      "fresh_48h": 17,
       "complete": 95,
       "original": 13,
       "with_photo": 111,
       "long_400_words": 9,
-      "short_source_record": 208
+      "short_source_record": 206
     },
     "Sağlık": {
       "total": 40,
@@ -93,13 +93,13 @@
       "short_source_record": 29
     }
   },
-  "fresh_48h": 176,
-  "complete": 717,
-  "original": 32,
-  "with_photo": 695,
+  "fresh_48h": 174,
+  "complete": 718,
+  "original": 33,
+  "with_photo": 696,
   "long_400_words": 92,
   "short_source_record": 1888,
-  "published": 695,
+  "published": 696,
   "pending_photo": 1926,
   "public_photo_coverage": 100,
   "published_categories": {
@@ -107,7 +107,7 @@
     "Ekonomi": 111,
     "Dünya": 26,
     "Politika": 54,
-    "Spor": 89,
+    "Spor": 90,
     "Teknoloji": 24,
     "Sağlık": 17,
     "Yaşam": 26,
@@ -115,5 +115,5 @@
     "Magazin": 26,
     "Video": 0
   },
-  "published_full_text": 665
+  "published_full_text": 666
 }

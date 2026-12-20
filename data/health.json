@@ -3,21 +3,21 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "TCMB": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+  "TCMB": {
     "ok": true,
     "count": 0
   },
   "TFF": {
     "ok": true,
     "count": 5
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
   },
   "TBMM": {
     "ok": true,
@@ -41,7 +41,7 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 17
+    "count": 15
   },
   "TRT Haber – Yaşam": {
     "ok": true,
@@ -67,13 +67,9 @@
     "ok": true,
     "count": 0
   },
-  "MEB": {
+  "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -91,16 +87,20 @@
     "ok": true,
     "count": 9
   },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 90
-  },
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "MEB": {
     "ok": true,
     "count": 6
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 90
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   }
 }

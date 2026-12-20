@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 15,
-      "symbol": "clearsky_day",
-      "time": "2026-12-20T12:00:00Z",
-      "expires": "2026-12-20T14:10:39.260709+00:00"
+      "temp": 14,
+      "symbol": "fair_night",
+      "time": "2026-12-20T17:00:00Z",
+      "expires": "2026-12-20T18:49:08.604184+00:00"
     },
     "Ankara": {
-      "temp": 9,
-      "symbol": "clearsky_day",
-      "time": "2026-12-20T12:00:00Z",
-      "expires": "2026-12-20T14:10:39.260709+00:00"
+      "temp": 3,
+      "symbol": "clearsky_night",
+      "time": "2026-12-20T17:00:00Z",
+      "expires": "2026-12-20T18:49:08.604184+00:00"
     },
     "İzmir": {
-      "temp": 17,
-      "symbol": "fair_day",
-      "time": "2026-12-20T12:00:00Z",
-      "expires": "2026-12-20T14:10:39.260709+00:00"
+      "temp": 14,
+      "symbol": "partlycloudy_night",
+      "time": "2026-12-20T17:00:00Z",
+      "expires": "2026-12-20T18:49:08.604184+00:00"
     }
   },
   "prayer": {
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-20T13:10:39.260709+00:00",
+    "checked": "2026-12-20T17:49:08.604184+00:00",
     "standings": [
       [
         1,
@@ -150,14 +150,14 @@
       [
         16,
         "SAMSUNSPOR A.Ş.",
-        15,
-        13
+        16,
+        14
       ],
       [
         17,
         "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-        15,
-        8
+        16,
+        9
       ],
       [
         18,
