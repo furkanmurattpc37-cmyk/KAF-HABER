@@ -20396,6 +20396,26 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "e966e5139652be5e30c9",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-20",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "2232cf7ef3c066c2d3fc",
+    "kind": "link",
+    "title": "Ge�mi� Olsun",
+    "date": "2026-12-20",
+    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52218",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
     "id": "1d3b950b265c3f8731ef",
     "kind": "link",
     "title": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
@@ -21210,17 +21230,6 @@
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
     "excerpt": "İstanbul'da düzenlenen \"Huzur İstanbul\" uygulamasında çeşitli suçlardan aranan 733 şüphelinin de aralarında bulunduğu 1160 kişi gözaltına alındı."
-  },
-  {
-    "id": "90690012fb7dd1fca923",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-19",
-    "url": "https://www.ankara.bel.tr/haberler/abb-nin-aile-yasam-merkezlerinde-cocuklar-icin-spor-vakti-18622",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "d4952d5989dc7f114761",
@@ -38819,15 +38828,5 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya'nın Nijniy Novgorod ve Krasnodar bölgelerinde yer alan bazı tesislerin hedef alındığını bildirdi."
-  },
-  {
-    "id": "022c86f4f7a26648aeb8",
-    "kind": "link",
-    "title": "53 ilde düzenlenen operasyonlarda 280 aranan şahıs yakalandı",
-    "date": "2026-12-04T11:50:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/53-ilde-duzenlenen-operasyonlarda-280-aranan-sahis-yakalandi-965457.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "İçişleri Bakanlığı, 53 ilde aranan şahıslara yönelik düzenlenen eş zamanlı polis operasyonlarında toplam 280 kişinin yakalandığını açıkladı."
   }
 ]
