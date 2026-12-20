@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 13,
-      "symbol": "fair_day",
-      "time": "2026-12-20T06:00:00Z",
-      "expires": "2026-12-20T07:59:55.492149+00:00"
+      "temp": 15,
+      "symbol": "clearsky_day",
+      "time": "2026-12-20T12:00:00Z",
+      "expires": "2026-12-20T14:10:39.260709+00:00"
     },
     "Ankara": {
-      "temp": 2,
+      "temp": 9,
       "symbol": "clearsky_day",
-      "time": "2026-12-20T06:00:00Z",
-      "expires": "2026-12-20T07:59:55.492149+00:00"
+      "time": "2026-12-20T12:00:00Z",
+      "expires": "2026-12-20T14:10:39.260709+00:00"
     },
     "İzmir": {
-      "temp": 11,
-      "symbol": "partlycloudy_day",
-      "time": "2026-12-20T06:00:00Z",
-      "expires": "2026-12-20T07:59:55.492149+00:00"
+      "temp": 17,
+      "symbol": "fair_day",
+      "time": "2026-12-20T12:00:00Z",
+      "expires": "2026-12-20T14:10:39.260709+00:00"
     }
   },
   "prayer": {
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-20T06:59:55.492149+00:00",
+    "checked": "2026-12-20T13:10:39.260709+00:00",
     "standings": [
       [
         1,
@@ -119,27 +119,27 @@
       ],
       [
         11,
+        "GENÇLERBİRLİĞİ",
+        16,
+        18
+      ],
+      [
+        12,
         "TÜMOSAN KONYASPOR",
         16,
         17
       ],
       [
-        12,
-        "ARCA ÇORUM FK",
-        15,
-        16
-      ],
-      [
         13,
-        "ERZURUMSPOR FK",
+        "ARCA ÇORUM FK",
         16,
         16
       ],
       [
         14,
-        "GENÇLERBİRLİĞİ",
-        15,
-        15
+        "ERZURUMSPOR FK",
+        16,
+        16
       ],
       [
         15,
