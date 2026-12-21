@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T16:00:35.549534+00:00",
+  "checked": "2026-12-21T22:56:54.841354+00:00",
   "feeds": {
     "latest": {
       "received": 50,
@@ -38,21 +38,21 @@
       "max_body_words": 1471,
       "latest_overlap_percent": 100
     },
-    "teknoloji": {
+    "magazin": {
       "received": 50,
-      "accepted": 13,
-      "short": 2,
+      "accepted": 17,
+      "short": 10,
       "no_photo": 0,
-      "invalid": 35,
+      "invalid": 23,
       "image_hosts": {
-        "panel.piha.com.tr": 48
+        "panel.piha.com.tr": 40
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 35
+        "date_outside_window": 23
       },
       "category_labels": {
-        "TEKNOLOJİ": 100
+        "MAGAZİN": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -62,13 +62,13 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 54,
-        "detail": 879,
+        "description": 52,
+        "detail": 809,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 876,
-      "latest_overlap_percent": 0
+      "max_body_words": 784,
+      "latest_overlap_percent": 6
     },
     "saglik": {
       "received": 50,
@@ -135,7 +135,7 @@
       "latest_overlap_percent": 6
     }
   },
-  "unique_accepted": 86,
+  "unique_accepted": 89,
   "private_media": {
     "cached": 0,
     "downloaded": 0,
