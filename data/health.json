@@ -7,13 +7,13 @@
     "ok": true,
     "count": 0
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
   },
   "TFF": {
     "ok": true,
@@ -23,13 +23,17 @@
     "ok": true,
     "count": 0
   },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 3
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "TRT Haber – Gündem": {
     "ok": true,
     "count": 30
+  },
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 3
   },
   "TRT Haber – Dünya": {
     "ok": true,
@@ -67,10 +71,6 @@
     "ok": true,
     "count": 0
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
@@ -78,10 +78,6 @@
   "Habertürk – Magazin": {
     "ok": true,
     "count": 30
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
   },
   "TRT Haber – Türkiye": {
     "ok": true,
@@ -91,6 +87,10 @@
     "ok": true,
     "count": 9
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "Basın Bültenleri": {
     "ok": false,
     "error": "<urlopen error timed out>"
@@ -99,8 +99,8 @@
     "ok": true,
     "count": 90
   },
-  "Ticaret Bakanlığı": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 6
+    "count": 0
   }
 }
