@@ -1,9 +1,30 @@
 [
   {
+    "id": "e966e5139652be5e30c9",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-a586d2d4a63297f63f35",
     "title": "–– Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "da2f6de0fc42b1c44e2c",
+    "title": "Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi-967262.html",
+    "candidate": ""
+  },
+  {
+    "id": "d4c8f50b076168077b30",
+    "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-967261.html",
     "candidate": ""
   },
   {
@@ -481,13 +502,6 @@
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
     "candidate": ""
-  },
-  {
-    "id": "e966e5139652be5e30c9",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "2232cf7ef3c066c2d3fc",
@@ -1103,6 +1117,13 @@
     "title": "MHK Talent & Mentor Semineri Tamamland�",
     "source": "TFF",
     "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52217",
+    "candidate": ""
+  },
+  {
+    "id": "051b1994eb6baf6e8544",
+    "title": "U15 Mill� Tak�m�m�z, �zbekistan'� 6-0 Ma�lup Etti",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=282&ftxtID=52216",
     "candidate": ""
   },
   {
@@ -13304,27 +13325,6 @@
     "title": "Türkiye'nin EURO 2028 Elemeleri'ndeki rakipleri yarın belli oluyor",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/turkiyenin-euro-2028-elemelerindeki-rakipleri-yarin-belli-oluyor-965523.html",
-    "candidate": ""
-  },
-  {
-    "id": "0520422bf1fb743ac841",
-    "title": "Ulusal Staj Programı'na başvurular 14 Aralık'a kadar sürecek",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/ulusal-staj-programina-basvurular-14-aralika-kadar-surecek-965521.html",
-    "candidate": ""
-  },
-  {
-    "id": "587c61b28668072a5587",
-    "title": "İran Devrim Muhafızları Ordusu: ABD'ye ait insansız deniz aracı ele geçirdik",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-ordusu-abdye-ait-insansiz-deniz-araci-ele-gecirdik-965519.html",
-    "candidate": ""
-  },
-  {
-    "id": "ecf56ec9c64ab265b27a",
-    "title": "Devlet Bahçeli: Kadınlarımız milli hayatın eşit, saygın ve aktif mensuplarıdır",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/devlet-bahceli-kadinlarimiz-milli-hayatin-esit-saygin-ve-aktif-mensuplaridir-965517.html",
     "candidate": ""
   },
   {

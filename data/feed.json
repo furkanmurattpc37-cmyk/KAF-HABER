@@ -20396,6 +20396,37 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "e966e5139652be5e30c9",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-21",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "da2f6de0fc42b1c44e2c",
+    "kind": "link",
+    "title": "Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
+    "date": "2026-12-20T22:17:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi-967262.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "İran ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan bir geminin alev aldığını duyurdu."
+  },
+  {
+    "id": "d4c8f50b076168077b30",
+    "kind": "link",
+    "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
+    "date": "2026-12-20T21:30:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-967261.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulunda kabul edildi."
+  },
+  {
     "id": "4145412061acb88c840f",
     "kind": "link",
     "title": "Bakan Fidan, 17. Büyükelçiler Konferansı kapsamında bölgesel ve tematik oturumlara katıldı",
@@ -21079,17 +21110,6 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "Milli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanarak hastaneye sevk edilen Piyade Er Mehmet Emin Topuz'un, tüm müdahalelere rağmen kurtarılamayarak şehit olduğunu bildirdi."
-  },
-  {
-    "id": "e966e5139652be5e30c9",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-20",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "2232cf7ef3c066c2d3fc",
@@ -21917,6 +21937,15 @@
     "title": "MHK Talent & Mentor Semineri Tamamland�",
     "date": "2026-12-19",
     "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52217",
+    "source": "TFF",
+    "category": "Spor"
+  },
+  {
+    "id": "051b1994eb6baf6e8544",
+    "kind": "link",
+    "title": "U15 Mill� Tak�m�m�z, �zbekistan'� 6-0 Ma�lup Etti",
+    "date": "2026-12-19",
+    "url": "https://www.tff.org/default.aspx?pageID=282&ftxtID=52216",
     "source": "TFF",
     "category": "Spor"
   },
@@ -38806,35 +38835,5 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "A Milli Futbol Takımımızın da yer alacağı 2028 Avrupa Şampiyonası Elemeleri'nde grup kura çekimi, yarın gerçekleştirilecek."
-  },
-  {
-    "id": "0520422bf1fb743ac841",
-    "kind": "link",
-    "title": "Ulusal Staj Programı'na başvurular 14 Aralık'a kadar sürecek",
-    "date": "2026-12-05T08:35:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/ulusal-staj-programina-basvurular-14-aralika-kadar-surecek-965521.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Ulusal Staj Programı başvurularının 14 Aralık'a kadar süreceğini duyurdu."
-  },
-  {
-    "id": "587c61b28668072a5587",
-    "kind": "link",
-    "title": "İran Devrim Muhafızları Ordusu: ABD'ye ait insansız deniz aracı ele geçirdik",
-    "date": "2026-12-05T08:22:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-ordusu-abdye-ait-insansiz-deniz-araci-ele-gecirdik-965519.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "İran Devrim Muhafızları Ordusu, ABD'ye ait insansız bir deniz aracının ele geçirildiğini duyurdu."
-  },
-  {
-    "id": "ecf56ec9c64ab265b27a",
-    "kind": "link",
-    "title": "Devlet Bahçeli: Kadınlarımız milli hayatın eşit, saygın ve aktif mensuplarıdır",
-    "date": "2026-12-05T08:02:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/devlet-bahceli-kadinlarimiz-milli-hayatin-esit-saygin-ve-aktif-mensuplaridir-965517.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli, \"Kadınlarımız milli hayatın eşit, saygın ve aktif mensuplarıdır."
   }
 ]
