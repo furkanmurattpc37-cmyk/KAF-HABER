@@ -1,5 +1,26 @@
 [
   {
+    "id": "usgs-cedf24fef302974274b3",
+    "kind": "original",
+    "title": "USGS deprem kaydı: 5,3 büyüklüğünde deprem (38,87°, 43,68°)",
+    "date": "2026-12-21T12:40:37+00:00",
+    "source": "USGS",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
+    "spot": "ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle 21.12.2026 15:40 itibarıyla 5,3 büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları 38,866° enlem, 43,677° boylam olarak bildirildi.",
+    "body": [
+      "## Depremin ölçüm bilgileri",
+      "USGS kataloğunda hesaplanan odak derinliği 10,0 kilometre. Olayın büyüklüğü 5,3 olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.",
+      "## Kaydın kapsamı",
+      "Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.",
+      "## Resmî kaynaklar",
+      "USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 124
+  },
+  {
     "id": "rg-a586d2d4a63297f63f35",
     "kind": "official",
     "title": "–– Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği",
@@ -120,6 +141,33 @@
     ],
     "content_type": "Resmî mevzuat metni",
     "word_count": 1883
+  },
+  {
+    "id": "tcmb-kur-2026-12-21",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 21.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-21",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/21122026.xml",
+    "spot": "TCMB tarafından 21.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,4406 TL, euro 54,9999 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,4406 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.144,06 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 54,9999 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.499,99 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 65,8472 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.584,72 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-18 tarihli 51,3241 TL seviyesinden 51,4406 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,23 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-18 tarihli 55,0322 TL seviyesinden 54,9999 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,06 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-18 tarihli 65,7781 TL seviyesinden 65,8472 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,11 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
   },
   {
     "id": "tff-puan-ebc9312f7827e5fb35c6",

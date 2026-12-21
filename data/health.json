@@ -3,6 +3,10 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
+  },
   "TCMB": {
     "ok": true,
     "count": 0
@@ -10,10 +14,6 @@
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
-  },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
   },
   "TFF": {
     "ok": true,
@@ -23,17 +23,13 @@
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 3
   },
   "TRT Haber – Gündem": {
     "ok": true,
     "count": 30
-  },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 3
   },
   "TRT Haber – Dünya": {
     "ok": true,
@@ -45,19 +41,19 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 15
+    "count": 14
   },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 16
+    "count": 17
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 19
+    "count": 20
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 18
+    "count": 16
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
@@ -70,6 +66,10 @@
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -85,19 +85,19 @@
   },
   "TRT Haber – Dosya Haber": {
     "ok": true,
-    "count": 9
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
-  "Basın Bültenleri": {
-    "ok": false,
-    "error": "<urlopen error timed out>"
+    "count": 11
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 90
+    "count": 86
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   },
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
