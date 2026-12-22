@@ -1,5 +1,47 @@
 [
   {
+    "id": "e7fe32baa0568ed2e25a",
+    "title": "İsrail Savunma Bakanı Liberman, katil Netanyahu'nun İran'a saldırı için yasa dışı emir verdiğini söyledi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-liberman-katil-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi-967392.html",
+    "candidate": ""
+  },
+  {
+    "id": "126a017d499e2c518aed",
+    "title": "İran Devrim Muhafızları: Kuveyt'teki hava üssünde bulunan ABD'ye ait Patriot sistemini hedef aldık",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytteki-hava-ussunde-bulunan-abdye-ait-patriot-sistemini-hedef-aldik-967391.html",
+    "candidate": ""
+  },
+  {
+    "id": "0210edafab94b67f114f",
+    "title": "İran: Hürmüz Boğazında mayına çarpan 2 petrol tankerinde patlama oldu",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-oldu-967390.html",
+    "candidate": ""
+  },
+  {
+    "id": "0adae863c4fa858a9577",
+    "title": "Fed, ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html",
+    "candidate": ""
+  },
+  {
+    "id": "a2eaba918f690fd663ad",
+    "title": "ABD, 9 kişinin vizesini Çin ile işbirliği yaptığı gerekçesiyle iptal etti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abd-9-kisinin-vizesini-cin-ile-isbirligi-yaptigi-gerekcesiyle-iptal-etti-967387.html",
+    "candidate": ""
+  },
+  {
+    "id": "e966e5139652be5e30c9",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-8008a85ff30020980ecd",
     "title": "–– Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -21,10 +63,31 @@
     "candidate": ""
   },
   {
+    "id": "f4f4d563ccfcf11eb3cc",
+    "title": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html",
+    "candidate": ""
+  },
+  {
+    "id": "17b00e4a2804e0234a89",
+    "title": "Trabzonspor'da puan kayıpları sürdü",
+    "source": "TRT Haber – Spor",
+    "url": "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html",
+    "candidate": ""
+  },
+  {
     "id": "6de48e805c228df32e63",
     "title": "İstanbul'da park halindeki hafif ticari araçta patlama",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html",
+    "candidate": ""
+  },
+  {
+    "id": "98fe263216dffece4419",
+    "title": "İstanbul'da 4 katlı bina tahliye edildi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html",
     "candidate": ""
   },
   {
@@ -964,13 +1027,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/kolombiyada-silahli-saldiri-8-kisi-olduruldu-967263.html",
     "candidate": ""
-  },
-  {
-    "id": "e966e5139652be5e30c9",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "d4952d5989dc7f114761",
@@ -13080,55 +13136,6 @@
     "title": "Bitcoin, yapay zeka ve kuantum endişesiyle sarsılmasının ardından toparlanma arayışında",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/bitcoin-yapay-zeka-ve-kuantum-endisesiyle-sarsilmasinin-ardindan-toparlanma-arayisinda-965678.html",
-    "candidate": ""
-  },
-  {
-    "id": "d5d92b0063c577f5c312",
-    "title": "Asgari ücrette gözler çarşamba gününe çevrildi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/asgari-ucrette-gozler-carsamba-gunune-cevrildi-965677.html",
-    "candidate": ""
-  },
-  {
-    "id": "03e1a66644fc119bf997",
-    "title": "'Cevher' setinde Ertan Saban'a siyah-beyaz sürpriz!",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/cevher-setinde-ertan-saban-a-siyah-beyaz-surpriz-3932884",
-    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796626495/3932884/jpg/200x113"
-  },
-  {
-    "id": "5b6c70902ad17afa9683",
-    "title": "Eski eşi anne oldu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/serdar-ortac-in-eski-esi-chloe-loughnan-anne-oldu-3932881",
-    "candidate": "https://im.haberturk.com/l/2026/12/07/ver1796626561/3932881/jpg/200x113"
-  },
-  {
-    "id": "f159725e9d7db92e8dbc",
-    "title": "Gıda işletmelerine kasımda 125 bin 301 denetim yapıldı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/gida-isletmelerine-kasimda-125-bin-301-denetim-yapildi-965675.html",
-    "candidate": ""
-  },
-  {
-    "id": "35970af1394bf9199ecb",
-    "title": "Küresel piyasalar haftaya satış baskısıyla başladı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-satis-baskisiyla-basladi-965674.html",
-    "candidate": ""
-  },
-  {
-    "id": "32d7eec08a1e207ac3f0",
-    "title": "Kilyos'ta karaya oturan gemideki mürettebatın tamamı kurtarıldı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/kilyosta-karaya-oturan-gemideki-murettebatin-tamami-kurtarildi-965673.html",
-    "candidate": ""
-  },
-  {
-    "id": "6c01edd39fb024b5245b",
-    "title": "Araç kiralamada yeni dönem 1 Ocak 2027'de başlayacak",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/arac-kiralamada-yeni-donem-1-ocak-2027de-baslayacak-965672.html",
     "candidate": ""
   },
   {
