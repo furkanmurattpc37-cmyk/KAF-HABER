@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-23T03:13:52.712578+00:00",
+  "checked": "2026-12-23T10:20:40.877744+00:00",
   "target": 300,
-  "photo_articles": 760,
-  "full_text_articles": 729,
-  "balanced_full_text_articles": 264,
-  "remaining_full_text": 36,
+  "photo_articles": 776,
+  "full_text_articles": 745,
+  "balanced_full_text_articles": 265,
+  "remaining_full_text": 35,
   "categories": {
     "Gündem": {
-      "photo_articles": 327,
-      "full_text_articles": 325,
+      "photo_articles": 337,
+      "full_text_articles": 335,
       "target": 30,
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 122,
-      "full_text_articles": 104,
+      "photo_articles": 125,
+      "full_text_articles": 107,
       "target": 30,
       "missing_full_text": 0
     },
@@ -37,10 +37,10 @@
       "missing_full_text": 0
     },
     "Teknoloji": {
-      "photo_articles": 25,
-      "full_text_articles": 25,
+      "photo_articles": 26,
+      "full_text_articles": 26,
       "target": 30,
-      "missing_full_text": 5
+      "missing_full_text": 4
     },
     "Sağlık": {
       "photo_articles": 18,
@@ -55,8 +55,8 @@
       "missing_full_text": 6
     },
     "Kültür Sanat": {
-      "photo_articles": 39,
-      "full_text_articles": 38,
+      "photo_articles": 41,
+      "full_text_articles": 40,
       "target": 30,
       "missing_full_text": 0
     },
