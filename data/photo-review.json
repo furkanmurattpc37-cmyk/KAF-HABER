@@ -1,5 +1,68 @@
 [
   {
+    "id": "7ef0c9b478b80a9bacaf",
+    "title": "SpaceX, uzay aracı ve itici roketiyle çifte yakalama gerçekleştirdi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-967560.html",
+    "candidate": ""
+  },
+  {
+    "id": "fb8d4474c92707b68869",
+    "title": "UKMTO: Irak açıklarında bir tankere saldırı düzenlendi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ukmto-irak-aciklarinda-bir-tankere-saldiri-duzenlendi-967559.html",
+    "candidate": ""
+  },
+  {
+    "id": "ce504347eaf04787883d",
+    "title": "İletişim Başkanı Duran'dan Sudan'da hayatını kaybedenler için taziye mesajı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-sudanda-hayatini-kaybedenler-icin-taziye-mesaji-967557.html",
+    "candidate": ""
+  },
+  {
+    "id": "0bfb18ec4c72a5d15013",
+    "title": "AB ülkelerinden Yemen'deki Husilerin Taiz kentini kuşatmasına kınama",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ab-ulkelerinden-yemendeki-husilerin-taiz-kentini-kusatmasina-kinama-967556.html",
+    "candidate": ""
+  },
+  {
+    "id": "e3c1b035babc6b4dc544",
+    "title": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html",
+    "candidate": ""
+  },
+  {
+    "id": "021d08444f31044813f5",
+    "title": "Katil İsrail, Lübnan'ın güneyinde Bint Cübeyl'i bombaladı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/katil-israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-967554.html",
+    "candidate": ""
+  },
+  {
+    "id": "cf7cc6319abd09f65ca9",
+    "title": "Arap Koalisyonu: Suudi Arabistan'ın batısına yönelik füze ve İHA saldırıları engellendi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi-967553.html",
+    "candidate": ""
+  },
+  {
+    "id": "9ab7c8719b10cce2eda0",
+    "title": "Trump: Cumhurbaşkanı Erdoğana büyük saygı duyuyorum, o benim dostum",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html",
+    "candidate": ""
+  },
+  {
+    "id": "e966e5139652be5e30c9",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-a434672b60c0594518ef",
     "title": "–– Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -11,6 +74,27 @@
     "title": "–– 2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-db65231ed11b4a31bb61",
+    "title": "–– Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 15 inci Maddesinin Uygulanması ile İlgili Tebliğ (No: 2026/33)",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-7.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-b448de803db0222e618e",
+    "title": "–– Alkol ve Alkollü İçki Tesislerinin Haiz Olmaları Gereken Teknik Şartlar, Kurulmaları, İşletilmeleri ve Denetlenmelerine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 21 inci Maddesinin Uygulanmasına Dair Tebliğ (No: 2026/34)",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-8.htm",
+    "candidate": ""
+  },
+  {
+    "id": "343c09c3d78c775c2b20",
+    "title": "Zeydi: Ülkenin egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyecek",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html",
     "candidate": ""
   },
   {
@@ -1209,13 +1293,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/abd-9-kisinin-vizesini-cin-ile-isbirligi-yaptigi-gerekcesiyle-iptal-etti-967387.html",
     "candidate": ""
-  },
-  {
-    "id": "e966e5139652be5e30c9",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "d4952d5989dc7f114761",
@@ -12884,69 +12961,6 @@
     "title": "Filistin'de Birinci İntifada'nın 39. yılında Batı Şeria'da benzer koşullar yaşanıyor",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/filistinde-birinci-intifadanin-39-yilinda-bati-seriada-benzer-kosullar-yasaniyor-965863.html",
-    "candidate": ""
-  },
-  {
-    "id": "5288022c5840badf6b1f",
-    "title": "İstanbul için lodos ve kuvvetli rüzgar uyarısı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/istanbul-icin-lodos-ve-kuvvetli-ruzgar-uyarisi-965861.html",
-    "candidate": ""
-  },
-  {
-    "id": "8ca85c00da50a514b55b",
-    "title": "Tahranda 13 Aralık'ta uçuşlara geçici kısıtlama uygulanacak",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/tahranda-13-aralikta-ucuslara-gecici-kisitlama-uygulanacak-965860.html",
-    "candidate": ""
-  },
-  {
-    "id": "7345e7fbabb900ff8bca",
-    "title": "Bekir Bozdağ yarın son yolculuğuna uğurlanacak",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bekir-bozdag-yarin-son-yolculuguna-ugurlanacak-965859.html",
-    "candidate": ""
-  },
-  {
-    "id": "5c7625ed489310221178",
-    "title": "Ömer Çelik: Bekir Bozdağ milletin kürsüsüne sahip çıktı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/omer-celik-bekir-bozdag-milletin-kursusune-sahip-cikti-965858.html",
-    "candidate": ""
-  },
-  {
-    "id": "53e423212a841f9e259f",
-    "title": "Şanlıurfa'da AVM'deki mağazanın deposunda yangın çıktı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/sanliurfada-avmdeki-magazanin-deposunda-yangin-cikti-965857.html",
-    "candidate": ""
-  },
-  {
-    "id": "48116687e73f6d7a2bae",
-    "title": "Fide sektörüne rekabet soruşturmasında 81,4 milyon lira ceza kesildi",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/fide-sektorune-rekabet-sorusturmasinda-814-milyon-lira-ceza-kesildi-965856.html",
-    "candidate": ""
-  },
-  {
-    "id": "ef3b4581708459b3551b",
-    "title": "Araç muayene istasyonunda darbedilen polisin ölümüne ilişkin davada mütalaa açıklandı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/arac-muayene-istasyonunda-darbedilen-polisin-olumune-iliskin-davada-mutalaa-aciklandi-965855.html",
-    "candidate": ""
-  },
-  {
-    "id": "ce70bf4ccd9ac5557d28",
-    "title": "Türk ve Gürcü emniyet güçlerinden ortak operasyon: 19 şüpheli yakalandı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/turk-ve-gurcu-emniyet-guclerinden-ortak-operasyon-19-supheli-yakalandi-965854.html",
-    "candidate": ""
-  },
-  {
-    "id": "69eb4fa615ddd90d21d6",
-    "title": "Husiler Suudi Arabistan'da gaz tesisine saldırı düzenledi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanda-gaz-tesisine-saldiri-duzenledi-965852.html",
     "candidate": ""
   },
   {

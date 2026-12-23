@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-22T22:54:28+00:00",
-  "total": 2637,
+  "generated_at": "2026-12-23T03:13:52+00:00",
+  "total": 2639,
   "categories": {
-    "Gündem": {
-      "total": 1091,
-      "fresh_48h": 163,
-      "complete": 380,
-      "original": 5,
-      "with_photo": 327,
-      "long_400_words": 64,
-      "short_source_record": 709
-    },
-    "Yaşam": {
-      "total": 44,
-      "fresh_48h": 4,
-      "complete": 24,
+    "Dünya": {
+      "total": 576,
+      "fresh_48h": 102,
+      "complete": 23,
       "original": 0,
       "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 17
+      "long_400_words": 3,
+      "short_source_record": 551
+    },
+    "Gündem": {
+      "total": 1088,
+      "fresh_48h": 163,
+      "complete": 382,
+      "original": 5,
+      "with_photo": 327,
+      "long_400_words": 65,
+      "short_source_record": 704
     },
     "Ekonomi": {
       "total": 321,
@@ -29,14 +29,14 @@
       "long_400_words": 12,
       "short_source_record": 212
     },
-    "Dünya": {
-      "total": 571,
-      "fresh_48h": 100,
-      "complete": 23,
+    "Yaşam": {
+      "total": 44,
+      "fresh_48h": 4,
+      "complete": 24,
       "original": 0,
       "with_photo": 26,
-      "long_400_words": 3,
-      "short_source_record": 546
+      "long_400_words": 1,
+      "short_source_record": 17
     },
     "Magazin": {
       "total": 252,
@@ -67,7 +67,7 @@
     },
     "Spor": {
       "total": 156,
-      "fresh_48h": 18,
+      "fresh_48h": 15,
       "complete": 96,
       "original": 18,
       "with_photo": 97,
@@ -93,14 +93,14 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 388,
-  "complete": 788,
+  "fresh_48h": 387,
+  "complete": 790,
   "original": 38,
   "with_photo": 760,
-  "long_400_words": 104,
+  "long_400_words": 105,
   "short_source_record": 1833,
   "published": 760,
-  "pending_photo": 1877,
+  "pending_photo": 1879,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 327,
