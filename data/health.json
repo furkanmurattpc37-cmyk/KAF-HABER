@@ -4,8 +4,8 @@
     "error": "Not a recognized feed"
   },
   "TCMB": {
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
@@ -15,9 +15,9 @@
     "ok": true,
     "count": 6
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "TBMM": {
     "ok": true,
@@ -43,6 +43,10 @@
     "ok": true,
     "count": 11
   },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 17
@@ -57,27 +61,19 @@
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 19
-  },
-  "Press Haber Ajansı (PHA)": {
-    "ok": true,
-    "count": 0
+    "count": 18
   },
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
   },
-  "İzmir Büyükşehir Belediyesi": {
+  "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 0
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
   },
   "Habertürk – Magazin": {
     "ok": true,
@@ -91,16 +87,20 @@
     "ok": true,
     "count": 9
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 88
+    "count": 92
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 0
-  },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
   }
 }

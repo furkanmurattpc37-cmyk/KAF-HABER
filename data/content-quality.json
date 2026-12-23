@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T17:30:28+00:00",
-  "total": 2643,
+  "generated_at": "2026-12-23T22:07:50+00:00",
+  "total": 2645,
   "categories": {
     "Gündem": {
-      "total": 1093,
-      "fresh_48h": 160,
-      "complete": 405,
+      "total": 1095,
+      "fresh_48h": 156,
+      "complete": 407,
       "original": 5,
       "with_photo": 348,
-      "long_400_words": 68,
+      "long_400_words": 69,
       "short_source_record": 686
+    },
+    "Dünya": {
+      "total": 586,
+      "fresh_48h": 127,
+      "complete": 23,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 3,
+      "short_source_record": 561
     },
     "Magazin": {
       "total": 246,
-      "fresh_48h": 43,
+      "fresh_48h": 45,
       "complete": 25,
       "original": 0,
       "with_photo": 26,
       "long_400_words": 1,
       "short_source_record": 221
     },
-    "Dünya": {
-      "total": 585,
-      "fresh_48h": 121,
-      "complete": 23,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 3,
-      "short_source_record": 560
-    },
     "Ekonomi": {
       "total": 319,
-      "fresh_48h": 39,
+      "fresh_48h": 40,
       "complete": 110,
       "original": 16,
       "with_photo": 127,
@@ -66,13 +66,13 @@
       "short_source_record": 19
     },
     "Spor": {
-      "total": 151,
+      "total": 150,
       "fresh_48h": 16,
       "complete": 98,
       "original": 18,
       "with_photo": 99,
       "long_400_words": 2,
-      "short_source_record": 53
+      "short_source_record": 52
     },
     "Teknoloji": {
       "total": 51,
@@ -93,14 +93,14 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 400,
-  "complete": 823,
+  "fresh_48h": 405,
+  "complete": 825,
   "original": 39,
   "with_photo": 791,
-  "long_400_words": 110,
+  "long_400_words": 111,
   "short_source_record": 1804,
   "published": 791,
-  "pending_photo": 1852,
+  "pending_photo": 1854,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 348,

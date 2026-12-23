@@ -1,9 +1,86 @@
 [
   {
-    "id": "1b0082923b05a404495c",
-    "title": "Bakan Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
+    "id": "rg-0e063ac78056c87fbe46",
+    "title": "–– Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-5caf2a94eb4337ca3119",
+    "title": "–– İçişleri Bakanlığının Trafik Görevlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "5b72bba937b65d9f9601",
+    "title": "Rusya ile Ukrayna arasında geçici ateşkes başladı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html",
+    "candidate": ""
+  },
+  {
+    "id": "c1595944369f7978d43a",
+    "title": "BM Genel Kurulu geçici genel sekreter olarak Catherine Pollard'ı atadı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/bm-genel-kurulu-gecici-genel-sekreter-olarak-catherine-pollardi-atadi-967686.html",
+    "candidate": ""
+  },
+  {
+    "id": "a5abdf5e3a6a9871be17",
+    "title": "Türkiye'den Peru'ya taziye mesajı",
     "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html",
+    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html",
+    "candidate": ""
+  },
+  {
+    "id": "1d0fd44873d37ac11f26",
+    "title": "Irak Başbakanı: Topraklarımızın komşu ülkelere yönelik saldırılar için kullanılmasına izin vermeyeceğiz",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz-967684.html",
+    "candidate": ""
+  },
+  {
+    "id": "1ca217223a0355e989ca",
+    "title": "\"Evlilik yıl dönümü anlamam, işbaşına\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/burcin-orhon-dan-suheyl-uygur-a-evlilik-yil-donumu-falan-anlamam-isbasina-3937362",
+    "candidate": "https://im.haberturk.com/l/2026/12/23/ver1798054446/3937362/jpg/200x113"
+  },
+  {
+    "id": "f246c204d870d0b63f8d",
+    "title": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html",
+    "candidate": ""
+  },
+  {
+    "id": "b344af56aee6adebf5ea",
+    "title": "Hatay'da sobadan sızan gaz can aldı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html",
+    "candidate": ""
+  },
+  {
+    "id": "2017c044073a6c9fc70b",
+    "title": "BM: Batı Şeria'da bu yıl içinde geçen haftaya kadar 2 bin 650'den fazla saldırı gerçekleşti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/bm-bati-seriada-bu-yil-icinde-gecen-haftaya-kadar-2-bin-650den-fazla-saldiri-gerceklesti-967681.html",
+    "candidate": ""
+  },
+  {
+    "id": "37f7d867ad90eb318988",
+    "title": "Beast Games’ten çekildi",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/turabi-beast-games-ten-cekildi-3937354",
+    "candidate": "https://im.haberturk.com/l/2026/12/23/ver1798051283/3937354/jpg/200x113"
+  },
+  {
+    "id": "75e00dace6eb8796532c",
+    "title": "AFAD: Van Muradiye'ye 205 yaşam konteyneri sevk edildi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html",
     "candidate": ""
   },
   {
@@ -11,7 +88,84 @@
     "title": "Hülya Avşar o sözleri reddetti",
     "source": "Habertürk – Magazin",
     "url": "https://www.haberturk.com/magazin/foto/hulya-avsar-o-sozleri-reddetti-3937332",
-    "candidate": "https://im.haberturk.com/l/2026/12/23/ver1798045882/3937332/jpg/200x113"
+    "candidate": "https://im.haberturk.com/l/2026/12/23/ver1798050030/3937332/jpg/200x113"
+  },
+  {
+    "id": "c0efdcebb29ee83c11ff",
+    "title": "\"Sen koca bir yalanmışsın!\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/menekse-nin-14-uncu-bolumunden-yeni-tanitim-3937349",
+    "candidate": "https://im.haberturk.com/l/2026/12/23/ver1798049140/3937349/jpg/200x113"
+  },
+  {
+    "id": "93f6b6761ae5984c625b",
+    "title": "Ümraniye'de alışveriş merkezinde yangın",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/umraniyede-alisveris-merkezinde-yangin-967679.html",
+    "candidate": ""
+  },
+  {
+    "id": "10d46d105a5be1d3a639",
+    "title": "Yeniden ameliyata alındı",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/yalcin-ozden-yeniden-ameliyata-alindi-3937341",
+    "candidate": "https://im.haberturk.com/l/2026/12/23/ver1798047886/3937341/jpg/200x113"
+  },
+  {
+    "id": "9865533693ae94f7481a",
+    "title": "Myanmar hükümetinden Noel için 36 saatlik tek taraflı ateşkes ilanı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html",
+    "candidate": ""
+  },
+  {
+    "id": "dff609f4aa07bfd0523a",
+    "title": "ABD'de kar ve sel baskınlarına yol açabilecek fırtına, yaklaşık 300 milyon kişiyi etkileyebilir",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abdde-kar-ve-sel-baskinlarina-yol-acabilecek-firtina-yaklasik-300-milyon-kisiyi-etkileyebilir-967677.html",
+    "candidate": ""
+  },
+  {
+    "id": "26182db66f1e3d552152",
+    "title": "Guterres: İşgal altındaki Filistin toprakları büyük acılara sahne olmaya devam ediyor",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor-967676.html",
+    "candidate": ""
+  },
+  {
+    "id": "a2a6d1da65d8e0ad35a8",
+    "title": "İngiltere'de grip vakalarında artış bekleniyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ingilterede-grip-vakalarinda-artis-bekleniyor-967675.html",
+    "candidate": ""
+  },
+  {
+    "id": "55fac7a09d3ec89beefe",
+    "title": "Ekrem İmamoğlu ile 3 sanığın yargılandığı casusluk davası",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html",
+    "candidate": ""
+  },
+  {
+    "id": "fbf452da1dc4ffee622e",
+    "title": "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html",
+    "candidate": ""
+  },
+  {
+    "id": "1b0082923b05a404495c",
+    "title": "Bakan Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html",
+    "candidate": ""
+  },
+  {
+    "id": "048825fd2c514ee834fe",
+    "title": "Fransa'da cumhurbaşkanı seçiminin yeni tarihleri 11 ve 25 Nisan olarak belirlendi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi-967672.html",
+    "candidate": ""
   },
   {
     "id": "9f5309d8a11bcb1f19c6",
@@ -12626,146 +12780,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966010.html",
     "candidate": ""
-  },
-  {
-    "id": "7376a187627bdb55efc6",
-    "title": "26 yıl önce öldürülen Çağla Tuğaltay cinayetinde 7 gözaltı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-7-gozalti-966009.html",
-    "candidate": ""
-  },
-  {
-    "id": "16e081ce17ef6a1c615f",
-    "title": "\"Benimle evlenmek istiyor musun?\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/menekse-nin-yeni-bolum-tanitimi-yayinlandi-3933703",
-    "candidate": "https://im.haberturk.com/l/2026/12/09/ver1796839314/3933703/jpg/200x113"
-  },
-  {
-    "id": "8b1181e73d14ebf49eb8",
-    "title": "Prenses Diana'nın ünlü intikam elbisesi 5,8 milyon dolara satıldı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/prenses-diananin-unlu-intikam-elbisesi-58-milyon-dolara-satildi-966008.html",
-    "candidate": ""
-  },
-  {
-    "id": "f98a4b0ddcccc6d49491",
-    "title": "\"Tek dileğim sessizce gitmek\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/necati-akpinar-tek-dilegim-sessizce-gitmek-3933697",
-    "candidate": "https://im.haberturk.com/l/2026/12/09/ver1796837568/3933697/jpg/200x113"
-  },
-  {
-    "id": "a7d61c2250b9db1c03ce",
-    "title": "Almanya'da yaklaşık 28 bin kişi sokakta yaşıyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/almanyada-yaklasik-28-bin-kisi-sokakta-yasiyor-966007.html",
-    "candidate": ""
-  },
-  {
-    "id": "c6244cb7d022421c528a",
-    "title": "Bakan Güler, Suudi mevkidaşı ile görüştü",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-guler-suudi-mevkidasi-ile-gorustu-966005.html",
-    "candidate": ""
-  },
-  {
-    "id": "d2bcbcd5419cbfe010e5",
-    "title": "Fransız aday Retailleau, cumhurbaşkanı seçilirse Fransa'nın Filistin Devleti'ni tanıma kararını iptal etmeyecek",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/fransiz-aday-retailleau-cumhurbaskani-secilirse-fransanin-filistin-devletini-tanima-kararini-iptal-etmeyecek-966006.html",
-    "candidate": ""
-  },
-  {
-    "id": "82adc707490db9b7a43a",
-    "title": "Gazze'nin Han Yunus kentindeki belediyeler, kent ve çevresindeki kampları afet bölgesi ilan etti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/gazzenin-han-yunus-kentindeki-belediyeler-kent-ve-cevresindeki-kamplari-afet-bolgesi-ilan-etti-966004.html",
-    "candidate": ""
-  },
-  {
-    "id": "2335568ec96e23d6aa3d",
-    "title": "BM'den soykırımın önlenmesi için erken müdahale ve siyasi cesaret çağrısı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/bmden-soykirimin-onlenmesi-icin-erken-mudahale-ve-siyasi-cesaret-cagrisi-966003.html",
-    "candidate": ""
-  },
-  {
-    "id": "94a857fd10bc601f46da",
-    "title": "Almanya, sürücüsüz araçların ticari kullanıma geçişini hızlandıracak yeni yol haritasını belirledi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/almanya-surucusuz-araclarin-ticari-kullanima-gecisini-hizlandiracak-yeni-yol-haritasini-belirledi-966002.html",
-    "candidate": ""
-  },
-  {
-    "id": "852ce019dc2028d42452",
-    "title": "Erol Sayan'a son görev",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/erol-sayan-a-son-gorev-3933680",
-    "candidate": "https://im.haberturk.com/l/2026/12/09/ver1796834333/3933680/jpg/200x113"
-  },
-  {
-    "id": "6af2fbbd4921a5ffa307",
-    "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu-966001.html",
-    "candidate": ""
-  },
-  {
-    "id": "2af362cd0af34c779e30",
-    "title": "Cumhurbaşkanı Erdoğan, Aleksandr Stoyanoglo'yu kutladı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-aleksandr-stoyanogloyu-kutladi-966000.html",
-    "candidate": ""
-  },
-  {
-    "id": "75e3ed74b6c4db8837a5",
-    "title": "Irak'ta GTA 6 oyunu yasaklandı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/irakta-gta-6-oyunu-yasaklandi-965999.html",
-    "candidate": ""
-  },
-  {
-    "id": "ef1ed32b074ed488c68f",
-    "title": "İranın bazı bölgelerinde enerji tasarrufu ve grip salgını nedeniyle eğitim çevrim içi yapılacak",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/iranin-bazi-bolgelerinde-enerji-tasarrufu-ve-grip-salgini-nedeniyle-egitim-cevrim-ici-yapilacak-965998.html",
-    "candidate": ""
-  },
-  {
-    "id": "f895f78cdee2d1c5f3c4",
-    "title": "Bayrampaşa'da 5 katlı binada kısmi çökme",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/bayrampasada-5-katli-binada-kismi-cokme-965997.html",
-    "candidate": ""
-  },
-  {
-    "id": "f6a706b32c564dd50ff6",
-    "title": "İmamoğlu'nun diplomasına ilişkin soruşturmada 2 kişinin ifadesi alındı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/imamoglunun-diplomasina-iliskin-sorusturmada-2-kisinin-ifadesi-alindi-965995.html",
-    "candidate": ""
-  },
-  {
-    "id": "b457be47bbfa8d1a45fa",
-    "title": "Türkiye Kupası'nda 5. tur programı belli oldu",
-    "source": "TRT Haber – Spor",
-    "url": "https://www.trthaber.com/haber/spor/turkiye-kupasinda-5-tur-programi-belli-oldu-965994.html",
-    "candidate": ""
-  },
-  {
-    "id": "6dd6243198c01ad51f5e",
-    "title": "Turistik ErzurumKars Bölgesel Treni kış sezonunu açıyor",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/turistik-erzurum-kars-bolgesel-treni-kis-sezonunu-aciyor-965992.html",
-    "candidate": ""
-  },
-  {
-    "id": "f43846c2e16663bd7591",
-    "title": "Su krizinde elini taşın altına koydu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/matt-damon-dezavantajli-bolgelere-su-ulastirmak-icin-is-basinda-3933647",
-    "candidate": "https://im.haberturk.com/l/2026/12/09/ver1796824124/3933647/jpg/200x113"
   },
   {
     "id": "rg-fc21f6ef4f3e606cc38d",
