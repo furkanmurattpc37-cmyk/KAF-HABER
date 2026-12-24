@@ -1,5 +1,145 @@
 [
   {
+    "id": "rg-d792e6399407a74fb511",
+    "title": "–– İşkolları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-1.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-0745724352fe098164ce",
+    "title": "–– Binalarda Enerji Performansı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-8dad8e2d316334ec57a4",
+    "title": "–– Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "b6d50c71398366c4cace",
+    "title": "Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/yapay-zeka-hastalar-israr-edince-hayati-tibbi-tavsiyelerden-vazgeciyor-967813.html",
+    "candidate": ""
+  },
+  {
+    "id": "2247adfbda2b9e9d70fb",
+    "title": "Tarihi arşivlere yapay zeka ablukası: İngilterede müze ve kütüphane siteleri çöküyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html",
+    "candidate": ""
+  },
+  {
+    "id": "e4a84eccaf7e3d4bad68",
+    "title": "Avrupa ve Kanada'da 72 saatlik siber kriz alarmı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/avrupa-ve-kanadada-72-saatlik-siber-kriz-alarmi-967811.html",
+    "candidate": ""
+  },
+  {
+    "id": "f6ae2c417a2a925d8d56",
+    "title": "Trump: Küba'ya olası askeri müdahale birkaç hafta içinde netleşecek",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/trump-kubaya-olasi-askeri-mudahale-birkac-hafta-icinde-netlesecek-967810.html",
+    "candidate": ""
+  },
+  {
+    "id": "834f82145971564dec2e",
+    "title": "İran: İranABD Tahkim Divanı ABD'yi, 200 milyon dolardan fazla tazminat ödemeye mahkum etti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti-967809.html",
+    "candidate": ""
+  },
+  {
+    "id": "3f7e151ad3791cf88ebb",
+    "title": "Bulgaristan'da 3 ay tutuklu kalan gurbetçi Türkiye'ye getirildi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi-967808.html",
+    "candidate": ""
+  },
+  {
+    "id": "b56cfc8600829b18153a",
+    "title": "Bakan Şimşek: Eldeki imkanları emeklilerimiz için seferber edeceğiz",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html",
+    "candidate": ""
+  },
+  {
+    "id": "172641a48f1ac3fcf497",
+    "title": "Bakan Çiftçi: Van'ın Muradiye ilçesine 230 yaşam konteyneri sevk edildi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html",
+    "candidate": ""
+  },
+  {
+    "id": "bb4f21a47b08ea0237ae",
+    "title": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html",
+    "candidate": ""
+  },
+  {
+    "id": "d90724a79f53c09a8bbd",
+    "title": "Türkiye'den Pakistan'daki terör saldırısına tepki",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-pakistandaki-teror-saldirisina-tepki-967804.html",
+    "candidate": ""
+  },
+  {
+    "id": "f5844a676a3d840e1960",
+    "title": "Barbar İsrailli polis, Filistinli yaşlı kadını darbettikten sonra fotoğrafını övünerek sosyal medyada paylaştı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/barbar-israilli-polis-filistinli-yasli-kadini-darbettikten-sonra-fotografini-ovunerek-sosyal-medyada-paylasti-967803.html",
+    "candidate": ""
+  },
+  {
+    "id": "14636203465c65d4d3d4",
+    "title": "İran ordusu: Hürmüz Boğazında mayına çarpan petrol tankerinde patlama meydana geldi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi-967802.html",
+    "candidate": ""
+  },
+  {
+    "id": "313d13a6c05ece051398",
+    "title": "Eşini öpücüklere boğdu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/kivanc-tatlitug-basak-dizer-i-opucuklere-bogdu-3937641",
+    "candidate": "https://im.haberturk.com/l/2026/12/24/ver1798135908/3937641/jpg/200x113"
+  },
+  {
+    "id": "355eaf19114962c82bb7",
+    "title": "Cumhurbaşkanı Erdoğan: Türkiye Yüzyılı KAANın kanatlarında yükselişini sürdürecek",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html",
+    "candidate": ""
+  },
+  {
+    "id": "c86c1de7cd1e583701f9",
+    "title": "Avrupa'nın hızlı tren işletmecisi Eurostar'ın yolcularına sahte rezervasyon iptal epostaları gönderildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi-967799.html",
+    "candidate": ""
+  },
+  {
+    "id": "44e6168a3ea00549f8a6",
+    "title": "Cumhurbaşkanı Erdoğan, Anayasa Mahkemesi Başkanı İnce'yi kabul etti",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti-967797.html",
+    "candidate": ""
+  },
+  {
+    "id": "14d1f16b76423622e00d",
+    "title": "Ticaret Bakanlığı: Made in EU konusunda ortak çalışmalarımızı sürdürüyoruz",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html",
+    "candidate": ""
+  },
+  {
     "id": "042e8424bcef4c7e061e",
     "title": "Antalya'da dereye düşen 10 yaşındaki Murat'tan acı haber",
     "source": "TRT Haber – Türkiye",
@@ -810,6 +950,13 @@
     "source": "Ticaret Bakanlığı",
     "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-ikmib-yonetim-kurulu-uyeleriyle-bir-araya-geldi",
     "candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
+    "id": "762ab967be539b1920e2",
+    "title": "Vefat ve Ba�sa�l���",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52250",
+    "candidate": ""
   },
   {
     "id": "rg-0e063ac78056c87fbe46",
@@ -7434,13 +7581,6 @@
     "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/4dbfb773c4d803a03ad4b4180df43566.jpg"
   },
   {
-    "id": "158a41fe8573167e8abc",
-    "title": "Vefat ve Ba�sa�l���",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52205",
-    "candidate": ""
-  },
-  {
     "id": "b922ca212d0eb2fb5183",
     "title": "PFDK Kararlar� TFF",
     "source": "TFF",
@@ -12472,125 +12612,6 @@
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-966157.html",
     "candidate": ""
-  },
-  {
-    "id": "a736fbd2aeea825fa91a",
-    "title": "Dördüncü kez baba olacak",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/mark-zuckerberg-dorduncu-kez-baba-oluyor-3934044",
-    "candidate": "https://im.haberturk.com/l/2026/12/10/ver1796931319/3934044/jpg/200x113"
-  },
-  {
-    "id": "ef8bcb154a68f37ac3b3",
-    "title": "Trabzonspor, Jablonec'i mağlup etti",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/trabzonspor-jabloneci-maglup-etti-966152.html",
-    "candidate": ""
-  },
-  {
-    "id": "c76d38cc8a15d21dc994",
-    "title": "Kırmızı bültenle aranan suç örgütü üyesi Türkiye'ye iade ediliyor",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-iade-ediliyor-966151.html",
-    "candidate": ""
-  },
-  {
-    "id": "ea496a682264fb929703",
-    "title": "Bakan Kacır: TÜRKSAT 7A uydumuzun çalışmalarına başladık",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-turksat-7a-uydumuzun-calismalarina-basladik-966150.html",
-    "candidate": ""
-  },
-  {
-    "id": "af64f1c1a6b5ce1eb128",
-    "title": "ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu-966149.html",
-    "candidate": ""
-  },
-  {
-    "id": "960191e30925a5b43509",
-    "title": "BM: Batı Şeria'daki zeytin hasadında İsraillilerin saldırıları son 20 yılın en yüksek seviyesinde",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/bm-bati-seriadaki-zeytin-hasadinda-israillilerin-saldirilari-son-20-yilin-en-yuksek-seviyesinde-966148.html",
-    "candidate": ""
-  },
-  {
-    "id": "0119db2e0b95ab316469",
-    "title": "Bakan Güler, Suriyeli mevkidaşı ile görüştü",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-guler-suriyeli-mevkidasi-ile-gorustu-966147.html",
-    "candidate": ""
-  },
-  {
-    "id": "6a02a07da8448d724444",
-    "title": "Bakan Şimşek: 2027'de çok daha güçlü şekilde reel sektörü önceliklendireceğiz",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html",
-    "candidate": ""
-  },
-  {
-    "id": "63fc17bdb042f008e86b",
-    "title": "Cumhurbaşkanı Erdoğan'dan Bekir Bozdağ'ın ailesine taziye ziyareti",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-966145.html",
-    "candidate": ""
-  },
-  {
-    "id": "7cd17579ddf966d42a72",
-    "title": "Yeni nesil araç muayene dönemi Ağustos 2027'de başlıyor",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/yeni-nesil-arac-muayene-donemi-agustos-2027de-basliyor-966144.html",
-    "candidate": ""
-  },
-  {
-    "id": "daee1bce4d079e70b23d",
-    "title": "İran Devrim Muhafızları: ABD'ye ait üçüncü insansız denizaltı ele geçirildi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-966143.html",
-    "candidate": ""
-  },
-  {
-    "id": "182efecb0f68a02561d8",
-    "title": "2026 Nobel Ödülleri sahiplerine verildi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/2026-nobel-odulleri-sahiplerine-verildi-966142.html",
-    "candidate": ""
-  },
-  {
-    "id": "1c5301cadc1b57b66c63",
-    "title": "İsrail Meclisi'nde Eisenkot hükümeti için yapılan güvenoyu oturumu gergin başladı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/israil-meclisinde-eisenkot-hukumeti-icin-yapilan-guvenoyu-oturumu-gergin-basladi-966141.html",
-    "candidate": ""
-  },
-  {
-    "id": "c7bcbb725eb69cfef4ad",
-    "title": "Kızının son durumunu paylaştı",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/ufuk-beydemir-kizinin-son-durumunu-paylasti-3934019",
-    "candidate": "https://im.haberturk.com/l/2026/12/10/ver1796920565/3934019/jpg/200x113"
-  },
-  {
-    "id": "ff9a706ec4d1d63fb7b8",
-    "title": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-regaip-kandili-mesaji-966140.html",
-    "candidate": ""
-  },
-  {
-    "id": "44cdff29739e58bbebae",
-    "title": "\"Çocuklarımla hıçkırarak ağladık\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/jennifer-lopez-ben-affleck-ten-bosanmasini-anlatti-cocuklarimla-birlikte-hickirarak-agladik-3933929",
-    "candidate": "https://im.haberturk.com/l/2026/12/10/ver1796901585/3933929/jpg/200x113"
-  },
-  {
-    "id": "1da9d74c91ecb9db9904",
-    "title": "\"Ben Menekşe ile evleniyorum!\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/menekse-den-yeni-tanitim-3934015",
-    "candidate": "https://im.haberturk.com/l/2026/12/10/ver1796919003/3934015/jpg/200x113"
   },
   {
     "id": "rg-820a6e82fccfad0386b3",
