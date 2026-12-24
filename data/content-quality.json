@@ -1,24 +1,33 @@
 {
-  "generated_at": "2026-12-23T22:07:50+00:00",
-  "total": 2645,
+  "generated_at": "2026-12-24T02:42:07+00:00",
+  "total": 2647,
   "categories": {
-    "Gündem": {
-      "total": 1095,
-      "fresh_48h": 156,
-      "complete": 407,
-      "original": 5,
-      "with_photo": 348,
-      "long_400_words": 69,
-      "short_source_record": 686
-    },
     "Dünya": {
-      "total": 586,
-      "fresh_48h": 127,
+      "total": 588,
+      "fresh_48h": 131,
       "complete": 23,
       "original": 0,
       "with_photo": 26,
       "long_400_words": 3,
-      "short_source_record": 561
+      "short_source_record": 563
+    },
+    "Yaşam": {
+      "total": 44,
+      "fresh_48h": 6,
+      "complete": 24,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 1,
+      "short_source_record": 17
+    },
+    "Gündem": {
+      "total": 1096,
+      "fresh_48h": 153,
+      "complete": 409,
+      "original": 5,
+      "with_photo": 348,
+      "long_400_words": 69,
+      "short_source_record": 685
     },
     "Magazin": {
       "total": 246,
@@ -31,21 +40,12 @@
     },
     "Ekonomi": {
       "total": 319,
-      "fresh_48h": 40,
+      "fresh_48h": 36,
       "complete": 110,
       "original": 16,
       "with_photo": 127,
       "long_400_words": 13,
       "short_source_record": 205
-    },
-    "Yaşam": {
-      "total": 44,
-      "fresh_48h": 6,
-      "complete": 24,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 17
     },
     "Sağlık": {
       "total": 38,
@@ -67,7 +67,7 @@
     },
     "Spor": {
       "total": 150,
-      "fresh_48h": 16,
+      "fresh_48h": 9,
       "complete": 98,
       "original": 18,
       "with_photo": 99,
@@ -75,13 +75,13 @@
       "short_source_record": 52
     },
     "Teknoloji": {
-      "total": 51,
+      "total": 50,
       "fresh_48h": 3,
       "complete": 26,
       "original": 0,
       "with_photo": 26,
       "long_400_words": 7,
-      "short_source_record": 24
+      "short_source_record": 23
     },
     "Politika": {
       "total": 55,
@@ -93,14 +93,14 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 405,
-  "complete": 825,
+  "fresh_48h": 395,
+  "complete": 827,
   "original": 39,
   "with_photo": 791,
   "long_400_words": 111,
   "short_source_record": 1804,
   "published": 791,
-  "pending_photo": 1854,
+  "pending_photo": 1856,
   "public_photo_coverage": 100,
   "published_categories": {
     "Gündem": 348,
