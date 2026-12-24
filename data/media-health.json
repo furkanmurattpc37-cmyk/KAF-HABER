@@ -3972,6 +3972,11 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-24T02:42:07.479910+00:00"
   },
+  "piha-3e20b5db8890810e52b29385": {
+    "status": "cached",
+    "bytes": 19618,
+    "phash": "c814eeeec4c0b735"
+  },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
@@ -3984,6 +3989,16 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-24T02:42:07.479910+00:00"
   },
+  "piha-80ae308f781c7d59f162f521": {
+    "status": "cached",
+    "bytes": 58928,
+    "phash": "c3c33e3ccb611a36"
+  },
+  "piha-9230534be6e318f37d705e13": {
+    "status": "cached",
+    "bytes": 63176,
+    "phash": "dca5aba397a0928e"
+  },
   "piha-efb3d339cf967518ec542664": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
@@ -3995,6 +4010,16 @@
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
     "checked": "2026-12-24T02:42:07.479910+00:00"
+  },
+  "piha-fa49a4669d94d86b177c404e": {
+    "status": "cached",
+    "bytes": 58656,
+    "phash": "f0f18ea8481fd3b1"
+  },
+  "piha-3d47722f130c78ddad04f0db": {
+    "status": "cached",
+    "bytes": 112184,
+    "phash": "bec3340926d8371f"
   },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",

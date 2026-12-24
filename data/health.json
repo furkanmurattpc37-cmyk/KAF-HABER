@@ -1,27 +1,31 @@
 {
+  "TCMB": {
+    "ok": true,
+    "count": 0
+  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "TCMB": {
-    "ok": false,
-    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-  },
   "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
-  "TFF": {
-    "ok": true,
-    "count": 6
+    "ok": false,
+    "error": "The read operation timed out"
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
   },
+  "TFF": {
+    "ok": true,
+    "count": 6
+  },
   "TBMM": {
     "ok": true,
     "count": 0
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": false,
+    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "NASA Earth Observatory": {
     "ok": true,
@@ -41,35 +45,31 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 11
+    "count": 9
   },
   "TRT Haber – Yaşam": {
     "ok": true,
-    "count": 17
+    "count": 18
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 18
+    "count": 19
+  },
+  "TRT Haber – Teknoloji": {
+    "ok": true,
+    "count": 17
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
     "count": 18
   },
-  "TRT Haber – Teknoloji": {
-    "ok": true,
-    "count": 18
-  },
-  "Press Haber Ajansı (PHA)": {
-    "ok": true,
-    "count": 0
-  },
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
   },
-  "MEB": {
+  "Press Haber Ajansı (PHA)": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -87,20 +87,20 @@
     "ok": true,
     "count": 9
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 88
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
+    "count": 92
   },
   "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
+  },
+  "Basın Bültenleri": {
+    "ok": true,
+    "count": 0
   }
 }

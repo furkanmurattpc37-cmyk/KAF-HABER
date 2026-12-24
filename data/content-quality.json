@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-24T02:42:07+00:00",
-  "total": 2647,
+  "generated_at": "2026-12-24T09:27:49+00:00",
+  "total": 2648,
   "categories": {
-    "Dünya": {
-      "total": 588,
-      "fresh_48h": 131,
-      "complete": 23,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 3,
-      "short_source_record": 563
-    },
-    "Yaşam": {
-      "total": 44,
-      "fresh_48h": 6,
-      "complete": 24,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 17
-    },
-    "Gündem": {
-      "total": 1096,
-      "fresh_48h": 153,
-      "complete": 409,
-      "original": 5,
-      "with_photo": 348,
-      "long_400_words": 69,
-      "short_source_record": 685
-    },
     "Magazin": {
       "total": 246,
-      "fresh_48h": 45,
+      "fresh_48h": 39,
       "complete": 25,
       "original": 0,
       "with_photo": 26,
       "long_400_words": 1,
       "short_source_record": 221
     },
+    "Gündem": {
+      "total": 1095,
+      "fresh_48h": 138,
+      "complete": 412,
+      "original": 5,
+      "with_photo": 350,
+      "long_400_words": 70,
+      "short_source_record": 681
+    },
+    "Spor": {
+      "total": 146,
+      "fresh_48h": 9,
+      "complete": 99,
+      "original": 18,
+      "with_photo": 100,
+      "long_400_words": 2,
+      "short_source_record": 47
+    },
+    "Teknoloji": {
+      "total": 50,
+      "fresh_48h": 5,
+      "complete": 27,
+      "original": 0,
+      "with_photo": 27,
+      "long_400_words": 7,
+      "short_source_record": 22
+    },
     "Ekonomi": {
-      "total": 319,
-      "fresh_48h": 36,
-      "complete": 110,
+      "total": 318,
+      "fresh_48h": 39,
+      "complete": 111,
       "original": 16,
-      "with_photo": 127,
+      "with_photo": 128,
       "long_400_words": 13,
-      "short_source_record": 205
+      "short_source_record": 203
+    },
+    "Dünya": {
+      "total": 593,
+      "fresh_48h": 128,
+      "complete": 23,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 3,
+      "short_source_record": 568
     },
     "Sağlık": {
-      "total": 38,
-      "fresh_48h": 4,
+      "total": 39,
+      "fresh_48h": 5,
       "complete": 19,
       "original": 0,
       "with_photo": 18,
+      "long_400_words": 1,
+      "short_source_record": 19
+    },
+    "Yaşam": {
+      "total": 45,
+      "fresh_48h": 6,
+      "complete": 24,
+      "original": 0,
+      "with_photo": 26,
       "long_400_words": 1,
       "short_source_record": 18
     },
     "Kültür Sanat": {
       "total": 61,
-      "fresh_48h": 8,
+      "fresh_48h": 6,
       "complete": 40,
       "original": 0,
       "with_photo": 41,
       "long_400_words": 2,
       "short_source_record": 19
-    },
-    "Spor": {
-      "total": 150,
-      "fresh_48h": 9,
-      "complete": 98,
-      "original": 18,
-      "with_photo": 99,
-      "long_400_words": 2,
-      "short_source_record": 52
-    },
-    "Teknoloji": {
-      "total": 50,
-      "fresh_48h": 3,
-      "complete": 26,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 7,
-      "short_source_record": 23
     },
     "Politika": {
       "total": 55,
@@ -93,27 +93,27 @@
       "short_source_record": 1
     }
   },
-  "fresh_48h": 395,
-  "complete": 827,
+  "fresh_48h": 375,
+  "complete": 833,
   "original": 39,
-  "with_photo": 791,
-  "long_400_words": 111,
-  "short_source_record": 1804,
-  "published": 791,
-  "pending_photo": 1856,
+  "with_photo": 796,
+  "long_400_words": 112,
+  "short_source_record": 1799,
+  "published": 796,
+  "pending_photo": 1852,
   "public_photo_coverage": 100,
   "published_categories": {
-    "Gündem": 348,
-    "Ekonomi": 127,
+    "Gündem": 350,
+    "Ekonomi": 128,
     "Dünya": 26,
     "Politika": 54,
-    "Spor": 99,
-    "Teknoloji": 26,
+    "Spor": 100,
+    "Teknoloji": 27,
     "Sağlık": 18,
     "Yaşam": 26,
     "Kültür Sanat": 41,
     "Magazin": 26,
     "Video": 0
   },
-  "published_full_text": 759
+  "published_full_text": 764
 }
