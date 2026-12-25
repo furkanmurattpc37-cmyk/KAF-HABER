@@ -444,6 +444,33 @@
     "word_count": 229
   },
   {
+    "id": "tcmb-kur-2026-12-25",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 25.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-25",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/25122026.xml",
+    "spot": "TCMB tarafından 25.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,5492 TL, euro 55,1722 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,5492 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.154,92 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 55,1722 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.517,22 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 66,0705 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.607,05 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-24 tarihli 51,5072 TL seviyesinden 51,5492 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,08 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-24 tarihli 55,0325 TL seviyesinden 55,1722 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,25 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-24 tarihli 65,8912 TL seviyesinden 66,0705 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,27 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
+  },
+  {
     "id": "rg-0e063ac78056c87fbe46",
     "kind": "official",
     "title": "–– Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",

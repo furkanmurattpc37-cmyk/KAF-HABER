@@ -1,37 +1,36 @@
 {
-  "checked": "2026-12-25T08:50:16.514609+00:00",
+  "checked": "2026-12-25T16:24:52.585835+00:00",
   "feeds": {
     "latest": {
       "received": 50,
-      "accepted": 49,
-      "short": 1,
+      "accepted": 48,
+      "short": 2,
       "no_photo": 0,
       "invalid": 0,
       "image_hosts": {
-        "panel.piha.com.tr": 49
+        "panel.piha.com.tr": 48
       },
       "image_rejections": {},
       "invalid_reasons": {},
       "category_labels": {
-        "GÜNCEL": 66,
+        "GÜNCEL": 74,
+        "EKONOMİ": 4,
         "SPOR": 8,
         "EĞİTİM": 4,
+        "KÜLTÜR - SANAT": 2,
         "SİYASET": 4,
         "SAĞLIK": 2,
-        "DÜNYA": 2,
-        "EKONOMİ": 8,
-        "BASKETBOL": 2,
-        "TEKNOLOJİ": 4
+        "DÜNYA": 2
       },
       "https_upgrades": 0,
       "xml_fields": {
         "title": 12,
-        "category": 1,
+        "category": 3,
         "tags": 0,
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 63,
+        "description": 62,
         "detail": 995,
         "pubdate": 2,
         "enclosure": 0
@@ -39,21 +38,21 @@
       "max_body_words": 956,
       "latest_overlap_percent": 100
     },
-    "magazin": {
+    "teknoloji": {
       "received": 50,
-      "accepted": 17,
-      "short": 10,
+      "accepted": 15,
+      "short": 2,
       "no_photo": 0,
-      "invalid": 23,
+      "invalid": 33,
       "image_hosts": {
-        "panel.piha.com.tr": 40
+        "panel.piha.com.tr": 48
       },
       "image_rejections": {},
       "invalid_reasons": {
-        "date_outside_window": 23
+        "date_outside_window": 33
       },
       "category_labels": {
-        "MAGAZİN": 100
+        "TEKNOLOJİ": 100
       },
       "https_upgrades": 0,
       "xml_fields": {
@@ -63,12 +62,12 @@
         "city": 1,
         "guid": 1,
         "image": 1,
-        "description": 52,
-        "detail": 809,
+        "description": 54,
+        "detail": 879,
         "pubdate": 2,
         "enclosure": 0
       },
-      "max_body_words": 784,
+      "max_body_words": 876,
       "latest_overlap_percent": 0
     },
     "saglik": {
@@ -136,7 +135,7 @@
       "latest_overlap_percent": 0
     }
   },
-  "unique_accepted": 91,
+  "unique_accepted": 88,
   "private_media": {
     "cached": 0,
     "downloaded": 0,

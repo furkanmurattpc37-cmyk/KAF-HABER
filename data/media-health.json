@@ -1629,6 +1629,11 @@
     "bytes": 150116,
     "phash": "cea0b1ce6e221b3d"
   },
+  "tcmb-kur-2026-12-25": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
+  },
   "piha-9230534be6e318f37d705e13": {
     "status": "cached",
     "bytes": 63176,
@@ -2283,6 +2288,16 @@
     "status": "cached",
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
+  },
+  "883243565b03dea44d86": {
+    "status": "cached",
+    "bytes": 78224,
+    "phash": "eb59d0c26bb91d84"
+  },
+  "piha-1f7570f80482e81149112834": {
+    "status": "cached",
+    "bytes": 58746,
+    "phash": "fb8c443bcd34c923"
   },
   "piha-06dcf0726215286606fcb903": {
     "status": "cached",
@@ -4127,6 +4142,26 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
     "checked": "2026-12-25T08:50:16.514609+00:00"
   },
+  "piha-2e1c16e701ae7ccde9d4413d": {
+    "status": "cached",
+    "bytes": 199686,
+    "phash": "a988417ce47ea793"
+  },
+  "piha-eb44bd6cb29dd66ff3ede067": {
+    "status": "cached",
+    "bytes": 145088,
+    "phash": "fad6d7d90c081c8d"
+  },
+  "piha-de9e86e468f667586756f618": {
+    "status": "cached",
+    "bytes": 120478,
+    "phash": "a09e451f5be1a49e"
+  },
+  "piha-5de24f7ee070a590a4b56856": {
+    "status": "cached",
+    "bytes": 106278,
+    "phash": "811e5ad3939ef261"
+  },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
@@ -4138,6 +4173,21 @@
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-25T08:50:16.514609+00:00"
+  },
+  "piha-f9ae0037181d7dcbda3392d4": {
+    "status": "cached",
+    "bytes": 41224,
+    "phash": "8c83730f5c58cc6f"
+  },
+  "piha-2f38885af564c2f82da0d4b1": {
+    "status": "cached",
+    "bytes": 101708,
+    "phash": "d3e26cc3130e8f36"
+  },
+  "piha-c5a841065a5734b8a5b64917": {
+    "status": "cached",
+    "bytes": 117834,
+    "phash": "bbe4d2d5c3c8c30a"
   },
   "piha-efb3d339cf967518ec542664": {
     "status": "download_failed",
@@ -4151,15 +4201,110 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
     "checked": "2026-12-25T08:50:16.514609+00:00"
   },
-  "883243565b03dea44d86": {
+  "piha-151955c6de53edeaa36dd932": {
     "status": "cached",
-    "bytes": 78224,
-    "phash": "eb59d0c26bb91d84"
+    "bytes": 124338,
+    "phash": "8ee07e122d2536db"
   },
-  "piha-1f7570f80482e81149112834": {
+  "piha-251cd2d8d9d3d6281a8bf722": {
     "status": "cached",
-    "bytes": 58746,
-    "phash": "fb8c443bcd34c923"
+    "bytes": 127028,
+    "phash": "9099917e2f67c589"
+  },
+  "piha-f9fa8d0efe3b42d8a2fdc5e5": {
+    "status": "cached",
+    "bytes": 123942,
+    "phash": "d78cb0f3988a6ce4"
+  },
+  "piha-6ce20c97c997e5df88d24feb": {
+    "status": "cached",
+    "bytes": 182458,
+    "phash": "bdac27a385b4a0ae"
+  },
+  "piha-4a7d95c553a4be5594c054d3": {
+    "status": "cached",
+    "bytes": 128296,
+    "phash": "d04be4a61b7ce436"
+  },
+  "piha-83c7d0b77f4288d810e50042": {
+    "status": "cached",
+    "bytes": 303820,
+    "phash": "c19ff2b3949c2827"
+  },
+  "piha-7b98cd197f831065b9580eda": {
+    "status": "cached",
+    "bytes": 55456,
+    "phash": "c98f5de125701ea3"
+  },
+  "piha-805a1eeee5a8bf0d8430d0bd": {
+    "status": "cached",
+    "bytes": 154730,
+    "phash": "cefef301040f9587"
+  },
+  "piha-04f123bc61dfcd73df02810d": {
+    "status": "cached",
+    "bytes": 165844,
+    "phash": "85878b2d23a5fdc1"
+  },
+  "piha-72e0837603bda6733feca2c1": {
+    "status": "cached",
+    "bytes": 257994,
+    "phash": "d8ff98005d72ad62"
+  },
+  "piha-562633da49a122bb9e634254": {
+    "status": "cached",
+    "bytes": 78894,
+    "phash": "80e49e1b3b0e39db"
+  },
+  "piha-6473f5b7b8ed48eff5dfd76d": {
+    "status": "cached",
+    "bytes": 108352,
+    "phash": "add4d00b12af3fc8"
+  },
+  "piha-35e02755c55d3ee64bf52dbb": {
+    "status": "cached",
+    "bytes": 105172,
+    "phash": "b7c0df3621d8d225"
+  },
+  "piha-4279c6f8c705110c8d71b7ee": {
+    "status": "cached",
+    "bytes": 97054,
+    "phash": "eafd4a02b5856a72"
+  },
+  "piha-2441371d3c0000fef4b2a41a": {
+    "status": "cached",
+    "bytes": 36982,
+    "phash": "bfc7cd3272c89023"
+  },
+  "piha-377b636e9da341a7883fd6fe": {
+    "status": "cached",
+    "bytes": 256870,
+    "phash": "dbe61033cb9454e3"
+  },
+  "piha-18804aee843054b86a135b84": {
+    "status": "cached",
+    "bytes": 63356,
+    "phash": "fc64c9073d9e60d8"
+  },
+  "piha-322eb2c0381f2c47e16a8bbd": {
+    "status": "cached",
+    "bytes": 174394,
+    "phash": "efe798c4205b0c5e"
+  },
+  "piha-6c03837ce36a1f4e173fc1ce": {
+    "status": "cached",
+    "bytes": 89022,
+    "phash": "b4c1fe8c3359cc26"
+  },
+  "piha-db99ab037db62a443abdd58d": {
+    "status": "cached",
+    "bytes": 32078,
+    "phash": "b3b248954e49b57c"
+  },
+  "piha-f132d58bdb554a50f39280ff": {
+    "status": "cached",
+    "bytes": 133078,
+    "phash": "8399a47998afd88e"
   },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",
