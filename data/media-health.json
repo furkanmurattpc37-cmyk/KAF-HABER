@@ -4134,6 +4134,11 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-24T16:46:37.974406+00:00"
   },
+  "2c7a092f6d1601bd106b": {
+    "status": "cached",
+    "bytes": 168158,
+    "phash": "c5837887d49f5193"
+  },
   "piha-efb3d339cf967518ec542664": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",

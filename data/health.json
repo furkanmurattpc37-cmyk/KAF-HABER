@@ -1,11 +1,11 @@
 {
-  "Dışişleri Bakanlığı": {
-    "ok": false,
-    "error": "Not a recognized feed"
-  },
   "TCMB": {
     "ok": true,
     "count": 0
+  },
+  "Dışişleri Bakanlığı": {
+    "ok": false,
+    "error": "Not a recognized feed"
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
@@ -18,10 +18,6 @@
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
   },
   "TBMM": {
     "ok": true,
@@ -67,6 +63,10 @@
     "ok": true,
     "count": 0
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
@@ -87,20 +87,20 @@
     "ok": true,
     "count": 8
   },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 88
+  },
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
   },
-  "PİHA – Abone RSS": {
+  "Basın Bültenleri": {
     "ok": true,
-    "count": 91
+    "count": 1
   },
   "Ticaret Bakanlığı": {
     "ok": true,
     "count": 6
-  },
-  "Basın Bültenleri": {
-    "ok": true,
-    "count": 0
   }
 }

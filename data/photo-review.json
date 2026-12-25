@@ -1,5 +1,40 @@
 [
   {
+    "id": "c519551008b277edf741",
+    "title": "Şehit Eren Bülbül ve annesine hakaret içerikli paylaşım yapan kişi yakalandı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-kisi-yakalandi-967821.html",
+    "candidate": ""
+  },
+  {
+    "id": "fb8fab4c606667d7e01a",
+    "title": "İskeleden denize düşen kişi kurtarıldı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html",
+    "candidate": ""
+  },
+  {
+    "id": "07ea84e07996875167fd",
+    "title": "İstanbul'da 4 katlı binada yangın",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html",
+    "candidate": ""
+  },
+  {
+    "id": "74c3f37dd0b79159db1a",
+    "title": "Asgari Ücret Tespit Komisyonu kararı Resmi Gazete'de",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html",
+    "candidate": ""
+  },
+  {
+    "id": "37e23fe1693888b8a965",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-d792e6399407a74fb511",
     "title": "–– İşkolları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -18,6 +53,48 @@
     "title": "–– Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-ae54d7d022ff6093d9ff",
+    "title": "–– Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-13013ff226e1839d1227",
+    "title": "–– Yurt Dışı Tebligat ve İstinabe Taleplerinde Uyulması Gereken Usul ve Esaslara Dair Tebliğ",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-10131befe6acd1b2b323",
+    "title": "–– Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-7.htm",
+    "candidate": ""
+  },
+  {
+    "id": "605d1c851127ecbbf636",
+    "title": "Mülki idare amirleri ataması yapıldı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html",
+    "candidate": ""
+  },
+  {
+    "id": "345b89b83037247b9c81",
+    "title": "Park halindeki kamyona çarpan otomobildeki 1 kişi öldü",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/park-halindeki-kamyona-carpan-otomobildeki-1-kisi-oldu-967815.html",
+    "candidate": ""
+  },
+  {
+    "id": "3c46735b8126b5cbd6fa",
+    "title": "30 yıl boyunca her kış kış uykusuna yatan kadının beyni incelendi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/30-yil-boyunca-her-kis-kis-uykusuna-yatan-kadinin-beyni-incelendi-967814.html",
     "candidate": ""
   },
   {
@@ -901,13 +978,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-967691.html",
     "candidate": ""
-  },
-  {
-    "id": "e966e5139652be5e30c9",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ankara-buyuksehir-oyuncak-kutuphanelerinin-sayisini-artiriyor-mamak-eserkent-ve-pursaklar-oyuncak-kutuphaneleri-acildi-18628",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "bb5ce82957e571c3af2e",
@@ -12537,48 +12607,6 @@
     "candidate": ""
   },
   {
-    "id": "5814cca541100aaf26ab",
-    "title": "\"SAS2027\" İLE FARKLI ÜLKELERDEN ÖĞRENCİLER, ORTAK BİR ÇEVRE DUYARLILIĞINDA BULUŞACAK",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/quotsas2027quot-ile-farkli-ulkelerden-ogrenciler-ortak-bir-cevre-duyarliliginda-bulusacak/haber/42817/tr",
-    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/f20f6d18ff19c486bf6e9be95b94682b.jpg"
-  },
-  {
-    "id": "7fecb0aa8bb34ad5e3cb",
-    "title": "Ligler Haber Detay Sayfas� TFF",
-    "source": "TFF",
-    "url": "https://www.tff.org/default.aspx?pageID=204&ftxtID=52165",
-    "candidate": ""
-  },
-  {
-    "id": "706382b4924573065e66",
-    "title": "ÖĞRETMENLERİN 2027 YARIYIL TATİLİ MAZERETE BAĞLI YER DEĞİŞTİRME BAŞVURULARI, 21 ARALIK'TA BAŞLAYACAK",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/ogretmenlerin-2027-yariyil-tatili-mazerete-bagli-yer-degistirme-basvurulari-21-aralik039ta-baslayacak/haber/42824/tr",
-    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/35c9964326059bd8582267ea7f9a2d99.jpg"
-  },
-  {
-    "id": "8857d55b8fb79dd9edad",
-    "title": "\"ESENLİK OKUMALARI\" HAZIRLIK ÇALIŞTAYI, İSTANBUL'DA YAPILDI",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/quotesenlik-okumalariquot-hazirlik-calistayi-istanbul039da-yapildi/haber/42829/tr",
-    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/b777328b97186c545e4e2122b308cc2d.jpg"
-  },
-  {
-    "id": "c0d0ea53b5cc0804f882",
-    "title": "\"YURT DIŞINDA GÖREVLENDİRİLECEK ÖĞRETMEN VE OKUTMANLARI SEÇME SINAVI BAŞVURU KILAVUZU\" YAYIMLANDI",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/yurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlari-secme-sinavi-basvuru-kilavuzu-yayimlandi/haber/42830/tr",
-    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/e383ecf8270da89eec082e533f1b0c23.jpg"
-  },
-  {
-    "id": "d7a6473b92a0183aba0b",
-    "title": "\"YURT DIŞINDA GÖREVLENDİRİLECEK ÖĞRETMEN VE OKUTMANLARI SEÇME SINAVI BAŞVURU KILAVUZU\" YAYIMLANDI",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/quotyurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlari-secme-sinavi-basvuru-kilavuzuquot-yayimlandi/haber/42830/tr",
-    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/e383ecf8270da89eec082e533f1b0c23.jpg"
-  },
-  {
     "id": "rg-49d8e91dabc9e9e8a8fa",
     "title": "–– Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -12597,20 +12625,6 @@
     "title": "–– Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-11.htm",
-    "candidate": ""
-  },
-  {
-    "id": "3aa7d6ec54d25b81af19",
-    "title": "Temsilcimiz Beşiktaş Almanya deplasmanından puansız dönüyor",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor-966160.html",
-    "candidate": ""
-  },
-  {
-    "id": "f351efbec239669ecced",
-    "title": "Atama ve görevden alma kararları Resmi Gazete'de",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-966157.html",
     "candidate": ""
   },
   {
