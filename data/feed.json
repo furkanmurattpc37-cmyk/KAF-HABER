@@ -25332,6 +25332,76 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "ede59e8bcf152e1db0be",
+    "kind": "link",
+    "title": "İstanbul'da bir binada patlama",
+    "date": "2026-12-26T21:51:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Pendik'te bir binada henüz bilinmeyen nedenle patlama meydana geldi."
+  },
+  {
+    "id": "c06e56730d5d8c6dfb17",
+    "kind": "link",
+    "title": "Türkiye'den Suudi Arabistan'a yönelik saldırıya tepki",
+    "date": "2026-12-26T21:42:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Dışişleri Bakanlığı, Husiler tarafından Suudi Arabistan'ın başkenti Riyad'a düzenlenen saldırıyı en güçlü şekilde kınadı."
+  },
+  {
+    "id": "0e2c3c7e1ebfd1414da0",
+    "kind": "link",
+    "title": "Bir kez daha karşı karşıya geldiler",
+    "date": "2026-12-26T21:29:22+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/ozcan-deniz-ve-ercan-deniz-bir-kez-daha-karsi-karsiya-3938098",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798318873/3938098/jpg/200x113",
+    "excerpt": "Ağabeyi Ercan Deniz ile yaşadığı polemikle gündemden düşmeyen Özcan Deniz, ağabeyinin kendisi hakkındaki iddialarına yanıt verdi."
+  },
+  {
+    "id": "6f0efc4f1f83476dbcaf",
+    "kind": "link",
+    "title": "Cumhurbaşkanı Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü 'Türkan bebek' paylaşımı",
+    "date": "2026-12-26T20:16:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "12d71d25bcae78d6c050",
+    "kind": "link",
+    "title": "İstanbul'da denize düşen bebeği suya atlayan genç kurtardı",
+    "date": "2026-12-26T20:03:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebek, suya atlayan genç tarafından kurtarıldı."
+  },
+  {
+    "id": "9732d7711e813944b53c",
+    "kind": "link",
+    "title": "AK Parti Sözcüsü Çelik'ten Çad'daki terör saldırısına tepki",
+    "date": "2026-12-26T19:53:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celikten-caddaki-teror-saldirisina-tepki-967998.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da Boko Haram terör örgütünün düzenlediği saldırıyı kınadı."
+  },
+  {
+    "id": "5a1b2c4e589bb895abf7",
+    "kind": "link",
+    "title": "Van Valisi Balcı: 1308 bağımsız bölüm ağır hasarlı ve yıkık olarak tespit edildi",
+    "date": "2026-12-26T19:21:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/van-valisi-balci-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-olarak-tespit-edildi-967997.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Van Valisi Ozan Balcı, Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerden etkilenen ve ildeki Uygulama Oteli'nde misafir edilen vatandaşları ziyaret etti."
+  },
+  {
     "id": "0472e6396aa2757509b7",
     "kind": "link",
     "title": "Ramazan imsakiyeleri erişime açıldı",
@@ -42277,78 +42347,5 @@
     "category": "Magazin",
     "image_candidate": "https://im.haberturk.com/l/2026/12/13/ver1797144954/3934570/jpg/200x113",
     "excerpt": "Oyuncu Başak Parlak, zaman zaman setlerde yaşanabilen ego savaşlarıyla ilgili sorulara \"Ben böyle bir hal gördüğümde kendimi hemen geri çeken bir insanım."
-  },
-  {
-    "id": "0eb1c8c33adf0849ae75",
-    "kind": "link",
-    "title": "Dede torun buluşması",
-    "date": "2026-12-13T06:28:34+00:00",
-    "url": "https://www.haberturk.com/magazin/foto/ibrahim-tatlises-ten-torun-paylasimi-3934472",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/12/ver1797087062/3934472/jpg/200x113",
-    "excerpt": "İbrahim Tatlıses, ikiz torunları İbrahim Ayel ve Sinan Emir ile bir araya geldiği anları sosyal medya hesabından paylaştı"
-  },
-  {
-    "id": "d6a5a826ceebb9742bc0",
-    "kind": "link",
-    "title": "Yoğun yağış sebebiyle araçlar kara saplandı",
-    "date": "2026-12-13T06:28:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/yogun-yagis-sebebiyle-araclar-kara-saplandi-966386.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Erzincan’da etkili olan kar yağışı nedeniyle Karakaya köyünde yolda mahsur kalan araçları kurtarmak için vatandaşlar seferber oldu."
-  },
-  {
-    "id": "e12fc17f5dc6ec26a18e",
-    "kind": "link",
-    "title": "Kayahan'ın mirası sahnede yaşatıldı",
-    "date": "2026-12-13T06:27:19+00:00",
-    "url": "https://www.haberturk.com/magazin/kayahan-in-mirasi-sahnede-yasatildi-3934510",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/12/ver1797092210/3934510/jpg/200x113",
-    "excerpt": "Merhum sanatçı Kayahan'ın kızı Beste Açar öncülüğünde sahnelenen 'Kayahan'ı Beklerken' müzikalinde, usta sanatçının 21 şarkısı tiyatro ve canlı müzik eşliğinde seslendirildi"
-  },
-  {
-    "id": "23bd8b07549a84c6bca4",
-    "kind": "link",
-    "title": "Hande Erçel ikinci kez teyze oldu",
-    "date": "2026-12-13T06:24:59+00:00",
-    "url": "https://www.haberturk.com/magazin/foto/gamze-ercel-ve-caner-yildirim-in-kizi-dunyaya-geldi-3934447",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/12/ver1797074353/3934447/jpg/200x113",
-    "excerpt": "Gamze Erçel ile Caner Yıldırım, ikinci kez anne-baba oldu."
-  },
-  {
-    "id": "422207e0a823e5389ea8",
-    "kind": "link",
-    "title": "Edirne ve Kırklareli'nde 26 düzensiz göçmen yakalandı",
-    "date": "2026-12-13T06:21:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/edirne-ve-kirklarelinde-26-duzensiz-gocmen-yakalandi-966385.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Edirne ve Kırklareli'nde 26 düzensiz göçmen yakalandı."
-  },
-  {
-    "id": "3527ca7078cc14d12bb0",
-    "kind": "link",
-    "title": "Trafiği tehlikeye düşüren aday sürücünün ehliyeti iptal edildi",
-    "date": "2026-12-13T06:14:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/trafigi-tehlikeye-dusuren-aday-surucunun-ehliyeti-iptal-edildi-966384.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "İzmir'in Bornova ilçesinde motosikletinin plakasını gizleyerek tehlikeli manevralar yapan aday sürücünün ehliyeti iptal edildi."
-  },
-  {
-    "id": "340ebff90003de76f6cc",
-    "kind": "link",
-    "title": "FenerbahçeTrabzonspor rekabetinde 140. randevu",
-    "date": "2026-12-13T00:40:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/fenerbahce-trabzonspor-rekabetinde-140-randevu-966383.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Fenerbahçe, Trendyol Süper Lig'in 15."
   }
 ]
