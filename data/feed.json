@@ -25332,15 +25332,138 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "0472e6396aa2757509b7",
+    "kind": "link",
+    "title": "Ramazan imsakiyeleri erişime açıldı",
+    "date": "2026-12-26T19:09:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını duyurdu."
+  },
+  {
+    "id": "2b9cf5c2ece3c1e0e877",
+    "kind": "link",
+    "title": "MHP MYK yedek üyesi Mesut Gönül Bolu'da ATV kazasında hayatını kaybetti",
+    "date": "2026-12-26T18:48:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/mhp-myk-yedek-uyesi-mesut-gonul-boluda-atv-kazasinda-hayatini-kaybetti-967995.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, 1 kişi yaralandı."
+  },
+  {
+    "id": "a41c79d07627eaf13893",
+    "kind": "link",
+    "title": "Kuzey Marmara Otoyolu'nda ters yönde ilerleyen sürücünün ehliyetine el konuldu",
+    "date": "2026-12-26T17:49:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem"
+  },
+  {
+    "id": "5f2326cf2d162c80b4ab",
+    "kind": "link",
+    "title": "Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıda 56 asker hayatını kaybetti",
+    "date": "2026-12-26T17:32:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti-967993.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Çad'da terör örgütü Boko Haram'ın askeri devriyeye düzenlediği saldırıda 56 asker yaşamını yitirdi, 145 asker yaralandı."
+  },
+  {
+    "id": "3bdba03090d777078056",
+    "kind": "link",
+    "title": "\"Orası benim evim\"",
+    "date": "2026-12-26T17:31:00+00:00",
+    "url": "https://www.haberturk.com/magazin/burcin-orhon-orasi-benim-evim-3938065",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798305595/3938065/jpg/200x113",
+    "excerpt": "31'inci evlilik yıl dönümlerini esprili bir paylaşımla kutlayan Burçin Orhon, evinin dağınık olduğu yönündeki yorumlara tepki gösterdi."
+  },
+  {
+    "id": "da4862473bb214fd3a8d",
+    "kind": "link",
+    "title": "\"Şöhret kolay, itibar zor\"",
+    "date": "2026-12-26T16:59:24+00:00",
+    "url": "https://www.haberturk.com/magazin/okan-bayulgen-dizi-oyuncularinin-oyunculuklari-tartismalidir-3938055",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798301077/3938055/jpg/200x113",
+    "excerpt": "Sanatçı Okan Bayülgen, şöhret ve itibar kavramlarına ilişkin açıklamalarda bulunarak, \"Zor olan itibardır."
+  },
+  {
+    "id": "d652b82a9ecc2acff187",
+    "kind": "link",
+    "title": "Van'ın Muradiye ilçesinde okullar 2 Ocak'a kadar tatil edildi",
+    "date": "2026-12-26T16:59:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-2-ocaka-kadar-tatil-edildi-967992.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Van'ın Muradiye ilçesinde meydana gelen depremler nedeniyle ilçe genelinde okullar 2 Ocak'a kadar tatil edildi."
+  },
+  {
+    "id": "c9311ae5a4fb584c195a",
+    "kind": "link",
+    "title": "Diyarbakır'da işçilerin kaldığı konteynerde yangın çıktı",
+    "date": "2026-12-26T16:55:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Diyarbakır'da işçilerin kaldığı konteynerde çıkan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü."
+  },
+  {
+    "id": "631a5036ba3dd2e2bc48",
+    "kind": "link",
+    "title": "6 ilde düzenlenen operasyonlarda 11'i doktor 21 kişi yakalandı",
+    "date": "2026-12-26T16:41:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/6-ilde-duzenlenen-operasyonlarda-11i-doktor-21-kisi-yakalandi-967990.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Isparta merkezli 6 ilde düzenlenen operasyonlarda aralarında 11 beyin ve sinir cerrahisi uzmanı doktorun da bulunduğu 21 kişi gözaltına alındı."
+  },
+  {
     "id": "1b8e57f9de9eb43d7928",
     "kind": "link",
     "title": "Pakize Barışta hayatını kaybetti",
-    "date": "2026-12-26T14:40:41+00:00",
+    "date": "2026-12-26T15:18:46+00:00",
     "url": "https://www.haberturk.com/magazin/pakize-barista-hayatini-kaybetti-3938046",
     "source": "Habertürk – Magazin",
     "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798295303/3938046/jpg/200x113",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798296370/3938046/jpg/200x113",
     "excerpt": "Gazeteci, yazar ve söz yazarı Pakize Barışta yaşamını yitirdi."
+  },
+  {
+    "id": "bfdbc0632d2729802f08",
+    "kind": "link",
+    "title": "Türkiye'den Çad'daki terör saldırısına tepki",
+    "date": "2026-12-26T15:11:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Dışişleri Bakanlığı, Çad'da Boko Haram terör örgütü tarafından gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını şiddetle kınadı."
+  },
+  {
+    "id": "524223a598b9108f39e1",
+    "kind": "link",
+    "title": "Deniz Baysal'ın acı günü",
+    "date": "2026-12-26T14:51:46+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/deniz-baysal-in-aci-gunu-3937940",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798276995/3937940/jpg/200x113",
+    "excerpt": "Ünlü oyuncu Deniz Baysal'ın kanserle mücadele eden annesi Canan İve, hayatını kaybetti"
+  },
+  {
+    "id": "f5dbeb673bc1c50f9d2f",
+    "kind": "link",
+    "title": "Milyarlık videonun geliri belli oldu",
+    "date": "2026-12-26T14:50:53+00:00",
+    "url": "https://www.haberturk.com/magazin/mrbeast-1-milyar-izlenen-videosunun-gelirini-aciklad-3938049",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798296484/3938049/jpg/200x113",
+    "excerpt": "MrBeast'in 1 milyar izlenen Squid Game videosunun kazancı belli oldu."
   },
   {
     "id": "47979c53b21eb37d4bf6",
@@ -25350,6 +25473,16 @@
     "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967988.html",
     "source": "TRT Haber – Gündem",
     "category": "Gündem"
+  },
+  {
+    "id": "8e4190399d41e3e29ec9",
+    "kind": "link",
+    "title": "Erdoğan: Türkiye maruz kaldığı onca saldırıya rağmen güven ve istikrarını korudu",
+    "date": "2026-12-26T14:33:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/erdogan-turkiye-maruz-kaldigi-onca-saldiriya-ragmen-guven-ve-istikrarini-korudu-967988.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türkiye'nin son 24 yılda ekonomide yazdığı başarı hikayesinin temelinde istikrar ve güven ortamı vardır."
   },
   {
     "id": "d892b9a53dd5c8cdde8f",
@@ -25379,17 +25512,6 @@
     "url": "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html",
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi"
-  },
-  {
-    "id": "524223a598b9108f39e1",
-    "kind": "link",
-    "title": "Deniz Baysal'ın acı günü",
-    "date": "2026-12-26T13:34:05+00:00",
-    "url": "https://www.haberturk.com/magazin/foto/deniz-baysal-in-aci-gunu-3937940",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/26/ver1798276995/3937940/jpg/200x113",
-    "excerpt": "Ünlü oyuncu Deniz Baysal'ın kanserle mücadele eden annesi Canan İve, hayatını kaybetti"
   },
   {
     "id": "cb5d2317bcfbd15e3da3",
@@ -25918,6 +26040,16 @@
     "source": "MEB",
     "category": "Gündem",
     "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/716a2277b7c3e5c913ffebe96becf242.jpg"
+  },
+  {
+    "id": "e989a4256fee9830d0e5",
+    "kind": "link",
+    "title": "T.C. Ticaret Bakanlığı",
+    "date": "2026-12-26",
+    "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-ahi-esnaf-berati-takdim-toreninde-konustu",
+    "source": "Ticaret Bakanlığı",
+    "category": "Ekonomi",
+    "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
     "id": "d57afdeb07d4e418b15c",
@@ -27264,16 +27396,6 @@
     "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52252",
     "source": "TFF",
     "category": "Spor"
-  },
-  {
-    "id": "8a77b94bb2d9afbbef8f",
-    "kind": "link",
-    "title": "T.C. Ticaret Bakanlığı",
-    "date": "2026-12-25",
-    "url": "https://ticaret.gov.tr/haberler/6-ay-6-bin-kilometre-kisitlamasi-ile-ilan-fiyatlarina-iliskin-duzenlemede-degisiklik-yapildi",
-    "source": "Ticaret Bakanlığı",
-    "category": "Ekonomi",
-    "image_candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
   },
   {
     "id": "a435f58b1df117b873a0",
@@ -42228,122 +42350,5 @@
     "source": "TRT Haber – Gündem",
     "category": "Gündem",
     "excerpt": "Fenerbahçe, Trendyol Süper Lig'in 15."
-  },
-  {
-    "id": "b80835185bcde7f9b48c",
-    "kind": "link",
-    "title": "BAKAN TEKİN, 2027 BÜTÇESİ GÖRÜŞMELERİNDE TBMM GENEL KURULUNA HİTAP ETTİ",
-    "date": "2026-12-13",
-    "url": "https://www.meb.gov.tr/bakan-tekin-2027-butcesi-gorusmelerinde-tbmm-genel-kuruluna-hitap-etti/haber/42840/tr",
-    "source": "MEB",
-    "category": "Gündem",
-    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/671288d6a1a56283e1634bc512fdba4c.jpg"
-  },
-  {
-    "id": "2dce1598ff2d1c8a5ab2",
-    "kind": "link",
-    "title": "Hazine ve Maliye ile Dışişleri bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
-    "date": "2026-12-12T21:03:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/hazine-ve-maliye-ile-disisleri-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966382.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "TBMM Genel Kurulunda, Hazine ve Maliye Bakanlığı ile Dışişleri Bakanlığının 2027 yılı bütçeleri kabul edildi."
-  },
-  {
-    "id": "cbdf65592d167bcd0827",
-    "kind": "link",
-    "title": "Bilge'nin daha büyük modeli için geliştirici ağı genişletilecek",
-    "date": "2026-12-12T20:55:00+00:00",
-    "url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgenin-daha-buyuk-modeli-icin-gelistirici-agi-genisletilecek-966381.html",
-    "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
-  },
-  {
-    "id": "dd68bb759b193be9a8fc",
-    "kind": "link",
-    "title": "Bakan Fidan: Türkiye, suni tercihlere mahkum ve mecbur kalacak ülke değil",
-    "date": "2026-12-12T19:51:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-turkiye-suni-tercihlere-mahkum-ve-mecbur-kalacak-ulke-degil-966380.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Dışişleri Bakanı Hakan Fidan, \"Türkiye, çekişme ve kamplaşmaların şekillendirdiği bir uluslararası ortamda, suni tercihlere mahkum ve mecbur kalacak bir ülke değil.\" dedi."
-  },
-  {
-    "id": "a2aebcf5ef13f84c679c",
-    "kind": "link",
-    "title": "Samsun'da uçuruma yuvarlanan minibüsteki 2 kişi öldü",
-    "date": "2026-12-12T19:13:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/samsunda-ucuruma-yuvarlanan-minibusteki-2-kisi-oldu-966379.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Samsun'un Canik ilçesinde uçuruma yuvarlanan minibüsteki 2 kişi hayatını kaybetti."
-  },
-  {
-    "id": "4dc72b5b323c23d216c6",
-    "kind": "link",
-    "title": "Bakan Şimşek: 123 fonda 444 bin 995 kişiye 200 milyar lira ödendi",
-    "date": "2026-12-12T19:05:00+00:00",
-    "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-123-fonda-444-bin-995-kisiye-200-milyar-lira-odendi-966378.html",
-    "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
-  },
-  {
-    "id": "9f00ac9c2b2b772fe899",
-    "kind": "link",
-    "title": "Trump, Milwaukee'de camiye düzenlenen silahlı saldırıyı korkunç olarak nitelendirdi",
-    "date": "2026-12-12T18:43:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/trump-milwaukeede-camiye-duzenlenen-silahli-saldiriyi-korkunc-olarak-nitelendirdi-966377.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "ABD Başkanı Donald Trump, Wisconsin eyaletinin Milwaukee kentinde camiye düzenlenen silahlı saldırıyı \"korkunç\" olarak nitelendirdi, saldırganı etkisiz hale getiren kişinin cesaretini övdü."
-  },
-  {
-    "id": "6b458489fa175ea1190b",
-    "kind": "link",
-    "title": "\"Zeki ve kendisiyle barışık erkek tercihim\"",
-    "date": "2026-12-12T18:23:10+00:00",
-    "url": "https://www.haberturk.com/magazin/ekin-turkmen-zeki-ve-kendisiyle-barisik-bir-erkek-tercihim-3934459",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/12/ver1797084641/3934459/jpg/200x113",
-    "excerpt": "Oyuncu Ekin Türkmen, bir erkekte aradığı kriterleri açıkladı."
-  },
-  {
-    "id": "9d4f08ba708c54db5acc",
-    "kind": "link",
-    "title": "Katil İsrail'in saldırısında öldürülen eski Filistinli basketbolcu toprağa verildi",
-    "date": "2026-12-12T18:12:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/katil-israilin-saldirisinda-oldurulen-eski-filistinli-basketbolcu-topraga-verildi-966376.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "cba3ce1b1e717186c251",
-    "kind": "link",
-    "title": "Trump, Zelenski'ye telefonda sesini yükseltti",
-    "date": "2026-12-12T18:00:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/trump-zelenskiye-telefonda-sesini-yukseltti-966375.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "ABD Başkanı Donald Trump'ın, Ukrayna Devlet Başkanı Volodimir Zelenskiy ile yaptığı telefon görüşmesinde gerilmesi sonucu Ukraynalı mevkidaşına sesini yükselttiği öne sürüldü."
-  },
-  {
-    "id": "772400fa64ba00e78ea5",
-    "kind": "link",
-    "title": "T3 FPV Dron Akademisi Staj Programı için başvurular başladı",
-    "date": "2026-12-12T17:49:00+00:00",
-    "url": "https://www.trthaber.com/haber/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi-966374.html",
-    "source": "TRT Haber – Teknoloji",
-    "category": "Teknoloji"
-  },
-  {
-    "id": "fc48a685140d7acaeab0",
-    "kind": "link",
-    "title": "Bakan Çiftçi: Sürecin ilerlemesine bağlı olarak yeni göreve iadeler olabilir",
-    "date": "2026-12-12T17:44:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-surecin-ilerlemesine-bagli-olarak-yeni-goreve-iadeler-olabilir-966373.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "İçişleri Bakanı Mustafa Çiftçi, görevine iade edilen belediye başkanlarına ilişkin, \"Geriye 8 tane DEM'li belediye ve 3 tane de CHP'li belediye var."
   }
 ]
