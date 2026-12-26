@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-26T01:37:21+00:00",
+  "generated_at": "2026-12-26T07:50:34+00:00",
   "total": 2664,
   "categories": {
+    "Ekonomi": {
+      "total": 316,
+      "fresh_48h": 35,
+      "complete": 116,
+      "original": 18,
+      "with_photo": 133,
+      "long_400_words": 13,
+      "short_source_record": 196
+    },
     "Gündem": {
-      "total": 1117,
-      "fresh_48h": 150,
+      "total": 1111,
+      "fresh_48h": 136,
       "complete": 464,
       "original": 5,
       "with_photo": 388,
       "long_400_words": 80,
-      "short_source_record": 651
+      "short_source_record": 645
+    },
+    "Magazin": {
+      "total": 245,
+      "fresh_48h": 31,
+      "complete": 25,
+      "original": 0,
+      "with_photo": 26,
+      "long_400_words": 1,
+      "short_source_record": 220
     },
     "Dünya": {
-      "total": 580,
-      "fresh_48h": 95,
+      "total": 584,
+      "fresh_48h": 79,
       "complete": 23,
       "original": 0,
       "with_photo": 26,
       "long_400_words": 3,
-      "short_source_record": 555
+      "short_source_record": 559
     },
     "Yaşam": {
-      "total": 45,
+      "total": 44,
       "fresh_48h": 4,
       "complete": 26,
       "original": 0,
       "with_photo": 28,
       "long_400_words": 2,
-      "short_source_record": 16
-    },
-    "Magazin": {
-      "total": 246,
-      "fresh_48h": 35,
-      "complete": 25,
-      "original": 0,
-      "with_photo": 26,
-      "long_400_words": 1,
-      "short_source_record": 221
-    },
-    "Ekonomi": {
-      "total": 312,
-      "fresh_48h": 40,
-      "complete": 116,
-      "original": 18,
-      "with_photo": 133,
-      "long_400_words": 13,
-      "short_source_record": 192
+      "short_source_record": 15
     },
     "Teknoloji": {
       "total": 49,
-      "fresh_48h": 5,
+      "fresh_48h": 4,
       "complete": 27,
       "original": 0,
       "with_photo": 27,
@@ -93,7 +93,7 @@
       "short_source_record": 17
     }
   },
-  "fresh_48h": 352,
+  "fresh_48h": 312,
   "complete": 904,
   "original": 41,
   "with_photo": 853,
