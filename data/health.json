@@ -1,11 +1,11 @@
 {
-  "Dışişleri Bakanlığı": {
-    "ok": false,
-    "error": "Not a recognized feed"
-  },
   "TCMB": {
     "ok": true,
     "count": 0
+  },
+  "Dışişleri Bakanlığı": {
+    "ok": false,
+    "error": "Not a recognized feed"
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
@@ -51,10 +51,6 @@
     "ok": true,
     "count": 17
   },
-  "MEB": {
-    "ok": false,
-    "error": "<urlopen error timed out>"
-  },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
     "count": 18
@@ -70,6 +66,10 @@
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -91,13 +91,13 @@
     "ok": true,
     "count": 0
   },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 90
-  },
   "Basın Bültenleri": {
     "ok": true,
     "count": 2
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 88
   },
   "Ticaret Bakanlığı": {
     "ok": true,

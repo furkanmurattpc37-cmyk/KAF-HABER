@@ -1,5 +1,26 @@
 [
   {
+    "id": "53add11c4850a2a9cd14",
+    "title": "Kahramanmaraş'ta iki otomobil çarpıştı: 7 yaralı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html",
+    "candidate": ""
+  },
+  {
+    "id": "ef8f9e2544a4b7829a50",
+    "title": "Endonezya'da 5,5 büyüklüğünde deprem",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html",
+    "candidate": ""
+  },
+  {
+    "id": "37e23fe1693888b8a965",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-0f1fff441b9132148950",
     "title": "–– 6831 Sayılı Orman Kanununun Ek 15 inci Maddesinin Uygulanmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -21,6 +42,55 @@
     "candidate": ""
   },
   {
+    "id": "rg-bfe1aa81951f2f2a445b",
+    "title": "–– İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9.htm",
+    "candidate": ""
+  },
+  {
+    "id": "5779fd13cf1649592c2f",
+    "title": "Uyuşturucu operasyonlarında yakalanan 15 kişi tutuklandı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html",
+    "candidate": ""
+  },
+  {
+    "id": "57ad6044cf5a991eff6a",
+    "title": "Nijerya'da difteri nedeniyle 118 kişi hayatını kaybetti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html",
+    "candidate": ""
+  },
+  {
+    "id": "c57e4b8a23d58e49bfed",
+    "title": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
+    "candidate": ""
+  },
+  {
+    "id": "525c608210f847932dc0",
+    "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html",
+    "candidate": ""
+  },
+  {
+    "id": "799668d6efa55d25f43a",
+    "title": "Bakan Gürlek'ten diploma açıklaması: Bütün kamera kayıtlarını inceledik, böyle bir şey yok",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-gurlekten-diploma-aciklamasi-butun-kamera-kayitlarini-inceledik-boyle-bir-sey-yok-967935.html",
+    "candidate": ""
+  },
+  {
+    "id": "746666285544a18829c8",
+    "title": "Bakan Gürlek, Denizli Adliyesi'nde yargı mensuplarıyla değerlendirme toplantısı yaptı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-gurlek-denizli-adliyesinde-yargi-mensuplariyla-degerlendirme-toplantisi-yapti-967934.html",
+    "candidate": ""
+  },
+  {
     "id": "c6227ff5e0f2ed80e7a1",
     "title": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
     "source": "TRT Haber – Dünya",
@@ -32,6 +102,13 @@
     "title": "11 ilde yeni nesil suç örgütlerine operasyon: 32 şüpheli gözaltına alındı",
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-32-supheli-gozaltina-alindi-967931.html",
+    "candidate": ""
+  },
+  {
+    "id": "31c0628059da424ab7ba",
+    "title": "11 ilde yeni nesil suç örgütlerine operasyon: 24 şüpheli tutuklandı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-supheli-tutuklandi-967931.html",
     "candidate": ""
   },
   {
@@ -924,13 +1001,6 @@
     "candidate": ""
   },
   {
-    "id": "37e23fe1693888b8a965",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
-  },
-  {
     "id": "18a60697586bb020ff19",
     "title": "PFDK Kararlar� TFF",
     "source": "TFF",
@@ -1013,6 +1083,13 @@
     "source": "MEB",
     "url": "https://www.meb.gov.tr/tetz-2027-uluslararasi-bulusma-programi039nin-ucuncusu-tunus039ta-duzenlendi/haber/42961/tr",
     "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/ba3832973a90a24c8643c046cb510dbb.jpg"
+  },
+  {
+    "id": "7ddce0d22793d86ae30d",
+    "title": "İZMİR İL EĞİTİM DEĞERLENDİRME TOPLANTISI, BAKAN TEKİN BAŞKANLIĞINDA YAPILDI",
+    "source": "MEB",
+    "url": "https://www.meb.gov.tr/izmir-il-egitim-degerlendirme-toplantisi-bakan-tekin-baskanliginda-yapildi/haber/42973/tr",
+    "candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/68a87aeb8749cad406f813a0890c1e19.jpg"
   },
   {
     "id": "rg-d792e6399407a74fb511",
@@ -12366,76 +12443,6 @@
     "title": "Bakan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
     "source": "TRT Haber – Ekonomi",
     "url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html",
-    "candidate": ""
-  },
-  {
-    "id": "2f49b358826b35ed2b5c",
-    "title": "Erzincan'da zincirleme kaza: 12 araçta hasar oluştu",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/erzincanda-zincirleme-kaza-12-aracta-hasar-olustu-966324.html",
-    "candidate": ""
-  },
-  {
-    "id": "5084af20e4eb5100e75b",
-    "title": "Türkiye'de İHA pilotu sayısı 1,9 milyonu aştı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/turkiyede-iha-pilotu-sayisi-19-milyonu-asti-966323.html",
-    "candidate": ""
-  },
-  {
-    "id": "237f27c2cdb8ccf7bd04",
-    "title": "Soğuktan kaçan çulluk ekmek fırınına sığındı",
-    "source": "TRT Haber – Yaşam",
-    "url": "https://www.trthaber.com/haber/yasam/soguktan-kacan-culluk-ekmek-firinina-sigindi-966322.html",
-    "candidate": ""
-  },
-  {
-    "id": "874626967210f5460784",
-    "title": "Küresel piyasalarda gözler merkez bankalarının faiz kararlarına çevrildi",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi-966320.html",
-    "candidate": ""
-  },
-  {
-    "id": "99a018f6b96e5351e996",
-    "title": "Türkiye'den İsrail'in, Suriye'deki saldırılarına tepki",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyedeki-saldirilarina-tepki-966321.html",
-    "candidate": ""
-  },
-  {
-    "id": "cdd06a7c329baea4b41b",
-    "title": "Af Örgütünden AB'ye İsrail uyarısı: Hükümetin değişmesi işgal gerçeğini değiştirmiyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/af-orgutunden-abye-israil-uyarisi-hukumetin-degismesi-isgal-gercegini-degistirmiyor-966318.html",
-    "candidate": ""
-  },
-  {
-    "id": "4bece80c69a7ae96d251",
-    "title": "\"Gerçek erkek\" arıyor",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/quentin-tarantino-hollywood-da-gercek-erkek-ariyor-3934398",
-    "candidate": "https://im.haberturk.com/l/2026/12/12/ver1797063408/3934398/jpg/200x113"
-  },
-  {
-    "id": "5b28ee277416f43e9c10",
-    "title": "Konutların ortak alanlarında şarj istasyonu kurulabilecek",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/konutlarin-ortak-alanlarinda-sarj-istasyonu-kurulabilecek-966319.html",
-    "candidate": ""
-  },
-  {
-    "id": "33c2e5c2e3d36a253ec6",
-    "title": "Bakan Işıkhan: 7'si kanser 12 yenilikçi ilacı daha geri ödeme kapsamına aldık",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-isikhan-7si-kanser-12-yenilikci-ilaci-daha-geri-odeme-kapsamina-aldik-966317.html",
-    "candidate": ""
-  },
-  {
-    "id": "51e80a2be77d939567d7",
-    "title": "Bakan Çiftçi: Yüzünü değiştirsen de akıbetini değiştiremezsin",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-yuzunu-degistirsen-de-akibetini-degistiremezsin-966315.html",
     "candidate": ""
   },
   {

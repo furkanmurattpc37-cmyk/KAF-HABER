@@ -25332,6 +25332,97 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "53add11c4850a2a9cd14",
+    "kind": "link",
+    "title": "Kahramanmaraş'ta iki otomobil çarpıştı: 7 yaralı",
+    "date": "2026-12-26T00:54:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kahramanmaraş'ın Onikişubat ilçesinde iki otomobilin çarpışması sonucu 7 kişi yaralandı."
+  },
+  {
+    "id": "ef8f9e2544a4b7829a50",
+    "kind": "link",
+    "title": "Endonezya'da 5,5 büyüklüğünde deprem",
+    "date": "2026-12-26T00:26:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Endonezya'da Sulawesi Adası'nın Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi."
+  },
+  {
+    "id": "37e23fe1693888b8a965",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-26",
+    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "5779fd13cf1649592c2f",
+    "kind": "link",
+    "title": "Uyuşturucu operasyonlarında yakalanan 15 kişi tutuklandı",
+    "date": "2026-12-25T22:45:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Mersin'de düzenlenen uyuşturucu operasyonlarında gözaltına alınan 15 şüpheli tutuklandı."
+  },
+  {
+    "id": "57ad6044cf5a991eff6a",
+    "kind": "link",
+    "title": "Nijerya'da difteri nedeniyle 118 kişi hayatını kaybetti",
+    "date": "2026-12-25T22:38:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Nijerya'nın kuzeyindeki Kano eyaletinde, difteri nedeniyle 118 kişi hayatını kaybetti."
+  },
+  {
+    "id": "c57e4b8a23d58e49bfed",
+    "kind": "link",
+    "title": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+    "date": "2026-12-25T21:50:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi."
+  },
+  {
+    "id": "525c608210f847932dc0",
+    "kind": "link",
+    "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+    "date": "2026-12-25T21:49:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Ulaştırma ve Altyapı Bakanlığı Sivil Havacılık Genel Müdürlüğüne (SHGM) Cengiz Paşaoğlu getirildi."
+  },
+  {
+    "id": "799668d6efa55d25f43a",
+    "kind": "link",
+    "title": "Bakan Gürlek'ten diploma açıklaması: Bütün kamera kayıtlarını inceledik, böyle bir şey yok",
+    "date": "2026-12-25T21:32:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-gurlekten-diploma-aciklamasi-butun-kamera-kayitlarini-inceledik-boyle-bir-sey-yok-967935.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Adalet Bakanı Akın Gürlek, \"İki hafta önce bir diploma olayı çıktı."
+  },
+  {
+    "id": "746666285544a18829c8",
+    "kind": "link",
+    "title": "Bakan Gürlek, Denizli Adliyesi'nde yargı mensuplarıyla değerlendirme toplantısı yaptı",
+    "date": "2026-12-25T21:19:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-gurlek-denizli-adliyesinde-yargi-mensuplariyla-degerlendirme-toplantisi-yapti-967934.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Adalet Bakanı Akın Gürlek, Denizli Adliyesi'nde hakim ve savcılarla değerlendirme toplantısı yaptı."
+  },
+  {
     "id": "c6227ff5e0f2ed80e7a1",
     "kind": "link",
     "title": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
@@ -25349,6 +25440,16 @@
     "url": "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-32-supheli-gozaltina-alindi-967931.html",
     "source": "TRT Haber – Türkiye",
     "category": "Gündem"
+  },
+  {
+    "id": "31c0628059da424ab7ba",
+    "kind": "link",
+    "title": "11 ilde yeni nesil suç örgütlerine operasyon: 24 şüpheli tutuklandı",
+    "date": "2026-12-25T20:54:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-supheli-tutuklandi-967931.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Ankara Cumhuriyet Başsavcılığınca yeni nesil suç örgütlerine yönelik yürütülen soruşturmalar kapsamında, Ankara merkezli 11 ilde düzenlenen operasyonda 24 şüpheli tutuklandı."
   },
   {
     "id": "43f6f7b3f2ac530bf59f",
@@ -26615,17 +26716,6 @@
     "excerpt": "Asgari Ücret Tespit Komisyonu kararı Resmi Gazete'de yayımladı."
   },
   {
-    "id": "37e23fe1693888b8a965",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-25",
-    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
-  },
-  {
     "id": "18a60697586bb020ff19",
     "kind": "link",
     "title": "PFDK Kararlar� TFF",
@@ -26738,6 +26828,16 @@
     "source": "MEB",
     "category": "Gündem",
     "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/ba3832973a90a24c8643c046cb510dbb.jpg"
+  },
+  {
+    "id": "7ddce0d22793d86ae30d",
+    "kind": "link",
+    "title": "İZMİR İL EĞİTİM DEĞERLENDİRME TOPLANTISI, BAKAN TEKİN BAŞKANLIĞINDA YAPILDI",
+    "date": "2026-12-25",
+    "url": "https://www.meb.gov.tr/izmir-il-egitim-degerlendirme-toplantisi-bakan-tekin-baskanliginda-yapildi/haber/42973/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/68a87aeb8749cad406f813a0890c1e19.jpg"
   },
   {
     "id": "605d1c851127ecbbf636",
@@ -42243,99 +42343,5 @@
     "source": "TRT Haber – Ekonomi",
     "category": "Ekonomi",
     "excerpt": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi."
-  },
-  {
-    "id": "2f49b358826b35ed2b5c",
-    "kind": "link",
-    "title": "Erzincan'da zincirleme kaza: 12 araçta hasar oluştu",
-    "date": "2026-12-12T08:52:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/erzincanda-zincirleme-kaza-12-aracta-hasar-olustu-966324.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Erzincan'da meydana gelen zincirleme trafik kazasında 12 araçta hasar oluştu."
-  },
-  {
-    "id": "5084af20e4eb5100e75b",
-    "kind": "link",
-    "title": "Türkiye'de İHA pilotu sayısı 1,9 milyonu aştı",
-    "date": "2026-12-12T08:32:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/turkiyede-iha-pilotu-sayisi-19-milyonu-asti-966323.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem"
-  },
-  {
-    "id": "237f27c2cdb8ccf7bd04",
-    "kind": "link",
-    "title": "Soğuktan kaçan çulluk ekmek fırınına sığındı",
-    "date": "2026-12-12T08:27:00+00:00",
-    "url": "https://www.trthaber.com/haber/yasam/soguktan-kacan-culluk-ekmek-firinina-sigindi-966322.html",
-    "source": "TRT Haber – Yaşam",
-    "category": "Yaşam",
-    "excerpt": "Ankara'nın Nallıhan ilçesinde çulluk kuşu soğuktan korunmak için bir ekmek fırınına girdi."
-  },
-  {
-    "id": "874626967210f5460784",
-    "kind": "link",
-    "title": "Küresel piyasalarda gözler merkez bankalarının faiz kararlarına çevrildi",
-    "date": "2026-12-12T08:25:00+00:00",
-    "url": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi-966320.html",
-    "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi"
-  },
-  {
-    "id": "99a018f6b96e5351e996",
-    "kind": "link",
-    "title": "Türkiye'den İsrail'in, Suriye'deki saldırılarına tepki",
-    "date": "2026-12-12T08:20:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyedeki-saldirilarina-tepki-966321.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem"
-  },
-  {
-    "id": "cdd06a7c329baea4b41b",
-    "kind": "link",
-    "title": "Af Örgütünden AB'ye İsrail uyarısı: Hükümetin değişmesi işgal gerçeğini değiştirmiyor",
-    "date": "2026-12-12T08:13:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/af-orgutunden-abye-israil-uyarisi-hukumetin-degismesi-isgal-gercegini-degistirmiyor-966318.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "4bece80c69a7ae96d251",
-    "kind": "link",
-    "title": "\"Gerçek erkek\" arıyor",
-    "date": "2026-12-12T08:11:37+00:00",
-    "url": "https://www.haberturk.com/magazin/foto/quentin-tarantino-hollywood-da-gercek-erkek-ariyor-3934398",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/12/ver1797063408/3934398/jpg/200x113",
-    "excerpt": "Filmlerinde Brad Pitt, Leonardo DiCaprio gibi yıldızlara yer veren Quentin Tarantino, Hollywood'da \"hayatı yaşamış gerçek erkeklerin\" eksikliğinden yakındı"
-  },
-  {
-    "id": "5b28ee277416f43e9c10",
-    "kind": "link",
-    "title": "Konutların ortak alanlarında şarj istasyonu kurulabilecek",
-    "date": "2026-12-12T08:07:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/konutlarin-ortak-alanlarinda-sarj-istasyonu-kurulabilecek-966319.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem"
-  },
-  {
-    "id": "33c2e5c2e3d36a253ec6",
-    "kind": "link",
-    "title": "Bakan Işıkhan: 7'si kanser 12 yenilikçi ilacı daha geri ödeme kapsamına aldık",
-    "date": "2026-12-12T07:51:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-isikhan-7si-kanser-12-yenilikci-ilaci-daha-geri-odeme-kapsamina-aldik-966317.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem"
-  },
-  {
-    "id": "51e80a2be77d939567d7",
-    "kind": "link",
-    "title": "Bakan Çiftçi: Yüzünü değiştirsen de akıbetini değiştiremezsin",
-    "date": "2026-12-12T07:44:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-yuzunu-degistirsen-de-akibetini-degistiremezsin-966315.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem"
   }
 ]
