@@ -1,5 +1,12 @@
 [
   {
+    "id": "37e23fe1693888b8a965",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-275ee4c9fbe8191c4426",
     "title": "–– Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği",
     "source": "Resmî Gazete",
@@ -11,6 +18,20 @@
     "title": "–– Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "bce86610f61968cd66b0",
+    "title": "Kaza yapan alkollü sürücünün ehliyetine 6 ay el konuldu",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html",
+    "candidate": ""
+  },
+  {
+    "id": "86d1c2190b5c5ee57cea",
+    "title": "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html",
     "candidate": ""
   },
   {
@@ -544,13 +565,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html",
     "candidate": ""
-  },
-  {
-    "id": "37e23fe1693888b8a965",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "fae0c934825efa601362",
@@ -12437,20 +12451,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/trump-putinin-g20-zirvesine-cevrim-ici-katilacagini-soyledi-966391.html",
     "candidate": ""
-  },
-  {
-    "id": "4103e1e5168d2291e328",
-    "title": "Dereköy Sınır Kapısı'nda kar nedeniyle 1 kilometrelik araç kuyruğu",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/derekoy-sinir-kapisinda-kar-nedeniyle-1-kilometrelik-arac-kuyrugu-966387.html",
-    "candidate": ""
-  },
-  {
-    "id": "8b57650e6f078208dd48",
-    "title": "\"Setteki ego bana işlemiyor\"",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/basak-parlak-setteki-ego-bana-islemiyor-3934570",
-    "candidate": "https://im.haberturk.com/l/2026/12/13/ver1797144954/3934570/jpg/200x113"
   },
   {
     "id": "rg-824a6c4ba99e24979299",

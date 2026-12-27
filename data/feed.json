@@ -25332,6 +25332,36 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "37e23fe1693888b8a965",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2026-12-27",
+    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "bce86610f61968cd66b0",
+    "kind": "link",
+    "title": "Kaza yapan alkollü sürücünün ehliyetine 6 ay el konuldu",
+    "date": "2026-12-26T23:58:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kayseri'de KASKİ ekibinin park halindeki kamyonetine çarpan otomobilin alkollü sürücüsüne 25 bin lira para cezası kesilirken, sürücünün ehliyetine de 6 ay süreyle el konuldu."
+  },
+  {
+    "id": "86d1c2190b5c5ee57cea",
+    "kind": "link",
+    "title": "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı",
+    "date": "2026-12-26T23:48:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
     "id": "ede59e8bcf152e1db0be",
     "kind": "link",
     "title": "İstanbul'da bir binada patlama",
@@ -25339,7 +25369,7 @@
     "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html",
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
-    "excerpt": "İstanbul Pendik'te bir binada henüz bilinmeyen nedenle patlama meydana geldi."
+    "excerpt": "İstanbul'un Pendik ilçesinde 5 katlı binanın girişinde meydana gelen patlamada 1'i ağır 4 kişi yaralandı."
   },
   {
     "id": "c06e56730d5d8c6dfb17",
@@ -26089,17 +26119,6 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "Endonezya'da Sulawesi Adası'nın Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi."
-  },
-  {
-    "id": "37e23fe1693888b8a965",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-26",
-    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "fae0c934825efa601362",
@@ -42326,26 +42345,5 @@
     "source": "TRT Haber – Dünya",
     "category": "Dünya",
     "excerpt": "ABD Başkanı Donald Trump, Rusya Devlet Başkanı Vladimir Putin'in, Florida eyaletinin Miami kentinde gelecek hafta düzenlenecek G20 Zirvesi'ne Zoom üzerinden çevrim içi katılacağını bildirdi."
-  },
-  {
-    "id": "4103e1e5168d2291e328",
-    "kind": "link",
-    "title": "Dereköy Sınır Kapısı'nda kar nedeniyle 1 kilometrelik araç kuyruğu",
-    "date": "2026-12-13T06:57:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/derekoy-sinir-kapisinda-kar-nedeniyle-1-kilometrelik-arac-kuyrugu-966387.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Kırklareli'nde etkili olan kar yağışı nedeniyle Bulgaristan'a açılan Dereköy Sınır Kapısı'nda yaklaşık 1 kilometrelik araç kuyruğu oluştu."
-  },
-  {
-    "id": "8b57650e6f078208dd48",
-    "kind": "link",
-    "title": "\"Setteki ego bana işlemiyor\"",
-    "date": "2026-12-13T06:55:58+00:00",
-    "url": "https://www.haberturk.com/magazin/basak-parlak-setteki-ego-bana-islemiyor-3934570",
-    "source": "Habertürk – Magazin",
-    "category": "Magazin",
-    "image_candidate": "https://im.haberturk.com/l/2026/12/13/ver1797144954/3934570/jpg/200x113",
-    "excerpt": "Oyuncu Başak Parlak, zaman zaman setlerde yaşanabilen ego savaşlarıyla ilgili sorulara \"Ben böyle bir hal gördüğümde kendimi hemen geri çeken bir insanım."
   }
 ]
