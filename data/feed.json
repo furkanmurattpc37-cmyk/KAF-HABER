@@ -25332,6 +25332,84 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "f6e1d5ab31cf3ec9f6fc",
+    "kind": "link",
+    "title": "İran: Hürmüz Boğazı'nın doğusunda bugüne kadar 112'den fazla gemi hasar gördü",
+    "date": "2026-12-27T20:06:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu-968058.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
+    "id": "1e36928746dcd4182d74",
+    "kind": "link",
+    "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar engeli",
+    "date": "2026-12-27T19:29:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Konya ve Isparta'nın bazı ilçelerinde etkili olan yoğun kar yağışı nedeniyle eğitime bir gün ara verildi."
+  },
+  {
+    "id": "48c3bb71139d6590d127",
+    "kind": "link",
+    "title": "Türkiye'nin de aralarında bulunduğu 6 ülkeden Sudan açıklaması",
+    "date": "2026-12-27T19:03:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi-968056.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "38f689caab2d41f663d7",
+    "kind": "link",
+    "title": "Fatih'te klima ünitesinin patlaması sonucu evde yangın çıktı",
+    "date": "2026-12-27T18:49:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/fatihte-klima-unitesinin-patlamasi-sonucu-evde-yangin-cikti-968055.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "İstanbul Fatih'te 3 katlı binanın giriş katındaki klima dış ünitesinin patlaması nedeniyle çıkan yangın evde hasara neden oldu."
+  },
+  {
+    "id": "a65deca31bd8648fdef8",
+    "kind": "link",
+    "title": "Bakan Göktaş: Çocuklarımızı gerçek dünyada koruduğumuz gibi dijital dünyada da korumalıyız",
+    "date": "2026-12-27T17:22:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, \"Hedefimiz çocukları dijital dünyadan uzaklaştırmak değil, risklerden koruyarak bu dünyanın imkanlarından güvenle yararlanmalarını sağlamak."
+  },
+  {
+    "id": "3ff746c8f034e013f616",
+    "kind": "link",
+    "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+    "date": "2026-12-27T17:20:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin'in karşılaştığı Halkbank Kadınlar Türkiye Kupası finali olaylar nedeniyle ertelendi."
+  },
+  {
+    "id": "43dcf817fb80b291bd1a",
+    "kind": "link",
+    "title": "Antalya'da temelinde toprak kayması yaşanan 2 bina tedbiren boşaltıldı",
+    "date": "2026-12-27T16:37:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/antalyada-temelinde-toprak-kaymasi-yasanan-2-bina-tedbiren-bosaltildi-968052.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Antalya'nın Muratpaşa ilçesinde sağanak sonucu toprak kayması yaşanan 2 bina tedbir amaçlı tahliye edildi."
+  },
+  {
+    "id": "076f3f9c6181719191fe",
+    "kind": "link",
+    "title": "Türkşeker 259 sürekli işçi alacak",
+    "date": "2026-12-27T16:34:00+00:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
+    "source": "TRT Haber – Ekonomi",
+    "category": "Ekonomi",
+    "excerpt": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı yapacak."
+  },
+  {
     "id": "897811326e707bcfc99c",
     "kind": "link",
     "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
@@ -25340,6 +25418,16 @@
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
     "excerpt": "Ankara'da uyuşturucu ticaretinin önlenmesine yönelik son bir haftada düzenlenen operasyonlarda yakalanan 77 zanlıdan 31'i tutuklandı."
+  },
+  {
+    "id": "8dbc49ad39d317a954a7",
+    "kind": "link",
+    "title": "Kars'ta öğretmenevinde yangın çıktı",
+    "date": "2026-12-27T15:33:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Kars'ın Selim ilçesindeki öğretmenevinde çıkan yangında mahsur kalan 3 kişi itfaiye ekiplerince tahliye edildi."
   },
   {
     "id": "b016949d90ceb583d505",
@@ -25950,6 +26038,16 @@
     "source": "MEB",
     "category": "Gündem",
     "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/16b79ce3037a7b030411236c6902f624.jpg"
+  },
+  {
+    "id": "1c8a39adec3e8d008dca",
+    "kind": "link",
+    "title": "BAKAN TEKİN, ÜLKE TV'DE EĞİTİM GÜNDEMİNE DAİR SORULARI YANITLADI",
+    "date": "2026-12-27",
+    "url": "https://www.meb.gov.tr/bakan-tekin-ulke-tv039de-egitim-gundemine-dair-sorulari-yanitladi/haber/42984/tr",
+    "source": "MEB",
+    "category": "Gündem",
+    "image_candidate": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_12/d6b0794b57baf77efaf150fa1f53d557.jpg"
   },
   {
     "id": "bce86610f61968cd66b0",
@@ -42262,102 +42360,5 @@
     "url": "https://www.trthaber.com/haber/dunya/filistin-asilli-milletvekili-hukumet-karsiti-gosterilerdeki-olum-cagrilarindan-katil-netanyahuyu-sorumlu-tuttu-966456.html",
     "source": "TRT Haber – Dünya",
     "category": "Dünya"
-  },
-  {
-    "id": "042bce212b086cfd78a6",
-    "kind": "link",
-    "title": "Ürdün Dışişleri Bakanı Safedi: Netanyahu politikalarının yıkıcı sonuçları ele alınmalı",
-    "date": "2026-12-14T04:06:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/urdun-disisleri-bakani-safedi-netanyahu-politikalarinin-yikici-sonuclari-ele-alinmali-966455.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "1d054ef7f0975ebc378f",
-    "kind": "link",
-    "title": "Gazze'de saldırılarda yaralanan 43 bin Filistinli rehabilitasyon ve protez desteği bekliyor",
-    "date": "2026-12-14T04:03:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/gazzede-saldirilarda-yaralanan-43-bin-filistinli-rehabilitasyon-ve-protez-destegi-bekliyor-966454.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "İsrail'in Ekim 2023'ten bu yana Gazze Şeridi'ne düzenlediği saldırılarda yaklaşık 43 bin Filistinlinin uzun süreli rehabilitasyona ihtiyaç duyacak şekilde yaralandığı belirtildi."
-  },
-  {
-    "id": "984138e3e2b368d832aa",
-    "kind": "link",
-    "title": "Park halindeki tıra çarpan otomobilde 4 kişi yaşamını yitirdi",
-    "date": "2026-12-14T04:03:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/park-halindeki-tira-carpan-otomobilde-4-kisi-yasamini-yitirdi-966453.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Tekirdağ'da otomobil park halindeki tırın dorsesine çarptı."
-  },
-  {
-    "id": "044aadac062262b2566f",
-    "kind": "link",
-    "title": "Terörist İsrail, Kudüs'teki tarihi Müslüman mezarlığında kazı yaparak mezarları tahrip ediyor",
-    "date": "2026-12-14T03:55:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/terorist-israil-kudusteki-tarihi-musluman-mezarliginda-kazi-yaparak-mezarlari-tahrip-ediyor-966452.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "dbe6b9e8b44884e2a93e",
-    "kind": "link",
-    "title": "Meclis'te bütçe maratonunda son hafta",
-    "date": "2026-12-14T03:54:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/mecliste-butce-maratonunda-son-hafta-966451.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Meclis'te yaklaşık iki aydır süren bütçe maratonunda son haftaya girildi."
-  },
-  {
-    "id": "05dbfdb3cc3d0c84739b",
-    "kind": "link",
-    "title": "Düzce'de toprak kayması: 10 katlı bina boşaltıldı",
-    "date": "2026-12-14T03:42:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/duzcede-toprak-kaymasi-10-katli-bina-bosaltildi-966448.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Düzce'de çoğunlukla öğrencilerin oturduğu 10 katlı ve 56 daireli apartmanın arka kısmında toprak kayması meydana geldi."
-  },
-  {
-    "id": "82817857a34fca929768",
-    "kind": "link",
-    "title": "Yunanistan'da muhalefet, Başbakan Miçotakis'in dinleme skandalına sessiz kalmasına tepkili",
-    "date": "2026-12-14T03:41:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-basbakan-micotakisin-dinleme-skandalina-sessiz-kalmasina-tepkili-966449.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "8f50e07c27f9f9980f6b",
-    "kind": "link",
-    "title": "İsrail hapishanesinde Filistinli esir, duvara Filistin yazdığı gerekçesiyle 15 gardiyan tarafından darbedildi",
-    "date": "2026-12-14T03:29:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/israil-hapishanesinde-filistinli-esir-duvara-filistin-yazdigi-gerekcesiyle-15-gardiyan-tarafindan-darbedildi-966447.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Katil İsrail'in Negev Hapishanesi'nde 15 gardiyan, yatağının yanındaki hücre duvarına \"Filistin\" yazdığı gerekçesiyle Filistinli bir esiri ağır şekilde darbetti."
-  },
-  {
-    "id": "bb35f94a643a0e5b4e3c",
-    "kind": "link",
-    "title": "Siber Güvenlik Başkanlığı 255 personel alacak",
-    "date": "2026-12-14T03:21:00+00:00",
-    "url": "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
-    "source": "TRT Haber – Ekonomi",
-    "category": "Ekonomi",
-    "excerpt": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığınca çeşitli pozisyonlarda 255 personel istihdam edilecek."
-  },
-  {
-    "id": "4dff5c5cf1077c86ea21",
-    "kind": "link",
-    "title": "Samsun'da otomobil 30 metrelik uçurumdan yuvarlandı: 1 ölü, 5 yaralı",
-    "date": "2026-12-14T03:14:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/samsunda-otomobil-30-metrelik-ucurumdan-yuvarlandi-1-olu-5-yarali-966444.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Samsun'un Vezirköprü ilçesinde kontrolden çıkan bir araç dere yatağına devrildi."
   }
 ]
