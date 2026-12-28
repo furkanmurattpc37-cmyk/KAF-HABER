@@ -1,11 +1,11 @@
 {
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
@@ -25,7 +25,7 @@
   },
   "NASA Earth Observatory": {
     "ok": true,
-    "count": 3
+    "count": 2
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -51,10 +51,6 @@
     "ok": true,
     "count": 16
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
     "count": 19
@@ -70,6 +66,10 @@
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 0
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
@@ -91,16 +91,16 @@
     "ok": true,
     "count": 0
   },
-  "PİHA – Abone RSS": {
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 88
+    "count": 6
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 2
   },
-  "Ticaret Bakanlığı": {
+  "PİHA – Abone RSS": {
     "ok": true,
-    "count": 6
+    "count": 85
   }
 }
