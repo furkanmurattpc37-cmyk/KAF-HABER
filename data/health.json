@@ -7,13 +7,13 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Ankara Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 6
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": true,
     "count": 0
+  },
+  "Ankara Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 6
   },
   "TFF": {
     "ok": true,
@@ -51,6 +51,10 @@
     "ok": true,
     "count": 16
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
     "count": 19
@@ -59,19 +63,15 @@
     "ok": true,
     "count": 15
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
-    "ok": true,
-    "count": 6
-  },
   "Press Haber Ajansı – RSS": {
+    "ok": true,
+    "count": 0
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 0
   },
@@ -91,16 +91,16 @@
     "ok": true,
     "count": 0
   },
-  "Press Haber Ajansı – Ücretsiz API": {
-    "ok": true,
-    "count": 0
-  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 85
+    "count": 88
   },
   "Basın Bültenleri": {
-    "ok": false,
-    "error": "<urlopen error timed out>"
+    "ok": true,
+    "count": 2
+  },
+  "Ticaret Bakanlığı": {
+    "ok": true,
+    "count": 6
   }
 }

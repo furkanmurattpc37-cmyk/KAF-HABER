@@ -1,5 +1,96 @@
 [
   {
+    "id": "37e23fe1693888b8a965",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "rg-485a9d8f16f34dcdb7c5",
+    "title": "–– Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-1.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-796829cd1ea1678b17ef",
+    "title": "–– Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-2.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-2d736cf1dfaa6d2f62f9",
+    "title": "–– İstanbul Arel Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "2ce41bd3b7953e50caf8",
+    "title": "DiazCanel: ABD'nin Küba'ya yönelik olası saldırısının hiçbir haklı gerekçesi olamaz",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/diaz-canel-abdnin-kubaya-yonelik-olasi-saldirisinin-hicbir-hakli-gerekcesi-olamaz-968065.html",
+    "candidate": ""
+  },
+  {
+    "id": "594cc4549b0a535c8e4b",
+    "title": "Suudi Arabistan'ın Yemen'e yönelik saldırılarında 1 çocuk hayatını kaybetti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-968064.html",
+    "candidate": ""
+  },
+  {
+    "id": "574e4b7ceb7a1472a049",
+    "title": "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalamayacak",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacak-968063.html",
+    "candidate": ""
+  },
+  {
+    "id": "6d17d80f7a8a358b66f4",
+    "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html",
+    "candidate": ""
+  },
+  {
+    "id": "usgs-a1149b6ef40c98b67825",
+    "title": "USGS deprem kaydı: 4,9 büyüklüğünde deprem (35,53°, 26,61°)",
+    "source": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww",
+    "candidate": ""
+  },
+  {
+    "id": "usgs-d3597300669a7c166b53",
+    "title": "USGS deprem kaydı: 5,3 büyüklüğünde deprem (35,64°, 26,53°)",
+    "source": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
+    "candidate": ""
+  },
+  {
+    "id": "usgs-9bb2af084e0f2d72c2c7",
+    "title": "USGS deprem kaydı: 4,9 büyüklüğünde deprem (35,59°, 26,57°)",
+    "source": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi",
+    "candidate": ""
+  },
+  {
+    "id": "f4d5a0fdbfc943c4357a",
+    "title": "Bakan Memişoğlu: Uzaktan Hasta Değerlendirme Sistemi kapsamında 336 bin 489 muayene yapıldı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-memisoglu-uzaktan-hasta-degerlendirme-sistemi-kapsaminda-336-bin-489-muayene-yapildi-968060.html",
+    "candidate": ""
+  },
+  {
+    "id": "eed33e5b719298994ff4",
+    "title": "Bakan Tekin: Şu an için ara tatilleri kaldırmak gündemimizde yok",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-tekin-su-an-icin-ara-tatilleri-kaldirmak-gundemimizde-yok-968059.html",
+    "candidate": ""
+  },
+  {
     "id": "f6e1d5ab31cf3ec9f6fc",
     "title": "İran: Hürmüz Boğazı'nın doğusunda bugüne kadar 112'den fazla gemi hasar gördü",
     "source": "TRT Haber – Dünya",
@@ -474,13 +565,6 @@
     "source": "TRT Haber – Türkiye",
     "url": "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html",
     "candidate": ""
-  },
-  {
-    "id": "37e23fe1693888b8a965",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "a53ca89d6e8c25e6a74f",
@@ -12394,48 +12478,6 @@
     "title": "Meta platformlarında küresel erişim sorunu",
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/meta-platformlarinda-kuresel-erisim-sorunu-966461.html",
-    "candidate": ""
-  },
-  {
-    "id": "42a087304773a47479c5",
-    "title": "Sıcaklıklar mevsim normallerinin altında seyredecek, yağışlar sürecek",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/sicakliklar-mevsim-normallerinin-altinda-seyredecek-yagislar-surecek-966462.html",
-    "candidate": ""
-  },
-  {
-    "id": "11bdcb7d89995ccefb93",
-    "title": "İngiliz askerlerinin Afganistan'daki infaz iddialarına dair fotoğraflar 15 yıl sonra ilk kez incelenecek",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/ingiliz-askerlerinin-afganistandaki-infaz-iddialarina-dair-fotograflar-15-yil-sonra-ilk-kez-incelenecek-966460.html",
-    "candidate": ""
-  },
-  {
-    "id": "414340fa029539299da2",
-    "title": "İşgalci İsrail, Doğu Kudüs'te 122 birimlik yasa dışı yerleşim planını ilerletiyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/isgalci-israil-dogu-kuduste-122-birimlik-yasa-disi-yerlesim-planini-ilerletiyor-966459.html",
-    "candidate": ""
-  },
-  {
-    "id": "7265b28f74688609835d",
-    "title": "Çin'in Gansu eyaletindeki 5,8 büyüklüğünde depremde 61 kişi öldü",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/cinin-gansu-eyaletindeki-58-buyuklugunde-depremde-61-kisi-oldu-966458.html",
-    "candidate": ""
-  },
-  {
-    "id": "f6e5ec70e9a56f637086",
-    "title": "Belçika'da onlarca genç, yılbaşı gecesi kargaşa ihtimalini önlemek için ev hapsinde tutulacak",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/belcikada-onlarca-genc-yilbasi-gecesi-kargasa-ihtimalini-onlemek-icin-ev-hapsinde-tutulacak-966457.html",
-    "candidate": ""
-  },
-  {
-    "id": "ae3bcc91941ac9d0b66a",
-    "title": "Filistin asıllı milletvekili, hükümet karşıtı gösterilerdeki ölüm çağrılarından katil Netanyahu'yu sorumlu tuttu",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/filistin-asilli-milletvekili-hukumet-karsiti-gosterilerdeki-olum-cagrilarindan-katil-netanyahuyu-sorumlu-tuttu-966456.html",
     "candidate": ""
   },
   {
