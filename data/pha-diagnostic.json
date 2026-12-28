@@ -1,10 +1,8 @@
 {
-  "filtered_items": 0,
-  "archive_items": 8,
-  "archive_total": 8,
-  "accepted": 0,
+  "filtered_items": 1,
+  "archive_items": 0,
+  "archive_total": null,
+  "accepted": 1,
   "invalid_id": 0,
-  "rejected": {
-    "outside_date_window": 8
-  }
+  "rejected": {}
 }

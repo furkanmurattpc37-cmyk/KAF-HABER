@@ -1659,6 +1659,11 @@
     "bytes": 150116,
     "phash": "cea0b1ce6e221b3d"
   },
+  "tcmb-kur-2026-12-28": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
+  },
   "piha-c5a841065a5734b8a5b64917": {
     "status": "cached",
     "bytes": 117834,
@@ -2233,6 +2238,11 @@
     "status": "cached",
     "bytes": 32696,
     "phash": "caca37ab146913b5"
+  },
+  "ad9fc5d50f7953efa835": {
+    "status": "cached",
+    "bytes": 158040,
+    "phash": "fa64845c930ed16f"
   },
   "0db2459d38ded7e9ac7d": {
     "status": "cached",
@@ -4268,54 +4278,203 @@
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
   },
   "piha-175d2727dc6ca2a6d848d67a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-denizlide-amator-sporculara-ucretsiz-fizyoterapist-destegi-519005.webp",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
   },
-  "5a460acca02551f39b1a": {
-    "status": "download_failed",
-    "error": "Invalid or tiny source image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Armada_LNG_Mediterrana_-_front_view.jpg",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+  "piha-b55bed54495a6a76981698ef": {
+    "status": "cached",
+    "bytes": 340832,
+    "phash": "ca35153ae1cbf40d"
+  },
+  "piha-038acc3e46a03edec0fa7794": {
+    "status": "cached",
+    "bytes": 17110,
+    "phash": "be3f9223cf36c810"
+  },
+  "piha-7dad3db43f0823b57320c09d": {
+    "status": "cached",
+    "bytes": 105340,
+    "phash": "c970862db9f71e18"
+  },
+  "piha-4ee865bce8a0dbe10bb9b1fb": {
+    "status": "cached",
+    "bytes": 42874,
+    "phash": "94d66b8db2f26d08"
+  },
+  "piha-e02e7f4f03851c7555ff2020": {
+    "status": "cached",
+    "bytes": 102578,
+    "phash": "8a31e55ed952760d"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
   },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
+  },
+  "piha-ded72a3a97e55c7d89641398": {
+    "status": "cached",
+    "bytes": 216206,
+    "phash": "dbe1b4d0e39b8982"
+  },
+  "fb8b89ee32d10cf226af": {
+    "status": "cached",
+    "bytes": 19860,
+    "phash": "d93825879a1dcbc9"
+  },
+  "piha-9f2c3efb3bb46331767721a0": {
+    "status": "cached",
+    "bytes": 28050,
+    "phash": "a2ea9520ad3f1d36"
+  },
+  "piha-296bc7e167bf01d0dbfd9b0e": {
+    "status": "cached",
+    "bytes": 37542,
+    "phash": "8b4ad25bb1842f97"
+  },
+  "piha-fdcc7d5f928f1f7d36511a89": {
+    "status": "cached",
+    "bytes": 53628,
+    "phash": "d84f3412772c9c7c"
   },
   "piha-efb3d339cf967518ec542664": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261223-tmodan-ureticilere-2-milyar-746-milyon-tl-odeme-290462.webp",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
   },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
+  },
+  "piha-f18caea558d52c62365e6500": {
+    "status": "cached",
+    "bytes": 46310,
+    "phash": "8e01335ed12d1fc7"
+  },
+  "piha-5530b63a738437e9fd73ed58": {
+    "status": "cached",
+    "bytes": 156564,
+    "phash": "9dd31d491ff25850"
+  },
+  "piha-a3c6c0691143b3e0628f2b48": {
+    "status": "cached",
+    "bytes": 70918,
+    "phash": "ffc0422ff482722d"
+  },
+  "piha-60a0cc2fe6f4cee41ac13a69": {
+    "status": "cached",
+    "bytes": 137756,
+    "phash": "fcb6832bed0550d2"
+  },
+  "piha-ab1f287e5d763d88f8292d63": {
+    "status": "cached",
+    "bytes": 68414,
+    "phash": "dad368870c28a9df"
+  },
+  "piha-20c31c25be490e297a0b06ba": {
+    "status": "cached",
+    "bytes": 27168,
+    "phash": "c7dd04fcf382ac22"
+  },
+  "piha-3066259e4a10355090dc15b6": {
+    "status": "cached",
+    "bytes": 92292,
+    "phash": "cd9294e3ebe1a12c"
+  },
+  "piha-a5e4355ba9b7bb1b98a24c73": {
+    "status": "cached",
+    "bytes": 337120,
+    "phash": "d3e49a9399944d8b"
+  },
+  "piha-3de8a8edab205e084457572f": {
+    "status": "cached",
+    "bytes": 131476,
+    "phash": "c13e9f51469f23d0"
+  },
+  "piha-2396810b0082448645fb3f6f": {
+    "status": "cached",
+    "bytes": 263494,
+    "phash": "8296ddc1cacf88f4"
+  },
+  "piha-c539e25b4191388e6f41f818": {
+    "status": "cached",
+    "bytes": 178714,
+    "phash": "ab7654699193e5a4"
+  },
+  "piha-db6c85cb3fffc37ef9917e79": {
+    "status": "cached",
+    "bytes": 47668,
+    "phash": "8648b3e70c59b17e"
+  },
+  "piha-0f265c3d48994fa59bdb8b85": {
+    "status": "cached",
+    "bytes": 188616,
+    "phash": "87e7b1e5650a8c56"
+  },
+  "piha-e08d5e4cebe1417ebd050d95": {
+    "status": "cached",
+    "bytes": 188568,
+    "phash": "95b0d1ce6f23b116"
+  },
+  "piha-c768fd6b01239dc66855ec76": {
+    "status": "cached",
+    "bytes": 76308,
+    "phash": "9cd8b8e4a1bfca88"
+  },
+  "piha-01ca8552b63a04c252e79127": {
+    "status": "cached",
+    "bytes": 300608,
+    "phash": "c156de30cefe8924"
+  },
+  "piha-84c9f3a9dd3e6cf0a9d17c1f": {
+    "status": "cached",
+    "bytes": 240244,
+    "phash": "97cddac38c95a0aa"
+  },
+  "piha-45ffb434e85bc0668620402d": {
+    "status": "cached",
+    "bytes": 74898,
+    "phash": "bf81fef6a044c590"
+  },
+  "piha-585d452e280facb8db8b263b": {
+    "status": "cached",
+    "bytes": 27118,
+    "phash": "976d942112b66adb"
+  },
+  "piha-d2ba385fd246d821e550a5c3": {
+    "status": "cached",
+    "bytes": 21706,
+    "phash": "c284e93b73d78ca8"
+  },
+  "piha-5d415e995b0be4687f632752": {
+    "status": "cached",
+    "bytes": 55044,
+    "phash": "dce6231d1e04db39"
   },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261217-denizli-buyuksehir-belediyesinden-colyak-hastalarina-ramazan-destegi-813159.webp",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
   },
   "piha-261830b6cde1ca3c1a611d51": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261215-4-mevsim-ordu-fotograf-yarismasi-6nci-kez-duzenleniyor-523280.webp",
-    "checked": "2026-12-28T00:51:23.288346+00:00"
+    "checked": "2026-12-28T18:50:48.914979+00:00"
   }
 }

@@ -1,5 +1,47 @@
 [
   {
+    "id": "usgs-76863102549ab3c6521d",
+    "kind": "original",
+    "title": "USGS deprem kaydı: 5,0 büyüklüğünde deprem (35,47°, 26,60°)",
+    "date": "2026-12-28T11:26:32+00:00",
+    "source": "USGS",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz",
+    "spot": "ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle 28.12.2026 14:26 itibarıyla 5,0 büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları 35,469° enlem, 26,602° boylam olarak bildirildi.",
+    "body": [
+      "## Depremin ölçüm bilgileri",
+      "USGS kataloğunda hesaplanan odak derinliği 10,0 kilometre. Olayın büyüklüğü 5,0 olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.",
+      "## Kaydın kapsamı",
+      "Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.",
+      "## Resmî kaynaklar",
+      "USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 124
+  },
+  {
+    "id": "usgs-c795bad00697e71cc65a",
+    "kind": "original",
+    "title": "USGS deprem kaydı: 5,0 büyüklüğünde deprem (35,57°, 26,56°)",
+    "date": "2026-12-28T10:27:14+00:00",
+    "source": "USGS",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
+    "spot": "ABD Jeoloji Araştırmaları Kurumu (USGS), Türkiye saatiyle 28.12.2026 13:27 itibarıyla 5,0 büyüklüğünde bir deprem kaydetti. Merkez üssü koordinatları 35,572° enlem, 26,555° boylam olarak bildirildi.",
+    "body": [
+      "## Depremin ölçüm bilgileri",
+      "USGS kataloğunda hesaplanan odak derinliği 10,0 kilometre. Olayın büyüklüğü 5,0 olarak kayıtlara geçti. Konum bilgisi enlem ve boylam değerleriyle verilmiştir; bu değerler ülke veya il sınırları hakkında tek başına kesin bir açıklama değildir.",
+      "## Kaydın kapsamı",
+      "Büyüklük ve derinlik verileri sismolojik ölçümleri ifade eder. Bir depremin hissedilme düzeyi ve meydana getirebileceği etkiler yerel koşullara göre değişebilir. Bu otomatik kayıt, hasar veya can kaybı bildirimi değildir.",
+      "## Resmî kaynaklar",
+      "USGS olay sayfası güncellenebilir; ölçümler sonraki incelemelerde değişebilir. Türkiye’deki olaylar için AFAD’ın resmi açıklamaları da takip edilmelidir. Bu metin USGS sayısal kayıtlarından KAF Haber veri servisi tarafından hazırlanmıştır."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 124
+  },
+  {
     "id": "rg-485a9d8f16f34dcdb7c5",
     "kind": "official",
     "title": "–– Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği",
@@ -517,6 +559,33 @@
     ],
     "content_type": "Resmî mevzuat metni",
     "word_count": 5458
+  },
+  {
+    "id": "tcmb-kur-2026-12-28",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 28.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-28",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/28122026.xml",
+    "spot": "TCMB tarafından 28.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,6504 TL, euro 55,1721 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,6504 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.165,04 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 55,1721 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.517,21 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 66,0506 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.605,06 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-25 tarihli 51,5492 TL seviyesinden 51,6504 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,20 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-25 tarihli 55,1722 TL seviyesinden 55,1721 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,00 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-25 tarihli 66,0705 TL seviyesinden 66,0506 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,03 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
   },
   {
     "id": "usgs-a1149b6ef40c98b67825",
