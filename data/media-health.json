@@ -4429,52 +4429,187 @@
     "bytes": 216674,
     "phash": "8f8ec259a4c6d339"
   },
+  "piha-4ef6339d0c27d76cf427ccc4": {
+    "status": "cached",
+    "bytes": 86334,
+    "phash": "99ccd46e91926e0f"
+  },
   "0f17abd4c9c0f0ba69c3": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/COP31_-_Kemal_Memi%C5%9Fo%C4%9Flu_01_%28cropped%29.jpg",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
   },
   "piha-175d2727dc6ca2a6d848d67a": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261113-denizlide-amator-sporculara-ucretsiz-fizyoterapist-destegi-519005.webp",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
+  },
+  "piha-c1164197e90742f15e116b70": {
+    "status": "cached",
+    "bytes": 74646,
+    "phash": "99e564989667619d"
+  },
+  "piha-1006316c97cd53f71a6dc7a6": {
+    "status": "cached",
+    "bytes": 68698,
+    "phash": "d4c65a87d82b9dc4"
+  },
+  "piha-47c8e28326cf0e0194e82300": {
+    "status": "cached",
+    "bytes": 173790,
+    "phash": "d22abb4b35c07dc4"
   },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
   },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
+  },
+  "piha-5ee2b75f4cfe789baec6fa7b": {
+    "status": "cached",
+    "bytes": 180790,
+    "phash": "d90bb23a9bd4a0b9"
+  },
+  "piha-4ed3ed0925cdbdc09e4269e5": {
+    "status": "cached",
+    "bytes": 136362,
+    "phash": "80858737e1d3ed35"
+  },
+  "piha-c3383c57baae50b190255ea6": {
+    "status": "cached",
+    "bytes": 93068,
+    "phash": "e9a73669497b5310"
   },
   "piha-efb3d339cf967518ec542664": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261223-tmodan-ureticilere-2-milyar-746-milyon-tl-odeme-290462.webp",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
   },
   "piha-6f1086b8e3f99537c414a163": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
+  },
+  "piha-7a019c65f2568e66a8b1ef44": {
+    "status": "cached",
+    "bytes": 88704,
+    "phash": "8caeb15d2eb1991c"
+  },
+  "piha-3715db9a8ba8771eed36b785": {
+    "status": "cached",
+    "bytes": 186038,
+    "phash": "9f97049fcd04aec8"
+  },
+  "piha-b3864db50ea040c3e160fb5e": {
+    "status": "cached",
+    "bytes": 128678,
+    "phash": "95f0f0893caf228f"
+  },
+  "piha-5296d9fd22c9aa9748bf8d6c": {
+    "status": "cached",
+    "bytes": 152444,
+    "phash": "e9b5960adce1aa13"
+  },
+  "piha-7533319c582c75b1fb8b4242": {
+    "status": "cached",
+    "bytes": 151476,
+    "phash": "996768966fcd3043"
+  },
+  "piha-b12c96cc57693b677270e1ed": {
+    "status": "cached",
+    "bytes": 44860,
+    "phash": "c5e6da194bf62416"
+  },
+  "piha-c6bcf66f2ebee07e1de0c889": {
+    "status": "cached",
+    "bytes": 55246,
+    "phash": "8263e7d796bca848"
+  },
+  "piha-cf1016590a03f6c58d2cc799": {
+    "status": "cached",
+    "bytes": 202722,
+    "phash": "a09dfe00cccf33f0"
+  },
+  "piha-0f9f18e770c2f9a197cf6220": {
+    "status": "cached",
+    "bytes": 119836,
+    "phash": "93a0a54a47d67e0f"
+  },
+  "piha-4a9643bc29c6987fff106108": {
+    "status": "cached",
+    "bytes": 72140,
+    "phash": "a47aa258897aabcd"
+  },
+  "piha-d86d84fea7dee38f62978879": {
+    "status": "cached",
+    "bytes": 176534,
+    "phash": "8797b53c3ca84ae2"
+  },
+  "piha-0226e385e364d01f78b12b51": {
+    "status": "cached",
+    "bytes": 87212,
+    "phash": "9ba2644f9b20f48f"
+  },
+  "piha-8764d0390d402cdc9a8d92ed": {
+    "status": "cached",
+    "bytes": 70334,
+    "phash": "94d6ab89cfa2407e"
+  },
+  "piha-56aa821355b52ea5d5015e53": {
+    "status": "cached",
+    "bytes": 302072,
+    "phash": "d832c66e24c0bdb7"
+  },
+  "piha-8e0ce71de8253cf79a957fcc": {
+    "status": "cached",
+    "bytes": 227340,
+    "phash": "849e43e2207f9dd3"
+  },
+  "piha-22bb576d8362763236027669": {
+    "status": "cached",
+    "bytes": 70870,
+    "phash": "cad7243fca2a358a"
+  },
+  "piha-d4b41d534a393c0bf0d6f8bd": {
+    "status": "cached",
+    "bytes": 125426,
+    "phash": "aa946d16de358897"
+  },
+  "piha-aba627fd57898747581ff90a": {
+    "status": "cached",
+    "bytes": 80970,
+    "phash": "a5c4d878f4c3651d"
+  },
+  "piha-bd181b9cbf3341f01d085fb0": {
+    "status": "cached",
+    "bytes": 19118,
+    "phash": "9970640d1f4733ee"
+  },
+  "piha-5384c070ab2828944b52c508": {
+    "status": "cached",
+    "bytes": 52386,
+    "phash": "edb9a9c959c33086"
   },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261217-denizli-buyuksehir-belediyesinden-colyak-hastalarina-ramazan-destegi-813159.webp",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
   },
   "piha-261830b6cde1ca3c1a611d51": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261215-4-mevsim-ordu-fotograf-yarismasi-6nci-kez-duzenleniyor-523280.webp",
-    "checked": "2026-12-28T18:50:48.914979+00:00"
+    "checked": "2026-12-29T09:45:34.203093+00:00"
   }
 }
