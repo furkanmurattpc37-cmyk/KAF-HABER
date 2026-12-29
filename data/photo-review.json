@@ -1,5 +1,474 @@
 [
   {
+    "id": "89b432ac10cd82ac38a4",
+    "title": "2026'ya veda etti",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/zeynep-bastik-tan-2026-yilina-veda-3938763",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798564662/3938763/jpg/200x113"
+  },
+  {
+    "id": "0ed43aa990bfab3e8692",
+    "title": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html",
+    "candidate": ""
+  },
+  {
+    "id": "afa07019bd4fe7140009",
+    "title": "Nissan ABD'de 196 bini aşkın aracı geri çağırıyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/nissan-abdde-196-bini-askin-araci-geri-cagiriyor-968331.html",
+    "candidate": ""
+  },
+  {
+    "id": "8e830df7bea9bf2ed8e6",
+    "title": "İngiltere'de farelerin zehirli maddelere karşı direnç geliştirmesi nedeniyle kemirgen nüfusu artıyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ingilterede-farelerin-zehirli-maddelere-karsi-direnc-gelistirmesi-nedeniyle-kemirgen-nufusu-artiyor-968330.html",
+    "candidate": ""
+  },
+  {
+    "id": "d3e772ed53489624fdb8",
+    "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bakan-kurum-donusume-katilin-guvenli-yuvalarimizi-birlikte-cogaltalim-968329.html",
+    "candidate": ""
+  },
+  {
+    "id": "a15798af69236aa27b99",
+    "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu-968328.html",
+    "candidate": ""
+  },
+  {
+    "id": "04da9cc2f60d7bcb7463",
+    "title": "İstanbul 2 No'lu Barosu 5 bin üyeye ulaştı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html",
+    "candidate": ""
+  },
+  {
+    "id": "01c7ce9bf3758498018e",
+    "title": "\"Benim oğlum yanlış yapmaz!\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/menekse-nin-yeni-bolum-tanitimi-yayinlandi-3938752",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798558750/3938752/jpg/200x113"
+  },
+  {
+    "id": "1e9fa9feaf26bd594da9",
+    "title": "Trump, Rusya ile Ukrayna arasında 1400 esirin takas edileceğini duyurdu",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu-968324.html",
+    "candidate": ""
+  },
+  {
+    "id": "d63d3ef386115f531998",
+    "title": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu-968323.html",
+    "candidate": ""
+  },
+  {
+    "id": "a1cba4df1140674f05a6",
+    "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi-968322.html",
+    "candidate": ""
+  },
+  {
+    "id": "8b5c7aab6b5fd17d5644",
+    "title": "Borsa günü yükselişle tamamladı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html",
+    "candidate": ""
+  },
+  {
+    "id": "52e2137b035a39ed71be",
+    "title": "Kahramankazan'da 'Geleneksel köy odası eğlenceleri ve ferfene geceleri' düzenlenecek",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html",
+    "candidate": ""
+  },
+  {
+    "id": "d2719b4389ca1a3eec58",
+    "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/asya-pasifik-ulkelerinden-abdnin-kubaya-yonelik-saldirisina-tepki-968319.html",
+    "candidate": ""
+  },
+  {
+    "id": "4bfea23849ddb7adc6f4",
+    "title": "Miraç Kandili 4 Ocak Pazartesi günü idrak edilecek",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/mirac-kandili-4-ocak-pazartesi-gunu-idrak-edilecek-968318.html",
+    "candidate": ""
+  },
+  {
+    "id": "d4878418b4985638379d",
+    "title": "Ukrayna: Rusya'nın saldırılarında 11 kişi hayatını kaybetti",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-11-kisi-hayatini-kaybetti-968317.html",
+    "candidate": ""
+  },
+  {
+    "id": "67c4263d3fa7f2a92d7b",
+    "title": "Bireysel Sosyal Hizmet Danışmanlığı ile 4 bin 878 aileye destek sağlanıyor",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/bireysel-sosyal-hizmet-danismanligi-ile-4-bin-878-aileye-destek-saglaniyor-968316.html",
+    "candidate": ""
+  },
+  {
+    "id": "f51f4729b4b32f0ec86b",
+    "title": "İşgalci İsrailin barınma malzemesi engeli sürerken Gazzede çadırları yine su bastı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/isgalci-israilin-barinma-malzemesi-engeli-surerken-gazzede-cadirlari-yine-su-basti-968315.html",
+    "candidate": ""
+  },
+  {
+    "id": "bd9afc2750e321d3c98f",
+    "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-968314.html",
+    "candidate": ""
+  },
+  {
+    "id": "365c1db5efe2b6d35130",
+    "title": "Bakan Bolat, AB'nin 'Made in EU' politikası için iş dünyasıyla bir araya geldi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html",
+    "candidate": ""
+  },
+  {
+    "id": "b0ce5b117db2d01c33e8",
+    "title": "Konya'da çöken binanın ardından 3 şüpheli daha gözaltında",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/konyada-coken-binanin-ardindan-3-supheli-daha-gozaltinda-968312.html",
+    "candidate": ""
+  },
+  {
+    "id": "2283b3f72259b86183e0",
+    "title": "\"Ben artık bir anneyim\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/pelin-akil-den-baran-bolukbasi-aciklamasi-3938719",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798552579/3938719/jpg/200x113"
+  },
+  {
+    "id": "d7ef702594e77ffe2d7f",
+    "title": "Singapur'da piyango şirketine yönelik siber saldırıda 494 bin müşterinin verileri ele geçirildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html",
+    "candidate": ""
+  },
+  {
+    "id": "23da1d690bc7fa4f98b7",
+    "title": "İsrail ateşkese rağmen Lübnan'a hava saldırıları düzenledi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israil-ateskese-ragmen-lubnana-hava-saldirilari-duzenledi-968310.html",
+    "candidate": ""
+  },
+  {
+    "id": "3d65eb3b084d0465b86c",
+    "title": "Bakan Güler: Ülkemizin füze teknolojilerinde ulaştığı yetkinliğin güzide örneklerinden biridir",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-guler-ulkemizin-fuze-teknolojilerinde-ulastigi-yetkinligin-guzide-orneklerinden-biridir-968308.html",
+    "candidate": ""
+  },
+  {
+    "id": "12b9bed63786f040254c",
+    "title": "Cemil İpekçi hastaneye kaldırıldı",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/unlu-modaci-cemil-ipekci-hastaneye-kaldirildi-3938653",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798540247/3938653/jpg/200x113"
+  },
+  {
+    "id": "c31242afc3779841c918",
+    "title": "İran, ABD'nin ablukası nedeniyle düşen petrol ihracatını halka açıyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html",
+    "candidate": ""
+  },
+  {
+    "id": "765a8af9b3deb8941153",
+    "title": "İsrailli hak örgütü B'Tselem: İsrail, 2026'da ortalama her 34 saatte bir Filistinli çocuk öldürdü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html",
+    "candidate": ""
+  },
+  {
+    "id": "0bd6a984ad8d12e449fb",
+    "title": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-968306.html",
+    "candidate": ""
+  },
+  {
+    "id": "10d4b1ddca3d3236a2b1",
+    "title": "Annesi son haliyle görüntülendi",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/michael-jackson-in-96-yasindaki-annesi-katherine-jackson-son-haliyle-goruntulendi-3938692",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798549656/3938692/jpg/200x113"
+  },
+  {
+    "id": "df429b362a66a8fbdf32",
+    "title": "Vanda yaralar sarılıyor: 616 konteyner kuruldu",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/vanda-yaralar-sariliyor-616-konteyner-kuruldu-968305.html",
+    "candidate": ""
+  },
+  {
+    "id": "f6fd2db633f1cecea0e1",
+    "title": "İçişleri Bakanı Çiftçi, Katarlı mevkidaşıyla görüştü",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-katarli-mevkidasiyla-gorustu-968304.html",
+    "candidate": ""
+  },
+  {
+    "id": "2f4682c6bc6673c893a3",
+    "title": "İsrail'de İran adına casusluk yaptığı öne sürülen kişiye 5,5 yıl hapis cezası verildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html",
+    "candidate": ""
+  },
+  {
+    "id": "217672bf2b1a57389791",
+    "title": "Sıfır Atık Vakfı'ndan sıfır atık ve geri dönüşüm farkındalığına ilişkin kamu spotu",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/sifir-atik-vakfindan-sifir-atik-ve-geri-donusum-farkindaligina-iliskin-kamu-spotu-968302.html",
+    "candidate": ""
+  },
+  {
+    "id": "beeb29e72bb832bd3ea2",
+    "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/tuba-ve-tubitak-bilim-odulleri-sahiplerine-takdim-edildi-968301.html",
+    "candidate": ""
+  },
+  {
+    "id": "3d142afa57f1fd397d4c",
+    "title": "Dünya yıldızları 2027'de Türkiye'ye geliyor",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/dunya-sahnelerinin-unlu-isimleri-2027-de-turkiye-ye-geliyor-3938625",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798548711/3938625/jpg/200x113"
+  },
+  {
+    "id": "a95e3cd008a7f644d3e6",
+    "title": "Yeni yılda hava nasıl olacak?",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968300.html",
+    "candidate": ""
+  },
+  {
+    "id": "3e8ab4b4d1cacebb27fe",
+    "title": "98 binden fazla kişi kimlik kartını, 567 binden fazla kişi ehliyetini yenilemedi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi-968299.html",
+    "candidate": ""
+  },
+  {
+    "id": "7a1506195002149fe20b",
+    "title": "İletişim Başkanı Duran: Terörsüz Bölge hedefi yine 'Terörsüz Türkiye' vizyonumuzun ayrılmaz bir parçasıdır",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorsuz-bolge-hedefi-yine-terorsuz-turkiye-vizyonumuzun-ayrilmaz-bir-parcasidir-968295.html",
+    "candidate": ""
+  },
+  {
+    "id": "2b2712fff657c3c9c363",
+    "title": "Bakan Kacır: 2027'de bilim ve teknoloji yolculuğumuzda yeni adımlar atacağız",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html",
+    "candidate": ""
+  },
+  {
+    "id": "ddb6987a8913087505b7",
+    "title": "Soykırımcı İsrail UNICEF İcra Kurulunda yer alacak",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html",
+    "candidate": ""
+  },
+  {
+    "id": "163165b381bf7ba18474",
+    "title": "Türkiye'nin meyve veren en yaşlı zeytin ağacı 1665 yaşında",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/turkiyenin-meyve-veren-en-yasli-zeytin-agaci-1665-yasinda-968296.html",
+    "candidate": ""
+  },
+  {
+    "id": "ad2f209b0078fa48acaf",
+    "title": "Nijerya'da trafik kazasında 41 kişi öldü, 71 kişi yaralandı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html",
+    "candidate": ""
+  },
+  {
+    "id": "f57b89404fb5c4457784",
+    "title": "Malezya'daki seller nedeniyle 6 binden fazla kişi tahliye edildi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/malezyadaki-seller-nedeniyle-6-binden-fazla-kisi-tahliye-edildi-968293.html",
+    "candidate": ""
+  },
+  {
+    "id": "9b09951f0734a12e8a45",
+    "title": "Polonya Başbakanı Tusk: Polonya'ya düşen İHA'nın Rusya'ya ait olduğunu doğruladık",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/polonya-basbakani-tusk-polonyaya-dusen-ihanin-rusyaya-ait-oldugunu-dogruladik-968292.html",
+    "candidate": ""
+  },
+  {
+    "id": "815d3375f5de37744d1e",
+    "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-son-yolculuguna-ugurlandi-968291.html",
+    "candidate": ""
+  },
+  {
+    "id": "f88b4db1ac8423f893ba",
+    "title": "Gadi Eisenkot, hükümet karşıtı protestolar nedeniyle Davos Zirvesi'ne katılmayacak",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html",
+    "candidate": ""
+  },
+  {
+    "id": "164e2628dce2f353d719",
+    "title": "Gelinlerini altına boğdu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/kobra-murat-gelinlerini-altina-bogdu-3938676",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798544556/3938676/jpg/200x113"
+  },
+  {
+    "id": "0d849092980af0be80c5",
+    "title": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html",
+    "candidate": ""
+  },
+  {
+    "id": "fe4e8f98e86b3ba7e0e5",
+    "title": "Güney Kore, Orta Doğu'daki deniz gücünün görev süresini uzattı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/guney-kore-orta-dogudaki-deniz-gucunun-gorev-suresini-uzatti-968288.html",
+    "candidate": ""
+  },
+  {
+    "id": "6a702f3f126e6ca03d5e",
+    "title": "Bakan Kurum: Dijital dönüşümle mülkiyet haklarını güçlendiren adımları bir yıla sığdırdık",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-kurum-dijital-donusumle-mulkiyet-haklarini-guclendiren-adimlari-bir-yila-sigdirdik-968287.html",
+    "candidate": ""
+  },
+  {
+    "id": "fde463aa6e8b1da857f3",
+    "title": "55 yaş vücut şovu",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/walton-goggins-ten-55-yas-vucut-sovu-3938639",
+    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798543484/3938639/jpg/200x113"
+  },
+  {
+    "id": "6a1291b17c369b1da727",
+    "title": "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html",
+    "candidate": ""
+  },
+  {
+    "id": "045c3012421e49831087",
+    "title": "MHRS üzerinden 458 milyon randevu alındı",
+    "source": "TRT Haber – Sağlık",
+    "url": "https://www.trthaber.com/haber/saglik/mhrs-uzerinden-458-milyon-randevu-alindi-968285.html",
+    "candidate": ""
+  },
+  {
+    "id": "08e03cad62165b769d42",
+    "title": "Microsoft Üst Yöneticisi Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesini istedi",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi-968283.html",
+    "candidate": ""
+  },
+  {
+    "id": "18fd962e6419130ed7ac",
+    "title": "AYMden sağlık verisi için emsal karar: Eşi de olsa üçüncü kişi sayılır",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/aymden-saglik-verisi-icin-emsal-karar-esi-de-olsa-ucuncu-kisi-sayilir-968284.html",
+    "candidate": ""
+  },
+  {
+    "id": "b438a3b6642209a0c072",
+    "title": "Beynindeki tümörden kurtuldu, sağ gözü yeniden gördü",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu-968280.html",
+    "candidate": ""
+  },
+  {
+    "id": "c53dfee70cfccedfdd52",
+    "title": "Japon hükümetinin dosya paylaşım sistemine siber saldırıda yaklaşık 61 bin veri sızdırılmış olabilir",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir-968276.html",
+    "candidate": ""
+  },
+  {
+    "id": "7f0ed6ca7beb40ddd2bb",
+    "title": "İçişleri Bakanlığından motokuryeler için güvenli sürüş uyarısı",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html",
+    "candidate": ""
+  },
+  {
+    "id": "c4dcfa2cb35b5e28c6b3",
+    "title": "İran: Umman Denizi'nde kaçak yakıt taşıyan 2 yabancı tekneye el koyduk",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-umman-denizinde-kacak-yakit-tasiyan-2-yabanci-tekneye-el-koyduk-968277.html",
+    "candidate": ""
+  },
+  {
+    "id": "3b534ae58cac24f1f89b",
+    "title": "Filistin'den ABD saldırısı sonrası Küba'ya dayanışma mesajı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html",
+    "candidate": ""
+  },
+  {
+    "id": "d09f3ba9d8bcc4d99f24",
+    "title": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
+    "source": "TRT Haber – Ekonomi",
+    "url": "https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html",
+    "candidate": ""
+  },
+  {
+    "id": "e1de880e85d4c6f85b82",
+    "title": "Gıdada yeni dönem başlıyor: Yanıltıcı etiket ve ifadelere son",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/gidada-yeni-donem-basliyor-yaniltici-etiket-ve-ifadelere-son-968272.html",
+    "candidate": ""
+  },
+  {
+    "id": "b24c053ef4a3f286e498",
+    "title": "İstanbul'da 112 çağrılarının yarısından fazlası asılsız",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-112-cagrilarinin-yarisindan-fazlasi-asilsiz-968270.html",
+    "candidate": ""
+  },
+  {
+    "id": "3201f9eba17c88a01a15",
+    "title": "SETA'dan Suriye'nin Geleceği başlıklı konferans",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html",
+    "candidate": ""
+  },
+  {
+    "id": "09c991f1fa652f9da277",
+    "title": "İran, petrol ihracatını artırmak için büyükelçiliklerini devreye sokacak",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/iran-petrol-ihracatini-artirmak-icin-buyukelciliklerini-devreye-sokacak-968268.html",
+    "candidate": ""
+  },
+  {
+    "id": "43c3370494995748834d",
+    "title": "eRuhsat ile inşaatta zaman ve maliyet kaybı azalacak",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/e-ruhsat-ile-insaatta-zaman-ve-maliyet-kaybi-azalacak-968267.html",
+    "candidate": ""
+  },
+  {
     "id": "889b8d0bf000afe2fbec",
     "title": "Akaryakıtta ÖTV artışı uygulanmayacak",
     "source": "TRT Haber – Ekonomi",
@@ -14,11 +483,11 @@
     "candidate": ""
   },
   {
-    "id": "3d142afa57f1fd397d4c",
-    "title": "Dünya yıldızları 2027'de Türkiye'ye geliyor",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/dunya-sahnelerinin-unlu-isimleri-2027-de-turkiye-ye-geliyor-3938625",
-    "candidate": "https://im.haberturk.com/l/2026/12/29/ver1798536542/3938625/jpg/200x113"
+    "id": "5272ff8b3c1d80777505",
+    "title": "İşgalci İsrail ordusu, Cenin'de Filistinlilere ait bir işletmeyi yıktı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ceninde-filistinlilere-ait-bir-isletmeyi-yikti-968281.html",
+    "candidate": ""
   },
   {
     "id": "9dc898167e4e1c398b72",
@@ -649,6 +1118,20 @@
     "source": "Ticaret Bakanlığı",
     "url": "https://ticaret.gov.tr/haberler/ticaret-bakanligindan-asgari-ucret-artisini-firsata-cevirmek-isteyenlere-yilbasi-ve-ramazan-ayi-oncesinde-haksiz-fiyat-artisina-yeltenenlere-karsi-tavizsiz-denetim",
     "candidate": "https://cdn.ticaret.gov.tr/images/logo/384px.png"
+  },
+  {
+    "id": "9dd18bf106ca1fda578d",
+    "title": "Sabri Sar�o�lu'nun Ac� G�n�",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52277",
+    "candidate": ""
+  },
+  {
+    "id": "8e53dc005272452d024f",
+    "title": "Gaziantep Safir Spor Kul�b�, Suwen Kad�n Futbol S�per Ligi'nde",
+    "source": "TFF",
+    "url": "https://www.tff.org/default.aspx?pageID=341&ftxtID=52275",
+    "candidate": ""
   },
   {
     "id": "rg-3d657ef4c719c14e4b92",
@@ -11585,493 +12068,10 @@
     "candidate": ""
   },
   {
-    "id": "c794d2526d42c7e07a8b",
-    "title": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor-966815.html",
-    "candidate": ""
-  },
-  {
-    "id": "2980be958ed10b89aae6",
-    "title": "Gazze'de diyaliz hastaları Katil İsrail'in ablukası nedeniyle hayati tehlikeyle karşı karşıya",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/gazzede-diyaliz-hastalari-katil-israilin-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya-966814.html",
-    "candidate": ""
-  },
-  {
-    "id": "2911c44434cfba0e744d",
-    "title": "10,5 milyon kez indirilen KADES'te ihbarlara ortalama 67 dakikada ulaşıldı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/105-milyon-kez-indirilen-kadeste-ihbarlara-ortalama-6-7-dakikada-ulasildi-966813.html",
-    "candidate": ""
-  },
-  {
-    "id": "f8dc027d667174ccae87",
-    "title": "Cumhurbaşkanı Erdoğan: Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
-    "candidate": ""
-  },
-  {
-    "id": "026ec69fd2ecc1a16817",
-    "title": "Altın gün sonunda geriledi",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/altin-gun-sonunda-geriledi-966812.html",
-    "candidate": ""
-  },
-  {
-    "id": "e56cfc3f09a352522a07",
-    "title": "Sivas'ta öğretmenleri taşıyan servis devrildi: Yaralılar var",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/sivasta-ogretmenleri-tasiyan-servis-devrildi-yaralilar-var-966811.html",
-    "candidate": ""
-  },
-  {
-    "id": "219b0600ccbdc61422b8",
-    "title": "Bakan Göktaş: 15 binden fazla kadın girişimcimizi eticaretle buluşturduk",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/bakan-goktas-15-binden-fazla-kadin-girisimcimizi-e-ticaretle-bulusturduk-966809.html",
-    "candidate": ""
-  },
-  {
-    "id": "26b47d6870c6b9d90e5c",
-    "title": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-966806.html",
-    "candidate": ""
-  },
-  {
-    "id": "291f1f0b27565277e5c2",
-    "title": "Şanlıurfa'da göçmen kaçakçılığı operasyonu: 37 şüpheli yakalandı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/sanliurfada-gocmen-kacakciligi-operasyonu-37-supheli-yakalandi-966808.html",
-    "candidate": ""
-  },
-  {
-    "id": "82333a0a76b58a688a0f",
-    "title": "Hava sıcaklıkları yarından itibaren artacak",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/hava-sicakliklari-yarindan-itibaren-artacak-966805.html",
-    "candidate": ""
-  },
-  {
-    "id": "2a842ca377583856b58c",
-    "title": "ABD'de 4 eyalet önde gelen yapay zeka şirketlerine dava açtı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/abdde-4-eyalet-onde-gelen-yapay-zeka-sirketlerine-dava-acti-966804.html",
-    "candidate": ""
-  },
-  {
-    "id": "720d613080f63e41b6a6",
-    "title": "'Bozo'nun peşinde 4,5 ay: Firari at yaylada yakalandı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/bozonun-pesinde-45-ay-firari-at-yaylada-yakalandi-966807.html",
-    "candidate": ""
-  },
-  {
-    "id": "a2f36537622ce1ae0466",
-    "title": "TRT ortak yapımları 99. Oscar Ödülleri'nde kısa listeye seçildi",
-    "source": "TRT Haber – Kültür Sanat",
-    "url": "https://www.trthaber.com/haber/kultur-sanat/trt-ortak-yapimlari-99-oscar-odullerinde-kisa-listeye-secildi-966803.html",
-    "candidate": ""
-  },
-  {
-    "id": "cdf7bc87763db641f881",
-    "title": "Katil İsrail'in kısıtlamaları nedeniyle Gazze'deki hastanelerde sağlık hizmetleri durma noktasına geldi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/katil-israilin-kisitlamalari-nedeniyle-gazzedeki-hastanelerde-saglik-hizmetleri-durma-noktasina-geldi-966802.html",
-    "candidate": ""
-  },
-  {
-    "id": "1a01de1e405793023e09",
-    "title": "İspanya 2026'da tarihinin en sıcak yılını geçirdi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/ispanya-2026da-tarihinin-en-sicak-yilini-gecirdi-966801.html",
-    "candidate": ""
-  },
-  {
-    "id": "ab86818c4399d72c1642",
-    "title": "İletişim Başkanı Duran'dan Cumhurbaşkanı Erdoğan'ın Miami'deki temaslarına ilişkin açıklama",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html",
-    "candidate": ""
-  },
-  {
-    "id": "0d270f54f8cc5d5b5e82",
-    "title": "Kayak merkezlerinde en fazla kar kalınlığı Palandöken'de",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/kayak-merkezlerinde-en-fazla-kar-kalinligi-palandokende-966799.html",
-    "candidate": ""
-  },
-  {
-    "id": "b98ee1be608882fe6382",
-    "title": "İşgalci İsrail askerleri Batı Şeria'da bir liseye baskın düzenledi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/isgalci-israil-askerleri-bati-seriada-bir-liseye-baskin-duzenledi-966798.html",
-    "candidate": ""
-  },
-  {
-    "id": "24872fc8c40376dbfb01",
-    "title": "Türkiye'nin iki arkeolojik keşfi dünya listesinde",
-    "source": "TRT Haber – Kültür Sanat",
-    "url": "https://www.trthaber.com/haber/kultur-sanat/turkiyenin-iki-arkeolojik-kesfi-dunya-listesinde-966797.html",
-    "candidate": ""
-  },
-  {
-    "id": "fcf1937e99fb4e71d6c3",
-    "title": "Lale Belkıs'tan miras itirafı",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/lale-belkis-tan-miras-itirafi-3935224",
-    "candidate": "https://im.haberturk.com/l/2026/12/15/ver1797424629/3935224/jpg/200x113"
-  },
-  {
-    "id": "8187b14da139d50e9ed6",
-    "title": "Yapı sektöründe güvenliği artıracak iş birliği",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/yapi-sektorunde-guvenligi-artiracak-is-birligi-966795.html",
-    "candidate": ""
-  },
-  {
-    "id": "90ed1c10f0dd00a781bb",
-    "title": "Bakan Uraloğlu: Gençlerin projelerine 2 milyon liraya kadar destek sağlayacağız",
-    "source": "TRT Haber – Teknoloji",
-    "url": "https://www.trthaber.com/haber/bilim-teknoloji/bakan-uraloglu-genclerin-projelerine-2-milyon-liraya-kadar-destek-saglayacagiz-966796.html",
-    "candidate": ""
-  },
-  {
-    "id": "6d5988e86bbb0d79f501",
-    "title": "Yolcusuz çıkış yapan otobüsten 435 bin 450 uyuşturucu hap çıktı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/yolcusuz-cikis-yapan-otobusten-435-bin-450-uyusturucu-hap-cikti-966793.html",
-    "candidate": ""
-  },
-  {
-    "id": "df272b756b908b2638aa",
-    "title": "İstanbul'da Uluslararası Dizi ve Film Fuarı başlıyor",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/bakan-ersoy-ilk-kez-duyurdu-istanbul-da-uluslararasi-dizi-ve-film-fuari-basliyor-3935434",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797422373/3935434/jpg/200x113"
-  },
-  {
-    "id": "398f6e4fb8ab5cf6396c",
-    "title": "İran Cumhurbaşkanı Mesud Pezeşkiyan: Hiçbir zaman Washington'a boyun eğmeyeceğiz",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-mesud-pezeskiyan-hicbir-zaman-washingtona-boyun-egmeyecegiz-966792.html",
-    "candidate": ""
-  },
-  {
-    "id": "12c894b0c48ecd929b71",
-    "title": "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor-966791.html",
-    "candidate": ""
-  },
-  {
-    "id": "cab07252f3b1efdd601a",
-    "title": "Efkan Ala: Türkiye, diplomasiyi kullanarak süreçlere liderlik ediyor",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/efkan-ala-turkiye-diplomasiyi-kullanarak-sureclere-liderlik-ediyor-966789.html",
-    "candidate": ""
-  },
-  {
-    "id": "b5536cba1ac544a0c6f2",
-    "title": "Soykırımcı İsrail'in Gazze'de ateşkesten bu yana düzenlediği saldırılarda 1786 Filistinli hayatını kaybetti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/soykirimci-israilin-gazzede-ateskesten-bu-yana-duzenledigi-saldirilarda-1786-filistinli-hayatini-kaybetti-966788.html",
-    "candidate": ""
-  },
-  {
-    "id": "6694f49988847e693116",
-    "title": "İmaj değiştirdi",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/billie-eilish-imajini-degistirdi-3935391",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797419906/3935391/jpg/200x113"
-  },
-  {
-    "id": "65307dae7cb3bbda89d9",
-    "title": "İçişleri Bakanlığı'nın yeni performans sistemi 1 Ocak'ta devreye alınacak",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/icisleri-bakanliginin-yeni-performans-sistemi-1-ocakta-devreye-alinacak-966787.html",
-    "candidate": ""
-  },
-  {
-    "id": "7c298145787ffc7d1dff",
-    "title": "AnkaraNiğde Otoyolu ile 6 yılda 48 milyar lira tasarruf",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/ankara-nigde-otoyolu-ile-6-yilda-48-milyar-lira-tasarruf-966786.html",
-    "candidate": ""
-  },
-  {
-    "id": "e71e89eaa646cae91081",
-    "title": "İşgalci İsrail ordusu Batı Şeria'da bir evi yıkarak 8 Filistinliyi evsiz bıraktı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-bir-evi-yikarak-8-filistinliyi-evsiz-birakti-966784.html",
-    "candidate": ""
-  },
-  {
-    "id": "e516db544ad13d5d07b0",
-    "title": "Bakan Uraloğlu: Zengezur Koridoru'nda yapım için artık bir engel kalmadı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-zengezur-koridorunda-yapim-icin-artik-bir-engel-kalmadi-966782.html",
-    "candidate": ""
-  },
-  {
-    "id": "7a4004826f9f513afd96",
-    "title": "İklim değişikliği ve teknolojik dönüşüm gıda güvenliğinde yeni riskler doğuruyor",
-    "source": "TRT Haber – Sağlık",
-    "url": "https://www.trthaber.com/haber/saglik/iklim-degisikligi-ve-teknolojik-donusum-gida-guvenliginde-yeni-riskler-doguruyor-966785.html",
-    "candidate": ""
-  },
-  {
-    "id": "340e6ac474b38bb323b5",
-    "title": "Ünlü fenomen spor yaptığı sırada evi basıldı",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/italya-da-film-gibi-soygun-unlu-fenomen-spor-yaptigi-sirada-evi-basildi-3935410",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797418397/3935410/jpg/200x113"
-  },
-  {
-    "id": "cb086d73ffa50a98f747",
-    "title": "Ülke genelinde zehir tacirlerine operasyon: 2 tondan fazla uyuşturucu ele geçirildi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/ulke-genelinde-zehir-tacirlerine-operasyon-2-tondan-fazla-uyusturucu-ele-gecirildi-966783.html",
-    "candidate": ""
-  },
-  {
-    "id": "9aa05f84908fb310830d",
-    "title": "Leyla ve Mirza yeni bir felaketin eşiğinde",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-te-leyla-ve-mirza-yeni-bir-felaketin-esiginde-3935319",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797405347/3935319/jpg/200x113"
-  },
-  {
-    "id": "8774035f6283b0cdae42",
-    "title": "Malatya'da 4,7 büyüklüğünde deprem",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/malatyada-47-buyuklugunde-deprem-966780.html",
-    "candidate": ""
-  },
-  {
-    "id": "aa876fd9a55662263510",
-    "title": "Eticarette ihlallere uygulanacak para cezaları artırıldı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/e-ticarette-ihlallere-uygulanacak-para-cezalari-artirildi-966781.html",
-    "candidate": ""
-  },
-  {
     "id": "usgs-724f27c45d416b5c5cbf",
     "title": "USGS deprem kaydı: 4,5 büyüklüğünde deprem (38,21°, 38,74°)",
     "source": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
-    "candidate": ""
-  },
-  {
-    "id": "bbd219c2653aaf08037b",
-    "title": "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/thyden-universite-ogrencilerine-yari-zamanli-is-imkani-966779.html",
-    "candidate": ""
-  },
-  {
-    "id": "859d0ed7c8731af06953",
-    "title": "Hastanelik oldu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/gamze-ozcelik-hastanelik-oldu-3935308",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797403573/3935308/jpg/200x113"
-  },
-  {
-    "id": "da508269be7b32165fb6",
-    "title": "Konut Fiyat Endeksi kasımda arttı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/konut-fiyat-endeksi-kasimda-artti-966778.html",
-    "candidate": ""
-  },
-  {
-    "id": "df829c597e5b86c21883",
-    "title": "GİB, 'vergi borçluları'nı açıkladı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/gib-vergi-borclularini-acikladi-966777.html",
-    "candidate": ""
-  },
-  {
-    "id": "ca6be25c0f26fce4ce6c",
-    "title": "Antalya Valiliği: 2. Rus uçağına bomba ihbarı da asılsız",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/antalya-valiligi-2-rus-ucagina-bomba-ihbari-da-asilsiz-966776.html",
-    "candidate": ""
-  },
-  {
-    "id": "4678b3a2b934a7d3da3c",
-    "title": "Katil İsrail'in yıkıma uğrattığı Gazze'de tıbbi yetersizlik nedeniyle 4 günlük siyam ikizleri hayatını kaybetti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/katil-israilin-yikima-ugrattigi-gazzede-tibbi-yetersizlik-nedeniyle-4-gunluk-siyam-ikizleri-hayatini-kaybetti-966775.html",
-    "candidate": ""
-  },
-  {
-    "id": "6b6b1b7fba7407919fb3",
-    "title": "Sağlık Bakanlığı'na 38 bin personel alınacak",
-    "source": "TRT Haber – Sağlık",
-    "url": "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html",
-    "candidate": ""
-  },
-  {
-    "id": "34a8de87ceea0aec2a3e",
-    "title": "Mavi Vatana stratejik kalkan: SİPER 1D atışı neden önemli?",
-    "source": "TRT Haber – Dosya Haber",
-    "url": "https://www.trthaber.com/haber/gundem/mavi-vatana-stratejik-kalkan-siper-1-d-atisi-neden-onemli-966770.html",
-    "candidate": ""
-  },
-  {
-    "id": "c4b53958f566c79f81b6",
-    "title": "AK Parti Sözcüsü Çelik Pakistan'daki terör saldırısını lanetledi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-pakistandaki-teror-saldirisini-lanetledi-966773.html",
-    "candidate": ""
-  },
-  {
-    "id": "37401a24cdb769d4c9cd",
-    "title": "Meta, Gazze'den haber yapan gazetecinin hesabını kapattı, tepkiler üzerine açtı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/meta-gazzeden-haber-yapan-gazetecinin-hesabini-kapatti-tepkiler-uzerine-acti-966772.html",
-    "candidate": ""
-  },
-  {
-    "id": "08ad9894f50b01b91da9",
-    "title": "İranlı komutandan ABD deniz ablukasını sürdürürse kesinlikle taarruz operasyonları düzenleyeceğiz açıklaması",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/iranli-komutandan-abd-deniz-ablukasini-surdururse-kesinlikle-taarruz-operasyonlari-duzenleyecegiz-aciklamasi-966771.html",
-    "candidate": ""
-  },
-  {
-    "id": "fd0f26e686fc226695d4",
-    "title": "Fransa'da Sarı Yeleklilerden yeniden eylem çağrısı",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/fransada-sari-yeleklilerden-yeniden-eylem-cagrisi-966769.html",
-    "candidate": ""
-  },
-  {
-    "id": "16391235c65fa0e1f3ec",
-    "title": "İletişim Başkanı Duran, Pakistan'daki terör saldırısını lanetledi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-pakistandaki-teror-saldirisini-lanetledi-966768.html",
-    "candidate": ""
-  },
-  {
-    "id": "1f65bc0980a8aab893f7",
-    "title": "Karadeniz'de fırtına nedeniyle deniz ulaşımı aksadı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/karadenizde-firtina-nedeniyle-deniz-ulasimi-aksadi-966767.html",
-    "candidate": ""
-  },
-  {
-    "id": "b4da93f853cfff5f5aa4",
-    "title": "Güney Kore'de sosyalleşmekte zorlananlara özel asistanlar atanması planlanıyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/guney-korede-sosyallesmekte-zorlananlara-ozel-asistanlar-atanmasi-planlaniyor-966766.html",
-    "candidate": ""
-  },
-  {
-    "id": "bafd5631db1a4bb014cf",
-    "title": "CHP'deki para sayma görüntülerine ilişkin dava dosyası mütalaa için savcılığa gönderildi",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/chpdeki-para-sayma-goruntulerine-iliskin-dava-dosyasi-mutalaa-icin-savciliga-gonderildi-966765.html",
-    "candidate": ""
-  },
-  {
-    "id": "b6ad3af59acc970456ac",
-    "title": "ABD'de seçmenlerin yüzde 62'si, İran'a saldırıların soruşturulmasını istiyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/abdde-secmenlerin-yuzde-62si-irana-saldirilarin-sorusturulmasini-istiyor-966764.html",
-    "candidate": ""
-  },
-  {
-    "id": "d7a9ba0f88700f9f2cde",
-    "title": "Üşümezsoy yine soyundu",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/prof-dr-sener-usumezsoy-dan-yeni-kas-sov-su-goguslere-bak-3935366",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797410427/3935366/jpg/200x113"
-  },
-  {
-    "id": "9bbb3b75e203e5da788b",
-    "title": "Artık onun da bir yıldızı var!",
-    "source": "Habertürk – Magazin",
-    "url": "https://www.haberturk.com/magazin/foto/butun-hollywood-bu-acilisa-akti-robert-downey-jr-in-hollywood-sohretler-kaldirimi-nda-yildizi-oldu-3935362",
-    "candidate": "https://im.haberturk.com/l/2026/12/16/ver1797410391/3935362/jpg/200x113"
-  },
-  {
-    "id": "095595b29ae240a2e103",
-    "title": "54 ilde nitelikli dolandırıcılık operasyonu: 185 şüpheli yakalandı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi-966760.html",
-    "candidate": ""
-  },
-  {
-    "id": "a214f580ea80cbd5f4fc",
-    "title": "Cumhurbaşkanı Erdoğan yurda döndü",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yurda-dondu-966759.html",
-    "candidate": ""
-  },
-  {
-    "id": "a3cb0c4d901f8efa6349",
-    "title": "Rojin Kabaiş'in ölümünde ihmal ve gecikme tespiti: 9 görevli hakkında dava açıldı",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/rojin-kabaisin-olumunde-ihmal-ve-gecikme-tespiti-9-gorevli-hakkinda-dava-acildi-966758.html",
-    "candidate": ""
-  },
-  {
-    "id": "9cbae6b5afc80f723aa7",
-    "title": "Katil İsrail Gazze Şeridi'nde Filistinlilere ait konutları yıkmaya devam ediyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/katil-israil-gazze-seridinde-filistinlilere-ait-konutlari-yikmaya-devam-ediyor-966763.html",
-    "candidate": ""
-  },
-  {
-    "id": "231f688c00489c60c141",
-    "title": "Jeopolitik risk primi enerji devlerinin karını yüzde 54,3 artırdı",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/jeopolitik-risk-primi-enerji-devlerinin-karini-yuzde-543-artirdi-966757.html",
-    "candidate": ""
-  },
-  {
-    "id": "4261142201bcbd5e4122",
-    "title": "Avustralya'da siber saldırıya uğrayan şirket, çevrim içi sipariş sistemini bu yıl aktif etmeyecek",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/avustralyada-siber-saldiriya-ugrayan-sirket-cevrim-ici-siparis-sistemini-bu-yil-aktif-etmeyecek-966753.html",
-    "candidate": ""
-  },
-  {
-    "id": "4c7bbebe0beae64441c5",
-    "title": "Doğal gazda kademeli tarife nasıl uygulanıyor?",
-    "source": "TRT Haber – Ekonomi",
-    "url": "https://www.trthaber.com/haber/ekonomi/dogal-gazda-kademeli-tarife-nasil-uygulaniyor-966752.html",
-    "candidate": ""
-  },
-  {
-    "id": "e70cd8bb3b73944a5081",
-    "title": "İstanbul'da ilk uluslararası içerik fuarı 2027'de düzenlenecek",
-    "source": "TRT Haber – Kültür Sanat",
-    "url": "https://www.trthaber.com/haber/kultur-sanat/istanbulda-ilk-uluslararasi-icerik-fuari-2027de-duzenlenecek-966755.html",
-    "candidate": ""
-  },
-  {
-    "id": "5664e8743729e41fdf69",
-    "title": "Fahiş fiyat ve stokçuluğun cezası 27,7 milyon liraya çıkıyor",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/fahis-fiyat-ve-stokculugun-cezasi-277-milyon-liraya-cikiyor-966754.html",
-    "candidate": ""
-  },
-  {
-    "id": "60b54eea998a354cb16d",
-    "title": "Türkiye'den Pakistan'da gerçekleştirilen terör saldırısına tepki",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/turkiyeden-pakistanda-gerceklestirilen-teror-saldirisina-tepki-966756.html",
-    "candidate": ""
-  },
-  {
-    "id": "82e9c1993138e3474889",
-    "title": "Yapay zeka çağının kaygıları 2026'nın yılın kelimelerine yön verdi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/yapay-zeka-caginin-kaygilari-2026nin-yilin-kelimelerine-yon-verdi-966750.html",
     "candidate": ""
   },
   {
