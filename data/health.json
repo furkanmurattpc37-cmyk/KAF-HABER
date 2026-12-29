@@ -16,8 +16,8 @@
     "count": 6
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "error": "HTTP Error 504: Gateway Timeout"
   },
   "TBMM": {
     "ok": true,
@@ -31,10 +31,6 @@
     "ok": true,
     "count": 30
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
@@ -47,13 +43,17 @@
     "ok": true,
     "count": 9
   },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 13
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 21
+    "count": 22
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
@@ -67,10 +67,6 @@
     "ok": true,
     "count": 1
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 1
@@ -83,6 +79,10 @@
     "ok": true,
     "count": 30
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Türkiye": {
     "ok": true,
     "count": 30
@@ -93,13 +93,13 @@
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 84
+    "count": 87
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 2
   },
-  "Ticaret Bakanlığı": {
+  "MEB": {
     "ok": true,
     "count": 6
   }

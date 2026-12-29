@@ -1,12 +1,11 @@
 {
-  "checked": "2026-12-29T17:36:07.161259+00:00",
-  "accepted": 19,
+  "checked": "2026-12-29T22:52:40.281267+00:00",
+  "accepted": 0,
   "rejected": {
-    "Redirect outside source domain": 3,
-    "Embedded media or unsafe markup requires review": 2
+    "policy_ValueError": 1
   },
   "source": "Kendime Yazılar",
-  "policy_verified": true,
+  "policy_verified": false,
   "registered_writers": 11,
   "enabled_writers": 1,
   "pending_writers": [
@@ -70,8 +69,5 @@
       "text_rights": "pending",
       "photo_rights": "pending"
     }
-  ],
-  "feed_entries": 15,
-  "feed_candidates": 15,
-  "photo_verified": true
+  ]
 }
