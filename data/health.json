@@ -1,39 +1,43 @@
 {
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
   },
+  "TCMB": {
+    "ok": true,
+    "count": 0
+  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 6
+    "count": 5
   },
-  "TFF": {
+  "İzmir Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 6
+    "count": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error timed out>"
+    "ok": true,
+    "count": 0
   },
   "TBMM": {
     "ok": true,
     "count": 0
   },
-  "NASA Earth Observatory": {
+  "TFF": {
     "ok": true,
-    "count": 3
+    "count": 6
   },
   "TRT Haber – Gündem": {
     "ok": true,
     "count": 30
   },
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 3
+  },
   "TRT Haber – Dünya": {
     "ok": true,
-    "count": 30
+    "count": 29
   },
   "TRT Haber – Ekonomi": {
     "ok": true,
@@ -55,23 +59,15 @@
     "ok": true,
     "count": 23
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
   "TRT Haber – Teknoloji": {
     "ok": true,
     "count": 14
   },
-  "Press Haber Ajansı – RSS": {
+  "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 1
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
-  "Press Haber Ajansı (PHA)": {
+  "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 1
   },
@@ -91,13 +87,17 @@
     "ok": true,
     "count": 7
   },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 84
-  },
   "Basın Bültenleri": {
     "ok": true,
     "count": 2
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 86
   },
   "Ticaret Bakanlığı": {
     "ok": true,

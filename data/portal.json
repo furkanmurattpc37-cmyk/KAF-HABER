@@ -2,60 +2,60 @@
   "weather": {
     "İstanbul": {
       "temp": 7,
-      "symbol": "partlycloudy_night",
-      "time": "2026-12-30T18:00:00Z",
-      "expires": "2026-12-30T19:30:00.210164+00:00"
+      "symbol": "clearsky_night",
+      "time": "2026-12-30T23:00:00Z",
+      "expires": "2026-12-31T00:57:18.654502+00:00"
     },
     "Ankara": {
-      "temp": -1,
+      "temp": 0,
       "symbol": "fair_night",
-      "time": "2026-12-30T18:00:00Z",
-      "expires": "2026-12-30T19:30:00.210164+00:00"
+      "time": "2026-12-30T23:00:00Z",
+      "expires": "2026-12-31T00:57:18.654502+00:00"
     },
     "İzmir": {
-      "temp": 9,
+      "temp": 8,
       "symbol": "partlycloudy_night",
-      "time": "2026-12-30T18:00:00Z",
-      "expires": "2026-12-30T19:30:00.210164+00:00"
+      "time": "2026-12-30T23:00:00Z",
+      "expires": "2026-12-31T00:57:18.654502+00:00"
     }
   },
   "prayer": {
     "İstanbul": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "times": {
         "İmsak": "06:50",
         "Güneş": "08:22",
         "Öğle": "13:12",
-        "İkindi": "16:07",
+        "İkindi": "16:08",
         "Akşam": "17:52",
-        "Yatsı": "19:18"
+        "Yatsı": "19:19"
       }
     },
     "Ankara": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "times": {
-        "İmsak": "06:32",
+        "İmsak": "06:33",
         "Güneş": "08:03",
         "Öğle": "12:56",
-        "İkindi": "15:56",
-        "Akşam": "17:39",
-        "Yatsı": "19:04"
+        "İkindi": "15:57",
+        "Akşam": "17:40",
+        "Yatsı": "19:05"
       }
     },
     "İzmir": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "times": {
         "İmsak": "06:53",
         "Güneş": "08:21",
         "Öğle": "13:19",
         "İkindi": "16:24",
         "Akşam": "18:07",
-        "Yatsı": "19:29"
+        "Yatsı": "19:30"
       }
     }
   },
   "sport": {
-    "checked": "2026-12-30T18:30:00.210164+00:00",
+    "checked": "2026-12-30T23:57:18.654502+00:00",
     "standings": [
       [
         1,
@@ -168,59 +168,59 @@
     ]
   },
   "horoscope": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "items": [
       {
         "name": "Koç",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılın son günü, Koç için bir kapanış gibi değil, bir bekleme odası gibi hissettiriyor. Sabahtan itibaren değil ama gün ortasına doğru içinde bir hesap kapatma isteği büyüyor: geçen on iki ayı tek cümlede özetleme…"
       },
       {
         "name": "Boğa",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Herkes bugün yılbaşı telaşına kapılmış koşuştururken sen bir anlığına durup etrafına bakınacaksın. Masanın üstü dağınık, listede bitmemiş iki üç madde var ve içinden hepsini bugün kapatma hırsı geçiyor. Ama gerçek şu:…"
       },
       {
         "name": "İkizler",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılın son günü sende tuhaf bir ikilik yaratıyor: bir yanın geçen on iki ayı özetlemek istiyor, bir yanın kafayı dağıtıp dışarı kaçmak istiyor. İkisini aynı anda yapmaya çalışma, olmaz. Günün ağırlığı öğleden sonraya…"
       },
       {
         "name": "Yengeç",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Takvim bugün son sayfasını açıyor ama senin içinde bambaşka bir hesap var. Yıl bitimi telaşı dışarıda kalsın, sende asıl ağırlık akşama doğru çöküyor. Sabah kısmı toparlanmaya, listeler yapmaya, evi derleyip toplamaya…"
       },
       {
         "name": "Aslan",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılın son günü, sende farklı bir hava var. Herkes telaşlanırken sen bir köşede sakin duruyorsun, çünkü bugün dikkat çekmek senin derdin değil. Ağırlık öğleden sonraya doğru oturuyor: bir toplantı, bir ev işi ya da bir…"
       },
       {
         "name": "Başak",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Listeler bugün seni kurtarmayacak. Elinde yılın son gününe dair bir sürü yarım kalmış iş var ve hepsini bugün bitirmek istiyorsun, biliyorum. Ama ağırlık sabah saatlerinde değil, öğleden sonra çöküyor: insanlar aramaya,…"
       },
       {
         "name": "Terazi",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılbaşı telaşı etrafında dönüp duruyor ama sende farklı bir ağırlık var bugün. Herkes son güne koşarken sen biraz kenarda duruyorsun, denge kurmaya çalışıyorsun. İçten içe bir hesap kapatma isteği var: bu yılı nasıl…"
       },
       {
         "name": "Akrep",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Omuzlarında yılın son günü var ama senin derdin başka: bitmemiş bir hesap, kafanda hâlâ dönüyor. Ağırlık öğleye kadar üstünde kalıyor, sonra gevşiyor. Dışarıdaki kalabalık, gürültü, hazırlık telaşı seni ilgilendirmiyor…"
       },
       {
         "name": "Yay",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılın son günü herkesi bir yere yetişmeye çağırıyor, sen de buna kapılıp gidiyorsun ama asıl ağırlık öğleden sonraya doğru çöküyor. Sabah enerjin yüksek, konuşkan ve dağınık bir hevesle başlıyorsun, listeler yapıyorsun.…"
       },
       {
         "name": "Oğlak",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılın son günü, oysa sende hesap kapatma telaşı yok, tam tersi var: bir şeyi tam bitirmeden yeni yıla sokmama isteği. Günün ağırlığı öğleden sonraya doğru birikiyor, sabah daha hafif geçiyor. Eski bir listeyi önüne alıp…"
       },
       {
         "name": "Kova",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılın son günü sende tuhaf bir ikilik yaratıyor: bir yanın bilanço çıkarmak istiyor, bir yanın tek kelime etmeden köşede oturup izlemek istiyor. İkisini de yapabilirsin ama aynı anda değil. Sabah tarafı kafanda liste…"
       },
       {
         "name": "Balık",
-        "text": "Kendi hızını seçebileceğin sakin bir gün. Dikkatini sessizce çekene bak: küçük ve dürüst bir adım, hiç başlamadığın büyük bir plandan daha çok değer taşır."
+        "text": "Yılbaşı gecesinin ağırlığı sende farklı iş görür: herkes kutlamaya koşarken sen bir köşede durup yıl boyu biriktirdiğini tartıyorsun. Bu doğru bir içgüdü, bastırma. Günün ilk yarısı dışarıdan gelen taleplerle,…"
       }
     ],
     "source": "Sigastra",
-    "attempt": "2026-12-29T22:52:40.281267+00:00",
+    "attempt": "2026-12-30T23:57:18.654502+00:00",
     "provider_version": 2
   }
 }
