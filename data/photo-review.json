@@ -1,5 +1,47 @@
 [
   {
+    "id": "61fcdd5d508691450349",
+    "title": "İngiltere'de geçen yıl çocukların ebeveynlerine karşı işlediği suçlar 18 bini aştı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti-968357.html",
+    "candidate": ""
+  },
+  {
+    "id": "675e4be2970bb63b6bda",
+    "title": "Johnson amp; Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/johnson-johnsonin-talk-davalarinda-55-milyar-dolarlik-uzlasma-sureci-ilerliyor-968356.html",
+    "candidate": ""
+  },
+  {
+    "id": "6f3e486a8820b3344a55",
+    "title": "ABD ile Küba arasındaki 70 yıllık gerilimin dönüm noktaları",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abd-ile-kuba-arasindaki-70-yillik-gerilimin-donum-noktalari-968355.html",
+    "candidate": ""
+  },
+  {
+    "id": "41ed54611239c4cfa7ea",
+    "title": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi-968354.html",
+    "candidate": ""
+  },
+  {
+    "id": "dd1bd1d57645efd976dc",
+    "title": "ABD'de yolcu uçağında bomba ihbarı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abdde-yolcu-ucaginda-bomba-ihbari-968353.html",
+    "candidate": ""
+  },
+  {
+    "id": "8e82050831dde2c37415",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/abb-den-baris-ve-yunus-emre-icin-umut-bulusmasi-18643",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
     "id": "rg-f8a0570ce58b227b7661",
     "title": "–– Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik",
     "source": "Resmî Gazete",
@@ -18,6 +60,27 @@
     "title": "–– Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-3.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-164fc30f5b57e93b5688",
+    "title": "–– Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-4.htm",
+    "candidate": ""
+  },
+  {
+    "id": "rg-005136f294398b1cb87d",
+    "title": "–– Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "source": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-5.htm",
+    "candidate": ""
+  },
+  {
+    "id": "bbf5a33e6fe93150fe44",
+    "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-968352.html",
     "candidate": ""
   },
   {
@@ -1258,13 +1321,6 @@
     "source": "TRT Haber – Dünya",
     "url": "https://www.trthaber.com/haber/dunya/centcom-hurmuz-bogazinda-irana-ait-insansiz-deniz-araci-imha-edildi-968183.html",
     "candidate": ""
-  },
-  {
-    "id": "37e23fe1693888b8a965",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/ego-genel-mudurlugu-personeline-yangin-tatbikati-18635",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "c3eea10b961cf03a8e3a",
@@ -12044,48 +12100,6 @@
     "title": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye meselesini başarıyla gerçekleştireceğiz",
     "source": "TRT Haber – Gündem",
     "url": "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-966841.html",
-    "candidate": ""
-  },
-  {
-    "id": "6fd560d2f0335619231c",
-    "title": "Rusya'da yaklaşık 300 Amerikan şirketi faaliyetlerini sürdürüyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/rusyada-yaklasik-300-amerikan-sirketi-faaliyetlerini-surduruyor-966840.html",
-    "candidate": ""
-  },
-  {
-    "id": "1e0111922ddb403d11a8",
-    "title": "Fransa, tamamen yapay zekayla üretilen eserlere yönelik kamu desteğinin önüne geçmek istiyor",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/fransa-tamamen-yapay-zekayla-uretilen-eserlere-yonelik-kamu-desteginin-onune-gecmek-istiyor-966839.html",
-    "candidate": ""
-  },
-  {
-    "id": "0a753315154ac9842ca5",
-    "title": "EGO otobüsü ile kamyon çarpıştı: 14 yaralı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
-    "candidate": ""
-  },
-  {
-    "id": "c9afc7686a3253a78abc",
-    "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 1,8 trilyon dolarlık bir ekonomimiz var",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmaz-18-trilyon-dolarlik-bir-ekonomimiz-var-966837.html",
-    "candidate": ""
-  },
-  {
-    "id": "4d031b4cd8550c1790c4",
-    "title": "İsrail, Suriye'de vurduğu BM tesisine ambulans ve sivil savunma ekiplerinin ulaşmasını engelledi",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/israil-suriyede-vurdugu-bm-tesisine-ambulans-ve-sivil-savunma-ekiplerinin-ulasmasini-engelledi-966836.html",
-    "candidate": ""
-  },
-  {
-    "id": "af6f5313146dd2cac942",
-    "title": "Malatya'da hafif ticari araç duvara çarptı: 2 ölü, 4 yaralı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/malatyada-hafif-ticari-arac-duvara-carpti-2-olu-4-yarali-966835.html",
     "candidate": ""
   },
   {
