@@ -347,6 +347,56 @@
     "word_count": 178
   },
   {
+    "id": "tcmb-kur-2026-12-30",
+    "kind": "original",
+    "title": "Dolar ve euroda TCMB’nin 30.12.2026 tarihli gösterge kurları",
+    "date": "2026-12-30",
+    "source": "TCMB",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Ekonomi",
+    "url": "https://www.tcmb.gov.tr/kurlar/202612/30122026.xml",
+    "spot": "TCMB tarafından 30.12.2026 tarihli gösterge döviz satış kurları yayımlandı. ABD doları 51,7010 TL, euro 54,8758 TL olarak açıklandı.",
+    "body": [
+      "## Gösterge satış kurları",
+      "ABD doları için bir birim yabancı paranın gösterge satış karşılığı 51,7010 TL oldu. Bu kur üzerinden 100 ABD doları için hesaplanan karşılık 5.170,10 TL.",
+      "Euro için bir birim yabancı paranın gösterge satış karşılığı 54,8758 TL oldu. Bu kur üzerinden 100 Euro için hesaplanan karşılık 5.487,58 TL.",
+      "İngiliz sterlini için bir birim yabancı paranın gösterge satış karşılığı 65,8464 TL oldu. Bu kur üzerinden 100 İngiliz sterlini için hesaplanan karşılık 6.584,64 TL.",
+      "## Önceki kayıtla karşılaştırma",
+      "ABD doları satış kuru 2026-12-29 tarihli 51,6761 TL seviyesinden 51,7010 TL seviyesine geldi. İki veri arasındaki değişim yüzde 0,05 olarak hesaplandı.",
+      "Euro satış kuru 2026-12-29 tarihli 55,1496 TL seviyesinden 54,8758 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,50 olarak hesaplandı.",
+      "İngiliz sterlini satış kuru 2026-12-29 tarihli 66,1809 TL seviyesinden 65,8464 TL seviyesine geldi. İki veri arasındaki değişim yüzde -0,51 olarak hesaplandı.",
+      "## Kur verisi nasıl okunmalı?",
+      "Bu veriler TCMB tarafından ilan edilen gösterge niteliğindeki satış kurlarıdır. Bankaların ve döviz bürolarının fiilen uyguladığı alış ve satış fiyatları farklı olabilir. Gösterge kurundan yapılan hesaplamalarda komisyon, vergi ve diğer işlem giderleri dikkate alınmamıştır.",
+      "## Veri kaynağı ve yöntem",
+      "Bu haber KAF Haber veri servisi tarafından TCMB’nin tarihli XML bültenindeki sayısal alanlar kullanılarak otomatik hazırlanmıştır. Başka bir yayın kuruluşunun haber metni kullanılmamıştır. Veriler canlı piyasa kotasyonu değil, açıklama tarihine ait resmi göstergelerdir."
+    ],
+    "content_type": "Otomatik veri haberi",
+    "word_count": 235
+  },
+  {
+    "id": "rg-5fe459f19927db9070d3",
+    "kind": "official",
+    "title": "–– Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+    "date": "2026-12-30",
+    "source": "Resmî Gazete",
+    "author": "KAF Haber Veri Servisi",
+    "category": "Gündem",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
+    "spot": "–– Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ, 30.12.2026 tarihli Resmî Gazete’de yayımlandı. Düzenlemenin resmî metni ve kaynak bağlantısı aşağıda yer alıyor.",
+    "body": [
+      "## Resmî metin",
+      "MADDE 1- 30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.",
+      "MADDE 2- Aynı Tebliğin Ek-1 ve Ek-2’si ekteki şekilde değiştirilmiştir.",
+      "MADDE 3- Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+      "MADDE 4- Bu Tebliğ hükümlerini Ticaret Bakanı yürütür.",
+      "Ekleri için tıklayınız.",
+      "## Kaynak ve yayın bilgisi",
+      "Bu içerik Resmî Gazete’de yayımlanan düzenlemenin metninden otomatik hazırlanmıştır. KAF Haber tarafından yapılmış bir hukuk yorumu değildir. Yürürlük ve uygulama koşulları için düzenlemenin aslı ve varsa ekleri esas alınmalıdır."
+    ],
+    "content_type": "Resmî mevzuat metni",
+    "word_count": 145
+  },
+  {
     "id": "rg-3d657ef4c719c14e4b92",
     "kind": "official",
     "title": "–– İcra ve İflâs Kanunu Uyarınca Elektronik Ortamda Yapılacak Satışların Usulü Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",

@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-30T11:10:26.121349+00:00",
+  "checked": "2026-12-30T18:30:00.210164+00:00",
   "target": 300,
-  "photo_articles": 937,
-  "full_text_articles": 903,
+  "photo_articles": 943,
+  "full_text_articles": 909,
   "balanced_full_text_articles": 275,
   "remaining_full_text": 25,
   "categories": {
     "Gündem": {
-      "photo_articles": 447,
-      "full_text_articles": 445,
+      "photo_articles": 451,
+      "full_text_articles": 449,
       "target": 30,
       "missing_full_text": 0
     },
     "Ekonomi": {
-      "photo_articles": 143,
-      "full_text_articles": 122,
+      "photo_articles": 144,
+      "full_text_articles": 123,
       "target": 30,
       "missing_full_text": 0
     },
@@ -25,8 +25,8 @@
       "missing_full_text": 6
     },
     "Politika": {
-      "photo_articles": 56,
-      "full_text_articles": 54,
+      "photo_articles": 57,
+      "full_text_articles": 55,
       "target": 30,
       "missing_full_text": 0
     },

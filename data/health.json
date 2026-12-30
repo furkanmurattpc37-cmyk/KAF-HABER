@@ -15,21 +15,17 @@
     "ok": true,
     "count": 6
   },
-  "Ticaret Bakanlığı": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    "error": "<urlopen error timed out>"
   },
   "TBMM": {
     "ok": true,
     "count": 0
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
-  },
   "NASA Earth Observatory": {
     "ok": true,
-    "count": 2
+    "count": 3
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -47,31 +43,35 @@
     "ok": true,
     "count": 8
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 13
   },
   "TRT Haber – Sağlık": {
     "ok": true,
-    "count": 20
+    "count": 21
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 25
+    "count": 23
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
-    "count": 15
+    "count": 14
   },
-  "Press Haber Ajansı (PHA)": {
+  "Press Haber Ajansı – RSS": {
     "ok": true,
     "count": 1
   },
-  "Press Haber Ajansı – RSS": {
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "Press Haber Ajansı (PHA)": {
     "ok": true,
     "count": 1
   },
@@ -79,11 +79,11 @@
     "ok": true,
     "count": 1
   },
-  "TRT Haber – Türkiye": {
+  "Habertürk – Magazin": {
     "ok": true,
     "count": 30
   },
-  "Habertürk – Magazin": {
+  "TRT Haber – Türkiye": {
     "ok": true,
     "count": 30
   },
@@ -91,16 +91,16 @@
     "ok": true,
     "count": 7
   },
-  "MEB": {
+  "PİHA – Abone RSS": {
     "ok": true,
-    "count": 6
+    "count": 84
   },
   "Basın Bültenleri": {
     "ok": true,
     "count": 2
   },
-  "PİHA – Abone RSS": {
+  "Ticaret Bakanlığı": {
     "ok": true,
-    "count": 85
+    "count": 6
   }
 }
