@@ -1,22 +1,22 @@
 {
   "weather": {
     "İstanbul": {
-      "temp": 7,
-      "symbol": "clearsky_night",
-      "time": "2026-12-30T23:00:00Z",
-      "expires": "2026-12-31T00:57:18.654502+00:00"
+      "temp": 5,
+      "symbol": "clearsky_day",
+      "time": "2026-12-31T05:00:00Z",
+      "expires": "2026-12-31T06:53:50.875277+00:00"
     },
     "Ankara": {
-      "temp": 0,
-      "symbol": "fair_night",
-      "time": "2026-12-30T23:00:00Z",
-      "expires": "2026-12-31T00:57:18.654502+00:00"
+      "temp": -2,
+      "symbol": "clearsky_day",
+      "time": "2026-12-31T05:00:00Z",
+      "expires": "2026-12-31T06:53:50.875277+00:00"
     },
     "İzmir": {
-      "temp": 8,
-      "symbol": "partlycloudy_night",
-      "time": "2026-12-30T23:00:00Z",
-      "expires": "2026-12-31T00:57:18.654502+00:00"
+      "temp": 6,
+      "symbol": "fog",
+      "time": "2026-12-31T05:00:00Z",
+      "expires": "2026-12-31T06:53:50.875277+00:00"
     }
   },
   "prayer": {
@@ -55,7 +55,7 @@
     }
   },
   "sport": {
-    "checked": "2026-12-30T23:57:18.654502+00:00",
+    "checked": "2026-12-31T05:53:50.875277+00:00",
     "standings": [
       [
         1,
