@@ -1,43 +1,43 @@
 {
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": false,
-    "error": "HTTP Error 504: Gateway Timeout"
-  },
-  "TFF": {
-    "ok": true,
-    "count": 6
-  },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno 104] Connection reset by peer>"
-  },
-  "TBMM": {
+  "TCMB": {
     "ok": true,
     "count": 0
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
-    "count": 5
+    "count": 6
+  },
+  "TFF": {
+    "ok": true,
+    "count": 6
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": true,
+    "count": 0
+  },
+  "TBMM": {
+    "ok": true,
+    "count": 0
+  },
+  "NASA Earth Observatory": {
+    "ok": true,
+    "count": 3
   },
   "TRT Haber – Gündem": {
     "ok": true,
     "count": 30
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
   "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
-  },
-  "NASA Earth Observatory": {
-    "ok": true,
-    "count": 3
   },
   "TRT Haber – Ekonomi": {
     "ok": true,
@@ -51,27 +51,23 @@
     "ok": true,
     "count": 11
   },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
   "TRT Haber – Sağlık": {
     "ok": true,
     "count": 20
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 20
+    "count": 19
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
     "count": 13
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "Press Haber Ajansı (PHA)": {
-    "ok": true,
-    "count": 1
-  },
-  "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 1
   },
@@ -82,6 +78,10 @@
   "Habertürk – Magazin": {
     "ok": true,
     "count": 30
+  },
+  "Press Haber Ajansı – Ücretsiz API": {
+    "ok": true,
+    "count": 1
   },
   "TRT Haber – Türkiye": {
     "ok": true,
@@ -95,12 +95,12 @@
     "ok": true,
     "count": 2
   },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 87
+  },
   "MEB": {
     "ok": true,
     "count": 6
-  },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 86
   }
 }

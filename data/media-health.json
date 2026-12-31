@@ -2364,6 +2364,11 @@
     "bytes": 32696,
     "phash": "caca37ab146913b5"
   },
+  "34ac3f9a0d541e10342d": {
+    "status": "cached",
+    "bytes": 126676,
+    "phash": "d3ccdb40ccd3e4c2"
+  },
   "756863792032c9fa45ae": {
     "status": "cached",
     "bytes": 158040,
@@ -2463,6 +2468,21 @@
     "status": "cached",
     "bytes": 174068,
     "phash": "b0416e6b95ac4f35"
+  },
+  "piha-0d31affe3af407dea0b6a3b9": {
+    "status": "cached",
+    "bytes": 227310,
+    "phash": "e984fae1879aaaa8"
+  },
+  "piha-62454fabede6b2fe28336b30": {
+    "status": "cached",
+    "bytes": 227306,
+    "phash": "caea3415e4f4b0f1"
+  },
+  "piha-aa02fe19ce47d27329901188": {
+    "status": "cached",
+    "bytes": 49420,
+    "phash": "d1cef2305da5d322"
   },
   "piha-3121d3fbfa7d0df592090dfc": {
     "status": "cached",
@@ -4737,17 +4757,32 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261230-belbimden-2026da-54-odulluk-basari-771953.webp",
     "checked": "2026-12-31T14:13:46.875911+00:00"
   },
+  "piha-c69011974565b1643bc79ff2": {
+    "status": "cached",
+    "bytes": 126206,
+    "phash": "9f2087d971c6ca71"
+  },
   "kultur-sanat-sempozyumu": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/T.C._Cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_Millet_K%C3%BCt%C3%BCphanesi_2025.jpg",
     "checked": "2026-12-31T14:13:46.875911+00:00"
   },
+  "piha-a503c0296a6517248157d3e4": {
+    "status": "cached",
+    "bytes": 119154,
+    "phash": "aad1d7012acccd8f"
+  },
   "piha-73c62d64e1700135577f9d43": {
     "status": "download_failed",
     "error": "Invalid or tiny source image",
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261127-kesanin-il-olmasi-talebine-siyasi-destek-geldi-503086.webp",
     "checked": "2026-12-31T14:13:46.875911+00:00"
+  },
+  "piha-7ab81bf70ff5fdcdeb01d952": {
+    "status": "cached",
+    "bytes": 46718,
+    "phash": "b6b3c98c6607196e"
   },
   "piha-efb3d339cf967518ec542664": {
     "status": "download_failed",
@@ -4761,20 +4796,30 @@
     "url": "https://panel.piha.com.tr/files/uploads/news/default/20261123-ticaret-bakanligindan-10-ayda-401-bin-firmaya-denetim-640188.webp",
     "checked": "2026-12-31T14:13:46.875911+00:00"
   },
-  "piha-0d31affe3af407dea0b6a3b9": {
+  "piha-c7772c42bd8e472b94c7a54c": {
     "status": "cached",
-    "bytes": 227310,
-    "phash": "e984fae1879aaaa8"
+    "bytes": 23002,
+    "phash": "939888b7ed57e049"
   },
-  "piha-62454fabede6b2fe28336b30": {
+  "piha-76f2f1ceb3c3d073ad8fae13": {
     "status": "cached",
-    "bytes": 227306,
-    "phash": "caea3415e4f4b0f1"
+    "bytes": 141028,
+    "phash": "f59bc8e04f75110e"
   },
-  "piha-aa02fe19ce47d27329901188": {
+  "piha-c0c5e5b2b491c0e9a2460bfc": {
     "status": "cached",
-    "bytes": 49420,
-    "phash": "d1cef2305da5d322"
+    "bytes": 208868,
+    "phash": "e05f07b0dea78952"
+  },
+  "piha-804c5d43c9515af4ab0090cf": {
+    "status": "cached",
+    "bytes": 32240,
+    "phash": "a7c73065f26cc9b0"
+  },
+  "piha-a4743fc95c208afca2c70358": {
+    "status": "cached",
+    "bytes": 91374,
+    "phash": "8bba35d4847cc1ba"
   },
   "piha-3e48de7e4f5e9189c2280e86": {
     "status": "download_failed",
