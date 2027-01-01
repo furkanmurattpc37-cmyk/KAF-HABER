@@ -1,31 +1,31 @@
 {
+  "TCMB": {
+    "ok": true,
+    "count": 0
+  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "TCMB": {
-    "ok": true,
-    "count": 0
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
   },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno 104] Connection reset by peer>"
-  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": false,
     "error": "HTTP Error 504: Gateway Timeout"
   },
-  "TFF": {
-    "ok": true,
-    "count": 6
-  },
   "TBMM": {
     "ok": true,
     "count": 0
+  },
+  "TFF": {
+    "ok": true,
+    "count": 6
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -35,11 +35,11 @@
     "ok": true,
     "count": 3
   },
-  "TRT Haber – Ekonomi": {
+  "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
   },
-  "TRT Haber – Dünya": {
+  "TRT Haber – Ekonomi": {
     "ok": true,
     "count": 30
   },
@@ -57,7 +57,7 @@
   },
   "TRT Haber – Kültür Sanat": {
     "ok": true,
-    "count": 19
+    "count": 20
   },
   "TRT Haber – Teknoloji": {
     "ok": true,
@@ -87,20 +87,20 @@
     "ok": true,
     "count": 7
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "Basın Bültenleri": {
     "ok": true,
     "count": 2
   },
+  "PİHA – Abone RSS": {
+    "ok": true,
+    "count": 88
+  },
   "İzmir Büyükşehir Belediyesi": {
     "ok": true,
     "count": 0
-  },
-  "PİHA – Abone RSS": {
-    "ok": true,
-    "count": 86
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
   }
 }
