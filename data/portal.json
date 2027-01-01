@@ -2,60 +2,60 @@
   "weather": {
     "İstanbul": {
       "temp": 13,
-      "symbol": "partlycloudy_night",
-      "time": "2027-01-01T17:00:00Z",
-      "expires": "2027-01-01T18:46:07.727733+00:00"
+      "symbol": "cloudy",
+      "time": "2027-01-01T22:00:00Z",
+      "expires": "2027-01-01T23:56:22.102959+00:00"
     },
     "Ankara": {
-      "temp": 2,
+      "temp": 1,
       "symbol": "partlycloudy_night",
-      "time": "2027-01-01T17:00:00Z",
-      "expires": "2027-01-01T18:46:07.727733+00:00"
+      "time": "2027-01-01T22:00:00Z",
+      "expires": "2027-01-01T23:56:22.102959+00:00"
     },
     "İzmir": {
       "temp": 12,
-      "symbol": "partlycloudy_night",
-      "time": "2027-01-01T17:00:00Z",
-      "expires": "2027-01-01T18:46:07.727733+00:00"
+      "symbol": "cloudy",
+      "time": "2027-01-01T22:00:00Z",
+      "expires": "2027-01-01T23:56:22.102959+00:00"
     }
   },
   "prayer": {
     "İstanbul": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": {
         "İmsak": "06:50",
         "Güneş": "08:22",
-        "Öğle": "13:12",
-        "İkindi": "16:09",
-        "Akşam": "17:53",
+        "Öğle": "13:13",
+        "İkindi": "16:10",
+        "Akşam": "17:54",
         "Yatsı": "19:20"
       }
     },
     "Ankara": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": {
         "İmsak": "06:33",
         "Güneş": "08:03",
         "Öğle": "12:57",
-        "İkindi": "15:57",
-        "Akşam": "17:41",
+        "İkindi": "15:58",
+        "Akşam": "17:42",
         "Yatsı": "19:06"
       }
     },
     "İzmir": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "times": {
         "İmsak": "06:54",
         "Güneş": "08:22",
         "Öğle": "13:20",
-        "İkindi": "16:25",
-        "Akşam": "18:08",
-        "Yatsı": "19:31"
+        "İkindi": "16:26",
+        "Akşam": "18:09",
+        "Yatsı": "19:32"
       }
     }
   },
   "sport": {
-    "checked": "2027-01-01T17:46:07.727733+00:00",
+    "checked": "2027-01-01T22:56:22.102959+00:00",
     "standings": [
       [
         1,
@@ -168,59 +168,59 @@
     ]
   },
   "horoscope": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "items": [
       {
         "name": "Koç",
-        "text": "Yılın ilk günü seni acele ettirmeye çalışacak, direnme. Yılbaşı yorgunluğu hâlâ üzerinde, kafanda yarım kalmış planlar dönüyor. Gerçek şu ki bugünün ağırlığı öğleden sonraya kayıyor. Sabah kısmı boşluk gibi…"
+        "text": "Ocağın ikinci günü, koç için tuhaf bir sessizlikle açılıyor. Etraf hâlâ biraz yorgun, herkes toparlanmaya çalışıyor, ama sen içten içe zaten ileri atılmak istiyorsun. İşte burada bir denge kurman gerekiyor. Günün…"
       },
       {
         "name": "Boğa",
-        "text": "Yılın ilk gününde senin ağırlık merkezi akşama değil, öğleye kayıyor. Sabah bir şeyleri toparlamaya çalışırken kafanda liste büyüyor, sonra birden gevşiyor, öğleden sonra her şey yoluna giriyor gibi hissettiriyor. Bu…"
+        "text": "Yeni güne ağır bir adımla giriyorsun, sanki her şeyi tek seferde halletmen gerekiyormuş gibi bir baskı var içinde. Oysa gerçek şu: bugünün ağırlığı öğleye kadar dağılacak, erken başlayan huzursuzluk akşama kalmayacak.…"
       },
       {
         "name": "İkizler",
-        "text": "Zihnin bugün iki telefonla aynı anda konuşmak ister gibi çalışıyor, çünkü yılın ilk günü bile seni sakin bırakmıyor. Kafanda beş liste var, hepsi yarım. Bu dağınıklık bir kusur değil, sadece bugünün doğası. Ağırlık…"
+        "text": "İkizler, kafanda bugün iki ayrı liste var: biri yapman gerekenler, öbürü yapmak istediklerin. İkisi çakışıyor. Günün ağırlığı öğleden sonraya doğru birikiyor, sabah kısmı nispeten rahat geçiyor. Dağınık hissetmen…"
       },
       {
         "name": "Yengeç",
-        "text": "Ortalık yeni yeni toparlanıyor, dün geceden kalma bir ağırlık hâlâ üstünde duruyor. Bugün erteleme yok, çünkü gerçek sorumluluklar başlıyor. Gün önce yavaş açılıyor gibi görünse de öğleye doğru ağırlık geliyor: bir…"
+        "text": "İçinden gelen ses bugün seni hep aynı noktaya çeker: bitmemiş bir konu, yarım kalan bir mesaj, çözülmemiş bir his. Ağırlık orada duruyor. Günün geri kalanı aslında hafif ilerliyor, iş akıyor, insanlar makul davranıyor.…"
       },
       {
         "name": "Aslan",
-        "text": "Yeni yılın ilk günü seni biraz tedirgin ediyor olabilir. Ortalık hâlâ dünkü kalabalığın izlerini taşıyor ama sende her şeyi hemen toparlama isteği var. İşte burada acele etme. Gün geç açılıyor, ilk saatler biraz…"
+        "text": "Herkes senden hâlâ tatil havasında olmanı bekliyor olabilir ama içinde başka bir şey var bugün: bir an önce eski düzenine dönme isteği. Yılbaşı gürültüsü bitti, şimdi gerçek hayat geri geliyor ve sen bundan aslında…"
       },
       {
         "name": "Başak",
-        "text": "Elinde bir liste var ve o liste seni biraz boğuyor. Gün, düzeni sevdiğin için değil, düzen kurma telaşından yorgun düştüğün için ağır açılıyor. Asıl ağırlık öğleye doğru çöküyor: birinin senden bir cevap beklediği,…"
+        "text": "Elindeki liste bugün bitmeyecek, biliyorum canını sıkacak ama gerçek bu. Gün ikiye ayrılıyor: ilk yarısı dağınık, ufak işlerle geçiyor, ağırlık öğleden sonraya kayıyor. Asıl mesele orada çıkıyor; birinin senden net bir…"
       },
       {
         "name": "Terazi",
-        "text": "Yılbaşı masasının kalıntıları hâlâ ortadayken içinde bir hesap kapatma isteği var. Terazi, bugün dışarıdan sakin görünüyorsun ama kafanda eski bir liste dönüyor: kime ne söyledin, kime borcun var, kim senden ne…"
+        "text": "İkili kalmak bugün senin doğana en yakın şey ama herkes senden hızlı bir karar bekliyor gibi hissettirebilir. Tartma huyunu bırakma, bu sefer o huyun seni korur. Sabah saatleri biraz karışık geçebilir, öğleye doğru…"
       },
       {
         "name": "Akrep",
-        "text": "Takvim bir gün değişti diye hiçbir şey otomatik olarak hafiflemiyor. Üstünde hâlâ eski haftanın yorgunluğu var, bunu biliyorsun. Bugünün ağırlığı sabah değil, öğleden sonra çöküyor: birileriyle konuşman gereken bir…"
+        "text": "İçinde bir şey bugün sana yavaşla diyor ve bu his hiç yanılmıyor. Gün, erken kalkan bir telaşla değil, derin bir sessizlikle açılıyor. Ağırlık öğleden sonraya doğru kayıyor. Biri seninle konuşmak isteyecek, bir mesele…"
       },
       {
         "name": "Yay",
-        "text": "Yeni yıl başladı ama sen hâlâ eski hızında değilsin, biliyorum. Herkes senden hemen toparlanmanı, listeler yapmanı, hedefler koymanı bekliyor gibi görünüyor. Bu isteğe hemen cevap verme. Günün ağırlığı sabahtan değil,…"
+        "text": "Ayaklarının yere bastığı bir gün bu. Ağırlık öğleden sonraya doğru kayıyor, sabah kısmı sakin geçiyor ama akşama doğru üstüne bir şeyler yığılıyor gibi hissedebilirsin. Acele etme. Bugün her şeyi tek seferde halletme…"
       },
       {
         "name": "Oğlak",
-        "text": "Masanda yılbaşı artığı bir sessizlik var, kimse seni telaşa çağırmıyor. Herkes dün geceden kalma yorgun, sen ise şimdiden bir sonraki adımı hesaplıyorsun. Bu senin doğan huyun, biliyorum, ama bugün biraz yavaşlasa da…"
+        "text": "Oğlak, sene daha iki günlük ama sen şimdiden eski haline dönmüşsün: listeler, hesaplar, kafanda bir plan. Gün ağırlığını öğleye doğru hissettireceği için sabah kısmı nispeten rahat geçer. Asıl yük, başkalarının senden…"
       },
       {
         "name": "Kova",
-        "text": "Takvim yeni görünüyor ama bugün senden hızlı bir şey beklemiyor, tam tersine. Ağırlık sabah değil öğleden sonra çöküyor: insanlarla konuşmak, planlar yapmak, tatlı sözler söylemek yerine birden yalnız kalma isteği…"
+        "text": "Zihnin bugün biraz fazla kalabalık. İçeride birçok ses var, hepsi aynı anda konuşuyor ve sen hangisini dinleyeceğini seçemiyorsun. Günün ağırlığı sabah değil, öğleden sonra çöküyor: o saatte birden yorgunluk basıyor,…"
       },
       {
         "name": "Balık",
-        "text": "Yılbaşı sonrası bir ağırlık içinde bulursun kendini. Herkes yeni başlangıçtan konuşurken sen dünün yorgunluğunu hâlâ üstünden atamamış olabilirsin. Olsun, acele etme. Gün erken saatlerde biraz dağınık açılıyor, zihnin…"
+        "text": "Yılbaşı tozu daha yeni oturuyor ve sen hâlâ ayakların yere tam basmamış gibi hissediyorsun. Bugün ağırlık öğleye doğru kayıyor, sabah biraz dağınık başlıyor, toparlanman öğleden sonrayı buluyor. Kafanın içinde üç farklı…"
       }
     ],
     "source": "Sigastra",
-    "attempt": "2027-01-01T01:50:56.320864+00:00",
+    "attempt": "2027-01-01T22:56:22.102959+00:00",
     "provider_version": 2
   }
 }

@@ -7,10 +7,6 @@
     "ok": false,
     "error": "Not a recognized feed"
   },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno -5] No address associated with hostname>"
-  },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
@@ -19,13 +15,17 @@
     "ok": false,
     "error": "HTTP Error 504: Gateway Timeout"
   },
+  "TFF": {
+    "ok": true,
+    "count": 6
+  },
   "TBMM": {
     "ok": true,
     "count": 0
   },
-  "TFF": {
-    "ok": true,
-    "count": 6
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "TRT Haber – Gündem": {
     "ok": true,
@@ -83,13 +83,17 @@
     "ok": true,
     "count": 30
   },
-  "TRT Haber – Dosya Haber": {
-    "ok": true,
-    "count": 7
-  },
   "MEB": {
     "ok": true,
     "count": 6
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "TRT Haber – Dosya Haber": {
+    "ok": true,
+    "count": 7
   },
   "Basın Bültenleri": {
     "ok": true,
@@ -97,10 +101,6 @@
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 88
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
+    "count": 85
   }
 }
