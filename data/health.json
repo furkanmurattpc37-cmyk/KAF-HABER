@@ -1,27 +1,27 @@
 {
-  "Dışişleri Bakanlığı": {
-    "ok": false,
-    "error": "Not a recognized feed"
-  },
   "TCMB": {
     "ok": true,
     "count": 0
+  },
+  "Dışişleri Bakanlığı": {
+    "ok": false,
+    "error": "Not a recognized feed"
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
   },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+    "ok": false,
+    "error": "HTTP Error 504: Gateway Timeout"
+  },
   "TFF": {
     "ok": true,
     "count": 6
-  },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": true,
-    "count": 0
-  },
-  "TBMM": {
-    "ok": true,
-    "count": 0
   },
   "NASA Earth Observatory": {
     "ok": true,
@@ -31,13 +31,13 @@
     "ok": true,
     "count": 30
   },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "TRT Haber – Dünya": {
     "ok": true,
     "count": 30
+  },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "TRT Haber – Ekonomi": {
     "ok": true,
@@ -45,15 +45,11 @@
   },
   "TRT Haber – Spor": {
     "ok": true,
-    "count": 7
+    "count": 6
   },
   "TRT Haber – Yaşam": {
     "ok": true,
     "count": 11
-  },
-  "Ticaret Bakanlığı": {
-    "ok": false,
-    "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "TRT Haber – Sağlık": {
     "ok": true,
@@ -75,21 +71,29 @@
     "ok": true,
     "count": 1
   },
-  "Habertürk – Magazin": {
-    "ok": true,
-    "count": 30
-  },
   "Press Haber Ajansı – Ücretsiz API": {
     "ok": true,
     "count": 1
+  },
+  "Habertürk – Magazin": {
+    "ok": true,
+    "count": 30
   },
   "TRT Haber – Türkiye": {
     "ok": true,
     "count": 30
   },
+  "TBMM": {
+    "ok": false,
+    "error": "The read operation timed out"
+  },
   "TRT Haber – Dosya Haber": {
     "ok": true,
     "count": 7
+  },
+  "MEB": {
+    "ok": true,
+    "count": 6
   },
   "Basın Bültenleri": {
     "ok": true,
@@ -97,10 +101,6 @@
   },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 87
-  },
-  "MEB": {
-    "ok": true,
-    "count": 6
+    "count": 90
   }
 }

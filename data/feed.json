@@ -28633,6 +28633,104 @@
     "piha_category_basis": "feed"
   },
   {
+    "id": "8138c48d970f5e3de37e",
+    "kind": "link",
+    "title": "Hudut kartalları yeni yılı eksi 25 derecede görev başında karşıladı",
+    "date": "2027-01-01T00:53:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi-968708.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
+    "id": "9d968ea684afbce13774",
+    "kind": "link",
+    "title": "Bakan Göktaş'tan Darülaceze'ye yeni yıl ziyareti",
+    "date": "2027-01-01T00:31:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-goktastan-darulacezeye-yeni-yil-ziyareti-968707.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem",
+    "excerpt": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Şişli'deki Darülaceze'yi ziyaret ederek, sakinlerin yeni yıllarını kutladı,"
+  },
+  {
+    "id": "9904cf470c787bfcbbc8",
+    "kind": "link",
+    "title": "Haberler",
+    "date": "2027-01-01",
+    "url": "https://www.ankara.bel.tr/haberler/baskent-in-iki-onemli-kent-aksi-yenilendi-18653",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "category": "Yaşam",
+    "city": "Ankara",
+    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "60df189596b11f432927",
+    "kind": "link",
+    "title": "İstanbul'da yılbaşı tedbirleri aralıksız sürüyor",
+    "date": "2026-12-31T23:12:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-yilbasi-tedbirleri-araliksiz-suruyor-968706.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem"
+  },
+  {
+    "id": "6f75781874bf120e93fe",
+    "kind": "link",
+    "title": "2027'nin ilk bebekleri dünyaya geldi",
+    "date": "2026-12-31T22:36:00+00:00",
+    "url": "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
+    "source": "TRT Haber – Türkiye",
+    "category": "Gündem",
+    "excerpt": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş İstanbul'da, Sağlık Bakanı Kemal Memişoğlu da Rize'de yeni yılın ilk bebeklerini ve ailelerini ziyaret etti."
+  },
+  {
+    "id": "4b2377e1ec614e33c739",
+    "kind": "link",
+    "title": "\"Güzelliklerinle gel 2027\"",
+    "date": "2026-12-31T21:14:25+00:00",
+    "url": "https://www.haberturk.com/magazin/foto/unlulerin-2027-mesajlari-3939236",
+    "source": "Habertürk – Magazin",
+    "category": "Magazin",
+    "image_candidate": "https://im.haberturk.com/l/2026/12/31/ver1798750262/3939236/jpg/200x113",
+    "excerpt": "Televizyon ve müzik dünyasının ünlü isimleri 2027'yi sosyal medya hesaplarında paylaştıkları fotoğraflarla karşıladı"
+  },
+  {
+    "id": "8b26266f8eb1e717391d",
+    "kind": "link",
+    "title": "Soykırımcı İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
+    "date": "2026-12-31T21:13:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Soykırımcı İsrail'in saldırıları sonucu 2026'da Gazze Şeridi ve işgal altındaki Batı Şeria'da 1563 Filistinlinin hayatını kaybettiği belirtildi."
+  },
+  {
+    "id": "13fea2d855c5f7f1bc55",
+    "kind": "link",
+    "title": "Doğuya yapılan uçuşlar uyku düzenini iki haftaya kadar bozabiliyor",
+    "date": "2026-12-31T21:09:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/doguya-yapilan-ucuslar-uyku-duzenini-iki-haftaya-kadar-bozabiliyor-968703.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya"
+  },
+  {
+    "id": "31e3518c48b3c1397c48",
+    "kind": "link",
+    "title": "Googlea çocukların verilerini izinsiz topladığı gerekçesiyle 1 milyar dolarlık ceza",
+    "date": "2026-12-31T21:06:00+00:00",
+    "url": "https://www.trthaber.com/haber/dunya/googlea-cocuklarin-verilerini-izinsiz-topladigi-gerekcesiyle-1-milyar-dolarlik-ceza-968702.html",
+    "source": "TRT Haber – Dünya",
+    "category": "Dünya",
+    "excerpt": "Yapay zeka yarışında öne geçmek isteyen Google, okul ve çocuk hesaplarında yapay zeka özelliklerini varsayılan olarak açarak veli ile öğretmen onayını devre dışı bıraktı."
+  },
+  {
+    "id": "96ba491824bb7ca2727c",
+    "kind": "link",
+    "title": "23 kişinin öldüğü otobüs kazasının sürücüsü tedavisinin ardından gözaltına alınacak",
+    "date": "2026-12-31T20:55:00+00:00",
+    "url": "https://www.trthaber.com/haber/gundem/23-kisinin-oldugu-otobus-kazasinin-surucusu-tedavisinin-ardindan-gozaltina-alinacak-968701.html",
+    "source": "TRT Haber – Gündem",
+    "category": "Gündem"
+  },
+  {
     "id": "eeea1c20124c38f2b46e",
     "kind": "link",
     "title": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
@@ -29039,7 +29137,7 @@
     "url": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-toptancilar-halinde-depo-yangini-968660.html",
     "source": "TRT Haber – Türkiye",
     "category": "Gündem",
-    "excerpt": "Kahramanmaraş'ta toptancılar halinde bir alışveriş merkezinin deposunda çıkan yangına itfaiye ekiplerince müdahale ediliyor."
+    "excerpt": "Kahramanmaraş'ta toptancılar halinde bir alışveriş merkezinin deposunda çıkan yangın, itfaiye ekiplerinin müdahalesiyle kontrol altına alındı."
   },
   {
     "id": "cae97e3e7415d47900b6",
@@ -30414,17 +30512,6 @@
     "source": "TRT Haber – Teknoloji",
     "category": "Teknoloji",
     "excerpt": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı'nın 2026 yılı 2."
-  },
-  {
-    "id": "8e82050831dde2c37415",
-    "kind": "link",
-    "title": "Haberler",
-    "date": "2026-12-31",
-    "url": "https://www.ankara.bel.tr/haberler/abb-den-baris-ve-yunus-emre-icin-umut-bulusmasi-18643",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "category": "Yaşam",
-    "city": "Ankara",
-    "image_candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "15bd6f0c776bbb0b0752",
@@ -44602,94 +44689,5 @@
     "category": "Magazin",
     "image_candidate": "https://im.haberturk.com/l/2026/12/19/ver1797696564/3936304/jpg/200x113",
     "excerpt": "Konservatuvar eğitimi almadan oyunculuk yapılıp yapılamayacağına ilişkin görüşlerini paylaşan Bergüzar Korel, \"Oyunculukla ünlü olmayı karıştırmamak gerekiyor; bence konservatuvar okumadan da oyuncu olunabilir\" dedi"
-  },
-  {
-    "id": "d0d4867b89d8b35ede3f",
-    "kind": "link",
-    "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
-    "date": "2026-12-20T04:16:00+00:00",
-    "url": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
-    "source": "TRT Haber – Gündem",
-    "category": "Gündem",
-    "excerpt": "Milli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanarak hastaneye sevk edilen Piyade Er Mehmet Emin Topuz'un, tüm müdahalelere rağmen kurtarılamayarak şehit olduğunu bildirdi."
-  },
-  {
-    "id": "4dd0ba56ef071606d883",
-    "kind": "link",
-    "title": "BASIN AÇIKLAMASI",
-    "date": "2026-12-20",
-    "url": "https://www.meb.gov.tr/basin-aciklamasi/haber/42912/tr",
-    "source": "MEB",
-    "category": "Gündem",
-    "image_candidate": "https://www.meb.gov.tr/assets/img/basinaciklamasikucuk.jpg"
-  },
-  {
-    "id": "1d3b950b265c3f8731ef",
-    "kind": "link",
-    "title": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
-    "date": "2026-12-19T22:20:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-bae-devlet-baskani-bin-zayid-ile-ikili-iliskileri-gorustu-967205.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "İsrail Başbakanı Gadi Eisenkot ve Birleşik Arap Emirlikleri (BAE) Devlet Başkanı Muhammed bin Zayid Al Nahyan iki ülke arasındaki ilişkileri geliştirme yollarını ele aldı."
-  },
-  {
-    "id": "e880470639a4297694e1",
-    "kind": "link",
-    "title": "Van'da 5,7 büyüklüğünde deprem",
-    "date": "2026-12-19T21:49:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu."
-  },
-  {
-    "id": "39e2b48a03a6e5f02272",
-    "kind": "link",
-    "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
-    "date": "2026-12-19T21:49:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu."
-  },
-  {
-    "id": "b621545e4a5152a6eb31",
-    "kind": "link",
-    "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
-    "date": "2026-12-19T21:48:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "Eski Başbakan Binyamin Netanyahu’nun çağrısıyla Tel Aviv’deki Kaplan Meydanı ve ülkenin pek çok noktasında toplanan göstericiler, Gadi Eisenkot hükümetine karşı protestolarını sürdürdü."
-  },
-  {
-    "id": "7a3ead33a55cc4e09fc0",
-    "kind": "link",
-    "title": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
-    "date": "2026-12-19T21:27:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya"
-  },
-  {
-    "id": "b8bbd9fae9cb1d51a143",
-    "kind": "link",
-    "title": "Anthropic'ten yapay zeka geliştirilmesine güvenlik freni",
-    "date": "2026-12-19T21:22:00+00:00",
-    "url": "https://www.trthaber.com/haber/dunya/anthropicten-yapay-zeka-gelistirilmesine-guvenlik-freni-967201.html",
-    "source": "TRT Haber – Dünya",
-    "category": "Dünya",
-    "excerpt": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi."
-  },
-  {
-    "id": "502e837367d8682bf04e",
-    "kind": "link",
-    "title": "Akdeniz'de 4 büyüklüğünde deprem",
-    "date": "2026-12-19T21:12:00+00:00",
-    "url": "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
-    "source": "TRT Haber – Türkiye",
-    "category": "Gündem",
-    "excerpt": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi."
   }
 ]

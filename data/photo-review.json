@@ -1,5 +1,75 @@
 [
   {
+    "id": "8138c48d970f5e3de37e",
+    "title": "Hudut kartalları yeni yılı eksi 25 derecede görev başında karşıladı",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi-968708.html",
+    "candidate": ""
+  },
+  {
+    "id": "9d968ea684afbce13774",
+    "title": "Bakan Göktaş'tan Darülaceze'ye yeni yıl ziyareti",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/bakan-goktastan-darulacezeye-yeni-yil-ziyareti-968707.html",
+    "candidate": ""
+  },
+  {
+    "id": "9904cf470c787bfcbbc8",
+    "title": "Haberler",
+    "source": "Ankara Büyükşehir Belediyesi",
+    "url": "https://www.ankara.bel.tr/haberler/baskent-in-iki-onemli-kent-aksi-yenilendi-18653",
+    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
+  },
+  {
+    "id": "60df189596b11f432927",
+    "title": "İstanbul'da yılbaşı tedbirleri aralıksız sürüyor",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/istanbulda-yilbasi-tedbirleri-araliksiz-suruyor-968706.html",
+    "candidate": ""
+  },
+  {
+    "id": "6f75781874bf120e93fe",
+    "title": "2027'nin ilk bebekleri dünyaya geldi",
+    "source": "TRT Haber – Türkiye",
+    "url": "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
+    "candidate": ""
+  },
+  {
+    "id": "4b2377e1ec614e33c739",
+    "title": "\"Güzelliklerinle gel 2027\"",
+    "source": "Habertürk – Magazin",
+    "url": "https://www.haberturk.com/magazin/foto/unlulerin-2027-mesajlari-3939236",
+    "candidate": "https://im.haberturk.com/l/2026/12/31/ver1798750262/3939236/jpg/200x113"
+  },
+  {
+    "id": "8b26266f8eb1e717391d",
+    "title": "Soykırımcı İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html",
+    "candidate": ""
+  },
+  {
+    "id": "13fea2d855c5f7f1bc55",
+    "title": "Doğuya yapılan uçuşlar uyku düzenini iki haftaya kadar bozabiliyor",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/doguya-yapilan-ucuslar-uyku-duzenini-iki-haftaya-kadar-bozabiliyor-968703.html",
+    "candidate": ""
+  },
+  {
+    "id": "31e3518c48b3c1397c48",
+    "title": "Googlea çocukların verilerini izinsiz topladığı gerekçesiyle 1 milyar dolarlık ceza",
+    "source": "TRT Haber – Dünya",
+    "url": "https://www.trthaber.com/haber/dunya/googlea-cocuklarin-verilerini-izinsiz-topladigi-gerekcesiyle-1-milyar-dolarlik-ceza-968702.html",
+    "candidate": ""
+  },
+  {
+    "id": "96ba491824bb7ca2727c",
+    "title": "23 kişinin öldüğü otobüs kazasının sürücüsü tedavisinin ardından gözaltına alınacak",
+    "source": "TRT Haber – Gündem",
+    "url": "https://www.trthaber.com/haber/gundem/23-kisinin-oldugu-otobus-kazasinin-surucusu-tedavisinin-ardindan-gozaltina-alinacak-968701.html",
+    "candidate": ""
+  },
+  {
     "id": "eeea1c20124c38f2b46e",
     "title": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
     "source": "TRT Haber – Ekonomi",
@@ -1265,13 +1335,6 @@
     "source": "TRT Haber – Teknoloji",
     "url": "https://www.trthaber.com/haber/bilim-teknoloji/tubitak-bigg-yatirim-programinda-103-girisimci-mukemmeliyet-muhru-aldi-968523.html",
     "candidate": ""
-  },
-  {
-    "id": "8e82050831dde2c37415",
-    "title": "Haberler",
-    "source": "Ankara Büyükşehir Belediyesi",
-    "url": "https://www.ankara.bel.tr/haberler/abb-den-baris-ve-yunus-emre-icin-umut-bulusmasi-18643",
-    "candidate": "https://s.ankara.bel.tr/files/2022/04/13/25f32fc060b416773ccff34b6ab15246.jpg"
   },
   {
     "id": "15bd6f0c776bbb0b0752",
@@ -11753,20 +11816,6 @@
     "candidate": "https://im.haberturk.com/l/2026/12/19/ver1797696564/3936304/jpg/200x113"
   },
   {
-    "id": "d0d4867b89d8b35ede3f",
-    "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
-    "source": "TRT Haber – Gündem",
-    "url": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
-    "candidate": ""
-  },
-  {
-    "id": "4dd0ba56ef071606d883",
-    "title": "BASIN AÇIKLAMASI",
-    "source": "MEB",
-    "url": "https://www.meb.gov.tr/basin-aciklamasi/haber/42912/tr",
-    "candidate": "https://www.meb.gov.tr/assets/img/basinaciklamasikucuk.jpg"
-  },
-  {
     "id": "rg-2eb52a16ac5b11b0e8d9",
     "title": "–– Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
     "source": "Resmî Gazete",
@@ -11781,59 +11830,10 @@
     "candidate": ""
   },
   {
-    "id": "1d3b950b265c3f8731ef",
-    "title": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-bae-devlet-baskani-bin-zayid-ile-ikili-iliskileri-gorustu-967205.html",
-    "candidate": ""
-  },
-  {
-    "id": "e880470639a4297694e1",
-    "title": "Van'da 5,7 büyüklüğünde deprem",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
-    "candidate": ""
-  },
-  {
-    "id": "39e2b48a03a6e5f02272",
-    "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
-    "candidate": ""
-  },
-  {
-    "id": "b621545e4a5152a6eb31",
-    "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
-    "candidate": ""
-  },
-  {
     "id": "usgs-43b8c5a9811687f0f009",
     "title": "USGS deprem kaydı: 5,8 büyüklüğünde deprem (38,91°, 43,73°)",
     "source": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-    "candidate": ""
-  },
-  {
-    "id": "7a3ead33a55cc4e09fc0",
-    "title": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
-    "candidate": ""
-  },
-  {
-    "id": "b8bbd9fae9cb1d51a143",
-    "title": "Anthropic'ten yapay zeka geliştirilmesine güvenlik freni",
-    "source": "TRT Haber – Dünya",
-    "url": "https://www.trthaber.com/haber/dunya/anthropicten-yapay-zeka-gelistirilmesine-guvenlik-freni-967201.html",
-    "candidate": ""
-  },
-  {
-    "id": "502e837367d8682bf04e",
-    "title": "Akdeniz'de 4 büyüklüğünde deprem",
-    "source": "TRT Haber – Türkiye",
-    "url": "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
     "candidate": ""
   },
   {
