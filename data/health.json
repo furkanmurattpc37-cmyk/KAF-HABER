@@ -1,39 +1,39 @@
 {
-  "TCMB": {
-    "ok": true,
-    "count": 0
-  },
   "Dışişleri Bakanlığı": {
     "ok": false,
     "error": "Not a recognized feed"
+  },
+  "TCMB": {
+    "ok": true,
+    "count": 0
   },
   "Ankara Büyükşehir Belediyesi": {
     "ok": true,
     "count": 6
   },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-    "ok": false,
-    "error": "HTTP Error 504: Gateway Timeout"
-  },
   "TFF": {
     "ok": true,
     "count": 6
+  },
+  "Ticaret Bakanlığı": {
+    "ok": false,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "TBMM": {
     "ok": true,
     "count": 0
   },
-  "Ticaret Bakanlığı": {
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
     "ok": false,
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-  },
-  "TRT Haber – Gündem": {
-    "ok": true,
-    "count": 30
+    "error": "HTTP Error 504: Gateway Timeout"
   },
   "NASA Earth Observatory": {
     "ok": true,
     "count": 3
+  },
+  "TRT Haber – Gündem": {
+    "ok": true,
+    "count": 30
   },
   "TRT Haber – Dünya": {
     "ok": true,
@@ -83,14 +83,6 @@
     "ok": true,
     "count": 30
   },
-  "MEB": {
-    "ok": true,
-    "count": 6
-  },
-  "İzmir Büyükşehir Belediyesi": {
-    "ok": true,
-    "count": 0
-  },
   "TRT Haber – Dosya Haber": {
     "ok": true,
     "count": 7
@@ -99,8 +91,16 @@
     "ok": true,
     "count": 2
   },
+  "MEB": {
+    "ok": true,
+    "count": 6
+  },
   "PİHA – Abone RSS": {
     "ok": true,
-    "count": 85
+    "count": 88
+  },
+  "İzmir Büyükşehir Belediyesi": {
+    "ok": true,
+    "count": 0
   }
 }
