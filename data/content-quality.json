@@ -1,15 +1,60 @@
 {
-  "generated_at": "2027-01-02T03:15:19+00:00",
+  "generated_at": "2027-01-02T10:36:33+00:00",
   "total": 2706,
   "categories": {
     "Dünya": {
-      "total": 589,
-      "fresh_48h": 139,
+      "total": 601,
+      "fresh_48h": 126,
       "complete": 24,
       "original": 0,
       "with_photo": 27,
       "long_400_words": 3,
-      "short_source_record": 563
+      "short_source_record": 575
+    },
+    "Gündem": {
+      "total": 1133,
+      "fresh_48h": 107,
+      "complete": 564,
+      "original": 10,
+      "with_photo": 459,
+      "long_400_words": 107,
+      "short_source_record": 567
+    },
+    "Magazin": {
+      "total": 219,
+      "fresh_48h": 34,
+      "complete": 26,
+      "original": 0,
+      "with_photo": 27,
+      "long_400_words": 1,
+      "short_source_record": 193
+    },
+    "Ekonomi": {
+      "total": 351,
+      "fresh_48h": 55,
+      "complete": 127,
+      "original": 22,
+      "with_photo": 147,
+      "long_400_words": 13,
+      "short_source_record": 220
+    },
+    "Kültür Sanat": {
+      "total": 73,
+      "fresh_48h": 3,
+      "complete": 51,
+      "original": 0,
+      "with_photo": 52,
+      "long_400_words": 2,
+      "short_source_record": 20
+    },
+    "Teknoloji": {
+      "total": 46,
+      "fresh_48h": 2,
+      "complete": 29,
+      "original": 0,
+      "with_photo": 28,
+      "long_400_words": 7,
+      "short_source_record": 16
     },
     "Yaşam": {
       "total": 43,
@@ -20,59 +65,14 @@
       "long_400_words": 3,
       "short_source_record": 12
     },
-    "Gündem": {
-      "total": 1145,
-      "fresh_48h": 119,
-      "complete": 564,
-      "original": 10,
-      "with_photo": 459,
-      "long_400_words": 107,
-      "short_source_record": 579
-    },
-    "Magazin": {
-      "total": 226,
-      "fresh_48h": 35,
-      "complete": 26,
-      "original": 0,
-      "with_photo": 27,
-      "long_400_words": 1,
-      "short_source_record": 200
-    },
-    "Ekonomi": {
-      "total": 342,
-      "fresh_48h": 52,
-      "complete": 127,
-      "original": 22,
-      "with_photo": 147,
-      "long_400_words": 13,
-      "short_source_record": 211
-    },
-    "Kültür Sanat": {
-      "total": 72,
-      "fresh_48h": 3,
-      "complete": 51,
-      "original": 0,
-      "with_photo": 52,
-      "long_400_words": 2,
-      "short_source_record": 19
-    },
     "Spor": {
-      "total": 148,
-      "fresh_48h": 6,
+      "total": 144,
+      "fresh_48h": 7,
       "complete": 107,
       "original": 18,
       "with_photo": 108,
       "long_400_words": 3,
-      "short_source_record": 41
-    },
-    "Teknoloji": {
-      "total": 45,
-      "fresh_48h": 3,
-      "complete": 29,
-      "original": 0,
-      "with_photo": 28,
-      "long_400_words": 7,
-      "short_source_record": 15
+      "short_source_record": 37
     },
     "Politika": {
       "total": 59,
@@ -85,7 +85,7 @@
     },
     "Sağlık": {
       "total": 37,
-      "fresh_48h": 1,
+      "fresh_48h": 0,
       "complete": 21,
       "original": 0,
       "with_photo": 20,
@@ -93,7 +93,7 @@
       "short_source_record": 15
     }
   },
-  "fresh_48h": 363,
+  "fresh_48h": 339,
   "complete": 1034,
   "original": 50,
   "with_photo": 956,
